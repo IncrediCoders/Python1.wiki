@@ -7,5 +7,5 @@ Let's start with some definitions, so that you know what all the words mean, tha
 3. **Important variables**:
    * current_character: The person who is currently giving their introduction.
    * **current_text**: The introduction.
-       * **event.key**: The keyboard event to select the classmate you want to talk. We first use this variable on Line 44. For example, if you press 1 on the keyboard, you select Annie Conda's introduction, and the 1 key gets captured into this variable.
-       * **event.type**: The keyboard event type, like quit and keydown. This tracks whether you're pressing the ESC key to quite the game or one of the number keys to select a classmate.
+   * **event.key**: The keyboard event to select the classmate you want to talk. We first use this variable on Line 44. For example, if you press 1 on the keyboard, you select Annie Conda's introduction, and the 1 key gets captured into this variable.
+   * **event.type**: The keyboard event type, like quit and keydown. This tracks whether you're pressing the ESC key to quite the game or one of the number keys to select a classmate.
