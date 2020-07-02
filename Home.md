@@ -8,7 +8,7 @@ Select your chapter to get started. Because we love videogames (and we're making
 
 1. Level 1 - Turtle Map
 
-2. Level 2 - Class Introductions
+2. [Level 2 - Class Introductions](https://github.com/CodaKids/Python1/wiki/Level-2:-Class-Introductions---All-Online-Resources)
 
 3. Level 3 - Classmate Quiz
 
