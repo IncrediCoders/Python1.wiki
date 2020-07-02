@@ -5,6 +5,7 @@ Let's start with some definitions, so that you know what all the words mean, tha
 1. **Variable**: A variable in Python is like a drawer in which you can put stuff and take or change the value later. For example, we put Annie's class introduction into the **text_annie_conda** variable.
 2. **Import**: Importing files that give us our gaming functions at the beginning of the Python file is to set up the environment (for example, our font size, console size, and so on). In our **ClassIntorudctions_Solution.py** file, we import some code from the **init.py** file on Line 1, and on Line 2, we import **pygame** to get our gaming functions.
 3. **Important variables**:
+* current_character: The person who is currently giving their introduction.
 
        * **current_character**: The person who is currently giving their introduction.
 
