@@ -8,7 +8,7 @@ Here are all our Level 2 online resources:
 
 1. **[Level 2: Help](https://github.com/CodaKids/Python1/wiki/Level-2:-Help)** - This page will guide you through developing the Level 2 application, with some details that are in addition to what we're talking about in class.
 
-2. **Level 2: Challenge 1** - For this challenge, you're going to add two more introductions to your app... one for RAM & ROM (the twins presented together) and one for Amphib Ian (totaling 14 introductions). This page will guide you through the additional code that you'll need to write.
+2. **[Level 2: Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-2:-Challenge-1): Challenge 1** - For this challenge, you're going to add two more introductions to your app... one for RAM & ROM (the twins presented together) and one for Amphib Ian (totaling 14 introductions). This page will guide you through the additional code that you'll need to write.
 
 3. **Level 2: Challenge 2** - This challenge will show you how to build your code using a Python list of variables, rather than an If/Else Ladder, like we're using in class. This page walks you through the new code in the challenge.
 
