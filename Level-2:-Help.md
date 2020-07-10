@@ -10,6 +10,6 @@ Let's start with some definitions so that you know what all the words mean, that
    * **event.type**: The keyboard event type, like pygame.QUIT and pygame.KEYDOWN. This tracks whether you're pressing the ESC key to quit the game or one of the number keys to select a classmate.
    * **event.key**: The keyboard event to select the classmate you want to talk. We first use this variable on Line 44. For example, if you press 1 on the keyboard, you select Annie Conda's introduction, and the 1 key gets captured into this variable.
 4. **Select different classmate**:
-   event.key==pygame.K_1:Choose Annie Conda by using #1 key
-   event.key==pygame.K_2:Choose Bayo Wolf by using #2 key
-   event.key==pygame.K_3:Choose Grafika Turtule by using #3 key
+   * **event.key==pygame.K_1**:Choose Annie Conda by using #1 key
+   * **event.key==pygame.K_2**:Choose Bayo Wolf by using #2 key
+   * **event.key==pygame.K_3**:Choose Grafika Turtule by using #3 key
