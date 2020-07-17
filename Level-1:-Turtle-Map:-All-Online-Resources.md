@@ -1,21 +1,21 @@
-Hello, class! Welcome to your first day at IncrediCoders Academy! I'm your teacher, Mrs. Scratcher.
+Hi, Paul! This is me, your best friend, Grafika Turtle!
 
-Today, we had you introduce yourselves to your classmates. Your first class assignment is to program those introductions into a basic app, so you can get to know your classmates better! 
+This morning, I helped you write the Turtle Map program, to give your dad directions to IncrediCoders Academy.
 
-We've randomly chosen 12 of your 28 classmates for each one of you to include in your program. These online resources will help you create your program!
+I put together a bunch of web pages that will help you remember how to write a Turtle Map program, and then the challenges will show you more ways to do a Turtle Map route. The online articles, quiz, and the unplugged activity will help you learn more about Turtle Maps.
 
-Here are all our Level 2 online resources:
+Here are all our Level 1 online resources:
 
-1. **[Level 2: Help](https://github.com/CodaKids/Python1/wiki/Level-2:-Help)** - This page will guide you through developing the Level 2 application, with some details that are in addition to what we're talking about in class.
+1. **[Level 1: Help](https://github.com/CodaKids/Python1/wiki/Level-2:-Help)** - This page will help you, in case you get stuck while programming your Turtle Map (that I showed you during our car ride).
 
-2. **[Level 2: Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-2:-Challenge-1)** - For this challenge, you're going to add two more introductions to your app... one for RAM & ROM (the twins presented together) and one for Amphib Ian (totaling 14 introductions). This page will guide you through the additional code that you'll need to write.
+2. **[Level 1: Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-2:-Challenge-1)** - On this page, I show you how to map a different route to our school, the IncrediCoders Academy. This time, we're going to cross the bridge, over the lake.
 
-3. **Level 2: Challenge 2** - This challenge will show you how to build your code using a Python list of variables, rather than an If/Else Ladder (like we used in class). This page walks you through the new code in the challenge.
+3. **Level 1: Challenge 2** - For this challenge, I'll show you how to create a loop, so that you can have the turtle go back and forth between my house and the school, five times.
 
-4. **Level 2: Online Articles** - I provided a list of articles that will you learn more about our assignment's core concepts. 
+4. **Level 1: Online Articles** - I made you a list of different web pages I found, which will help you learn more about making Turtle Maps. 
 
-5. **Level 2: Learning Quiz** - These questions are for a quiz you can take that will tell us what you've learned from today's assignment.
+5. **Level 1: Learning Quiz** - I wrote some questions in case you want to quiz yourself about what you learned. Or you can teach others and quiz them!
 
-6. **Level 2: Unplugged Activity** - It's important to get some exercise and to think of coding from a fresh perspective. In today's Unplugged Activity, you're going to play a game with the class, in order to remember what variables are. This page will show you how to play the game!
+6. **Level 1: Unplugged Activity** - I wrote this page with more details than what you saw in the book. In this game, you'll have one person act as the Turtle, and one person is the Programmer!
 
-7. **Level 2: Rewards** - If you're able to complete the class assignment in our book, then we want you to access this page as a reward, in order to see all the exploratory art and backstory for how we created the Class Introductions program! In addition, I provided the Apple Award emblem as a digital download, on this page. This is for you, if you completed the Level 2 program! You can print it out as an award, to physically show your progress through the book, to your family and friends!
+7. **Level 1: Rewards** - If you completed the Turtle Map project that we talked about in the car, then I set up this page to act as a reward. You can see some illustrations of me and learn more about who I am! You'll also find the Turtle Award digital download, to show off your accomplishment!
