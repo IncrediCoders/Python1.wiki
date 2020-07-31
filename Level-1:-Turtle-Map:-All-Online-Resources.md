@@ -6,7 +6,7 @@ I put together a bunch of web pages that will help you remember how to write a T
 
 Here are all our Level 1 online resources:
 
-1. **[Level 1: Help](https://github.com/CodaKids/Python1/wiki/Level-2:-Help)** - This page will help you, in case you get stuck while programming your Turtle Map (that I showed you during our car ride).
+1. **[Level 1: Help](https://github.com/CodaKids/Python1/wiki/Level-1:-Help)** - This page will help you, in case you get stuck while programming your Turtle Map (that I showed you during our car ride).
 
 2. **[Level 1: Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-2:-Challenge-1)** - On this page, I show you how to map a different route to our school, the IncrediCoders Academy. This time, we're going to cross the bridge, over the lake.
 
