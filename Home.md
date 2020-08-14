@@ -6,7 +6,7 @@ I'm Grafika Turtle, and I'll be your guide through this online content!
 
 First, you'll want to make sure you did these steps:
 
-1. Install Visual Studio Code, Python, and Pygame.
+1. [Install Visual Studio Code, Python, and Pygame.](https://github.com/CodaKids/Python1/wiki/IncrediCoders:-Install-Visual-Studio,-Python,-and-Pygame)
 2. Install all the IncrediCoders files onto your computer.
 3. Load the IncrediCoders files into Visual Studio Code.
 * Tips and tricks for using Visual Studio Code.
