@@ -4,6 +4,13 @@ Welcome to the Online Resources for our book, "IncrediCoders: Python Adventures:
 
 I'm Grafika Turtle, and I'll be your guide through this online content!
 
+First, you'll want to make sure you did these steps:
+
+1. Install Visual Studio Code, Python, and Pygame.
+2. Install all the IncrediCoders files onto your computer.
+3. Load the IncrediCoders files into Visual Studio Code.
+* Tips and tricks for using Visual Studio Code.
+
 Select your chapter to get started. Because we love videogames (and we're making videogames), in the IncrediCoders book, we call chapters _Levels_ instead!
 
 1. [Level 1 - Turtle Map](https://github.com/CodaKids/Python1/wiki/Level-1:-Turtle-Map:-All-Online-Resources)
