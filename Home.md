@@ -19,10 +19,10 @@ Select your chapter to get started. Because we love videogames (and we're making
 
 3. [Level 3 - Classmate Quiz](https://github.com/CodaKids/Python1/wiki/Level-3:-Classroom-Quiz:-All-Online-Resources)
 
-4. Level 4 - SpaceWars
+4. [Level 4 - SpaceWars](https://github.com/CodaKids/Python1/wiki/Level-4:-SpaceWars:-All-Online-Resources)
 
-5. Level 5 - Creeper Chase
+5. [Level 5 - Creeper Chase]
 
-6. Level 6 - Boss Battle
+6. [Level 6 - Boss Battle]
 
-7. Level 7 - IncrediCoder Battle Cards
+7. [Level 7 - IncrediCoder Battle Cards]
