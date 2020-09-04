@@ -25,4 +25,4 @@ Select your chapter to get started. Because we love videogames (and we're making
 
 6. [Level 6 - Boss Battle](https://github.com/CodaKids/Python1/wiki/Level-6:-Boss-Battle:-All-Online-Resources)
 
-7. [Level 7 - IncrediCoder Battle Cards]
+7. [Level 7 - IncrediCoder Battle Cards](https://github.com/CodaKids/Python1/wiki/Level-7:-IncrediCoder-Battle-Cards:-All-Online-Resources)
