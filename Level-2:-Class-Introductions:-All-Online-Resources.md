@@ -14,7 +14,7 @@ Here are all our Level 2 online resources:
 
 4. **[Level 2: Online Articles](https://github.com/CodaKids/Python1/wiki/Level-2:-Online-Articles)** - I provided a list of articles that will you learn more about our assignment's core concepts. 
 
-5. **Level 2: Learning Quiz** - These questions are for a quiz you can take that will tell us what you've learned from today's assignment.
+5. **[Level 2: Learning Quiz](https://github.com/CodaKids/Python1/wiki/Level-2:-Learning-Quiz)** - These questions are for a quiz you can take that will tell us what you've learned from today's assignment.
 
 6. **Level 2: Unplugged Activity** - It's important to get some exercise and to think of coding from a fresh perspective. In today's Unplugged Activity, you're going to play a game with the class, in order to remember what variables are. This page will show you how to play the game!
 
