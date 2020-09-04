@@ -16,6 +16,6 @@ Here are all our Level 2 online resources:
 
 5. **[Level 2: Learning Quiz](https://github.com/CodaKids/Python1/wiki/Level-2:-Learning-Quiz)** - These questions are for a quiz you can take that will tell us what you've learned from today's assignment.
 
-6. **Level 2: Unplugged Activity** - It's important to get some exercise and to think of coding from a fresh perspective. In today's Unplugged Activity, you're going to play a game with the class, in order to remember what variables are. This page will show you how to play the game!
+6. **[Level 2: Unplugged Activity](https://github.com/CodaKids/Python1/wiki/Level-2:-Unplugged-Activity)** - It's important to get some exercise and to think of coding from a fresh perspective. In today's Unplugged Activity, you're going to play a game with the class, in order to remember what variables are. This page will show you how to play the game!
 
 7. **Level 2: Rewards** - If you're able to complete the class assignment in our book, then we want you to access this page as a reward, in order to see all the exploratory art and backstory for how we created the Class Introductions program! In addition, I provided the Apple Award emblem as a digital download, on this page. This is for you, if you completed the Level 2 program! You can print it out as an award, to physically show your progress through the book, to your family and friends!
