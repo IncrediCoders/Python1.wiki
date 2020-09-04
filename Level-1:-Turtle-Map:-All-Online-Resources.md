@@ -12,10 +12,10 @@ Here are all our Level 1 online resources:
 
 3. **[Level 1: Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-1:-Challenge-2)** - For this challenge, I'll show you how to create a loop, so that you can have the turtle go back and forth between my house and the school, five times.
 
-4. **Level 1: Online Articles** - I made you a list of different web pages I found, which will help you learn more about making Turtle Maps. 
+4. **[Level 1: Online Articles](https://github.com/CodaKids/Python1/wiki/Level-1:-Online-Articles)** - I made you a list of different web pages I found, which will help you learn more about making Turtle Maps. 
 
-5. **Level 1: Learning Quiz** - I wrote some questions in case you want to quiz yourself about what you learned. Or you can teach others and quiz them!
+5. **[Level 1: Learning Quiz]** - I wrote some questions in case you want to quiz yourself about what you learned. Or you can teach others and quiz them!
 
-6. **Level 1: Unplugged Activity** - I wrote this page with more details than what you saw in the book. In this game, you'll have one person act as the Turtle, and one person is the Programmer!
+6. **[Level 1: Unplugged Activity]** - I wrote this page with more details than what you saw in the book. In this game, you'll have one person act as the Turtle, and one person is the Programmer!
 
-7. **Level 1: Rewards** - If you completed the Turtle Map project that we talked about in the car, then I set up this page to act as a reward. You can see some illustrations of me and learn more about who I am! You'll also find the Turtle Award digital download, to show off your accomplishment!
+7. **[Level 1: Rewards]** - If you completed the Turtle Map project that we talked about in the car, then I set up this page to act as a reward. You can see some illustrations of me and learn more about who I am! You'll also find the Turtle Award digital download, to show off your accomplishment!
