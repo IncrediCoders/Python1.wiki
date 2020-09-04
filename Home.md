@@ -8,7 +8,7 @@ First, you'll want to make sure you did these steps:
 
 1. [Install Visual Studio Code, Python, and Pygame.](https://github.com/CodaKids/Python1/wiki/IncrediCoders:-Install-Visual-Studio,-Python,-and-Pygame)
 2. [Download all the IncrediCoders files onto your computer.](https://github.com/CodaKids/Python1/wiki/Download-all-the-IncrediCoders-Files)
-3. Load the IncrediCoders files into Visual Studio Code.
+3. [Load the IncrediCoders files into Visual Studio Code.](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-File)
 * Tips and tricks for using Visual Studio Code.
 
 Select your chapter to get started. Because we love videogames (and we're making videogames), in the IncrediCoders book, we call chapters _Levels_ instead!
