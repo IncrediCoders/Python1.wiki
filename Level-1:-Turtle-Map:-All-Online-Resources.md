@@ -10,7 +10,7 @@ Here are all our Level 1 online resources:
 
 2. **[Level 1: Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-1:-Challenge-1)** - On this page, I show you how to map a different route to our school, the IncrediCoders Academy. This time, we're going to cross the bridge, over the lake.
 
-3. **Level 1: Challenge 2** - For this challenge, I'll show you how to create a loop, so that you can have the turtle go back and forth between my house and the school, five times.
+3. **[Level 1: Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-1:-Challenge-2)** - For this challenge, I'll show you how to create a loop, so that you can have the turtle go back and forth between my house and the school, five times.
 
 4. **Level 1: Online Articles** - I made you a list of different web pages I found, which will help you learn more about making Turtle Maps. 
 
