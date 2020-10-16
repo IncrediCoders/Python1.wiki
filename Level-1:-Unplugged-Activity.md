@@ -1,3 +1,9 @@
+I'm going to cover more details about the Turtle Graphics Unplugged Activity that I showed you in the book.
+
+# Unplugged Activity: Turtle Graphics
+
+DESCRIPTION: This Unplugged Activity helps reinforce the lessons we learned about Turtle Graphics. You'll need a blindfold, at least two people, and enough space to move around in. (You'll also need two large objects, like two pieces of furniture.)
+
 In this activity, you first want to blindfold one person.
 
 Next, pick two pieces of furniture, one to represent Grafika's house, and the other to represent IncrediCoders Academy.
