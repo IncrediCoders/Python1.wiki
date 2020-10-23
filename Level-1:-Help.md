@@ -1,1 +1,10 @@
 Hello! This page will help you, in case you get stuck while programming your Turtle Map (that I showed you during our car ride).
+
+Here are some key definitions to understand from this level's reading:
+
+1. **Import**: Importing means to load commands into a program, for example, we import turtle to load and access the turtle commands. For example the shape of the turtle will be accessed by importing, as well as the color of the turtle by using the information that was imported.
+2. **Syntax** Syntax is the lines of code that you write as the programmer, these lines will then be read by the computer and the code will be executed. However, if the syntax does not match exactly with the function of the computer, it will not execute your code in the way that you wanted.
+3. **Set X and Set Y** Set X represents the movement of the turtle left and right and Set Y represents the movement of the turtle up and down. Think of it like a graph with an X and Y axis where X is the horizontal position and Y is the vertical position.
+4. **Hashtags** Hashtags before a line of code will comment that code meaning it will not run that code when the program is executed. This is a good way to test individual pieces of the program to see if they work and be able to identify the location of problems in your code easier.
+5. **Method** Methods are built in code that makes it so you do not have to right all the code out yourself. For example, turtle.**right** where right is the method, the turtle will still go right, you just did not have to right out all the code that makes the turtle go right because it is all built in the method "right."
+6. **Run the Code** When you are ready to run the code, press F5 where you can see the turtle doing the movements that your wrote in your code.
