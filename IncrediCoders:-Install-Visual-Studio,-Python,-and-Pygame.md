@@ -10,7 +10,7 @@ The first thing you’ll have to download is Visual Studio Code (VSC). It is a c
 1. Prompt 1.
 1. Prompt 2.
 
-## **2. Install Python**
+## **2. Install Python and Python Extension**
 
 You can install Python directly from Visual Studio Code (VSC)...
 
