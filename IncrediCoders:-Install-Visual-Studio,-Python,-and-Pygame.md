@@ -6,7 +6,7 @@ Before we get started, make sure you have permission from a parent (or teacher/t
 
 The first thing you’ll have to download is Visual Studio Code (VSC). It is a code editor that runs on your computer. It's free, and it works on Windows, Mac, and Linux computers. This is where you’ll be writing and running your programs as you go through each level. Clicking on the link provided, choose the correct version you will need based on your operating system. Then follow the prompts as you download and install it. 
 
-1. Click here to download VSC: 
+1. [Click here to download VSC] (https://code.visualstudio.com/download)
 1. Prompt 1.
 1. Prompt 2.
 
