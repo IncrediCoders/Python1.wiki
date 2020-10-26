@@ -4,12 +4,31 @@ Before we get started, make sure you have permission from a parent (or teacher/t
 
 ## **1. Install Visual Studio Code**
 
-The first thing you’ll have to download is Visual Studio Code. It is a code editor that runs on your computer. It's free, and it works on Windows, Mac, and Linux computers. This is where you’ll be writing and running your programs as you go through each level. Clicking on the link provided, choose the correct version you will need based on your operating system. Then follow the prompts as you download and install it. 
+The first thing you’ll have to download is Visual Studio Code (VSC). It is a code editor that runs on your computer. It's free, and it works on Windows, Mac, and Linux computers. This is where you’ll be writing and running your programs as you go through each level. Clicking on the link provided, choose the correct version you will need based on your operating system. Then follow the prompts as you download and install it. 
 
-1. dds
-1. d
-1. 
+1. Click here to download VSC: 
+1. Prompt 1.
+1. Prompt 2.
 
+## **2. Install Python**
+
+You can install Python directly from Visual Studio Code (VSC)...
+
+## **3. Install Pygame**
+
+
+## **Other Info**
+
+What about...?
+* **Other IDE Software?** IDE means Integrated Development Environment. It's the app you use to code your programs and games. There are a lot of great ones, like Eclipse, Netbeans, Pycharm, Spyder, Atom, and so on. We chose Visual Studio Code (VSC) because it has our favorite features of Visual Studio, it's much more lightweight (loads fast), and it works on Windows, Mac, and Linux.
+* **Online IDEs?** We took a look at all of them (like Repl.it and even Visual Studio Codespace and Azure DevOps). Most aren't compatible with all the functions of Python and Pygame, or it's too cumbersome to get access (it costs money, it requires you to prove you work at a school, and so on). But we're always looking for more ideas.
+* **A Linter?** That basically makes the code... A common one used is Pylint. Visual Studio Code already has a linter built in with some basic features...
+
+## **Next Step**
+
+Next, you're going to download all the code files and images that you're going to use to create your programs and games! It's all free and available on GitHub.
+
+* [Link to next page]
 
 ##Previous:
 ### **Needed:**
