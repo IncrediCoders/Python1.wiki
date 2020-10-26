@@ -30,7 +30,7 @@ Next, you're going to download all the code files and images that you're going t
 
 * [Link to next page]
 
-##Previous:
+## Previous:
 ### **Needed:**
 * Visual Studio Code
      1. Download here: https://code.visualstudio.com/download
