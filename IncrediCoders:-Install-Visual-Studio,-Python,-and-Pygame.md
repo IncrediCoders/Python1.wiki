@@ -13,6 +13,8 @@ The first thing you’ll have to download is Visual Studio Code (VSC). It is a c
 ## **2. Install Python and Python Extension**
 
 You can install Python directly from Visual Studio Code (VSC)...
+1. [Click here to download Python Interpreter] (https://www.python.org/downloads/)
+2. [Click here to download Python Extension for VSC] (https://marketplace.visualstudio.com/items?itemName=ms-python.python)
 
 ## **3. Install Pygame**
 
