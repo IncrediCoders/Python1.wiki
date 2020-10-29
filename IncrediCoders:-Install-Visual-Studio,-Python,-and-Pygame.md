@@ -14,8 +14,9 @@ The first thing you’ll have to download is Visual Studio Code (VSC). It is a c
 
 You can code in Python directly from Visual Studio Code (VSC). But first, you need a Python Interpreter on your computer to do so. Click on the link provided and choose the correct version based on your operating system. The default download is for Windows, so make sure to change it to Mac or Linux if needed.
 1. [Click here to download Python Interpreter](https://www.python.org/downloads/)
-1. Once Python Interpreter is downloaded, go back to VSC. We want to verify that it successfully downloaded. At the bottom of the VSC window, there should be a section called Terminal. If it's not selected, click on it and a terminal should appear. Type the following command in the Terminal window and press enter:
-* `py -0`
+1. Once Python Interpreter is downloaded, go back to VSC. We want to verify that it successfully downloaded. At the bottom of the VSC window, there should be a section called Terminal. If it's not selected, click on it and a terminal should appear. 
+1. Type the following command in the Terminal window and press enter: `py -0` Versions of Python that are downloaded on to your computer will show up on the screen. When you see that, Python is on your computer now. 
+![](https://1drv.ms/u/s!Agpn6-v3H1GN4E7U6yIOjrCKJBc-?e=1Md2GD)
 1. [Click here to download Python Extension for VSC](https://marketplace.visualstudio.com/items?itemName=ms-python.python)
 
 ## **3. Install Pygame**
