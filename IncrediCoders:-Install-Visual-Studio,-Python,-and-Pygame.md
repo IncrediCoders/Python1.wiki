@@ -1,6 +1,6 @@
 ## **Getting Started**
 
-Before we get started, make sure you have permission from a parent (or teacher/trusted adult) to download applications on your computer, or better yet, have the adult go through these instructions with you.
+Before we get started, make sure you have permission from a parent (or teacher/trusted adult) to download applications on your computer, or better yet, have the adult go through these instructions with you. 
 
 ## **1. Install Visual Studio Code**
 
@@ -12,12 +12,14 @@ The first thing you’ll have to download is Visual Studio Code (VSC). It is a c
 
 ## **2. Install Python and Python Extension**
 
-You can code in Python directly from Visual Studio Code (VSC). But first, you need a Python Interpreter on your computer to do so. Click on the link provided and choose the correct version based on your operating system. The default download is for Windows, so make sure to change it to Mac or Linux if needed. 
+You can code in Python directly from Visual Studio Code (VSC). But first, you need a Python Interpreter on your computer to do so. Click on the link provided and choose the correct version based on your operating system. The default download is for Windows, so make sure to change it to Mac or Linux if needed.
 1. [Click here to download Python Interpreter](https://www.python.org/downloads/)
+1. Once Python Interpreter is downloaded, go back to VSC. It's time to download the Python Extension. 
 1. [Click here to download Python Extension for VSC](https://marketplace.visualstudio.com/items?itemName=ms-python.python)
 
 ## **3. Install Pygame**
-
+Pygames is the last thing you need to download! It's a set of modules designed for creating videogames in Python. It's free and can be used on many different platforms and operating systems. 
+1. [Click here to download Pygames](https://www.pygame.org/download.shtml)
 
 ## **Other Info**
 
