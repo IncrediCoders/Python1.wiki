@@ -12,7 +12,7 @@ The first thing you’ll have to download is Visual Studio Code (VSC). It is a c
 
 ## **2. Install Python and Python Extension**
 
-You can install Python directly from Visual Studio Code (VSC)...
+You can code in Python directly from Visual Studio Code (VSC). But first, you need a Python Interpreter on your computer to do so. Click on the link provided and choose the correct version based on your operating system. The default download is for Windows, so make sure to change it to Mac or Linux if needed. 
 1. [Click here to download Python Interpreter](https://www.python.org/downloads/)
 1. [Click here to download Python Extension for VSC](https://marketplace.visualstudio.com/items?itemName=ms-python.python)
 
@@ -24,7 +24,7 @@ You can install Python directly from Visual Studio Code (VSC)...
 What about...?
 * **Other IDE Software?** IDE means Integrated Development Environment. It's the app you use to code your programs and games. There are a lot of great ones, like Eclipse, Netbeans, Pycharm, Spyder, Atom, and so on. We chose Visual Studio Code (VSC) because it has our favorite features of Visual Studio, it's much more lightweight (loads fast), and it works on Windows, Mac, and Linux.
 * **Online IDEs?** We took a look at all of them (like Repl.it and even Visual Studio Codespace and Azure DevOps). Most aren't compatible with all the functions of Python and Pygame, or it's too cumbersome to get access (it costs money, it requires you to prove you work at a school, and so on). But we're always looking for more ideas.
-* **A Linter?** That basically makes the code... A common one used is Pylint. Visual Studio Code already has a linter built in with some basic features...
+* **A Linter?** That basically makes the code... A common one used is Pylint. Visual Studio Code already has a linter built-in with some basic features...
 
 ## **Next Step**
 
