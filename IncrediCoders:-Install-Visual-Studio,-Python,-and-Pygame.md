@@ -13,10 +13,10 @@ The first thing you’ll have to download is Visual Studio Code (VSC). It is a c
 You can code in Python directly from Visual Studio Code (VSC). But first, you need a Python Interpreter on your computer to do so. Click on the link provided and choose the correct version based on your operating system. The default download is for Windows, so make sure to change it to Mac or Linux if needed. **Note:** You will need admin access in order to download Python this way. 
 1. [Click here to download Python Interpreter](https://www.python.org/downloads/)
 1. Once Python Interpreter is downloaded, go back to VSC. We want to verify that it successfully downloaded. At the bottom of the VSC window, there should be a section called Terminal. If it's not selected, click on it and a terminal should appear. 
-1. Type the following command in the Terminal window and press enter: `py -0` Versions of Python that are downloaded on to your computer will show up on the screen. 
-`Installed Pythons found by py Launcher for Windows`
+1. Type the following command in the Terminal window and press enter: >py -0 
 
-`-3.8-32 *`
+Versions of Python that are downloaded on to your computer will show up on the screen like so:  
+> Installed Pythons found by py Launcher for Windows -3.8-32 *
 
 When you see this line, we know that Python is on your computer. 
 
