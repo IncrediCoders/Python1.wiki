@@ -15,7 +15,7 @@ You can code in Python directly from Visual Studio Code (VSC). But first, you ne
 We'll be installing Python from python.org. Windows the operating system already selected when you see the **Download Python** button. Click the button and follow prompts. 
 1. [Click here to download Python Interpreter from python.org](https://www.python.org/downloads/)
 > **Note:** You will need admin access in order to download Python this way. 
-1. [click here to download Python Interpreter from the Microsoft Store](https://www.microsoft.com/en-us/p/python-38/9mssztt1n39l?activetab=pivot:overviewtab). 
+2. [Click here to download Python Interpreter from the Microsoft Store](https://www.microsoft.com/en-us/p/python-38/9mssztt1n39l?activetab=pivot:overviewtab). 
 > If you don't have admin access on your computer, you will have to download Python this way. 
 
 ### For MacOS
