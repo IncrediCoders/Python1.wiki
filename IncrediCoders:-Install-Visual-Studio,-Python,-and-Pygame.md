@@ -7,23 +7,24 @@ Before we get started, make sure you have permission from a parent (or teacher/t
 The first thing you’ll have to download is Visual Studio Code (VSC). It is a code editor that runs on your computer. It's free, and it works on Windows, Mac, and Linux computers. This is where you’ll be writing and running your programs as you go through each level. Clicking on the link provided, choose the correct version you will need based on your operating system. Then follow the prompts as you download and install it. 
 
 1. [Click here to download VSC](https://code.visualstudio.com/download)
-1. Prompt 1.
-1. Prompt 2.
 
-## **2. Install Python and Python Extension**
+## **2. Install Python**
 
-You can code in Python directly from Visual Studio Code (VSC). But first, you need a Python Interpreter on your computer to do so. Click on the link provided and choose the correct version based on your operating system. The default download is for Windows, so make sure to change it to Mac or Linux if needed.
+You can code in Python directly from Visual Studio Code (VSC). But first, you need a Python Interpreter on your computer to do so. Click on the link provided and choose the correct version based on your operating system. The default download is for Windows, so make sure to change it to Mac or Linux if needed. **Note:** You will need admin access in order to download Python this way. 
 1. [Click here to download Python Interpreter](https://www.python.org/downloads/)
 1. Once Python Interpreter is downloaded, go back to VSC. We want to verify that it successfully downloaded. At the bottom of the VSC window, there should be a section called Terminal. If it's not selected, click on it and a terminal should appear. 
 1. Type the following command in the Terminal window and press enter: `py -0` Versions of Python that are downloaded on to your computer will show up on the screen. 
-> Installed Pythons found by py Launcher for Windows
- -3.8-32 *
+`Installed Pythons found by py Launcher for Windows`
+
+`-3.8-32 *`
 
 When you see this line, we know that Python is on your computer. 
 
+## **3. Install Python Extension**
 1. [Click here to download Python Extension for VSC](https://marketplace.visualstudio.com/items?itemName=ms-python.python)
 
-## **3. Install Pygame**
+## **4. Install Pygame**
+
 Pygames is the last thing you need to download! It's a set of modules designed for creating videogames in Python. It's free and can be used on many different platforms and operating systems. 
 1. [Click here to download Pygames](https://www.pygame.org/download.shtml)
 
