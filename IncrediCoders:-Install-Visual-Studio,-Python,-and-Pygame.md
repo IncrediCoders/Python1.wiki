@@ -23,6 +23,9 @@ In order to install Python for macOS, we'll be using [Homebrew](https://brew.sh/
 
 In the Terminal prompt, use the command `brew install python3`.
 
+### For Linux
+No need to download an interpreter! Linux has a built-in Python 3 installation. 
+
 ### Verifying Python Installation 
 Once Python Interpreter is downloaded, go back to VSC. We want to verify that it successfully downloaded.
 1. Type `py -0` in the Terminal window and press enter.
