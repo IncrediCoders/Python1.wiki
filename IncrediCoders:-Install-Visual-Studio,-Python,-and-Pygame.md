@@ -37,7 +37,9 @@ Once Python Interpreter is downloaded, go back to VSC. We want to verify that it
 When you see these two lines, we know that Python is on your computer. 
 
 ## **3. Install Python Extension**
+You can install extensions for different coding languages straight in VSC. The Python Extensions that we're going to install is by Microsoft and is free to use. It includes a linter, debugging, Intellisense, and other helpful features when writing code. Clicking on the link provided, it will take you to the extension page. Select the green **Install** button, which will take you back into VSC. In VSC, you will see a page for the Python extension. There will be a smaller green that also says **Install**. Click on that and the extension will be downloaded and installed right into VSC. 
 1. [Click here to download Python Extension for VSC](https://marketplace.visualstudio.com/items?itemName=ms-python.python)
+
 
 ## **4. Install Pygame**
 
@@ -54,16 +56,3 @@ What about...?
 ## **Next Step**
 
 Next, you're going to download all the code files and images that you're going to use to create your programs and games! It's all free and available on GitHub.
-
-* [Load the IncrediCoders files into Visual Studio Code.](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-File)
-## Previous:
-### **Needed:**
-* Visual Studio Code
-     1. Download here: https://code.visualstudio.com/download
-* Python
-     1. Download here: https://www.python.org/downloads/
-* Pygame
-     1. Download here: https://www.pygame.org/download.shtml
-* Python Extension
-     1. Download here: https://marketplace.visualstudio.com/items?itemName=ms-python.python
-### **Installation:**
