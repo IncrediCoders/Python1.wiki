@@ -15,7 +15,10 @@ The first thing you’ll have to download is Visual Studio Code (VSC). It is a c
 You can code in Python directly from Visual Studio Code (VSC). But first, you need a Python Interpreter on your computer to do so. Click on the link provided and choose the correct version based on your operating system. The default download is for Windows, so make sure to change it to Mac or Linux if needed.
 1. [Click here to download Python Interpreter](https://www.python.org/downloads/)
 1. Once Python Interpreter is downloaded, go back to VSC. We want to verify that it successfully downloaded. At the bottom of the VSC window, there should be a section called Terminal. If it's not selected, click on it and a terminal should appear. 
-1. Type the following command in the Terminal window and press enter: `py -0` Versions of Python that are downloaded on to your computer will show up on the screen. When you see that, Python is on your computer now. 
+1. Type the following command in the Terminal window and press enter: `py -0` Versions of Python that are downloaded on to your computer will show up on the screen. 
+> Installed Pythons found by py Launcher for Windows
+ -3.8-32 *
+When you see this line, we know that Python is on your computer. 
 
 1. [Click here to download Python Extension for VSC](https://marketplace.visualstudio.com/items?itemName=ms-python.python)
 
@@ -27,7 +30,7 @@ Pygames is the last thing you need to download! It's a set of modules designed f
 
 What about...?
 * **Other IDE Software?** IDE means Integrated Development Environment. It's the app you use to code your programs and games. There are a lot of great ones, like Eclipse, Netbeans, Pycharm, Spyder, Atom, and so on. We chose Visual Studio Code (VSC) because it has our favorite features of Visual Studio, it's much more lightweight (loads fast), and it works on Windows, Mac, and Linux.
-* **Online IDEs?** We took a look at all of them (like Repl.it and even Visual Studio Codespace and Azure DevOps). Most aren't compatible with all the functions of Python and Pygame, or it's too cumbersome to get access (it costs money, it requires you to prove you work at a school, and so on). But we're always looking for more ideas.
+* **Online IDEs?** We took a look at all of them (like Repl.it and even Visual Studio Codespace and Azure DevOps). Most aren't compatible with all the functions of Python and Pygame, or it's too cumbersome to get access (it costs money, it requires you to prove that you attend school, and so on). But we're always looking for more ideas.
 * **A Linter?** That basically makes the code... A common one used is Pylint. Visual Studio Code already has a linter built-in with some basic features...
 
 ## **Next Step**
