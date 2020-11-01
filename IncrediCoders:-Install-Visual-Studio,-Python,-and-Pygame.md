@@ -18,6 +18,7 @@ You can code in Python directly from Visual Studio Code (VSC). But first, you ne
 1. Type the following command in the Terminal window and press enter: `py -0` Versions of Python that are downloaded on to your computer will show up on the screen. 
 > Installed Pythons found by py Launcher for Windows
  -3.8-32 *
+
 When you see this line, we know that Python is on your computer. 
 
 1. [Click here to download Python Extension for VSC](https://marketplace.visualstudio.com/items?itemName=ms-python.python)
