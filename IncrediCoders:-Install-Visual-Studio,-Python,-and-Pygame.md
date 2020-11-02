@@ -25,7 +25,7 @@ In order to install Python for macOS, we'll be using [Homebrew](https://brew.sh/
 1. Verify the Python installation by using the instructions under **Verifying Python Installation**.
 
 ### For Linux
-Linux has Python 3 already installed. You can verify the version it using the steps below: 
+Linux has Python 3 already installed. You can verify the version using the steps below.
 
 ### Verifying Python Installation 
 Once Python Interpreter is downloaded, go back to VSC. We want to verify that it successfully downloaded.
