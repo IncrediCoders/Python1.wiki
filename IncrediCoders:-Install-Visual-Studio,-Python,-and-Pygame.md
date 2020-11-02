@@ -9,7 +9,7 @@ The first thing you’ll have to download is Visual Studio Code (VSC). It is a c
 1. [Click here to download VSC](https://code.visualstudio.com/download)
 
 ## **2. Install Python**
-You can code in Python directly from Visual Studio Code (VSC). But first, you need a Python Interpreter on your computer to do so. 
+You can code in Python directly from Visual Studio Code (VSC). But first, you will need a Python Interpreter. 
 
 ### For Windows
 We'll be installing Python from python.org. Windows the operating system already selected when you see the **Download Python** button. Click the button and follow prompts. 
@@ -24,7 +24,7 @@ In order to install Python for macOS, we'll be using [Homebrew](https://brew.sh/
 In the Terminal prompt, use the command `brew install python3`.
 
 ### For Linux
-No need to download an interpreter! Linux has a built-in Python 3 installation. 
+Linux has Python 3 already installed. You can verify the version it using the steps below: 
 
 ### Verifying Python Installation 
 Once Python Interpreter is downloaded, go back to VSC. We want to verify that it successfully downloaded.
