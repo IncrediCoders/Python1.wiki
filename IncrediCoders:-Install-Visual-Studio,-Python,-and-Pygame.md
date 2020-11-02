@@ -37,9 +37,10 @@ Once Python Interpreter is downloaded, go back to VSC. We want to verify that it
 When you see these two lines, we know that Python is on your computer. 
 
 ## **3. Install Python Extension**
-You can install extensions for different coding languages straight in VSC. The Python Extensions that we're going to install is by Microsoft and is free to use. It includes a linter, debugging, Intellisense, and other helpful features when writing code. Clicking on the link provided, it will take you to the extension page. Select the green **Install** button, which will take you back into VSC. In VSC, you will see a page for the Python extension. There will be a smaller green that also says **Install**. Click on that and the extension will be downloaded and installed right into VSC. 
+You can install extensions for different coding languages straight in VSC. The Python Extensions that we're going to install is by Microsoft and is free to use. It includes a linter, debugging, Intellisense, and other helpful features when writing code. 
 1. [Click here to download Python Extension for VSC](https://marketplace.visualstudio.com/items?itemName=ms-python.python)
-
+1. Select the green **Install** button, which will take you back into VSC. In VSC, you will see a page for the Python extension.
+1. On the page for the extension, there will be a smaller green that also says **Install**. Click on that and the extension will be downloaded and installed right into VSC. 
 
 ## **4. Install Pygame**
 
