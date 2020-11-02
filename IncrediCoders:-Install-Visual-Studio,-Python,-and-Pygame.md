@@ -19,7 +19,7 @@ We'll be installing Python from python.org. Windows the operating system already
 > If you don't have admin access on your computer, you will have to download Python this way. 
 3. Verify the Python installation by using the instructions under **Verifying Python Installation**.
 ### For MacOS
-In order to install Python for macOS, we'll be using [Homebrew](https://brew.sh/). At the bottom of the VSC window, there should be a section called Terminal. If it's not selected, click on it and a terminal should appear. If there isn't a Terminal open at all, you can open one by clicking on the **Terminal** drop-down menu in the top left of VSC, then selecting the **New Terminal Option**. The Terminal should now appear at the bottom of your screen. 
+In order to install Python for macOS, we'll be using [Homebrew](https://brew.sh/). At the bottom of the VSC window, there should be a tab called **Terminal**. If it's not selected, click on it and a terminal should appear. If there isn't a Terminal tab at all, you can open a new Terminal window by clicking on the **Terminal** drop-down menu in the top left of VSC, then selecting the **New Terminal Option**. The Terminal should now appear at the bottom of your screen. 
 
 1. In the Terminal prompt, use the command `brew install python3`.
 1. Verify the Python installation by using the instructions under **Verifying Python Installation**.
