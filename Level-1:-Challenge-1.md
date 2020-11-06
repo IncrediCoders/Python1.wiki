@@ -4,22 +4,35 @@ You are going to map a different route to the school, which will cross the bridg
 
 [Brief explanations of all the code that's not commented out... Lines 1-19. Similar to the book, describing each line of code and show the code.]
 The code on line two **from init import *** initializes and starts running the code below it.
+
 The code on line three **import turtle** implements and allows you to use all of the code within the turtle class like the direction the turtle can go, and the color of the turtle.
+
 The code on line six **SCREEN = turtle.Screen()** creates a new window for the turtle code to be run in.
+
 The code on line seven **SCREEN.title("Mapster Spacebook")** creates the title name for that window created in the previous line of code.
+
 The code on line eight **SCREEN.setup(1280, 800)** creates the size of the window created in the code from line six.
+
 The code on line nine **SCREEN.bgpic(get_file("Assets/Background.gif"))** creates a background image for the window created in the code from line six.
+
 The code on line twelve **turtle.shape("turtle")** creates a new turtle character using the code from the imported turtle class.
+
 The code on line thirteen **turtle.color("green")** changes the color of the turtle character created in the code from line twelve to green using the code from the imported turtle class.
+
 The code on line sixteen **turtle.penup()** lifts the pen off the window so when it is moved, it does not create any lines on the window.
+
 The code on line seventeen **turtle.setx(460)** sets the x position of the turtle character created in the code from line twelve to 460 pixels.
+
 The code on line eighteen **turtle.sety(-275)** sets the y position of the turtle character created in the code from line twelve to -275 pixels.
+
 The code on line nineteen **turtle.pendown()** puts the pen back down on the window and when it is moved, will create a line from its current location to its next locaton.
 
 [Lines 21-23... Show the code commented out and explain to the reader what the code does, and that they need to uncomment the code]
 
 The code on line twenty-one **#TODO: Uncomment these lines by removing the hashtags** shows you how to uncomment a line which is by removing the hashtag before the code. What this does is include that line of code in what the program runs, and when the line is commented out, the program will not run that line of code.
+
 After you uncomment the code in line twenty-two **#turtle.left(180)** (from the steps in line twenty-one), when the program runs, this line of code will rotate the turtle character 180 degrees from its current position.
+
 After you uncomment the code in line twenty-three **#turtle.forward(125)** (from the steps in line twenty-one), when the program runs, this line of code will move the turtle character 125 pixels, changing the current y position. 
 
 [Under Line 25... Include the whole comment... #TODO: Turn right 90 degrees and move forward 105 steps. Then you have them copy this code:
