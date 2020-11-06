@@ -10,7 +10,7 @@ On Line 2, this code imports the **init.py** file (which grabs the files from yo
 
 > `from init import *`
 
-On Line 3, `**import turtle**` brings in the  
+On Line 3, **`import turtle`** brings in the  
 implements and allows you to use all of the code within the turtle class like the direction the turtle can go, and the color of the turtle.
 
 The code on line six **SCREEN = turtle.Screen()** creates a new window for the turtle code to be run in.
