@@ -3,7 +3,10 @@ Let's begin your first challenge for Level 1!
 You are going to map a different route to the school, which will cross the bridge over the lake.
 
 [Brief explanations of all the code that's not commented out... Lines 1-19. Similar to the book, describing each line of code and show the code.]
+
 The code on line two **from init import *** initializes and starts running the code below it.
+
+`from init import *`
 
 The code on line three **import turtle** implements and allows you to use all of the code within the turtle class like the direction the turtle can go, and the color of the turtle.
 
