@@ -20,9 +20,16 @@ On Line 6, _`SCREEN = turtle.Screen()`_ creates a new window for your turtle pro
 
 On Line 7, _`SCREEN.title("Mapster Spacebook")`_ sets the title name ("Mapster Spacebook") for the window that we created in the last line of code.
 
-On Line 8, _'SCREEN.setup(1280, 800)'_ sets the size of the window that we made in the code from Line 6.
+On Line 8, _`SCREEN.setup(1280, 800)`_ sets the size of the window that we made in the code from Line 6.
 
-On Line 9, _`SCREEN.bgpic(get_file("Assets/Background.gif"))`_ creates a background image for the window created in the code from line six.
+On Line 9, _`SCREEN.bgpic(get_file("Assets/Background.gif"))`_ sets up our background image on the window. This image shows the map of the roads that you'll use, to move the turtle from my house to the school.
+
+To review, here are Lines 6-9, which set up the window, the title of the window, set the size of the window, and put the background image in the window:
+
+> `SCREEN = turtle.Screen()`
+> `SCREEN.title("Mapster Spacebook")`
+> `SCREEN.setup(1280, 800)`
+> `SCREEN.bgpic(get_file("Assets/Background.gif"))`
 
 The code on line twelve **turtle.shape("turtle")** creates a new turtle character using the code from the imported turtle class.
 
