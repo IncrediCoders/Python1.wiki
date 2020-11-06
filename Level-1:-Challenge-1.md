@@ -2,13 +2,16 @@ Let's begin your first challenge for Level 1!
 
 You are going to map a different route to the school, which will cross the bridge over the lake.
 
+# Explaining the Code
+
 [Brief explanations of all the code that's not commented out... Lines 1-19. Similar to the book, describing each line of code and show the code.]
 
 On Line 2, this code imports the **init.py** file (which grabs the files from your folder):
 
 > `from init import *`
 
-On Line 3, **import turtle** implements and allows you to use all of the code within the turtle class like the direction the turtle can go, and the color of the turtle.
+On Line 3, `**import turtle**` brings in the  
+implements and allows you to use all of the code within the turtle class like the direction the turtle can go, and the color of the turtle.
 
 The code on line six **SCREEN = turtle.Screen()** creates a new window for the turtle code to be run in.
 
