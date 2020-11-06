@@ -31,7 +31,7 @@ The code on line nineteen **turtle.pendown()** puts the pen back down on the win
 
 The code on line twenty-one **#TODO: Uncomment these lines by removing the hashtags** shows you how to uncomment a line which is by removing the hashtag before the code. What this does is include that line of code in what the program runs, and when the line is commented out, the program will not run that line of code.
 
-After you uncomment the code in line twenty-two **#turtle.left(180)** (from the steps in line twenty-one), when the program runs, this line of code will rotate the turtle character 180 degrees from its current position.
+After you uncomment the code in line twenty-two **#turtle.left(180)** (from the steps in line twenty-one), when the program runs, this line of code will rotate the turtle character 180 degrees to the left from its current position.
 
 After you uncomment the code in line twenty-three **#turtle.forward(125)** (from the steps in line twenty-one), when the program runs, this line of code will move the turtle character 125 pixels, changing the current y position. 
 
@@ -39,6 +39,12 @@ After you uncomment the code in line twenty-three **#turtle.forward(125)** (from
 turtle.right(90)
 turtle.forward(105)
 ]
+
+The code in line twenty-five **#TODO: Turn right 90 degrees and move forward 105 steps** include two movements with one line of code for each movement.
+
+The first movement _Turn right 90 degrees_ can be represented by the code **turtle.right(90)** write this code on line twenty-six uncommented.
+
+The second movement _Move forward 105 steps_ can be represented by the code **turtle.forward(105)** write this code on line twenty-seven uncommented.
 
 [Under the commented line #TODO: Turn right 90 degrees and move forward 185 steps, explain this code without writing it (such as "Use the turtle.left() method to have the turtle turn left 90 degrees." specify that they need to go to a new line):
 turtle.left(90)
