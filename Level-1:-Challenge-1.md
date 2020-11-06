@@ -4,11 +4,11 @@ You are going to map a different route to the school, which will cross the bridg
 
 [Brief explanations of all the code that's not commented out... Lines 1-19. Similar to the book, describing each line of code and show the code.]
 
-The code on line two **from init import *** initializes and starts running the code below it.
+On Line 2, this code imports the **init.py** file (which grabs the files from your folder):
 
 > `from init import *`
 
-The code on line three **import turtle** implements and allows you to use all of the code within the turtle class like the direction the turtle can go, and the color of the turtle.
+On Line 3, **import turtle** implements and allows you to use all of the code within the turtle class like the direction the turtle can go, and the color of the turtle.
 
 The code on line six **SCREEN = turtle.Screen()** creates a new window for the turtle code to be run in.
 
