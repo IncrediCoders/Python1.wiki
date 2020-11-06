@@ -6,7 +6,7 @@ You are going to map a different route to the school, which will cross the bridg
 
 The code on line two **from init import *** initializes and starts running the code below it.
 
-`from init import *`
+> `from init import *`
 
 The code on line three **import turtle** implements and allows you to use all of the code within the turtle class like the direction the turtle can go, and the color of the turtle.
 
