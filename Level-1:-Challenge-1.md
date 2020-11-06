@@ -10,15 +10,15 @@ On Line 2, this code imports the **init.py** file (which grabs the files from yo
 
 > `from init import *`
 
-On Line 3, _`import turtle`_ brings in the _`turtle`_ module, which includes a lot of code you can use (called methods). For example, you can tell the turtle which direction to go in (and how far to go), you can set the color and shape of the turtle, etc.
+On Line 3, _`import turtle`_ brings in the _`turtle`_ module, which includes a lot of code you can use (called methods). For example, you can tell the turtle which direction to go in (and how far to go), you can set the color and shape of the turtle, etc. I already told you about methods in the book. Let me explain what a module is...
 
 > ### Module
 >   
 > A module is a class that brings a lot of methods in with it, like how a toolbox is full of tools. A module has a specific purpose, like allowing to control a turtle.
 
-The code on line six **SCREEN = turtle.Screen()** creates a new window for the turtle code to be run in.
+On Line 6, _`SCREEN = turtle.Screen()`_ creates a new window for your turtle program.
 
-The code on line seven **SCREEN.title("Mapster Spacebook")** creates the title name for that window created in the previous line of code.
+On Line 7, _`SCREEN.title("Mapster Spacebook")`_ sets the title name ("Mapster Spacebook") for the window that we created in the last line of code.
 
 The code on line eight **SCREEN.setup(1280, 800)** creates the size of the window created in the code from line six.
 
