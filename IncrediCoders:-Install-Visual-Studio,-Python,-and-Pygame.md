@@ -8,7 +8,7 @@ The first thing you’ll have to download is Visual Studio Code (VSC). It is a c
 
 1. [Click here to download VSC](https://code.visualstudio.com/download)
 
-## **2. Install Python**
+## **2. Install Python** (REVISING) 
 You can code in Python directly from Visual Studio Code (VSC). But first, you will need a Python Interpreter. 
 
 ### For Windows
