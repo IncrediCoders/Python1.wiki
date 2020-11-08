@@ -8,7 +8,7 @@ The first thing you’ll have to download is Visual Studio Code (VSC). It is a c
 
 1. [Click here to download VSC](https://code.visualstudio.com/download)
 
-## **2. Install Python** (REVISING) 
+## **2. Install Python and Python Extension in VSC** (REVISING) 
 You can code in Python directly from Visual Studio Code (VSC). But first, you will need a Python Interpreter. 
 
 ### For Windows
@@ -37,13 +37,13 @@ Once Python Interpreter is downloaded, go back to VSC. We want to verify that it
 
 When you see these two lines, we know that Python is on your computer. 
 
-## **3. Install Python Extension**
+### **Install Python Extension**
 You can install extensions for different coding languages straight in VSC. The Python Extensions that we're going to install is by Microsoft and is free to use. It includes a linter, debugging, Intellisense, and other helpful features when writing code. 
 1. [Click here to download Python Extension for VSC](https://marketplace.visualstudio.com/items?itemName=ms-python.python)
 1. Select the green **Install** button, which will take you back into VSC. In VSC, you will see a page for the Python extension.
 1. On the page for the extension, there will be a smaller green that also says **Install**. Click on that and the extension will be downloaded and installed right into VSC. 
 
-## **4. Install Pygame**
+## **3. Install Pygame**
 
 Pygames is the last thing you need to download! It's a set of modules designed for creating videogames in Python. It's free and can be used on many different platforms and operating systems. 
 1. [Click here to download Pygames](https://www.pygame.org/download.shtml)
