@@ -8,7 +8,7 @@ The first thing you’ll have to download is Visual Studio Code (VSC). It is a c
 
 1. [Click here to download VSC](https://code.visualstudio.com/download)
 
-## **2. Install Python and Python Extension in VSC** (REVISING) 
+## **2. Install Python and Python Extension in VSC**
 You can code in Python directly from Visual Studio Code (VSC). But first, you will need a Python Interpreter. 
 
 ### For Windows
@@ -18,6 +18,7 @@ We'll be installing Python from python.org. Windows the operating system already
 2. [Click here to download Python Interpreter from the Microsoft Store](https://www.microsoft.com/en-us/p/python-38/9mssztt1n39l?activetab=pivot:overviewtab). 
 > If you don't have admin access on your computer, you will have to download Python this way. 
 3. Verify the Python installation by using the instructions under **Verifying Python Installation**.
+
 ### For MacOS
 In order to install Python for macOS, we'll be using [Homebrew](https://brew.sh/). At the bottom of the VSC window, there should be a tab called **Terminal**. If it's not selected, click on it and a terminal should appear. If there isn't a Terminal tab at all, you can open a new Terminal window by clicking on the **Terminal** drop-down menu in the top left of VSC, then selecting the **New Terminal Option**. The Terminal should now appear at the bottom of your screen. 
 
