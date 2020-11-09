@@ -5,7 +5,7 @@ Before we get started, make sure you have permission from a parent (or teacher/t
 ## **1. Install Visual Studio Code**
 
 The first thing you’ll have to download is Visual Studio Code (VSC). It is a code editor that runs on your computer. It's free, and it works on Windows, Mac, and Linux computers. This is where you’ll be writing and running your programs as you go through each level.
-1. [Click here to download VSC](https://code.visualstudio.com/download) Choose the correct version you will need based on your operating system.
+1. [Click here to download VSC](https://code.visualstudio.com/download). Choose the correct version you will need based on your operating system.
 1. Once VSC has downloaded, open up the downloaded file and you should see the welcome screen. 
 ![VSC Welcome Page](https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/Installation/Installing_VSC/vsc_welcome.png)
 
@@ -34,9 +34,7 @@ Linux has Python 3 already installed. You can verify the version using the steps
 Once Python Interpreter is downloaded, go back to VSC. We want to verify that it successfully downloaded.
 1. Type `py -0` in the Terminal window and press enter.
 1. Versions of Python that are downloaded on to your computer will show up on the screen like so:  
-> Installed Pythons found by py Launcher for Windows
-
-> -3.8-32 *
+![Verifying Python Installation in VSC](https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/Installation/Installing_Python_WIN/verying%20python%203.9.png)
 
 When you see these two lines, we know that Python is on your computer. 
 
