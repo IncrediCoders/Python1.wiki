@@ -31,17 +31,25 @@ To review, here are Lines 6-9, which set up the window, the title of the window,
 > `SCREEN.setup(1280, 800)`
 > `SCREEN.bgpic(get_file("Assets/Background.gif"))`
 
-The code on line twelve **turtle.shape("turtle")** creates a new turtle character using the code from the imported turtle class.
+# Moving the Turtle
 
-The code on line thirteen **turtle.color("green")** changes the color of the turtle character created in the code from line twelve to green using the code from the imported turtle class.
+On Line 12, _`turtle.shape("turtle")`_ creates a new turtle character using the code from the imported turtle class.
 
-The code on line sixteen **turtle.penup()** lifts the pen off the window so when it is moved, it does not create any lines on the window.
+On Line 13, _`turtle.color("green")`_ changes the color of the turtle character created in the code from line twelve to green using the code from the imported turtle class.
 
-The code on line seventeen **turtle.setx(460)** sets the x position of the turtle character created in the code from line twelve to 460 pixels.
+On Line 16, _`turtle.penup()`_ lifts the pen off the window so when it is moved, it does not create any lines on the window.
 
-The code on line eighteen **turtle.sety(-275)** sets the y position of the turtle character created in the code from line twelve to -275 pixels.
+The way that these lines of codes are being written is called the syntax. Let me go into more detail about what syntax is...
 
-The code on line nineteen **turtle.pendown()** puts the pen back down on the window and when it is moved, will create a line from its current location to its next locaton.
+> ### Syntax
+>   
+> Syntax is a set and order of words in code, to give the computer instructions it understands.
+
+On Line 17, _`turtle.setx(460)`_ sets the x position of the turtle character created in the code from line twelve to 460 pixels.
+
+On Line 18, _`turtle.sety(-275)`_ sets the y position of the turtle character created in the code from line twelve to -275 pixels.
+
+On Line 19, _`turtle.pendown()`_ puts the pen back down on the window and when it is moved, will create a line from its current location to its next locaton.
 
 [Lines 21-23... Show the code commented out and explain to the reader what the code does, and that they need to uncomment the code]
 
@@ -58,23 +66,23 @@ turtle.forward(105)
 
 The code in line twenty-five **#TODO: Turn right 90 degrees and move forward 105 steps** include two movements with one line of code for each movement.
 
-The first movement _Turn right 90 degrees_ can be represented by the code **turtle.right(90)**, write this code on line twenty-six, uncommented.
+The first movement _Turn right 90 degrees_ can be represented by the code _`turtle.right(90)`_, write this code on line twenty-six, uncommented.
 
-The second movement _Move forward 105 steps_ can be represented by the code **turtle.forward(105)**, write this code on line twenty-seven, uncommented.
+The second movement _Move forward 105 steps_ can be represented by the code _`turtle.forward(105)`_, write this code on line twenty-seven, uncommented.
 
 [Under the commented line #TODO: Turn right 90 degrees and move forward 185 steps, explain this code without writing it (such as "Use the turtle.left() method to have the turtle turn left 90 degrees." specify that they need to go to a new line):
-turtle.left(90)
-turtle.forward(435)
-turtle.left(90)
-turtle.forward(105)
+_`turtle.left(90)`_
+_`turtle.forward(435)`_
+_`turtle.left(90)`_
+_`turtle.forward(105)`_
 
 [Under the comment #TODO: Turn left and move to the end of the road, tell the turtle to do the following (use even more vague language... "Turn right. Go forward 195 steps. Turn right again. Go forward 80 steps..."):
-turtle.right(90)
-turtle.forward(195)
-turtle.right(90)
-turtle.forward(80)
-turtle.left(90)
-turtle.forward(170)
+_`turtle.right(90)`_
+_`turtle.forward(195)`_
+_`turtle.right(90)`_
+_`turtle.forward(80)`_
+_`turtle.left(90)`_
+_`turtle.forward(170)`_
 ]
 
-[End with a conclusion. Such as, "You did it! You planned the alternate route to school!"]
+You did it! You planned the alternate route to school!"
