@@ -54,6 +54,20 @@ On Line 18, _`turtle.sety(-275)`_ sets the y position of the turtle character cr
 
 On Line 19, _`turtle.pendown()`_ puts the pen back down on the window and when it is moved, will create a line from its current location to its next locaton.
 
+To review, here are Lines 12-19 that edit and move the sprite:
+
+> `turtle.shape("turtle")`
+
+> `turtle.color("green")`
+
+> `turtle.penup()`
+
+> `turtle.setx(460)`
+
+> `turtle.sety(-275)`
+
+> `turtle.pendown()`
+
 [Lines 21-23... Show the code commented out and explain to the reader what the code does, and that they need to uncomment the code]
 
 The code on line twenty-one **#TODO: Uncomment these lines by removing the hashtags** shows you how to uncomment a line which is by removing the hashtag before the code. What this does is include that line of code in what the program runs, and when the line is commented out, the program will not run that line of code.
