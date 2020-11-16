@@ -11,7 +11,7 @@ The first thing you’ll have to download is Visual Studio Code (VSC). It is a c
 
 
 ## **2. Install Python and Python Extension in VSC**
-You can code in Python directly from Visual Studio Code (VSC). But first, you will need a Python Interpreter.
+You can code in Python directly from Visual Studio Code (VSC). You will need a Python Interpreter and the Python Extension.
 
 ### Install the Python Interpreter 
 
@@ -38,25 +38,25 @@ Once Python Interpreter is downloaded, go back to VSC. We want to verify that it
 
 When you see these two lines, we know that Python is on your computer. 
 
-### **Install Python Extension**
-You can install extensions for different coding languages straight in VSC. The Python Extensions that we're going to install is by Microsoft and is free to use. It includes a linter, debugging, Intellisense, and other helpful features when writing code. 
+### **Install the Python Extension**
+You can install extensions for different coding languages straight in VSC. The Python Extensions set that we're going to install is by Microsoft and is free to use. It includes a linter, debugging, IntelliSense, and other helpful features when writing code. 
 1. [Click here to download Python Extension for VSC](https://marketplace.visualstudio.com/items?itemName=ms-python.python)
 1. Select the green **Install** button, which will take you back into VSC. In VSC, you will see a page for the Python extension.
 1. On the page for the extension, there will be a smaller green that also says **Install**. Click on that and the extension will be downloaded and installed right into VSC. 
 
 ## **3. Install Pygame**
 
-Pygames is the last thing you need to download! It's a set of modules designed for creating videogames in Python. It's free and can be used on many different platforms and operating systems. 
+Pygame is the last thing you need to download! It's a set of modules designed for creating videogames in Python. It's free and can be used on many different platforms and operating systems. 
 1. In the Terminal window of VSC, enter the following command: `python3 -m pip install -U pygame --user`
 > **Note:** Like downloading the Python Interpreter, you will need admin access to download Pygame. 
 [Pygames](https://www.pygame.org/wiki/GettingStarted)
 
 ## **Other Info**
 
-What about...?
-* **Other IDE Software?** IDE means Integrated Development Environment. It's the app you use to code your programs and games. There are a lot of great ones, like Eclipse, Netbeans, Pycharm, Spyder, Atom, and so on. We chose Visual Studio Code (VSC) because it has our favorite features of Visual Studio, it's much more lightweight (loads fast), and it works on Windows, Mac, and Linux.
-* **Online IDEs?** We took a look at all of them (like Repl.it and even Visual Studio Codespace and Azure DevOps). Most aren't compatible with all the functions of Python and Pygame, or it's too cumbersome to get access (it costs money, it requires you to prove that you attend school, and so on). But we're always looking for more ideas.
-* **A Linter?** That basically makes the code... A common one used is Pylint. Visual Studio Code already has a linter built-in with some basic features...
+Here is more information about setup topics:
+* **Other IDE Software:** IDE means Integrated Development Environment. It's the app you use to code your programs and games. There are a lot of great ones, like Eclipse, Netbeans, Pycharm, Spyder, Atom, and so on. We chose Visual Studio Code (VSC) because it has our favorite features of Visual Studio, it's much more lightweight (loads fast), and it works on Windows, Mac, and Linux.
+* **Online IDEs:** We took a look at all of them (like Repl.it and even Visual Studio Codespace and Azure DevOps). Most aren't compatible with all the functions of Python and Pygame, or it's too cumbersome to get access (it costs money, it requires you to prove that you attend school, and so on). But we're always looking for more ideas.
+* **A Linter:** That basically makes the code... A common one used is Pylint. Visual Studio Code already has a linter built-in with some basic features...
 
 ## **Next Step**
 
