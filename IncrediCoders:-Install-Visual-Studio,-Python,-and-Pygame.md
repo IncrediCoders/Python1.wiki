@@ -21,16 +21,16 @@ We'll be installing Python from python.org. The Windows operating system is alre
 > **Note:** You will need admin access in order to download Python this way. If you don't have admin access, you'll need to download Python Interpreter from the [Microsoft Store](https://www.microsoft.com/en-us/p/python-38/9mssztt1n39l?activetab=pivot:overviewtab). 
 2. Verify the Python installation by using the instructions under **Verifying Python Installation**.
 
-### For MacOS
+#### For MacOS
 In order to install Python for macOS, we'll be using [Homebrew](https://brew.sh/). At the bottom of the VSC window, there should be a tab called **Terminal**. If it's not selected, click on it and a terminal should appear. If there isn't a Terminal tab at all, you can open a new Terminal window by clicking on the **Terminal** drop-down menu in the top left of VSC, then selecting the **New Terminal Option**. The Terminal should now appear at the bottom of your screen. 
 
 1. In the Terminal prompt, use the command `brew install python3`.
 1. Verify the Python installation by using the instructions under **Verifying Python Installation**.
 
-### For Linux
+#### For Linux
 Linux has Python 3 already installed. You can verify the version using the steps below.
 
-### Verifying Python Installation 
+#### Verifying Python Installation 
 Once Python Interpreter is downloaded, go back to VSC. We want to verify that it successfully downloaded.
 1. Type `py -0` in the Terminal window and press enter.
 1. Versions of Python that are downloaded on to your computer will show up on the screen like so:  
