@@ -1,6 +1,6 @@
 ## **Getting Started**
 
-Before we get started, make sure you have permission from a parent (or teacher/trusted adult) to download applications on your computer, or better yet, have the adult go through these instructions with you. 
+Before we get started, make sure you have permission from a parent (or teacher/trusted adult) to download applications on your computer, or better yet, have the adult go through these instructions with you. If you already have Visual Studio Code, Python, and/or Pygame installed, these steps might help you update your software to the current version. If not, see Updating Your Software.
 
 ## **1. Install Visual Studio Code**
 
@@ -53,9 +53,11 @@ Pygame is the last thing you need to download! It's a set of modules designed fo
 ## **Other Info**
 
 Here is more information about setup topics:
+* **Checking for and Installing the Latest Versions:** You might already have an older version of Visual Studio Code, Python, and/or Pygame installed on your computer. Sometimes, the instructions above will update your software (or it will be clear how to update your software). But for dedicated instructions, see Updating Your Software.
 * **Other IDE Software:** IDE means Integrated Development Environment. It's the app you use to code your programs and games. There are a lot of great ones, like Eclipse, Netbeans, Pycharm, Spyder, Atom, and so on. We chose Visual Studio Code (VSC) because it has our favorite features of Visual Studio, it's much more lightweight (loads fast), and it works on Windows, Mac, and Linux.
 * **Online IDEs:** We took a look at all of them (like Repl.it and even Visual Studio Codespace and Azure DevOps). Most aren't compatible with all the functions of Python and Pygame, or it's too cumbersome to get access (it costs money, it requires you to prove that you attend school, and so on). But we're always looking for more ideas.
-* **A Linter:** That basically makes the code... A common one used is Pylint. Visual Studio Code already has a linter built-in with some basic features...
+* **A Linter:** That basically makes the code... A common one used is Pylint. Visual Studio Code already has a linter built-in (in the Python Extensions) with some basic features...
+* **Pip:** Pip is installed with the Python Interpreter, as part of the Python package.
 
 ## **Next Step**
 
