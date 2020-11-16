@@ -45,7 +45,9 @@ You can install extensions for different coding languages straight in VSC. The P
 ## **3. Install Pygame**
 
 Pygames is the last thing you need to download! It's a set of modules designed for creating videogames in Python. It's free and can be used on many different platforms and operating systems. 
-1. [Click here to download Pygames](https://www.pygame.org/download.shtml)
+1. In the Terminal window of VSC, enter the following command: `python3 -m pip install -U pygame --user`
+> **Note:** Like downloading the Python Interpreter, you will need admin access to download Pygame. 
+[Pygames](https://www.pygame.org/wiki/GettingStarted)
 
 ## **Other Info**
 
