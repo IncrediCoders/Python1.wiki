@@ -59,4 +59,4 @@ Here is more information about setup topics:
 
 ## **Next Step**
 
-Next, you're going to download all the code files and images that you're going to use to create your programs and games! It's all free and available on GitHub. Click here to [load the IncrediCoders files into Visual Studio Code.](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-File)
+Next, you're going to download all the code files and images that you're going to use to create your programs and games! It's all free and available on GitHub. [Click here](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-File) to load the IncrediCoders files into Visual Studio Code.
