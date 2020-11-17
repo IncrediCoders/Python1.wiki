@@ -32,7 +32,7 @@ Linux has Python 3 already installed. You can verify the version using the steps
 
 #### Verifying Python Installation 
 Once Python Interpreter is downloaded, go back to VSC. We want to verify that it successfully downloaded.
-1. Type `py -0` in the Terminal window and press enter.
+1. Type `py -0` in the Terminal window, and then press Enter.
 1. Versions of Python that are downloaded on to your computer will show up on the screen.
 
 When you see these two lines, we know that Python is on your computer. 
