@@ -11,15 +11,15 @@ The first thing you will download is Visual Studio Code (VSC). It is a code edit
 
 
 ## **2. Install Python and Python Extension in VSC**
-You can code in Python directly from Visual Studio Code (VSC). You will need a Python Interpreter and the Python Extension.
+You can code in Python directly from Visual Studio Code (VSC). You will need Python (which includes the Python Interpreter) and the Python Extension.
 
-### Install the Python Interpreter 
+### Install Python
 
 #### For Windows
-We'll be installing Python from python.org. The Windows operating system is already selected when you see the **Download Python** button. Click the button and follow the prompts. 
+We'll be installing the latest version of Python, from python.org. The Windows operating system is already selected when you see the **Download Python** button. Click the button and follow the prompts. 
 1. [Click here to download Python Interpreter from python.org](https://www.python.org/downloads/)
-> **Note:** You will need admin access in order to download Python this way. If you don't have admin access, you'll need to download Python Interpreter from the [Microsoft Store](https://www.microsoft.com/en-us/p/python-38/9mssztt1n39l?activetab=pivot:overviewtab). 
-2. Verify the Python installation by using the instructions under **Verifying Python Installation**.
+> **Note:** You will need admin access in order to download Python this way. If you don't have admin access, you'll need to download Python from the [Microsoft Store](https://www.microsoft.com/en-us/p/python-38/9mssztt1n39l?activetab=pivot:overviewtab). 
+2. Verify the Python installation by using the instructions under **Verifying Python Installation**, below.
 
 #### For MacOS
 In order to install Python for macOS, we'll be using [Homebrew](https://brew.sh/). At the bottom of the VSC window, there should be a tab called **Terminal**. If it's not selected, click on it and a terminal should appear. If there isn't a Terminal tab at all, you can open a new Terminal window by clicking on the **Terminal** drop-down menu in the top left of VSC, then selecting the **New Terminal Option**. The Terminal should now appear at the bottom of your screen. 
