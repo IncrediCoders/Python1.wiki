@@ -35,7 +35,7 @@ Once Python Interpreter is downloaded, go back to VSC. We want to verify that it
 1. Type `py -0` in the Terminal window, and then press Enter.
 1. Versions of Python that are downloaded on to your computer will show up on the screen.
 
-When you see these two lines, we know that Python is on your computer. 
+When you see the line that lists the version(s) of Python (such as `Installed Pythons found by py Launcher...`), we know that Python is on your computer. (If you have multiple versions of Python and are experiencing setup issues, see Updating Your Software.)
 
 ### **Install the Python Extension**
 You can install extensions for different coding languages straight in VSC. The Python Extensions set that we're going to install is by Microsoft and is free to use. It includes a linter, debugging, IntelliSense, and other helpful features when writing code. 
