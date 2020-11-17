@@ -22,9 +22,9 @@ We'll be installing the latest version of Python, from python.org. The Windows o
 2. Verify the Python installation by using the instructions under **Verifying Python Installation**, below.
 
 #### For MacOS
-In order to install Python for macOS, we'll be using [Homebrew](https://brew.sh/). At the bottom of the VSC window, there should be a tab called **Terminal**. If it's not selected, click on it and a terminal should appear. If there isn't a Terminal tab at all, you can open a new Terminal window by clicking on the **Terminal** drop-down menu in the top left of VSC, then selecting the **New Terminal Option**. The Terminal should now appear at the bottom of your screen. 
+In order to install Python for macOS, we'll be using [Homebrew](https://brew.sh/). At the bottom of the VSC window, there should be a tab called **Terminal**. If it's not selected, click the tab, and a terminal should appear. If there isn't a Terminal tab at all, you can open a new Terminal window by clicking on the **Terminal** drop-down menu in the top left of VSC, and then select the **New Terminal** option. The Terminal should now appear at the bottom of your screen.
 
-1. In the Terminal prompt, use the command `brew install python3`.
+1. In the Terminal prompt, use the command ``brew install python3``.
 1. Verify the Python installation by using the instructions under **Verifying Python Installation**.
 
 #### For Linux
