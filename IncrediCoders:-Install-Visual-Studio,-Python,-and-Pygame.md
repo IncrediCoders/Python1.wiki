@@ -1,6 +1,6 @@
 ## **Getting Started**
 
-Before we get started, make sure you have permission from a parent (or teacher/trusted adult) to download applications on your computer, or better yet, have the adult go through these instructions with you. If you already have Visual Studio Code, Python, and/or Pygame installed, these steps might help you update your software to the current version. If not, see Updating Your Software.
+Before we get started, make sure you have permission from a parent (or teacher/trusted adult) to download applications on your computer, or better yet, have the adult go through these instructions with you. If you already have Visual Studio Code, Python, and/or Pygame installed, these steps might help you update your software to the current version. But if you're experiencing any issues (including complications due to previous software versions), see Updating Your Software.
 
 ## **1. Install Visual Studio Code**
 
