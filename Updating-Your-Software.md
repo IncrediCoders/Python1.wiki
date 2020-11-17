@@ -13,7 +13,11 @@ From there, you can follow the directions back on the [Install Visual Studio, Py
 
 
 ## Pygame
-In order to update your version of Pygame, you will need to delete the current version and then download the newer one. 
+In order to update your version of Pygame, you will need to uninstall the current version and then download the newer one. 
+### Method 1 
+1. In a Terminal in VSC, type and enter the following command: `pip uninstall pygame`. A long list of files related to the pygame module will show up, and there will be a prompt confirming uninstallation. Enter `y` and pygame will finish uninstalling.  
+
+### Method 2
 1. In a file explore, you will need to navigate to the location of the Pygame module. The address will be similar to this: `C:\Users\username\AppData\Roaming\Python\Python38\Include`
 > **Note:** The AppData folder where Python is located might be under Local, LocalLow, or Roaming. For my computer, it was under Roaming, but for you, it could be different. 
 2. In the **Include** folder, there should be another subfolder called pygame. Delete it. 
