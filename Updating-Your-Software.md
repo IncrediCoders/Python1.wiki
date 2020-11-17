@@ -16,3 +16,5 @@ From there, you can follow the directions back on the [Install Visual Studio, Py
 In order to update your version of Pygame, you will need to delete the current version and then download the newer one. 
 1. In a file explore, you will need to navigate to the location of the Pygame module. The address will be similar to this: `C:\Users\username\AppData\Roaming\Python\Python38\Include`
 > **Note:** The AppData folder where Python is located might be under Local, LocalLow, or Roaming. For my computer, it was under Roaming, but for you, it could be different. 
+2. In the **Include** folder, there should be another subfolder called pygame. Delete it. 
+3. From there, you can follow the directions back on Install Visual Studio, Python, and Pygame](https://github.com/CodaKids/Python1/wiki/IncrediCoders:-Install-Visual-Studio,-Python,-and-Pygame) page. 
