@@ -61,7 +61,8 @@ Here is more information about setup topics:
 * **Other IDE Software:** IDE means Integrated Development Environment. It's the app you use to code your programs and games. There are a lot of great ones, like Eclipse, Netbeans, Pycharm, Spyder, Atom, and so on. We chose Visual Studio Code (VSC) because it has our favorite features of Visual Studio, it's much more lightweight (loads fast), and it works on Windows, Mac, and Linux.
 * **Online IDEs:** We took a look at all of them (like Repl.it and even Visual Studio Codespace and Azure DevOps). Most aren't compatible with all the functions of Python and Pygame, or it's too cumbersome to get access (it costs money, it requires you to prove that you attend school, and so on). But we're always looking for more ideas.
 * **A Linter:** A linter is a tool that looks for programming errors, syntax errors, and other problems with your code. A common one used for Python is Pylint. Visual Studio Code already has a linter built-in (in the Python Extensions) with some basic features.
-* **Pip:** Pip is installed with the Python Interpreter, as part of the Python package. It is a tool that manages Python packages, like Pygame. Although there are multiple versions of Pip (such as version 2 and version 3), the Pip command runs in the context that its given.
+* **Pip:** Pip is installed with the Python Interpreter, as part of the Python package. It is a tool that manages Python packages, like Pygame. Although there are multiple versions of Pip (such as version 2 and version 3), we don't have to specify the Pip version.
+
 
 ## **Next Step**
 
