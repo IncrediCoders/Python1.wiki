@@ -19,7 +19,7 @@ You can code in Python directly from Visual Studio Code (VSC). You will need Pyt
 We'll be installing the latest version of Python, from python.org. The Windows operating system is already selected when you see the **Download Python** button. Click the button and follow the prompts. 
 1. [Click here to download Python from python.org](https://www.python.org/downloads/)
 > **Note:** You will need admin access (in Windows) in order to download Python this way. If you don't have admin access, you'll need to download Python from the [Microsoft Store](https://www.microsoft.com/en-us/search?q=Python). Make sure you download the latest version of Python (the highest number). 
-2. Make sure the option _Add Python 3.x to PATH_ is selected. This is needed for Pygame to work with your code. See [Python Setup](https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/Installation/Installing_Python_WIN/step%201.png) 
+2. Make sure the option _Add Python X to PATH_ is selected (where _X_ is the version number). This is needed for Pygame to work with your code. See [Python Setup](https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/Installation/Installing_Python_WIN/step%201.png) 
 3. Verify the Python installation by using the instructions in the **Verifying Python Installation** section below.
 
 #### For MacOS
