@@ -29,11 +29,11 @@ In order to install Python for macOS, we'll be using [Homebrew](https://brew.sh/
 1. Verify the Python installation by following the **Verifying Python Installation** instructions below.
 
 #### For Linux
-Linux has Python 3 already installed. As long as you have Python version 3.7.7 or above, it will work with Pygame. You can verify the version on your device by using the steps below. If you would like to update Python to the latest version, see [Updating Your Software](https://github.com/CodaKids/Python1/wiki/Updating-Your-Software). 
+Linux should have the latest version of Python already installed (through its manual and automatic updates). You can verify the version on your device by using the steps below. If you would like to update Python to the latest version, see [Updating Your Software](https://github.com/CodaKids/Python1/wiki/Updating-Your-Software).
 
 #### Verifying the Python Installation 
-Once Python Interpreter is downloaded, go back to VSC. We want to verify that it successfully downloaded.
-1. Type `py -0` in the Terminal window, and then press Enter.
+Once Python is downloaded, go back to VSC. We want to verify that it successfully downloaded.
+1. Type `py -0` in the Terminal window, and then press _Enter_.
 1. Versions of Python that are downloaded on to your computer will show up on the screen.
 
 When you see the line that lists the version(s) of Python (such as `Installed Pythons found by py Launcher...`), we know that Python is on your computer. (If you have multiple versions of Python and are experiencing setup issues, see [Updating Your Software](https://github.com/CodaKids/Python1/wiki/Updating-Your-Software).)
