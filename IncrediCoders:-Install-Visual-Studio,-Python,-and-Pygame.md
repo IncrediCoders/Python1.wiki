@@ -26,7 +26,7 @@ We'll be installing the latest version of Python, from python.org. The Windows o
 In order to install Python for macOS, we'll be using [Homebrew](https://brew.sh/). At the bottom of the VSC window, there should be a tab called **Terminal**. If it's not selected, click the tab, and a terminal should appear. If there isn't a Terminal tab at all, you can open a new Terminal window by clicking on the **Terminal** drop-down menu in the top left of VSC, and then select the **New Terminal** option. The Terminal should now appear at the bottom of your screen.
 
 1. In the Terminal prompt, use the command `brew install python3`.
-1. Verify the Python installation by using the instructions in the **Verifying Python Installation** instructions below.
+1. Verify the Python installation by following the **Verifying Python Installation** instructions below.
 
 #### For Linux
 Linux has Python 3 already installed. As long as you have Python version 3.7.7 or above, it will work with Pygame. You can verify the version on your device by using the steps below. If you would like to update Python to the latest version, see [Updating Your Software](https://github.com/CodaKids/Python1/wiki/Updating-Your-Software). 
