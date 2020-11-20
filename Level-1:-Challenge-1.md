@@ -70,11 +70,11 @@ To review, here are Lines 12-19 that edit and move the sprite:
 
 [Lines 21-23... Show the code commented out and explain to the reader what the code does, and that they need to uncomment the code]
 
-On Line 21, `_#TODO: Uncomment these lines by removing the hashtags_` shows you how to uncomment a line which is by removing the hashtag before the code. What this does is include that line of code in what the program runs, and when the line is commented out, the program will not run that line of code.
+On Line 21, _`#TODO: Uncomment these lines by removing the hashtags`_ shows you how to uncomment a line which is by removing the hashtag before the code. What this does is include that line of code in what the program runs, and when the line is commented out, the program will not run that line of code.
 
-On Line 22, after you uncomment the code `_#turtle.left(180)_` (from the steps in Line 21, when the program runs, this line of code will rotate the turtle character 180 degrees to the left from its current position.
+On Line 22, after you uncomment the code _`#turtle.left(180)`_ (from the steps in Line 21, when the program runs, this line of code will rotate the turtle character 180 degrees to the left from its current position.
 
-On Line 23, after you uncomment the code, `_#turtle.forward(125)_` (from the steps in Line 21), when the program runs, this line of code will move the turtle character 125 pixels, changing the current y position. 
+On Line 23, after you uncomment the code, _`#turtle.forward(125)`_ (from the steps in Line 21), when the program runs, this line of code will move the turtle character 125 pixels, changing the current y position. 
 
 [Under Line 25... Include the whole comment... #TODO: Turn right 90 degrees and move forward 105 steps. Then you have them copy this code:
 turtle.right(90)
