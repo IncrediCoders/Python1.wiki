@@ -42,7 +42,7 @@ When you see the line that lists the version(s) of Python (such as `Installed Py
 You can install extensions for different coding languages directly in VSC. The Python Extensions set that we're going to install is by Microsoft and is free to use. It includes a linter, debugging, IntelliSense, and other helpful features when writing code. 
 1. [Click here to download Python Extension for VSC](https://marketplace.visualstudio.com/items?itemName=ms-python.python). Alternatively, you can search for Python Extensions within VSC, which will take you to the page on Step #3 below.
 1. Select the green **Install** button, which will take you back into VSC. In VSC, you will see a page for the Python extension.
-1. On the page for the extension, there will be a smaller green that also says **Install**. Click on that and the extension will be downloaded and installed right into VSC. 
+1. On the page for the extension, there will be a smaller green that also says **Install**. Click on that, and the extension will be downloaded and installed right into VSC. 
 
 ## **3. Install Pygame**
 
