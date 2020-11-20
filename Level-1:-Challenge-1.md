@@ -81,7 +81,7 @@ turtle.right(90)
 turtle.forward(105)
 ]
 
-The code in line twenty-five **#TODO: Turn right 90 degrees and move forward 105 steps** include two movements with one line of code for each movement.
+The code in line twenty-five _`#TODO: Turn right 90 degrees and move forward 105 steps`_ include two movements with one line of code for each movement.
 
 The first movement _Turn right 90 degrees_ can be represented by the code _`turtle.right(90)`_, write this code on line twenty-six, uncommented.
 
