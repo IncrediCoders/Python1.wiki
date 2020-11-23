@@ -1,7 +1,7 @@
 ## Visual Studio Code
-VSC is automatically set up to auto-update for macOS, Windows, and Linux users. Whenever a new release is available, VSC will immediately update it whenever you open up. 
+VSC is automatically set up to auto-update for macOS, Windows, and Linux users. Whenever a new release is available, VSC will immediately update it the next you launch it. 
 
-Additionally, VSC by default will auto-update extensions as newer versions are available. 
+By default, VSC will auto-update extensions as newer versions are available. 
 
 ## Python 
 If you'd like to update your version of Python to the latest one, navigate to [Python.org](https://www.python.org/downloads/). This page will always have the latest version of Python. Select your OS and download the installer. 
