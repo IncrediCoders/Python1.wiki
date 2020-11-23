@@ -52,7 +52,7 @@ Pygame is the last thing you need to download! It's a set of modules designed fo
 2. Another way to install Pygame is by downloading the package from [this website](https://pypi.org/project/pygame/#history). Select the most recent version available and download it.
 
 #### Verifying Pygame Installation
-1. In the VSC terminal, enter the command `pip show pygame`. This will display several lines of information about Pygame, like the version and the file location. When you see this, Pygame has successfully installed. 
+* In the VSC terminal, enter the command `pip show pygame`. This will display several lines of information about Pygame, like the version and the file location. When you see this, Pygame has successfully installed. 
 
 ## **Other Info**
 
