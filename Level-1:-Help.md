@@ -1,3 +1,6 @@
+TODO:
+* Add link to the final EXE file.
+
 Hello! This page will help you, in case you get stuck while programming your Turtle Map (that I showed you during our car ride).
 
 # Explaining Some Terms
