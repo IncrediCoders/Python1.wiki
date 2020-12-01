@@ -1,6 +1,7 @@
 TODO:
 * Add link to the final EXE file.
 * Add link to the final solution code
+* Let's make the terms into a "Glossary of Terms"
 
 Hello! This page will help you, in case you get stuck while programming your Turtle Map (that I showed you during our car ride).
 
