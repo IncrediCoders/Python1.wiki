@@ -1,5 +1,6 @@
 TODO:
 * Add link to the final EXE file.
+* Add link to the final solution code
 
 Hello! This page will help you, in case you get stuck while programming your Turtle Map (that I showed you during our car ride).
 
