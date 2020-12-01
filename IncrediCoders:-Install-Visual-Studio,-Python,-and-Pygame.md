@@ -6,7 +6,7 @@ If you already have Visual Studio Code, Python, and/or Pygame installed, these s
 
 ## **1. Install Visual Studio Code**
 
-The first program you will download is Visual Studio Code (VSC). VSC is a code editor that runs on your computer. It's free and **works on Windows, Mac, and Linux operating systems**. VSC is where you’ll be writing and running your programs, as you go through each level.
+The first program you will download is Visual Studio Code (VSC). VSC is a code editor that runs on your computer. It's free and **works on Windows, Mac, and Linux operating systems**. VSC is where you’ll be writing and running your code, as you go through each level.
 1. [Click here to download VSC](https://code.visualstudio.com/download). Choose a version, based on your operating system.
 1. Once VSC has downloaded, open up the downloaded file, and you should see the welcome page. ![visual studio welcome page](https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/Installation/Installing_VSC/welcome.png)
 
