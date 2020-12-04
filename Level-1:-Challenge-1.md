@@ -27,18 +27,26 @@ On Line 9, _`SCREEN.bgpic(get_file("Assets/Background.gif"))`_ sets up our backg
 To review, here are Lines 6-9, which set up the window, set the title of the window, set the size of the window, and put the background image in the window: 
 
 > `SCREEN = turtle.Screen() `
-
+>
 > `SCREEN.title("Mapster Spacebook") `
-
+>
 > `SCREEN.setup(1280, 800) `
-
+>
 > `SCREEN.bgpic(get_file("Assets/Background.gif"))`
+
+> ### Method
+>   
+> [TBD]
 
 # Moving the Turtle
 
-On Line 12, _`turtle.shape("turtle")`_ creates a new turtle character using the code from the imported turtle class.
+On Line 12, _`turtle.shape("turtle")`_ creates a new turtle shape on the screen, by using the code from the imported turtle class. That turtle shape is going to represent Monty Python's car, showing the path that he needs to drive, in order to get to the IncrediCoders Academy. (If we didn't set the _`turtle.shape()`_ parameter, then the turtle would appear as an arrow instead.)
 
-On Line 13, _`turtle.color("green")`_ changes the color of the turtle character created in the code from line twelve to green using the code from the imported turtle class.
+> ### Parameter
+>   
+> A value that is passed into your method. For example, when we run _`turtle.shape("turtle")`_, we send the _`"turtle"`_ parameter to the shape method. This is what tells the _`turtle`_ object to change the appearance of the turtle.
+
+On Line 13, _`turtle.color("green")`_ changes the color of the turtle (that we created in the code from Line 12) to green, by using the code from the imported _`turtle`_ module.
 
 On Line 16, _`turtle.penup()`_ lifts the pen off the window so when it is moved, it does not create any lines on the window.
 
