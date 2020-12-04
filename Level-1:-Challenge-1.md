@@ -29,7 +29,9 @@ To review, here are Lines 6-9, which set up the window, set the title of the win
 SCREEN = turtle.Screen() 
 
 SCREEN.title("Mapster Spacebook") 
+
 SCREEN.setup(1280, 800) 
+
 SCREEN.bgpic(get_file("Assets/Background.gif"))
 
 # Moving the Turtle
