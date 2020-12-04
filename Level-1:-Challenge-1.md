@@ -24,10 +24,7 @@ On Line 8, _`SCREEN.setup(1280, 800)`_ sets the size of the window that we made 
 
 On Line 9, _`SCREEN.bgpic(get_file("Assets/Background.gif"))`_ sets up our background image on the window. This image shows the map of the roads that you'll use, to move the turtle from my house to the school.
 
-To review, here are Lines 6-9, which set up the window, set the title of the window, set the size of the window, and put the background image in the window: SCREEN = turtle.Screen()
-SCREEN.title("Mapster Spacebook")
-SCREEN.setup(1280, 800)
-SCREEN.bgpic(get_file("Assets/Background.gif"))
+To review, here are Lines 6-9, which set up the window, set the title of the window, set the size of the window, and put the background image in the window: SCREEN = turtle.Screen() SCREEN.title("Mapster Spacebook") SCREEN.setup(1280, 800) SCREEN.bgpic(get_file("Assets/Background.gif"))
 
 # Moving the Turtle
 
