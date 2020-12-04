@@ -56,4 +56,4 @@ To review, here are Lines 12-19 that edit and move the sprite:
 
 > `turtle.pendown()`
 
-On Line 21, _`#TODO: Write a loop to go back and forth 5 times`_...
+On Line 21, _`#TODO: Write a loop to go back and forth 5 times`_..
