@@ -34,9 +34,11 @@ To review, here are Lines 6-9, which set up the window, set the title of the win
 >
 > `SCREEN.bgpic(get_file("Assets/Background.gif"))`
 
+On Line 6, where it says _`turtle.Screen()`_, turtle is the module and _`Screen()`_ is the method.
+
 > ### Method
 >   
-> [TBD]
+> The module (like _`turtle`_) holds this code, which we can use to tell our program what to do. For example, on Line 12, in the code _`turtle.shape("turtle")`_, _`shape()`_ is the method.
 
 # Moving the Turtle
 
