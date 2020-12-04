@@ -2,9 +2,9 @@ Let's begin your first challenge for Level 1!
 
 You are going to map a different route to the school, which will cross the bridge over the lake.
 
-# Explaining the Code
+The Level 1 Challenge 1 code template is in [the Level 1 folder](https://github.com/CodaKids/Python1/tree/master/Level1). You then open the Challenges folder and then [the Challenge 1 folder](https://github.com/CodaKids/Python1/tree/master/Level1/Challenges/Challenge1). Open the [TurtleMapChallenge1.py](https://github.com/CodaKids/Python1/blob/master/Level1/Challenges/Challenge1/TurtleMapChallenge1.py) file in Visual Studio Code to build the program by following along with my instructions below!
 
-[Brief explanations of all the code that's not commented out... Lines 1-19. Similar to the book, describing each line of code and show the code.]
+# Explaining the Code
 
 On Line 2, this code imports the **init.py** file (which grabs the files from your folder):
 
@@ -14,7 +14,7 @@ On Line 3, _`import turtle`_ brings in the _`turtle`_ module, which includes a l
 
 > ### Module
 >   
-> A module is a class that brings a lot of methods in with it, like how a toolbox is full of tools. A module has a specific purpose, like allowing to control a turtle.
+> A module is a class that brings a lot of methods in with it, like how a toolbox is full of tools. A module has a specific purpose, like allowing you to control a turtle.
 
 On Line 6, _`SCREEN = turtle.Screen()`_ creates a new window for your turtle program.
 
