@@ -93,7 +93,7 @@ _`turtle.forward(435)`_
 _`turtle.left(90)`_
 _`turtle.forward(105)`_
 
-[Under the comment #TODO: Turn left and move to the end of the road, tell the turtle to do the following (use even more vague language... "Turn right. Go forward 195 steps. Turn right again. Go forward 80 steps..."):
+[Under the comment #TODO: Turn left and move to the end of the road, tell the turtle to do the following (use even more vague language... "Turn right. Go forward 195 steps. Turn right again. Go forward 80 steps.."):
 _`turtle.right(90)`_
 _`turtle.forward(195)`_
 _`turtle.right(90)`_
