@@ -14,7 +14,7 @@ This page will always have the latest version of Python, and it automatically se
 From there, you can follow the directions back on the [Install Visual Studio, Python, and Pygame](https://github.com/CodaKids/Python1/wiki/IncrediCoders:-Install-Visual-Studio,-Python,-and-Pygame) page to download the new version of Python. 
 
 ### Linux
-Linux automatically updates with the latest version of Python. However, you can also manually update it yourself. 
+Linux automatically updates with the latest version of Python. However, you can manually update it yourself. 
 
 ## Pygame
 In order to update your version of Pygame, you will need to uninstall the current version and then download the newer one. 
