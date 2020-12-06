@@ -1,9 +1,9 @@
-## Visual Studio Code
+## **Visual Studio Code**
 VSC is by default set to auto-update for macOS, Windows, and Linux users. Whenever a new release is available, VSC will immediately update itself the next time you launch the program. 
 
 Additionally, by default VSC will auto-update any extensions as newer versions are available. 
 
-## Python 
+## **Python**
 If you would like to update your version of Python to the latest one, navigate to [Python.org](https://www.python.org/downloads/). 
 > **Note:** We recommend uninstalling your older versions of Python on your system before downloading newer ones. 
 
@@ -16,10 +16,16 @@ From there, you can follow the directions back on the [Install Visual Studio, Py
 ### Linux
 Linux automatically updates with the latest version of Python. However, you can manually update it yourself. 
 
-## Pygame
+## **Pygame**
 In order to update your version of Pygame, you will need to uninstall the current version and then download the newer one. 
 
 1. In a Terminal in VSC, type and enter the following command: `pip uninstall pygame`. 
 2. A long list of files related to the pygame module will show up, and there will be a prompt confirming uninstallation. Enter `y` and pygame will finish uninstalling.  
 3. From there, you can follow the directions back on [Install Visual Studio, Python, and Pygame](https://github.com/CodaKids/Python1/wiki/IncrediCoders:-Install-Visual-Studio,-Python,-and-Pygame) page to download the newest version of Pygame. 
 
+## **Next Steps**
+If you are still setting up, click here to go back to the IncrediCoders: Install Visual Studio, Python, and Pygame page. 
+
+If you are all done with setup, you're going to download all the code files and images that you're going to use to create your programs and games! It's all free and available on GitHub. 
+
+[Click here](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files) to load the IncrediCoders files into Visual Studio Code.
