@@ -4,9 +4,10 @@ VSC is by default set to auto-update for macOS, Windows, and Linux users. Whenev
 Additionally, by default VSC will auto-update any extensions as newer versions are available. 
 
 ## Python 
-If you would like to update your version of Python to the latest one, navigate to [Python.org](https://www.python.org/downloads/). This page will always have the latest version of Python, and it automatically selects the operating system (such as Windows, Mac, or Linux) that you are using. For other operating systems, click the appropriate link below the yellow button. You will be taken to a new page that has the list of releases. Locate the most recent version. 
+If you would like to update your version of Python to the latest one, navigate to [Python.org](https://www.python.org/downloads/). 
+> **Note:** We recommend uninstalling your older versions of Python on your system before downloading newer ones. 
+This page will always have the latest version of Python, and it automatically selects the operating system (such as Windows, Mac, or Linux) that you are using. For other operating systems, click the appropriate link below the yellow button. You will be taken to a new page that has the list of releases. Locate the most recent version. 
 
-Click on the most recent version and scroll all the way down to the bottom. There will be a list of download files for various operating systems.
 
 ### Windows and macOS
 From there, you can follow the directions back on the [Install Visual Studio, Python, and Pygame](https://github.com/CodaKids/Python1/wiki/IncrediCoders:-Install-Visual-Studio,-Python,-and-Pygame) page to download the new version of Python. 
