@@ -40,7 +40,7 @@ If the Terminal tab is not selected, click the tab, and a terminal should appear
 #### Verifying the Python Installation 
 Once Python is downloaded, go back to VSC. We want to verify that it successfully downloaded.
 1. For Windows/Linux type `py -0` in the Terminal window, and then press _Enter_. For MacOS, use the command `python -V`. 
-1. Versions of Python that are downloaded on to your computer will show up on the screen. See the [Terminal image](https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/Installation/Installing_Python_WIN/verying%20python%203.9.png). 
+1. Versions of Python that are downloaded on to your computer will show up on the screen. See the [example image](https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/Installation/Installing_Python_WIN/verying%20python%203.9.png). 
 
 When you see the line that lists the version(s) of Python (such as `Installed Pythons found by py Launcher...`), we know that Python is on your computer. (If you have multiple versions of Python and are experiencing setup issues, see [Updating Your Software](https://github.com/CodaKids/Python1/wiki/Updating-Your-Software).)
 
