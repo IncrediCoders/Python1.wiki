@@ -6,7 +6,7 @@ Hello! This page will help you, in case you get stuck while programming your Tur
 
 # Glossary of Terms
 
-Each programming language seems to speak a different language. (Much like how C-3PO is the only one who can understand R2-D2.) Here are some key definitions to understand from this level:
+Each programming language seems to speak a different language. (Much like how C-3PO is the only one who can understand R2-D2.) Here are some key definitions for terms that we covered in Level 1:
 
 1. **Import**: Importing means to load commands into a program. For example, we import the _`turtle`_ module to load and access the _`turtle`_ methods (commands and properties). You can set the shape of the turtle after you import the _`turtle`_ module, as well as the color of the turtle.
 2. **Syntax**: Syntax is the lines of code that you write as the programmer, these lines will then be read by the computer and the code will be executed. However, if the syntax does not match exactly with the function of the computer, it will not execute your code in the way that you wanted.
