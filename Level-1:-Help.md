@@ -1,11 +1,10 @@
 TODO:
 * Add link to the final EXE file.
 * Add link to the final solution code
-* Let's make the terms into a "Glossary of Terms"
 
 Hello! This page will help you, in case you get stuck while programming your Turtle Map (that I showed you during our car ride).
 
-# Explaining Some Terms
+# Glossary of Terms
 
 Each programming language seems to speak a different language. (Much like how C-3PO is the only one who can understand R2-D2.) Here are some key definitions to understand from this level:
 
