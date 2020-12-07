@@ -26,7 +26,7 @@ We'll be installing the latest version of Python, from python.org. The Windows o
 
 #### For MacOS
 In order to install Python for macOS, we'll be using [Homebrew](https://brew.sh/). At the bottom of the VSC window, there should be a tab called **Terminal** (see the red box in the image below). ![](https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/terminal_resized.png)
-If it's not selected, click the tab, and a terminal should appear. If there isn't a Terminal tab at all, you can open a new Terminal window by clicking on the **Terminal** drop-down menu in the top left of VSC, and then select the **New Terminal** option. The Terminal should now appear at the bottom of your screen.
+If the Terminal tab is not selected, click the tab, and a terminal should appear. If there isn't a Terminal tab at all, you can open a new Terminal window by clicking on the **Terminal** drop-down menu in the top left of VSC, and then select the **New Terminal** option. The Terminal should now appear at the bottom of your screen.
 
 1. In the Terminal prompt, use the command `brew install python3`.
 1. Verify the Python installation by following the **Verifying Python Installation** instructions below.
