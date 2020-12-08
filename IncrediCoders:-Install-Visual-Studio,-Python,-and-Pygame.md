@@ -31,7 +31,7 @@ In order to install Python for macOS, we'll be using [Homebrew](https://brew.sh/
 
 `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
 > **Note:** [Click here](https://brew.sh/) for more details about installing Homebrew. 
-2. In the VSC Terminal prompt, use the command `brew install python3`. For help with the VSC Terminal, see the **Using the Terminal** instructions below.
+2. In the VSC Terminal prompt, use the command `brew install python3`. For help with the VSC Terminal, see **Using the Terminal** below.
 3. Verify the Python installation by following the **Verifying Python Installation** instructions below.
 
 #### For Linux
