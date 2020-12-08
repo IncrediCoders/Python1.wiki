@@ -27,10 +27,11 @@ We'll be installing the latest version of Python, from python.org. The Windows o
 #### For MacOS
 In order to install Python for macOS, we'll be using [Homebrew](https://brew.sh/).
 
-1. Install Homebrew. Paste this script into the MacOS terminal: `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
+1. Install Homebrew. Paste this script into the MacOS Terminal: 
+`/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
 > **Note:** [Click here](https://brew.sh/) for more details about installing Homebrew. 
-1. In the VSC Terminal prompt, use the command `brew install python3`. For help with the VSC Terminal, see the **Using the Terminal** instructions below.
-1. Verify the Python installation by following the **Verifying Python Installation** instructions below.
+2. In the VSC Terminal prompt, use the command `brew install python3`. For help with the VSC Terminal, see the **Using the Terminal** instructions below.
+3. Verify the Python installation by following the **Verifying Python Installation** instructions below.
 
 #### For Linux
 Linux should have the latest version of Python already installed (through its manual and automatic updates). You can verify the version on your device by using the steps below. If you would like to update Python to the latest version, see [Updating Your Software](https://github.com/CodaKids/Python1/wiki/Updating-Your-Software).
