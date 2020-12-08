@@ -20,7 +20,7 @@ Linux automatically updates with the latest version of Python. However, you can 
 In order to update your version of Pygame, you will need to uninstall the current version and then download the newer one. 
 
 1. In a Terminal in VSC, type and enter the following command: `pip uninstall pygame`. 
-2. A long list of files related to the pygame module will show up, and there will be a prompt confirming uninstallation. Enter `y` and pygame will finish uninstalling.  
+2. A long list of files related to the `pygame` module will show up, and there will be a prompt confirming uninstallation. Enter `y` for "yes" and Pygame will finish uninstalling.  
 3. From there, you can follow the directions back on [Install Visual Studio, Python, and Pygame](https://github.com/CodaKids/Python1/wiki/IncrediCoders:-Install-Visual-Studio,-Python,-and-Pygame) page to download the newest version of Pygame. 
 
 ## **Next Steps**
