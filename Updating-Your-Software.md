@@ -1,5 +1,5 @@
 ## **Visual Studio Code**
-VSC is by default set to auto-update for macOS, Windows, and Linux users. Whenever a new release is available, VSC will immediately update itself the next time you launch the program. 
+By default, VSC is set to auto-update for macOS, Windows, and Linux users. Whenever a new release is available, VSC will immediately update itself the next time you launch the program. 
 
 Additionally, by default VSC will auto-update any extensions as newer versions are available. 
 
