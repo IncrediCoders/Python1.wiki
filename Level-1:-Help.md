@@ -36,3 +36,8 @@ Each programming language seems to speak a different language. (Much like how C-
     * **setx**: the location of the turtle on the x-axis
     * **sety**: the location of the turtle on the y-axis
 
+# The Final Code
+
+We include a solution file for Level: Turtle Map. This file has all the code filled in, so if you run into any issues with your code (like if it doesn't compile/run or if something isn't working right in your program), then you can take a look at the final code file to see what you did differently.
+
+* [Turtle Map Solution file](https://github.com/CodaKids/Python1/blob/master/Solutions/Level1/TurtleMap_Solution.py)
