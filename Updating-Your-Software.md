@@ -30,7 +30,7 @@ As we mentioned above, we recommend you uninstall older versions of Python. Howe
 4. Open up a new Terminal. It will now run your programs using the most updated version of Python. 
 
 ## **Pygame**
-In order to update your version of Pygame, you will need to uninstall the current version and then download the newer one. 
+Make sure you have the latest version of Pygame, to avoid various compatibility. In order to update your version of Pygame, you will need to uninstall the current version and then download the newer one. 
 
 1. In a Terminal in VSC, type and enter the following command: `pip uninstall pygame`. 
 2. A long list of files related to the `pygame` module will show up, and there will be a prompt confirming uninstallation. Enter `y` for "yes" and Pygame will finish uninstalling.  
