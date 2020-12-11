@@ -6,8 +6,8 @@ You can try out the IncrediCoders games and programs (Levels 1-7), in order to s
 4. Open the EXE file to run/play the game.
 > **NOTE:** For Mac, you may see a warning like
 > "TurtleMap_Solution cannot be opened because it is from an unidentified developer."
-> i. It is a setting that you can change in "Security & Privacy" in "System Preferences", which is "allow apps downloaded from - anywhere".
-> ii. If there is no such choice in current MacOS version, you can open "Terminal" and change the setting by this command:
+> 1. It is a setting that you can change in "Security & Privacy" in "System Preferences", which is "allow apps downloaded from - anywhere".
+> 2. If there is no such choice in current MacOS version, you can open "Terminal" and change the setting by this command:
 > sudo spctl --master-disable
 > Click Enter. Then you can open the exe file directly. (If you want to change back the master switch, use sudo spctl --master-enable)
 
