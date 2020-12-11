@@ -9,7 +9,6 @@ If you would like to update Python to the latest version, navigate to [Python.or
 
 This page will always have the latest version of Python, and it automatically selects the operating system (such as Windows, Mac, or Linux) that you are using. For other operating systems, click the appropriate link below the yellow button. You will be taken to a new page that has the list of releases. Locate the most recent version. 
 
-
 ### Windows and macOS
 From there, you can follow the directions back on the [Install Visual Studio, Python, and Pygame](https://github.com/CodaKids/Python1/wiki/IncrediCoders:-Install-Visual-Studio,-Python,-and-Pygame) page to download the new version of Python. 
 
@@ -21,6 +20,11 @@ Linux automatically updates with the latest version of Python. However, you can 
 4. `sudo apt update`
 5. Replace the X with the most recent version available. `sudo apt install pythonX`
 > Note: To check the most recent version, click [here](https://www.python.org/downloads/). The Python download page will have the newest version number in the yellow box.
+
+###If You Have Multiple Versions of Python
+As we mentioned above, we recommend you uninstall older versions of Python. However, if you are unable to do so, there are a few steps you need to take in VSC so it chooses the most recent version of Python when you run your code. 
+1. Locate the Status Bar on the bottom of the VSC window. It displays important information about your workspace, including the interpreter you are using for Python. 
+2.
 
 ## **Pygame**
 In order to update your version of Pygame, you will need to uninstall the current version and then download the newer one. 
