@@ -9,7 +9,8 @@ You can try out the IncrediCoders games and programs (Levels 1-7), in order to s
 > 1. It is a setting that you can change in "Security & Privacy" in "System Preferences", which is "allow apps downloaded from - anywhere".
 > 2. If there is no such choice in your current MacOS version, you can open "Terminal" and change the setting with this command:
 > `sudo spctl --master-disable`
-> * Click Enter. Then you can open the EXE file directly. (If you want to change back to the master switch, use `sudo spctl --master-enable`)
+ 
+> Click Enter. Then you can open the EXE file directly. (If you want to change back to the master switch, use `sudo spctl --master-enable`)
 
 # Download the IncrediCoders Games and Programs
 
