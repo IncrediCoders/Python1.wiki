@@ -1,13 +1,15 @@
-1. Download the zip files to your computer.
-2. Unzip the file and you will see the folder with the level name (e.g. "Level1_Win_TurtleMap_Solution").
-3. Open the folder and scroll down to the bottom, there is an executable file among all the other setup files (e.g. "TurtleMap_Solution" for Mac and "TurtleMap_Solution.exe" for Windows).
-4. Open the exe file and you can run/play the game.
-5. *For Mac, you may see a warning like
-"TurtleMap_Solution cannot be opened because it is from an unidentified developer."
-i. It is a setting that you can change in "Security & Privacy" in "System Preferences", which is "allow apps downloaded from - anywhere".
-ii. If there is no such choice in current MacOS version, you can open "Terminal" and change the setting by this command:
-sudo spctl --master-disable
-Click Enter. Then you can open the exe file directly. (If you want to change back the master switch, use sudo spctl --master-enable)
+You can try out the IncrediCoders games and programs (Levels 1-7), in order to see what they're like, before you build them (or while you're in progress). Follow these steps to download the programs and try them out!
+
+1. Download the zip files to your computer. (The links are below.)
+2. Unzip the file, and you will see the folder with the level name (such as "Level1_Win_TurtleMap_Solution" for the Windows version of the Level 1 program, "Turtle Map").
+3. Open the folder, and scroll down to the bottom. There is an executable file among all the other setup files (such as "TurtleMap_Solution" for Mac and "TurtleMap_Solution.exe" for Windows).
+4. Open the EXE file to run/play the game.
+> **NOTE:** For Mac, you may see a warning like
+> "TurtleMap_Solution cannot be opened because it is from an unidentified developer."
+> i. It is a setting that you can change in "Security & Privacy" in "System Preferences", which is "allow apps downloaded from - anywhere".
+> ii. If there is no such choice in current MacOS version, you can open "Terminal" and change the setting by this command:
+> sudo spctl --master-disable
+> Click Enter. Then you can open the exe file directly. (If you want to change back the master switch, use sudo spctl --master-enable)
 
 # Download the IncrediCoders Games and Programs
 
