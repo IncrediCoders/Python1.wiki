@@ -38,6 +38,22 @@ Each programming language seems to speak a different language. (Much like how C-
 
 # The Final Code
 
-We include a solution file for Level: Turtle Map. This file has all the code filled in, so if you run into any issues with your code (like if it doesn't compile/run or if something isn't working right in your program), then you can take a look at the final code file to see what you did differently.
+I included a solution file for Level: Turtle Map. This file has all the code filled in, so if you run into any issues with your code (like if it doesn't compile/run or if something isn't working right in your program), then you can take a look at the final code file to see what you did differently:
 
 * [Turtle Map Solution file](https://github.com/CodaKids/Python1/blob/master/Solutions/Level1/TurtleMap_Solution.py)
+
+# Next Steps
+
+Next, you can take the challenges to add on to your Turtle Map program and learn more! When you're done, you'll want to move on to Level 2, to tackle the Class Discussion program!
+
+## Take the Challenges!
+
+For the next step, you should check out our two challenges, in order to keep learning and to see what else you can do with Turtle Map:
+
+1. **Challenge 1:** Map an alternate route to IncrediCoders Academy. This time, you'll cross the bridge, over the lake. Be sure to stay on the road!
+
+2. **Challenge 2:** Use loops to go back and forth between my house and the school, five times. (Paul's father, Monty, has to keep going back because Paul keeps forgetting his school supplies.)
+
+I hope you had fun learning about Turtle Graphics! After all, I was named after it!
+
+- Grafika Turtle  
