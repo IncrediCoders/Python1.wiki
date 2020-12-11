@@ -56,4 +56,4 @@ For the next step, you should check out our two challenges, in order to keep lea
 
 I hope you had fun learning about Turtle Graphics! After all, I was named after it!
 
-- Grafika Turtle  
+   Grafika Turtle  
