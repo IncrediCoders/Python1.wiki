@@ -129,4 +129,6 @@ _`turtle.left(90)`_
 _`turtle.forward(170)`_
 ]
 
+On Line 25, _`#TODO: Turn right 90 degrees and move forward 105 steps`_, first think about how many commands you need to do. In this case, you have two: 
+
 You did it! You planned the alternate route to school!"
