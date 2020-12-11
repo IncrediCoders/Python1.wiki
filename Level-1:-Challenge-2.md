@@ -72,7 +72,7 @@ On Line 26 is where you start your code. First you want to use the variable "run
 
 > ### Condition
 >   
-> A loop is a method that will repeat as many times as possible before the condition that started the loop is no longer true.
+> A condition is a statement that is created by the programmer which evaluates actions in the program and evaluates if it's true or false
 
 On Line 27, you want to use the variable "index_number" and set it to zero. This would look like: _`index_number = 0`_. This will store the value of the place that you currently are in the list.
 
@@ -82,14 +82,12 @@ On Line 29, you want to be sure to make sure to hit tab first. This will make th
 
 > ### Conditional Statement
 >   
-> A loop is a method that will repeat as many times as possible before the condition that started the loop is no longer true.
-
-
+> Conditional statements perform different computations or actions depending on whether a programmer-specified condition evaluates to true or false.
 
 > ### List
 >   
-> A loop is a method that will repeat as many times as possible before the condition that started the loop is no longer true. 
+> A list is a collection of values with an index equal to the total number of values in that list. For every index in a list, there is a value. 
 
 > ### Initialize
 >   
-> A loop is a method that will repeat as many times as possible before the condition that started the loop is no longer true.  
+> To initialize means to set the value of a variable to something that starts the operation, in case constructing the loop.  
