@@ -12,7 +12,10 @@ Click Enter. Then you can open the exe file directly. (If you want to change bac
 # Download the IncrediCoders Games and Programs
 
 ## For Mac: 
-* [[Level1 download link|https://1drv.ms/u/s!AizbfB7o6NaBc3aJiLQQnT98MVk?e=tkw0Ji]]
-* [[Level2 download link|https://1drv.ms/u/s!AizbfB7o6NaBdG08rAN6I_dvnqg?e=lKUz7r]]
-* [[Level3 download link|https://1drv.ms/u/s!AizbfB7o6NaBdTEBfqx2fG-LqrU?e=7ZfUHb]]
-* [[Level4 download link|https://1drv.ms/u/s!AizbfB7o6NaBeQ8jmM5p-69O0eE?e=u8dS6D]]
+* [[Level 1 download link|https://1drv.ms/u/s!AizbfB7o6NaBc3aJiLQQnT98MVk?e=tkw0Ji]]
+* [[Level 2 download link|https://1drv.ms/u/s!AizbfB7o6NaBdG08rAN6I_dvnqg?e=lKUz7r]]
+* [[Level 3 download link|https://1drv.ms/u/s!AizbfB7o6NaBdTEBfqx2fG-LqrU?e=7ZfUHb]]
+* [[Level 4 download link|https://1drv.ms/u/s!AizbfB7o6NaBeQ8jmM5p-69O0eE?e=u8dS6D]]
+
+## For Windows:
+* [[Level 1 download link|https://1drv.ms/u/s!AizbfB7o6NaBeI2GaopoqXJrUok?e=AkvYa2]]
