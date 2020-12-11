@@ -1,9 +1,9 @@
-## **Visual Studio Code**
+## **1. Visual Studio Code**
 By default, VSC is set to auto-update for macOS, Windows, and Linux users. Whenever a new release is available, VSC will immediately update itself the next time you launch the program. 
 
 Additionally, by default VSC will auto-update any extensions, when newer versions become available. 
 
-## **Python**
+## **2. Python**
 If you would like to update Python to the latest version, navigate to [Python.org](https://www.python.org/downloads/). 
 > **Notes:** We recommend uninstalling your older versions of Python on your system before installing the newest version. Sometimes the **Download Python** button (on the Python Downloads page) sends you to the release notes instead of downloading Python. Refresh the Downloads page, and try again.
 
@@ -29,7 +29,7 @@ As we mentioned above, we recommend you uninstall older versions of Python. Howe
 3. If you had Terminals open before downloading a newer version of Python, close them. They will be running in the older version and can causes errors while running your code. 
 4. Open up a new Terminal. It will now run your programs using the most updated version of Python. 
 
-## **Pygame**
+## **3. Pygame**
 Make sure you have the latest version of Pygame, to avoid various compatibility issues. In order to update your version of Pygame, you will need to uninstall the current version and then download the newer one. 
 
 1. In a Terminal in VSC, type and enter the following command: `pip uninstall pygame`. 
