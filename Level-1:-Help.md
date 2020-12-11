@@ -1,7 +1,3 @@
-TODO:
-* Add link to the final solution code
-* End with a list of next steps... which are Level 1 Challenges and Level 2
-
 Hello! This page will help you, in case you get stuck while programming your Turtle Map (that I showed you during our car ride).
 
 # Opening Your Files in Visual Studio
@@ -50,9 +46,9 @@ Next, you can take the challenges to add on to your Turtle Map program and learn
 
 For the next step, you should check out our two challenges, in order to keep learning and to see what else you can do with Turtle Map:
 
-1. **Challenge 1:** Map an alternate route to IncrediCoders Academy. This time, you'll cross the bridge, over the lake. Be sure to stay on the road!
+1. **[Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-1:-Challenge-1):** Map an alternate route to IncrediCoders Academy. This time, you'll cross the bridge, over the lake. Be sure to stay on the road!
 
-2. **Challenge 2:** Use loops to go back and forth between my house and the school, five times. (Paul's father, Monty, has to keep going back because Paul keeps forgetting his school supplies.)
+2. **[Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-1:-Challenge-2):** Use loops to go back and forth between my house and the school, five times. (Paul's father, Monty, has to keep going back because Paul keeps forgetting his school supplies.)
 
 ## More Level 1 Resources
 
