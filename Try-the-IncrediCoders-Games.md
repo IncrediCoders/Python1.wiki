@@ -19,3 +19,5 @@ Click Enter. Then you can open the exe file directly. (If you want to change bac
 
 ## For Windows:
 * [[Level 1 download link|https://1drv.ms/u/s!AizbfB7o6NaBeI2GaopoqXJrUok?e=AkvYa2]]
+* [[Level 2 download link|https://1drv.ms/u/s!AizbfB7o6NaBdgYCulpaN7f-VR4?e=J4kx4R]]
+* [[Level 3 download link|https://1drv.ms/u/s!AizbfB7o6NaBd5vOCx0kzC8rHAM?e=tlbwnE]]
