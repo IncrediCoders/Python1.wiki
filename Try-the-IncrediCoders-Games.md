@@ -10,6 +10,6 @@ sudo spctl --master-disable
 Click Enter. Then you can open the exe file directly. (If you want to change back the master switch, use sudo spctl --master-enable)
 
 Share links for Mac: *[[Level1 download link|https://1drv.ms/u/s!AizbfB7o6NaBc3aJiLQQnT98MVk?e=tkw0Ji]]
-*[[Level2 download link|https://1drv.ms/u/s!AizbfB7o6NaBdG08rAN6I_dvnqg?e=lKUz7r]]
-*[[Level3 download link|https://1drv.ms/u/s!AizbfB7o6NaBdTEBfqx2fG-LqrU?e=7ZfUHb]]
-*[[Level4 download link|https://1drv.ms/u/s!AizbfB7o6NaBeQ8jmM5p-69O0eE?e=u8dS6D]]
+* [[Level2 download link|https://1drv.ms/u/s!AizbfB7o6NaBdG08rAN6I_dvnqg?e=lKUz7r]]
+* [[Level3 download link|https://1drv.ms/u/s!AizbfB7o6NaBdTEBfqx2fG-LqrU?e=7ZfUHb]]
+* [[Level4 download link|https://1drv.ms/u/s!AizbfB7o6NaBeQ8jmM5p-69O0eE?e=u8dS6D]]
