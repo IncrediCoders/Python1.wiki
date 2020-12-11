@@ -25,7 +25,8 @@ Linux automatically updates with the latest version of Python. However, you can 
 
 As we mentioned above, we recommend you uninstall older versions of Python. However, if you are unable to do so, there are a few steps you need to take in VSC so it chooses the most recent version of Python when you run your code. 
 1. Locate the Status Bar on the bottom of the VSC window. It displays important information about your workspace, including the interpreter you are using for Python. 
-2.
+2. Click on the section that starts with `PythonX` and it will bring up a drop-down menu with the available Python interpreters. Verify the most recent version is selected. 
+3. If you had Terminals open before downloading a newer version of Python, close them. They will be running in the older version and can causes errors while running your code. 
 
 ## **Pygame**
 In order to update your version of Pygame, you will need to uninstall the current version and then download the newer one. 
