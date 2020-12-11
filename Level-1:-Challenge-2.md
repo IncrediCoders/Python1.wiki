@@ -82,7 +82,9 @@ On Line 29, you want to be sure to make sure to hit tab first. This will make th
 
 On Line 30, you want to be sure to make sure to hit tab first on this line as well. On this line, you want to initialize the variable "current_text." You want to make this variable equal to value at the index (represented by the variable "index_number") of the list "TEXT". To do this, you want to write the code, _`current_text = TEXT[index_number]`_.
 
-On Line 31, you want to be sure to make sure to hit tab first on this line as well. On this line, you want to set up the display on the screen. There are three variables involved in the display, the "background", "current_text", and the "current_character" 👍 
+On Line 31, you want to be sure to make sure to hit tab first on this line as well. On this line, you want to set up the display on the screen. There are three variables involved in the display, the "background", "current_text", and the "current_character." To do this, you will need to write the code, _`display(background, current_text, current_character) `_.
+
+On Line 32, you want to be sure to make sure to hit tab first on this line as well. On this line, you want to create a new list, "EVENTS", that accesses the values in the pygame events file. To do this, you want to write the code, _`EVENTS = pygame.event.get()`_.
 
 
 
