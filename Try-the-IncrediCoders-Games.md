@@ -8,3 +8,5 @@ i. It is a setting that you can change in "Security & Privacy" in "System Prefer
 ii. If there is no such choice in current MacOS version, you can open "Terminal" and change the setting by this command:
 sudo spctl --master-disable
 Click Enter. Then you can open the exe file directly. (If you want to change back the master switch, use sudo spctl --master-enable)
+
+Share links: Level1 [https://1drv.ms/u/s!AizbfB7o6NaBc3aJiLQQnT98MVk?e=tkw0Ji]
