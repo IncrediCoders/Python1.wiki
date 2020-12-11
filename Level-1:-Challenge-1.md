@@ -58,7 +58,7 @@ The way that these lines of codes are being written is called the syntax. Let me
 >   
 > Syntax is a set and order of words in code, to give the computer instructions it understands.
 
-On Line 17, _`turtle.setx(460)`_ sets the x position of the turtle character created in the code from line twelve to 460 pixels. Let me describe what a pixel is so you can understand more what moving the sprite does:
+On Line 17, _`turtle.setx(460)`_ sets the x position of the turtle character created in the code from line twelve to 460 pixels. Let me describe what a pixel is so you can understand more what moving the turtle character does:
 
 > ### Pixel
 >   
@@ -69,6 +69,7 @@ On Line 18, _`turtle.sety(-275)`_ sets the y position of the turtle character cr
 On Line 19, _`turtle.pendown()`_ puts the pen back down on the window and when it is moved, will create a line from its current location to its next locaton.
 
 To review, here are Lines 12-19 that edit and move the sprite:
+
 
 > `turtle.shape("turtle")`
 
@@ -82,9 +83,19 @@ To review, here are Lines 12-19 that edit and move the sprite:
 
 > `turtle.pendown()`
 
+Let me go into more detail about what a sprite is:
+
+> ### Sprite
+>   
+> A sprite is the same thing, and just another name for your turtle character. It is a single element of a program that can be manipulated in many different ways. Some of these ways are by changing its x and y positions like you did on lines 17 and 18: _`turtle.setx(460)`_ and _`turtle.sety(-275)`_ but there are numerous other ways to make changes to a sprite.
+
 [Lines 21-23... Show the code commented out and explain to the reader what the code does, and that they need to uncomment the code]
 
-On Line 21, _`#TODO: Uncomment these lines by removing the hashtags`_ explains how to uncomment a line... you remove the hashtag before the code. By removing the hashtag, you include that line of code in what the program runs. When the line is commented out (the hashtag is in the front of the line), the program will not run that line of code.
+On Line 21, _`#TODO: Uncomment these lines by removing the hashtags`_ explains how to uncomment a line... you remove the hashtag before the code. By removing the hashtag, you include that line of code in what the program runs. When the line is commented out (the hashtag is in the front of the line), the program will not run that line of code. Let me go into more detail about what a comment is:
+
+> ### Comment
+>   
+> A comment is a note that you put in your code that describes what you want to accomplish in the line below it. A comment, in code, will not run with the program but it will help you organize your code or help someone else, who did not work with you on the program, understand what your program does.
 
 On Line 22, remove the hashtag to uncomment the code, _`turtle.left(180)`_. When the program runs, this line of code will rotate the turtle character 180 degrees to the left from its current position.
 
