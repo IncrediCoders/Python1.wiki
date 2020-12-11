@@ -9,7 +9,9 @@ ii. If there is no such choice in current MacOS version, you can open "Terminal"
 sudo spctl --master-disable
 Click Enter. Then you can open the exe file directly. (If you want to change back the master switch, use sudo spctl --master-enable)
 
-Share links for Mac: 
+# Download the IncrediCoders Games and Programs
+
+## For Mac: 
 * [[Level1 download link|https://1drv.ms/u/s!AizbfB7o6NaBc3aJiLQQnT98MVk?e=tkw0Ji]]
 * [[Level2 download link|https://1drv.ms/u/s!AizbfB7o6NaBdG08rAN6I_dvnqg?e=lKUz7r]]
 * [[Level3 download link|https://1drv.ms/u/s!AizbfB7o6NaBdTEBfqx2fG-LqrU?e=7ZfUHb]]
