@@ -143,6 +143,26 @@ On Line 37, _`#TODO: Turn left and move to the intersection`_. your first step i
 
 Leave Line 40 blank with no code.
 
-On Line 41, 
+On Line 41, _`#TODO: Write more lines here to navigate the alternate route to school `_, it tells you the goal of the code you are about to write which is to use methods to create an alternate route to the school.
+
+On Line 42, _`#Cross the bridge and stay on the road!`_, it is giving you a hint to go over the bridge, and also setting the rule that you must stay on the road at all times.
+
+On Line 43, you should start with the first movement to accomplish the goal. A movement is turning a certain direction than going forward a certain number of pixels. Create a blank line in between each movement. 
+
+For the first movement, you want to turn the turtle character to the right 90 degrees then move forward 105 pixels. 
+
+For the second movement, you want to turn the turtle character to the left 90 degrees, then move it forward 435 pixels. 
+
+For the third movement, you want to turn the turtle character to the left 90 degrees, then move it forward 105 pixels.
+
+For the fourth movement, you want to turn the turtle character to the right 90 degrees, then move it forward 195 pixels.
+
+For the fifth movement, you want to turn the turtle character to the right 90 degrees, then move it forward 80 pixels.
+
+For the sixth movement, you want to turn the turtle character to the left 90 degrees, then move it forward 170 pixels.
+
+On Line 62, _`#This line stops the window from closing once we make it to the end`_, is a good use of a comment to describe what the next line of code does.
+
+On Line 63, _`turtle.done()`_, as described in the comment on Line 62, stops the window from closing once we make it to the end. 
 
 You did it! You planned the alternate route to school!"
