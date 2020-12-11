@@ -19,7 +19,8 @@ Linux automatically updates with the latest version of Python. However, you can 
 2. Once you have a Terminal open, enter the following commands.
 3. `sudo add-apt-repository ppa:deadsnakes/ppa`
 4. `sudo apt update`
-5. Replace the X with the version of Python you want to install. To check the most recent version, check [here](https://www.python.org/downloads/). The Python download page will have the newest version number in the yellow box. `sudo apt install pythonX`
+5. Replace the X with the most recent version available. `sudo apt install pythonX`
+> Note: To check the most recent version, click [here](https://www.python.org/downloads/). The Python download page will have the newest version number in the yellow box.
 
 ## **Pygame**
 In order to update your version of Pygame, you will need to uninstall the current version and then download the newer one. 
