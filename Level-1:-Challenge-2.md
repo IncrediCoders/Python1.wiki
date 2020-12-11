@@ -66,7 +66,7 @@ The _`from init import *`_ on Line 2, gave you a lot of helpful information that
 
 > ### Variables
 >   
-> A loop is a method that will repeat as many times as possible before the condition that started the loop is no longer true.
+> A variable is a storage location paired with an associated symbolic name, which contains some known or unknown quantity of information referred to as a value.
 
 On Line 26 is where you start your code. First you want to use the variable "running" and set that to true. This would look like: _`running = True`_. This will be the condition of the loop.
 
@@ -78,7 +78,13 @@ On Line 27, you want to use the variable "index_number" and set it to zero. This
 
 On Line 28, you want to set-up the conditional statement. You want the loop to run while the variable "running" is true. To do, that you should write the code, _`while running`_
 
-On Line 29, you want to be sure to make sure to hit tab first. This will make the code that you write on this line a part of the while loop which is what you want. On this line, you want to initialize the variable "current_character." You want to make this variable equal to value at the index (represented by the variable "index_number") of the list "CHARACTER". To do this, you want to write the code, _`current_character = CHARACTERS[index_number]`_. 
+On Line 29, you want to be sure to make sure to hit tab first. This will make the code that you write on this line a part of the while loop which is what you want. On this line, you want to initialize the variable "current_character." You want to make this variable equal to value at the index (represented by the variable "index_number") of the list "CHARACTER". To do this, you want to write the code, _`current_character = CHARACTERS[index_number]`_. The value for a list name followed by parentheses [] is the value of the list at the specified spot in the parentheses. For example, in this case, the value for _CHARACTERS[index_number]_ is the value in the list at index "index_number" (whatever number value is assigned to the variable "index_number").
+
+On Line 30, you want to be sure to make sure to hit tab first on this line as well. On this line, you want to initialize the variable "current_text." You want to make this variable equal to value at the index (represented by the variable "index_number") of the list "TEXT". To do this, you want to write the code, _`current_text = TEXT[index_number]`_.
+
+On Line 31, you want to be sure to make sure to hit tab first on this line as well. On this line, you want to set up the display on the screen. There are three variables involved in the display, the "background", "current_text", and the "current_character" 👍 
+
+
 
 > ### Conditional Statement
 >   
