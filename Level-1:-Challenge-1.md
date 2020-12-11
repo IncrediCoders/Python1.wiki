@@ -58,7 +58,11 @@ The way that these lines of codes are being written is called the syntax. Let me
 >   
 > Syntax is a set and order of words in code, to give the computer instructions it understands.
 
-On Line 17, _`turtle.setx(460)`_ sets the x position of the turtle character created in the code from line twelve to 460 pixels.
+On Line 17, _`turtle.setx(460)`_ sets the x position of the turtle character created in the code from line twelve to 460 pixels. Let me describe what a pixel is so you can understand more what moving the sprite does:
+
+> ### Pixel
+>   
+> A pixel, also known as a picture element, is the smallest controllable element of a picture on a screen. So, _`turtle.setx(460)`_, sets the turtle character 460 of these pixels to the right of the current x-position of that turtle character.
 
 On Line 18, _`turtle.sety(-275)`_ sets the y position of the turtle character created in the code from line twelve to -275 pixels.
 
