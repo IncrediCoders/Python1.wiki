@@ -4,11 +4,14 @@ Welcome to the Online Resources for our book, "IncrediCoders: Python Adventures:
 
 I'm Grafika Turtle, and I'll be your guide through this online content!
 
-First, you should make sure you have completed these steps:
+First, you should make sure you have completed these two steps:
 
 1. [Install Visual Studio Code, Python, and Pygame.](https://github.com/CodaKids/Python1/wiki/IncrediCoders:-Install-Visual-Studio,-Python,-and-Pygame)
 2. [Load the IncrediCoders files into Visual Studio Code.](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files)
+
+We also have some additional resources for you to check out:
 * [Tips and tricks for using Visual Studio Code.](https://github.com/CodaKids/Python1/wiki/Tips-and-Tricks-for-Visual-Studio-Code)
+* [Try the IncrediCoders Games](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games)
 
 Select your chapter to get started. Because we love videogames (and we're making videogames), in the IncrediCoders book, we call chapters _Levels_ instead!
 
