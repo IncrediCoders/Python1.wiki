@@ -54,6 +54,14 @@ For the next step, you should check out our two challenges, in order to keep lea
 
 2. **Challenge 2:** Use loops to go back and forth between my house and the school, five times. (Paul's father, Monty, has to keep going back because Paul keeps forgetting his school supplies.)
 
+## More Level 1 Resources
+
+## Level 2
+
+After you're completely done with Level 1 (did you do the challenges?), then it's time to move on to Level 2! As you read through Level 2 in your book, you can check out the resources from Mrs. Scratcher, as she teaches you how to build the Class Discussion program:
+
+* 
+
 I hope you had fun learning about Turtle Graphics! After all, I was named after it!
 
 -- Grafika Turtle  
