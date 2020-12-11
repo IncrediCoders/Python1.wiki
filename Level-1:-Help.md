@@ -1,5 +1,4 @@
 TODO:
-* Add link to the final EXE file.
 * Add link to the final solution code
 * End with a list of next steps... which are Level 1 Challenges and Level 2
 
