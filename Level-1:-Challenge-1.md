@@ -120,9 +120,9 @@ _`turtle.forward(435)`_
 _`turtle.left(90)`_
 _`turtle.forward(105)`_
 
-On Line 28, _`#TODO: _`Turn right 90 degrees and move forward 185 steps`_, follow the same process as you did for the code on Line 25. For each movement that you have, create a new line. For example, to turn left 45 degrees, you would write the code, _`turtle.left(45)`_ how can you apply this to the code you need to right for this statement? After that, create a new line to write the second part of the statement. If _`turtle.forward(-50)`_ moves the turtle character back 50 steps, what would the code be for the second statement on Line 28?
+Leave Line 28 blank with no code.
 
-On Line 31, _`#TODO: Turn right 90 degrees and move forward 185 steps`_ follow the same process as you did for the statement on Line 28, then look at similarities between the movements on that line, and on this line. Use the same methods as you did for Lines 29 and 30 (_`turtle.right()`_ and _`turtle.forward()`_), then look at how much you are moving or turning in each of the movements in this statement, and change the methods accordingly. For each movement, create a new line.
+On Line 29, _`#TODO: _`Turn right 90 degrees and move forward 185 steps`_, follow the same process as you did for the code on Line 25. For each movement that you have, create a new line. For example, to turn left 45 degrees, you would write the code, _`turtle.left(45)`_ how can you apply this to the code you need to write for this statement? Write the answer on Line 30. After that, create a new line (Line 31) to write the second part of the statement. If _`turtle.forward(-50)`_ moves the turtle character back 50 steps, what would the code be for the second statement?
 
 [Under the comment #TODO: Turn left and move to the end of the road, tell the turtle to do the following (use even more vague language... "Turn right. Go forward 195 steps. Turn right again. Go forward 80 steps.."):
 _`turtle.right(90)`_
@@ -133,6 +133,16 @@ _`turtle.left(90)`_
 _`turtle.forward(170)`_
 ]
 
-On Line 34, _`#TODO: Turn left and move to the end of the road`_, 
+Leave Line 32 blank with no code.
+
+On Line 33, _`#TODO: Turn left and move to the end of the road`_, your first step is to locate the end of the road. Then, in order to get there, you have to turn left 90 degrees, then move forward 385 pixels from the current position of your turtle character. Write each movement on a new line.
+
+Leave Line 36 blank with no code. 
+
+On Line 37, _`#TODO: Turn left and move to the intersection`_. your first step is to locate the intersection. Then, in order to get there, you have to turn left 90 degrees, then move forward 65 pixels from the current position of your turtle character. Write each movement on a new line.  
+
+Leave Line 40 blank with no code.
+
+On Line 41, 
 
 You did it! You planned the alternate route to school!"
