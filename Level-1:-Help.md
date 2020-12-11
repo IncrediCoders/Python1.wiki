@@ -5,6 +5,10 @@ TODO:
 
 Hello! This page will help you, in case you get stuck while programming your Turtle Map (that I showed you during our car ride).
 
+# Opening Your Files in Visual Studio
+
+I mentioned that you'll want to drag your Level1 folder into Visual Studio Code. For the full instructions on how to do this, please read [Load the IncrediCoders Files](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files).
+
 # Glossary of Terms
 
 Each programming language seems to speak a different language. (Much like how C-3PO is the only one who can understand R2-D2.) Here are some key definitions for terms that we covered in Level 1:
