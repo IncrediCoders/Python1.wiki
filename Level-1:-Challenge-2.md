@@ -56,8 +56,40 @@ To review, here are Lines 12-19 that edit and move the sprite:
 
 On Line 21, _`#TODO: Write a loop to go back and forth 5 times`_ you should write (starting on a new line) the code to create a loop that repeats 5 times 
 
-On Lines 22-25, _`#To learn more about loops, follow the instructions on the wiki page`_, _`#TODO: In your loop, write the code to go to the school and then to get back`_, and _`#(You can use your code you wrote from the instructions in the book!)`_
+On Lines 22-25, _`#To learn more about loops, follow the instructions on the wiki page`_, _`#TODO: In your loop, write the code to go to the school and then to get back`_, and _`#(You can use your code you wrote from the instructions in the book!)`_, we have given you resources, including this page about what a loop is and how to build one to accomplish the goal of going back and forth between the school and back to where you were.
 
 > ### Loop
 >   
 > A loop is a method that will repeat as many times as possible before the condition that started the loop is no longer true. 
+
+The _`from init import *`_ on Line 2, gave you a lot of helpful information that you will use to create the loop which includes loading the background and images, storing the character text into the variables, initializing the lists, adding characters and texts to those lists, and adding the characters into that list.
+
+> ### Variables
+>   
+> A loop is a method that will repeat as many times as possible before the condition that started the loop is no longer true.
+
+On Line 26 is where you start your code. First you want to use the variable "running" and set that to true. This would look like: _`running = True`_. This will be the condition of the loop.
+
+> ### Condition
+>   
+> A loop is a method that will repeat as many times as possible before the condition that started the loop is no longer true.
+
+On Line 27, you want to use the variable "index_number" and set it to zero. This would look like: _`index_number = 0`_. This will store the value of the place that you currently are in the list.
+
+On Line 28, you want to set-up the conditional statement. You want the loop to run while the variable "running" is true. To do, that you should write the code, _`while running`_
+
+On Line 29, you want to be sure to make sure to hit tab first. This will make the code that you write on this line a part of the while loop which is what you want. On this line, you want to initialize the variable "current_character." You want to make this variable equal to value at the index (represented by the variable "index_number") of the list "CHARACTER". To do this, you want to write the code, _`current_character = CHARACTERS[index_number]`_. 
+
+> ### Conditional Statement
+>   
+> A loop is a method that will repeat as many times as possible before the condition that started the loop is no longer true.
+
+
+
+> ### List
+>   
+> A loop is a method that will repeat as many times as possible before the condition that started the loop is no longer true. 
+
+> ### Initialize
+>   
+> A loop is a method that will repeat as many times as possible before the condition that started the loop is no longer true.  
