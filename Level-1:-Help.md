@@ -15,12 +15,23 @@ Here are the downloads for Level 1 - Turtle Map:
 
 # Glossary of Terms
 
-Each programming language seems to speak a different language. (Much like how C-3PO is the only one who can understand R2-D2.) Here are some key definitions for terms that we covered in Level 1:
+Each programming language seems to speak a different language. (Much like how C-3PO is the only one who can understand R2-D2.) Here are some key definitions for terms that we covered in Level 1. These definitions are in the order that you'll need to know, as you read through the book:
 
+1. **Code**:
+1. **Python Language**:
+1. **Module**:
 1. **Turtle**: The `turtle` module is like a toolbox full of tools. These tools help you tell the turtle what to do (commands) and to decide what the turtle is going to be like (properties). For example, you can tell the turtle to move or rotate. These are commands. You can also change the color of the shape of the turtle. These are properties. For example, our turtle is green and looks like a turtle shape (rather than an arrow, which is the default shape).
 1. **Import**: Importing means to load commands into a program. For example, we import the _`turtle`_ module to load and access the _`turtle`_ methods (commands and properties). You can set the shape of the turtle after you import the _`turtle`_ module, as well as the color of the turtle.
+1. **Screen()**: [explains the SCREEN class... there's a chance that we define in the init.py file]
+1. **TurtleMap.py File**: 
+1. **init.py File**:
+1. **turtle.shape()**:
+1. **turtle.color()**:
+1. **turtle.penup() and turtle.pendown()**:
 2. **Syntax**: The syntax is the way you write the lines of code. These lines will then be read by the computer and the code will be executed. However, if the syntax does not match exactly as the Python language requires it, then it will not execute your code in the way that you wanted.
-3. **Set X and Set Y**: The method _`setx`_ represents the movement of the turtle, to the left and right. The method _`sety`_ represents the up and down movement of the turtle. Think of it like a graph with an X and Y axis, where X is the horizontal position and Y is the vertical position.
+3. **setx() and sety()**: The method _`setx`_ represents the movement of the turtle, to the left and right. The method _`sety`_ represents the up and down movement of the turtle. Think of it like a graph with an X and Y axis, where X is the horizontal position and Y is the vertical position.
+3. **X and Y Coordinates**:
+3. **F5**: 
 4. **Hashtags**: Hashtags before a line of code will turn that line into a comment. The line of code will not run when the program is executed. You can comment out some lines of code, to test individual pieces of the program to see if they work, and so you'd be able to identify the location of problems in your code easier.
 5. **Method**: Methods are built in code that makes it so you do not have to right all the code out yourself. For example, turtle.**right** where right is the method, the turtle will still go right, you just did not have to right out all the code that makes the turtle go right because it is all built in the method "right."
 6. **Run the Code** When you are ready to run the code, press F5 where you can see the turtle doing the movements that your wrote in your code.
