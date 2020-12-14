@@ -1,3 +1,5 @@
+All the files for IncrediCoders is on GitHub. It's free and you do not need a GitHub account in order to download them.
+
 ## **1. Downloading the IncrediCoder Files**
 
 1. Head to the main page of the [Python1 repository](https://github.com/CodaKids/Python1). 
