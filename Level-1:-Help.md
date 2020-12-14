@@ -33,7 +33,7 @@ Each programming language talks to the computer in a different way (much like ho
 3. **X and Y Coordinates**:
 3. **F5**: 
 4. **Hashtags**: Hashtags (this symbol: #) before a line of code will turn that line into a comment. A comment will not run when the program is executed. You can comment out some lines of code to test individual pieces of the program to see if they work, and find where your problems are.
-5. **Method**: Methods are built in code that makes it so you do not have to write all the code out yourself. For example, turtle.**right** where right is the method, the turtle will still go right, you just did not have to right out all the code that makes the turtle go right because it is all built in the method "right."
+5. **Method**: Methods are built in code so you do not have to write all the code out yourself. For example, turtle.**right** is a method that tells the turtle to go right. You do not have to write out all the code that makes the turtle go right because it is already built in the method "right."
 6. **Run the Code** When you are ready to run the code, press F5 where you can see the turtle doing the movements that your wrote in your code.
 7. **Important Methods**:
     * **turtle.right**: moves the turtle to the right
