@@ -21,7 +21,7 @@ Each programming language talks to the computer in a different way (much like ho
 1. **Python Language**:
 1. **Module**:
 1. **Turtle**: The `turtle` module is like a toolbox full of tools. These tools tell the turtle what to do (commands), and describe what the turtle is going to look like (properties). For example, you can tell the turtle to move or rotate. These are commands. You can also change the color of the shape of the turtle. These are properties. In this program, our turtle will be green and be shaped like a turtle (rather than an arrow, which is the default shape).
-1. **Import**: Importing means to load modules (toolboxes full of tools) into a program. For example, we import the _`turtle`_ module to load and access the _`turtle`_ methods (commands and properties). You can set the shape of the turtle after you import the _`turtle`_ module, as well as the color of the turtle.
+1. **Import**: Importing means to load modules (toolboxes full of tools) into a program. For example, we import the _`turtle`_ module to load and access the _`turtle`_ methods (commands and properties). After you import the _`turtle`_ module, you can set the shape and color of the turtle.
 1. **Screen()**: [explains the SCREEN class... there's a chance that we define in the init.py file]
 1. **TurtleMap.py File**: 
 1. **init.py File**:
