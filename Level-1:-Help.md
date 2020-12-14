@@ -28,7 +28,7 @@ Each programming language talks to the computer in a different way (much like ho
 1. **turtle.shape()**:
 1. **turtle.color()**:
 1. **turtle.penup() and turtle.pendown()**:
-2. **Syntax**: The syntax is the way you write the lines of code. These lines will then be read by the computer and the code will be executed. However, if the syntax does not match exactly as the Python language requires it, then it will not execute your code in the way that you wanted.
+2. **Syntax**: Syntax is the correct way to write code - just like proper spelling and grammar is the correct way to write English. If your syntax is correct, the code you write will be read by the computer and your instructions will be executed. However, if the syntax does not match exactly as the Python language expects it, then the program may not execute your code in the way that you wanted.
 3. **setx() and sety()**: The method _`setx`_ represents the movement of the turtle, to the left and right. The method _`sety`_ represents the up and down movement of the turtle. Think of it like a graph with an X and Y axis, where X is the horizontal position and Y is the vertical position.
 3. **X and Y Coordinates**:
 3. **F5**: 
