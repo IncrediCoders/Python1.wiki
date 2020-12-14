@@ -28,6 +28,7 @@ As we mentioned above, we recommend you uninstall older versions of Python. Howe
 2. Click on the section that starts with `Python`, and it will bring up a drop-down menu with the available Python interpreters. Verify the most recent version is selected. 
 3. If you had Terminals open before downloading a newer version of Python, close the VSC Terminal tab. The Terminals will be run in the older version and can causes errors while running your code. 
 4. Open up a new Terminal. (Click **Terminal** in the file menu at the top of VSC, to open a new Terminal tab.) It will now run your programs using the most updated version of Python. 
+* This same issue has been found in other terminals, such as the Mac Terminal and the Linux Terminal. We recommend you run the commands in the VSC Terminal.
 
 ## **3. Pygame**
 Make sure you have the latest version of Pygame, to avoid various compatibility issues. In order to update your version of Pygame, you will need to uninstall the current version and then download the newer one. 
