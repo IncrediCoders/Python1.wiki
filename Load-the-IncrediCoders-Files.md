@@ -1,1 +1,11 @@
-Load
+## ** 1. Downloading the IncrediCoder Files**
+
+1. Head to the main page of the [Python1 repository](https://github.com/CodaKids/Python1). 
+2. Locate the green **Code** button and click on it. A drop down will appear. Select the **Download Zip** option and download it. 
+3. Once the file has been download, extract it using your operating system's software. The name of the folder will be *Python1-master*. 
+4. You are now ready to open the files in VSC. 
+
+## ** 2. Opening the IncrediCoder File in VSC**
+
+1. Open up VSC. On the top left corner, select the **File** tab. A drop-down menu will appear. Select the **Open Folder...** option.
+2. A file explore window will appear. Navigate to the *Python1-master* folder and click **Select Folder**. Now all the files should appear in VSC's explore. 
