@@ -51,8 +51,8 @@ Once Python is downloaded, go back to VSC. We want to verify that it successfull
 
 When you see the line that lists the version(s) of Python (such as `Installed Pythons found by py Launcher...`), we know that Python is on your computer. (If you have multiple versions of Python and are experiencing setup issues, see [Updating Your Software](https://github.com/CodaKids/Python1/wiki/Updating-Your-Software).)
 
-### **Install the Python Extensions**
-You can install extensions for different coding languages directly in VSC. The Python Extensions set we will install is created by Microsoft and is free to use. It includes a linter, debugging, IntelliSense, and other helpful features for writing code. 
+### **Install the Python Extension**
+You can install extensions for different coding languages directly in VSC. The Python Extension set we will install is created by Microsoft and is free to use. It includes a linter, debugging, IntelliSense, and other helpful features for writing code. 
 1. Within VSC, click the **Extensions** tab on the far left sidebar. (It's on the bottom, and the symbol is four squares.)
 2. Search for "python" in the search bar. Click the first/top result (the one from Microsoft), called "Python." Verify it's the extension from Microsoft. (There are more extensions for Python, created by the community. You're welcome to explore them to see if you want any additional features.)
 3. Click **Install**.
