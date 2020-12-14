@@ -16,9 +16,9 @@ From there, you can follow the directions back on the [Install Visual Studio, Py
 Linux automatically updates with the latest version of Python. However, you can manually update it yourself. 
 1. Open up a Terminal in VSC.
 2. Once you have a Terminal open, enter the following commands.
-3. `sudo add-apt-repository ppa:deadsnakes/ppa`
-4. `sudo apt update`
-5. Replace the X with the most recent version available. `sudo apt install pythonX`
+    1. `sudo add-apt-repository ppa:deadsnakes/ppa`
+    2. `sudo apt update`
+    3. Replace the X with the most recent version available. `sudo apt install pythonX`
 > Note: To check the most recent version, click [here](https://www.python.org/downloads/). The Python download page will have the newest version number in the yellow box.
 
 ### If You Have Multiple Versions of Python
