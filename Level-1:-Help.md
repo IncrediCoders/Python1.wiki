@@ -15,7 +15,7 @@ Here are the downloads for Level 1 - Turtle Map:
 
 # Glossary of Terms
 
-Each programming language talks to the computer in a different way (much like how C-3PO is the only one who can understand R2-D2). Here are some key definitions for terms that we covered in Level 1. These definitions are in the order that you'll need to know, as you read through the book:
+Each programming language talks to the computer in a different way (much like how C-3PO is the only one who can understand R2-D2). Below are some key definitions for terms that we covered in Level 1. These definitions are in the order that you'll need to know, as you read through the book:
 
 1. **Code**:
 1. **Python Language**:
