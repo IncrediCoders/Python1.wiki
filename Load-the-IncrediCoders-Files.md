@@ -18,3 +18,5 @@ All the files for IncrediCoders is on GitHub. It's free and you do not need a Gi
 Now all the files should appear in VSC's explore. 
 
 ![](https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/vsc_explorer.png)
+
+## **Next Steps**
