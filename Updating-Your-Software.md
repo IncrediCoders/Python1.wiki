@@ -18,7 +18,7 @@ Linux automatically updates with the latest version of Python. However, you can 
 2. Once you have a Terminal open, enter the following commands:
     1. `sudo add-apt-repository ppa:deadsnakes/ppa`
     2. `sudo apt update`
-    3. Replace the X with the most recent version available. `sudo apt install pythonX`
+    3. Replace the X with the most recent version available: `sudo apt install pythonX`
 > Note: To check the most recent version, click [here](https://www.python.org/downloads/). The Python download page will have the newest version number in the yellow box.
 
 ### If You Have Multiple Versions of Python
