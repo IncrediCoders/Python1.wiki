@@ -9,4 +9,8 @@
 1. Open up VSC. On the top left corner, select the **File** tab. A drop-down menu will appear. Select the **Open Folder...** option. 
 
 ![](https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/file_drop_down.png)
-2. A file explore window will appear. Navigate to the *Python1-master* folder and click **Select Folder**. Now all the files should appear in VSC's explore. 
+
+2. A file explore window will appear. Navigate to the *Python1-master* folder and click **Select Folder**. 
+![](https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/file_explorer.png)
+Now all the files should appear in VSC's explore. 
+![](https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/vsc_explorer.png)
