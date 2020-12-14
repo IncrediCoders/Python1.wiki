@@ -29,11 +29,11 @@ Each programming language talks to the computer in a different way (much like ho
 1. **turtle.color()**:
 1. **turtle.penup() and turtle.pendown()**:
 2. **Syntax**: Syntax is the correct way to write code - just like proper spelling and grammar is the correct way to write English. If your syntax is correct, the code you write will be read by the computer and your instructions will be executed. However, if the syntax does not match exactly as the Python language expects it, then the program may not execute your code in the way that you wanted.
-3. **setx() and sety()**: The method _`setx`_ represents the movement of the turtle, to the left and right. The method _`sety`_ represents the up and down movement of the turtle. Think of it like a graph with an X and Y axis, where X is the horizontal position and Y is the vertical position.
+3. **setx() and sety()**: The method _`setx`_ represents the position of the turtle to the left and right. The method _`sety`_ represents the up and down position of the turtle. Think of it like a graph with an X and Y axis, where X is the horizontal position and Y is the vertical position. Or, like on a map of the world, where X is latitude and Y is longitude.
 3. **X and Y Coordinates**:
 3. **F5**: 
-4. **Hashtags**: Hashtags before a line of code will turn that line into a comment. The line of code will not run when the program is executed. You can comment out some lines of code, to test individual pieces of the program to see if they work, and so you'd be able to identify the location of problems in your code easier.
-5. **Method**: Methods are built in code that makes it so you do not have to right all the code out yourself. For example, turtle.**right** where right is the method, the turtle will still go right, you just did not have to right out all the code that makes the turtle go right because it is all built in the method "right."
+4. **Hashtags**: Hashtags (this symbol: #) before a line of code will turn that line into a comment. A comment will not run when the program is executed. You can comment out some lines of code to test individual pieces of the program to see if they work, and see where your problems are.
+5. **Method**: Methods are built in code that makes it so you do not have to write all the code out yourself. For example, turtle.**right** where right is the method, the turtle will still go right, you just did not have to right out all the code that makes the turtle go right because it is all built in the method "right."
 6. **Run the Code** When you are ready to run the code, press F5 where you can see the turtle doing the movements that your wrote in your code.
 7. **Important Methods**:
     * **turtle.right**: moves the turtle to the right
