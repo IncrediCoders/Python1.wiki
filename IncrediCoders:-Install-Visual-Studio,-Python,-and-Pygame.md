@@ -1,6 +1,6 @@
 ## **Getting Started**
 
-Before we get started, make sure you have permission from a parent (or teacher/trusted adult) to download applications on your computer, or better yet, **ask the adult go through these instructions with you**. We have three steps: (1) Install Visual Studio Code. (2) Install Python (and the Python Extensions). (3) Install Pygame.
+Before we get started, make sure you have permission from a parent (or teacher/trusted adult) to download applications on your computer, or better yet, **ask the adult go through these instructions with you**. We have three steps: (1) [Install Visual Studio Code](https://github.com/CodaKids/Python1/wiki/IncrediCoders:-Install-Visual-Studio,-Python,-and-Pygame#1-install-visual-studio-code). (2) [Install Python (and the Python Extensions)](https://github.com/CodaKids/Python1/wiki/IncrediCoders:-Install-Visual-Studio,-Python,-and-Pygame#2-install-python-and-python-extension-in-vsc). (3) [Install Pygame](https://github.com/CodaKids/Python1/wiki/IncrediCoders:-Install-Visual-Studio,-Python,-and-Pygame#3-install-pygame).
 
 If you already have Visual Studio Code, Python, and/or Pygame installed, these steps might help you update your software to the current version. But if you're experiencing any issues (including complications due to previous software versions), see [Updating Your Software](https://github.com/CodaKids/Python1/wiki/Updating-Your-Software).
 
