@@ -1,4 +1,4 @@
-All the files for IncrediCoders is on GitHub. It's free and you do not need a GitHub account in order to download them.
+All the files for IncrediCoders are on GitHub. It's free, and you do not need a GitHub account in order to download them.
 
 ## **1. Downloading the IncrediCoder Files**
 
