@@ -42,7 +42,7 @@ Make sure you have the latest version of Pygame, to avoid various compatibility 
 1. In a Terminal in VSC, type and enter the following command: `pip uninstall pygame`. 
    > **Note:** If you see a "pip: command not found," error, then try running the code as `pipX uninstall pygame` (where "X" is the version number, like `pip3`).
 2. A long list of files related to the `pygame` module will show up, and there will be a prompt confirming uninstallation. Enter `y` for "yes" and Pygame will finish uninstalling.  
-3. From there, you can follow the directions back on our installation page ([Install Visual Studio, Python, and Pygame](https://github.com/CodaKids/Python1/wiki/IncrediCoders:-Install-Visual-Studio,-Python,-and-Pygame)), to download the newest version of Pygame. 
+3. From there, you can follow the directions back on our installation page ([Install Visual Studio, Python, and Pygame](https://github.com/CodaKids/Python1/wiki/IncrediCoders:-Install-Visual-Studio,-Python,-and-Pygame#3-install-pygame)), to download the newest version of Pygame. 
 
 ## **Next Steps**
 If you are still setting up, head back to the [Install Visual Studio, Python, and Pygame page](https://github.com/CodaKids/Python1/wiki/IncrediCoders:-Install-Visual-Studio,-Python,-and-Pygame), to continue setting up your software. 
