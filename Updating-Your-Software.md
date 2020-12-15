@@ -19,16 +19,17 @@ Linux automatically updates with the latest version of Python. However, you can 
     1. `sudo add-apt-repository ppa:deadsnakes/ppa`
     2. `sudo apt update`
     3. Replace the X with the most recent version available: `sudo apt install pythonX`
-> Note: To check the most recent version, click [here](https://www.python.org/downloads/). The Python download page will have the newest version number on the yellow button.
+> **Note:** To check the most recent version, click [here](https://www.python.org/downloads/). The Python download page will have the newest version number on the yellow button.
 
 ### If You Have Multiple Versions of Python
 
 Sometimes a terminal runs older versions of Python (not the latest version that you have installed). As we mentioned above, we recommend you uninstall older versions of Python. However, if you are unable to do so, here are a few steps you need to take in VSC to make sure it chooses the most recent version of Python when you run your code:
 1. Locate the Status Bar on the bottom of the VSC window. It displays important information about your workspace, including the interpreter you are using for Python. 
 2. Click on the section that starts with `Python`, and it will bring up a drop-down menu with the available Python interpreters. Verify the most recent version is selected. 
-3. If you had Terminals open before downloading a newer version of Python, close the VSC Terminal tab. The Terminals will be run in the older version and can causes errors while running your code. 
+3. If you had Terminals open before downloading a newer version of Python, close the VSC Terminal tab. 
+> Note: The Terminals will be run in the older version and can cause errors while running your code. 
 4. Open up a new Terminal. (Click **Terminal** in the file menu at the top of VSC, to open a new Terminal tab.) It will now run your programs using the most updated version of Python. 
-> Note: This same issue has been found in other terminals, such as the Mac Terminal and the Linux Terminal. We recommend you run the commands in the VSC Terminal.
+> **Note:** This same issue has been found in other terminals, such as the Mac Terminal and the Linux Terminal. We recommend you run the commands in the VSC Terminal.
 
 ## **3. Pygame**
 Make sure you have the latest version of Pygame, to avoid various compatibility issues. In order to update your version of Pygame, you will need to uninstall the current version and then download the newer one. 
