@@ -18,6 +18,16 @@ All the files for IncrediCoders are on GitHub. It's free, and you do not need a 
 
 Now all the files should appear in VSC's explore. 
 
-![](https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/vsc_explorer.png)
+   ![](https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/vsc_explorer.png)
+
+Alternatively, you can drag and drop the folder into VSC (from a file explorer browser).
 
 ## **Next Steps**
+
+We have some additional resources for you to check out:
+* [Tips and tricks for using Visual Studio Code](https://github.com/CodaKids/Python1/wiki/Tips-and-Tricks-for-Visual-Studio-Code).
+* [Try the IncrediCoders Games](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games).
+
+If you're ready to get help on Level 1, head to [Level 1: Help](https://github.com/CodaKids/Python1/wiki/Level-1:-Help). See all the Level 1 articles at [Level 1: Turtle Map: All Online Resources](https://github.com/CodaKids/Python1/wiki/Level-1:-Turtle-Map:-All-Online-Resources).
+
+You can also go back to the main page, [IncrediCoders: Python Adventures - All Online Resources](https://github.com/CodaKids/Python1/wiki).
