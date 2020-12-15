@@ -1,3 +1,8 @@
+This page walks you through updating the following software:
+1. [Visual Studio Code](https://github.com/CodaKids/Python1/wiki/Updating-Your-Software#1-visual-studio-code)
+2. [Python](https://github.com/CodaKids/Python1/wiki/Updating-Your-Software#2-python)
+3. [Pygame](https://github.com/CodaKids/Python1/wiki/Updating-Your-Software#3-pygame)
+
 ## **1. Visual Studio Code**
 By default, VSC is set to auto-update for macOS, Windows, and Linux users. Whenever a new release is available, VSC will immediately update itself the next time you launch the program. 
 
