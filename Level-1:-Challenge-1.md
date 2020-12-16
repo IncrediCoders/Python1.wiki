@@ -48,9 +48,9 @@ On Line 12, _`turtle.shape("turtle")`_ creates a new turtle shape on the screen,
 >   
 > A value that is passed into your method. For example, when we run _`turtle.shape("turtle")`_, we send the _`"turtle"`_ parameter to the shape method. This is what tells the _`turtle`_ object to change the appearance of the turtle.
 
-On Line 13, _`turtle.color("green")`_ changes the color of the turtle (that we created in the code from Line 12) to green, by using the code from the imported _`turtle`_ module.
+On Line 13, _`turtle.color("green")`_ changes the color of the turtle (that we created in the code from Line 12) to green, by using the _`.color()`_ method from the imported _`turtle`_ module.
 
-On Line 16, _`turtle.penup()`_ lifts the pen off the window so when it is moved, it does not create any lines on the window.
+On Line 16, _`turtle.penup()`_ lifts the pen off the window so that while it is moved to its starting position, it does not draw any lines on the window.
 
 The way that these lines of codes are being written is called the syntax. Let me go into more detail about what syntax is...
 
@@ -62,7 +62,7 @@ On Line 17, _`turtle.setx(460)`_ sets the x position of the turtle character cre
 
 > ### Pixel
 >   
-> A pixel, also known as a picture element, is the smallest controllable element of a picture on a screen. So, _`turtle.setx(460)`_, sets the turtle character 460 of these pixels to the right of the current x-position of that turtle character.
+> A pixel, also known as a picture element, is the smallest controllable element of a picture on a screen. So, _`turtle.setx(460)`_, sets the turtle character 460 of these pixels to the right of the current x-position of that turtle character (which is 0).
 
 On Line 18, _`turtle.sety(-275)`_ sets the y position of the turtle character created in the code from line twelve to -275 pixels.
 
