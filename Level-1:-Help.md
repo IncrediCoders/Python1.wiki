@@ -52,7 +52,7 @@ I included a solution file for Level 1: Turtle Map. This file has all the code f
 
 # Next Steps
 
-Next, you can take the challenges to add on to your Turtle Map program and learn more! When you're done, you'll want to move on to Level 2, to tackle the Class Discussion program!
+Next, you can take on the challenges to add to your Turtle Map program and learn more! When you're done, you'll want to move on to Level 2, to tackle the Class Discussion program!
 
 ## Take the Challenges!
 
