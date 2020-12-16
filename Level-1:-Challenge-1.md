@@ -91,15 +91,15 @@ Let me go into more detail about what a sprite is:
 
 [Lines 21-23... Show the code commented out and explain to the reader what the code does, and that they need to uncomment the code]
 
-On Line 21, _`#TODO: Uncomment these lines by removing the hashtags`_ explains how to uncomment a line... you remove the hashtag before the code. By removing the hashtag, you include that line of code in what the program runs. When the line is commented out (the hashtag is in the front of the line), the program will not run that line of code. Let me go into more detail about what a comment is:
+On Line 21, _`#TODO: Uncomment these lines by removing the hashtags`_ explains how to uncomment a line... you remove the hashtag in front of the code. By removing the hashtag, you include that line of code to be read when the program runs. When a line of code is commented out (a hashtag is in the front of the line), the program will not read that line of code. Let me go into more detail about what a comment is:
 
 > ### Comment
 >   
 > A comment is a note that you put in your code that describes what you want to accomplish in the line below it. A comment, in code, will not run with the program but it will help you organize your code or help someone else, who did not work with you on the program, understand what your program does.
 
-On Line 22, remove the hashtag to uncomment the code, _`turtle.left(180)`_. When the program runs, this line of code will rotate the turtle character 180 degrees to the left from its current position.
+On Line 22, remove the hashtag to uncomment the code, _`turtle.left(180)`_. When the program runs, this line of code will now rotate the turtle character 180 degrees to the left from its current position.
 
-On Line 23, uncomment the code, _`turtle.forward(125)`_. When the program runs, this line of code will move the turtle character 125 pixels, changing the current x position. The x part of a graph, is the coordinate that goes left to right (horizontal). Here is the image again that I sent to you in my text message:
+On Line 23, uncomment the code, _`turtle.forward(125)`_. When the program runs, this line of code will move the turtle character forward 125 pixels. Since the turtle is facing left, this will change the current x position. The x direction on a graph, is the direction that goes from left to right (horizontal). Here is the image again that I sent to you in my text message:
 
 [TODO: Add image of XY coordinates.]
 ![Image of XY Coordinates](https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/XY%20coordinates-L1C1.jpeg)
