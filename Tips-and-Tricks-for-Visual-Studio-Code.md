@@ -1,4 +1,14 @@
+This page has the following tips/tricks on using Visual Studio Code: 
+1. Changing Font Size
+2. Keyboard Shortcuts
+
 ### Changing Font Size
 1. Click on **Options** from the **Tools** drop-down menu.
 2. In the search bar, type "Font Size" or click on **Show Settings for** then choose **Text Editor**. There will be a drop-down with sizes to choose from. Feel free to increase or decrease the font size that is best for you. 
 3. Make sure to click the **Ok** button on the bottom right-hand side of the **Options** window to save your font settings.
+
+### Keyboard Shortcuts
+Here are some useful shortcuts to know for VSC: 
+* Saving all open files: `Ctrl + K S`
+* Start the debugger: `F5`
+* Delete line: `Ctrl + Shift + K`
