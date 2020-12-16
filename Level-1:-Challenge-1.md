@@ -2,7 +2,7 @@ Let's begin your first challenge for Level 1!
 
 You are going to map a different route to the school, which will cross the bridge over the lake.
 
-The Level 1 Challenge 1 code template is in [the Level 1 folder](https://github.com/CodaKids/Python1/tree/master/Level1). You then open the Challenges folder and then [the Challenge 1 folder](https://github.com/CodaKids/Python1/tree/master/Level1/Challenges/Challenge1). You should have the files downloaded onto your computer (see [Load the IncrediCoders Files](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files)). Open the [TurtleMapChallenge1.py](https://github.com/CodaKids/Python1/blob/master/Level1/Challenges/Challenge1/TurtleMapChallenge1.py) file in Visual Studio Code to build the program by following along with my instructions below!
+The Level 1 Challenge 1 code template is in [the Level 1 folder](https://github.com/CodaKids/Python1/tree/master/Level1). Open the Challenges folder, and then [the Challenge 1 folder](https://github.com/CodaKids/Python1/tree/master/Level1/Challenges/Challenge1). You should have the files downloaded onto your computer (see [Load the IncrediCoders Files](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files)). Open the [TurtleMapChallenge1.py](https://github.com/CodaKids/Python1/blob/master/Level1/Challenges/Challenge1/TurtleMapChallenge1.py) file in Visual Studio Code to build the program by following along with my instructions below!
 
 # Explaining the Code
 
