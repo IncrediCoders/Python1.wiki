@@ -14,7 +14,7 @@ You can try out the IncrediCoders games and programs (Levels 1-7), in order to s
 # Download the IncrediCoders Games and Programs
 
 ## For Windows:
-* [[Level 1 download link|https://onedrive.live.com/embed?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21120&authkey=AOIwhwvI_CoYPDs&download=1]]
+* [[Level 1 download link|https://onedrive.live.com/embed?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21120&authkey=AOIwhwvI_CoYPDs?download=1]]
 * [[Level 2 download link|https://1drv.ms/u/s!AizbfB7o6NaBdgYCulpaN7f-VR4?e=J4kx4R&download=1]]
 * [[Level 3 download link|https://1drv.ms/u/s!AizbfB7o6NaBd5vOCx0kzC8rHAM?e=tlbwnE]]
 
