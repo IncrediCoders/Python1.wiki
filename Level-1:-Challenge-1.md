@@ -87,7 +87,7 @@ Let me go into more detail about what a sprite is:
 
 > ### Sprite
 >   
-> A sprite is the same thing, and just another name for your turtle character. It is a single element of a program that can be manipulated in many different ways. Some of these ways are by changing its x and y positions like you did on lines 17 and 18: _`turtle.setx(460)`_ and _`turtle.sety(-275)`_ but there are numerous other ways to make changes to a sprite.
+> A sprite is the same thing, and just another name for your turtle character. It is a stand-alone on-screen object in a computer game that can be manipulated in different ways. Some of these ways are by changing its x and y positions like you did on lines 17 and 18: _`turtle.setx(460)`_ and _`turtle.sety(-275)`_ but there are other ways to make changes to a sprite, such as changing its color or adding other animation.
 
 [Lines 21-23... Show the code commented out and explain to the reader what the code does, and that they need to uncomment the code]
 
