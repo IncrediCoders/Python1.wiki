@@ -103,11 +103,6 @@ On Line 23, uncomment the code, _`turtle.forward(125)`_. When the program runs, 
 
 ![Image of XY Coordinates](https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/XY%20coordinates-L1C1.jpeg)
 
-[Under Line 25... Include the whole comment... #TODO: Turn right 90 degrees and move forward 105 steps. Then you have them copy this code:
-turtle.right(90)
-turtle.forward(105)
-]
-
 On Line 25, _`#TODO: Turn right 90 degrees and move forward 105 steps`_ include two movements with one line of code for each movement.
 
 The first movement _Turn right 90 degrees_ can be represented by the code _`turtle.right(90)`_, write this code on Line 26, uncommented.
