@@ -68,7 +68,7 @@ Pygame is the last thing you need to download! It's a set of modules designed fo
 #### For MacOS
 * `python3 -m pip install -U pygame --user`
 
-### For Linux
+#### For Linux
 *  `sudo apt-get install python-pygame`
 
 > **Notes:** Like when we downloaded Python, you will need admin access (in your OS) to download Pygame. For later versions of Python (such as Python 4), your pip command should specify the later version instead (such as `python4` instead of `python3`).
