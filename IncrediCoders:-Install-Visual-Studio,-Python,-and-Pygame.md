@@ -62,11 +62,14 @@ You can install extensions for different coding languages directly in VSC. The P
 
 Pygame is the last thing you need to download! It's a set of modules designed for creating videogames in Python. It's free and can be used on many different platforms and operating systems. 
 
-####Windows
+#### For Windows
 * In the Terminal window of VSC, enter the following command (for help with the VSC Terminal, see **Using the Terminal** above): `py -m pip install -U pygame --user`
 
-####MacOS
+#### For MacOS
 * `python3 -m pip install -U pygame --user`
+
+### For Linux
+*  `sudo apt-get install python-pygame`
 
 > **Notes:** Like when we downloaded Python, you will need admin access (in your OS) to download Pygame. For later versions of Python (such as Python 4), your pip command should specify the later version instead (such as `python4` instead of `python3`).
 
