@@ -52,11 +52,9 @@ I included a solution file for Level 1: Turtle Map. This file has all the code f
 
 # Next Steps
 
-Next, you can take on the challenges to add to your Turtle Map program and learn more! When you're done, you can move on to Level 2, the Class Introductions program!
+Next, you can take on the two extra challenges to add to your Turtle Map program and learn more! When you're done, you can move on to Level 2, the Class Introductions program!
 
 ## Take the Challenges!
-
-For the next step, you should check out our two challenges, in order to keep learning and to see what else you can do with Turtle Map:
 
 1. **[Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-1:-Challenge-1):** Map an alternate route to IncrediCoders Academy. This time, you'll cross the bridge, over the lake. Be sure to stay on the road!
 
