@@ -6,7 +6,7 @@ The Level 1 Challenge 1 code template is in [the Level 1 folder](https://github.
 
 # Explaining the Code
 
-On Line 2, this code imports the **init.py** file (which grabs the files from your folder):
+On Line 2, the code imports the **init.py** file (which grabs the files from your folder):
 
 > `from init import *`
 
