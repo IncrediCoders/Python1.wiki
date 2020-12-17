@@ -38,7 +38,7 @@ On Line 6, where it says _`turtle.Screen()`_, turtle is the module and _`Screen(
 
 > ### Method
 >   
-> A module (like _`turtle`_), Python file, or class holds this code, which we can reuse to tell our program what to do. For example, on Line 12, in the code _`turtle.shape("turtle")`_, _`shape()`_ is the method we are calling from the _`turtle`_ module.
+> A module (like _`turtle`_), Python file, or class can hold methods, which are lines of code that we can reuse to tell our program what to do. For example, on Line 12, in the code _`turtle.shape("turtle")`_, _`shape()`_ is the method we are calling from the _`turtle`_ module.
 
 # Moving the Turtle
 
