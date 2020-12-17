@@ -1,4 +1,4 @@
-Hello! This page will help you, in case you get stuck while programming your Turtle Map (that I showed you during our car ride). Here are the different sections on this page, all built out to help you become a Turtle Map expert:
+Hello! This page will help you, in case you get stuck while programming your Turtle Map (that I showed you during our car ride). Here are the different sections on this page, which are all built out to help you become a Turtle Map expert:
 1. **[Opening Your Files in Visual Studio](https://github.com/CodaKids/Python1/wiki/Level-1:-Help#opening-your-files-in-visual-studio)** - Learn how to open Turtle Map in Visual Studio Code.
 2. **[Play the Game](https://github.com/CodaKids/Python1/wiki/Level-1:-Help#play-the-game)** - Run the complete Turtle Map program, to see what the final version looks like (after you go through the instructions).
 3. **[Glossary of Terms](https://github.com/CodaKids/Python1/wiki/Level-1:-Help#glossary-of-terms)** - This list goes through the my instructions I sent you, and it explains every term and idea in depth, one topic at a time, as I bring it up in the book!
