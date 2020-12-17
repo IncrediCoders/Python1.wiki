@@ -6,8 +6,6 @@ All the files for IncrediCoders are on GitHub. It's free, and you do not need a 
 2. Locate the green **Code** button (in the upper right) and click it. A drop down will appear. Select the **Download Zip** option and download it. 
 3. Once the file has been downloaded, extract it using your operating system's software. The name of the folder will be *Python1-master*.
 
-   > **NOTES:** You'll open the zipped file differently, depending on your operating system. If you're using a Windows computer, open Windows Explorer, find the file, right-click the zipped file, and either select to **Extract Files** or to **Open With** Windows Explorer (and then copy and paste the contents into a new folder). If you're using an Apple Mac computer, in the Mac Finder window, double click on a zipped file; it creates the new folder in the same directory.
-
 ### To Open a Zipped File
 
 You'll open the zipped file differently, depending on your operating system. 
