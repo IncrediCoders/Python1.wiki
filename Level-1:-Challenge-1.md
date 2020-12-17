@@ -89,8 +89,6 @@ Let me go into more detail about what a sprite is:
 >   
 > Your turtle character is a sprite. A sprite is a stand-alone on-screen object in a computer game that can be manipulated in different ways. One way is by changing the sprite's location (x and y position) like you did on lines 17 and 18: _`turtle.setx(460)`_ and _`turtle.sety(-275)`_, but there are other ways to make changes to a sprite, such as changing its color or adding other animation.
 
-[Lines 21-23... Show the code commented out and explain to the reader what the code does, and that they need to uncomment the code]
-
 On Line 21, _`#TODO: Uncomment these lines by removing the hashtags`_ explains how to uncomment a line... you remove the hashtag in front of the code. By removing the hashtag, you include that line of code to be read when the program runs. When a line of code is commented out (a hashtag is in the front of the line), the program will not read that line of code. Let me go into more detail about what a comment is:
 
 > ### Comment
