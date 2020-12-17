@@ -32,7 +32,7 @@ Sometimes a terminal runs older versions of Python (not the latest version that 
 1. Locate the Status Bar on the bottom of the VSC window. It displays important information about your workspace, including the interpreter you are using for Python. 
 2. Click on the section that starts with `Python`, and it will bring up a drop-down menu with the available Python interpreters. Verify the most recent version is selected. 
 3. If you had VSC Terminal open before downloading a newer version of Python, close the VSC Terminal tab. 
-   > **Note:** The VSC Terminal will be run in the older version and can cause errors while running your code. 
+   > **Note:** The VSC Terminal will be run in the older version of Python and can cause errors while running your code. 
 4. Open up a new Terminal. (Click **Terminal** in the file menu at the top of VSC, to open a new Terminal tab.) It will now run your programs using the most updated version of Python. 
 > **Note:** This same issue has been found in other terminals, such as the Mac Terminal and the Linux Terminal. We recommend you run the commands in the VSC Terminal.
 
