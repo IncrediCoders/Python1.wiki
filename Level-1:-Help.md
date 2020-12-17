@@ -1,7 +1,9 @@
-Hello! This page will help you, in case you get stuck while programming your Turtle Map (that I showed you during our car ride). Here are the different sections on this page:
+Hello! This page will help you, in case you get stuck while programming your Turtle Map (that I showed you during our car ride). Here are the different sections on this page, all built out to help you become a Turtle Map expert:
 1. **[Opening Your Files in Visual Studio](https://github.com/CodaKids/Python1/wiki/Level-1:-Help#opening-your-files-in-visual-studio)** - Learn how to open Turtle Map in Visual Studio Code.
 2. **[Play the Game](https://github.com/CodaKids/Python1/wiki/Level-1:-Help#play-the-game)** - Run the complete Turtle Map program, to see what the final version looks like (after you go through the instructions).
-
+3. **[Glossary of Terms](https://github.com/CodaKids/Python1/wiki/Level-1:-Help#glossary-of-terms)** - This list goes through the my instructions I sent you, and it explains every term and idea in depth, one topic at a time, as I bring it up in the book!
+4. **[Hints on Writing Code](https://github.com/CodaKids/Python1/wiki/Level-1:-Help#hints-on-writing-code)** - Eventually, in the book, I ask you to write your own code. Still stuck? Well, here are some hints on how to write the code!
+5. **[Final Code](https://github.com/CodaKids/Python1/wiki/Level-1:-Help#the-final-code)** - After you're done, it might not work the way you expected, or it might not work the same as our version (see #2 above - [Play the Game](https://github.com/CodaKids/Python1/wiki/Level-1:-Help#play-the-game)). Check out my code to see what you missed! IMPORTANT: Please don't cheat yourself! Finish the game first!
 
 # Opening Your Files in Visual Studio
 
@@ -18,7 +20,7 @@ Here are the downloads to run the Level 1 program - Turtle Map:
 
 # Glossary of Terms
 
-Each programming language talks to the computer in a different way (much like how C-3PO is the only one who can understand R2-D2). Below are some key definitions for terms that we covered in Level 1. The definitions are listed in the order that you'll need to know, as you read through the book:
+Each programming language talks to the computer in a different way (much like how C-3PO is the only one who can understand R2-D2). Below are some key definitions for terms that we covered in Level 1. The definitions are listed in the order that you'll need to know, as I bring up each topic and idea in the book:
 
 1. **Code**:
 1. **Python Language**:
@@ -49,13 +51,17 @@ Each programming language talks to the computer in a different way (much like ho
 
 # Hints on Writing Code
 
-[Fills in more hints on the pages where you're directed to write the code yourself.]
+My instructions get a little trickier as we go through Level 1 in the book. Eventually, I ask you to write your own code. This section gives you some hints on how to write your code!
+
+[Fill in more hints on the pages where you're directed to write the code yourself.]
 
 # The Final Code
 
 I included a solution file for Level 1: Turtle Map. This file has all the code filled in, so if you run into any issues with your code (for example, if it doesn't compile/run, or if something isn't working correctly in your program), then you can take a look at the final code file to see what you did differently:
 
 * [Turtle Map Solution file](https://github.com/CodaKids/Python1/blob/master/Solutions/Level1/TurtleMap_Solution.py)
+
+> **IMPORTANT:** Please don't cheat yourself! Finish the game first!
 
 # Next Steps
 
