@@ -1,8 +1,11 @@
-Hello! This page will help you, in case you get stuck while programming your Turtle Map (that I showed you during our car ride).
+Hello! This page will help you, in case you get stuck while programming your Turtle Map (that I showed you during our car ride). Here are the different sections on this page:
+1. **[Opening Your Files in Visual Studio](https://github.com/CodaKids/Python1/wiki/Level-1:-Help#opening-your-files-in-visual-studio)** - Learn how to open Turtle Map in Visual Studio Code.
+2. **[Play the Game](https://github.com/CodaKids/Python1/wiki/Level-1:-Help#play-the-game)** - Run the complete Turtle Map program, to see what the final version looks like (after you go through the instructions).
+
 
 # Opening Your Files in Visual Studio
 
-I mentioned that you'll want to drag your Level1 folder into Visual Studio Code. For the full instructions on how to do this, please read [Load the IncrediCoders Files](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files).
+I mentioned that you'll want to drag your **Level1** folder into Visual Studio Code. For the full instructions on how to do this, please read [Load the IncrediCoders Files](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files).
 
 # Play the Game
 
