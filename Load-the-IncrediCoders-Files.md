@@ -4,8 +4,10 @@ All the files for IncrediCoders are on GitHub. It's free, and you do not need a 
 
 1. Head to the main page of the [Python1 repository](https://github.com/CodaKids/Python1). 
 2. Locate the green **Code** button (in the upper right) and click it. A drop down will appear. Select the **Download Zip** option and download it. 
-3. Once the file has been downloaded, extract it using your operating system's software. The name of the folder will be *Python1-master*. You are now ready to open the files in VSC.
+3. Once the file has been downloaded, extract it using your operating system's software. The name of the folder will be *Python1-master*.
    > **Notes:** To open a zipped file: in Windows Explorer, right-click the zipped file, and either select to **Extract Files** or to **Open With** Windows Explorer (and then copy and paste the contents into a new folder). In the Mac Finder window, double click on a zipped file, and it creates the new folder in the same directory.
+
+You are now ready to open the files in VSC.
 
 ## **2. Opening the IncrediCoders Files in VSC**
 
