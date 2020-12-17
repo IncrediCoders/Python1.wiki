@@ -37,10 +37,10 @@ Below are the key definitions for terms that we covered in Level 1. The definiti
 1. **turtle.color()**:
 1. **turtle.penup() and turtle.pendown()**:
 2. **Syntax**: Syntax is the correct way to write code - just like proper spelling and grammar is the correct way to write English. If your syntax is correct, the code you write will be read by the computer and your instructions will be executed. However, if the syntax does not match exactly as the Python language expects it, then the program may not execute your code in the way that you wanted.
-3. **setx() and sety()**: The method _`setx`_ represents the position of the turtle to the left and right. The method _`sety`_ represents the up and down position of the turtle. Think of it like a graph with an X and Y axis, where X is the horizontal position and Y is the vertical position. Or, like on a map of the world, where X is latitude and Y is longitude.
 3. **X and Y Coordinates**:
+3. **setx() and sety()**: The method _`setx`_ represents the position of the turtle to the left and right. The method _`sety`_ represents the up and down position of the turtle. Think of it like a graph with an X and Y axis, where X is the horizontal position and Y is the vertical position. Or, like on a map of the world, where X is latitude and Y is longitude.
 3. **F5**: 
-4. **Hashtags**: Hashtags (this symbol: #) before a line of code will turn that line into a comment. A comment will not run when the program is executed. You can comment out some lines of code to test individual pieces of the program to see if they work, and find where your problems are.
+4. **Comment**: Hashtags (this symbol: #) before a line of code will turn that line into a comment. A comment will not run when the program is executed. You can comment out some lines of code to test individual pieces of the program to see if they work, and find where your problems are.
 5. **Method**: Methods are built in code so you do not have to write all the code out yourself. For example, _`right`_ in _`turtle.right`_ is a method that tells the turtle to go right. You do not have to write out all the code that makes the turtle go right, because it is already built in the method _`right`_.
 6. **Run the Code** When you are ready to run the code, press F5 where you can see the turtle doing the movements that your wrote in your code.
 7. **Important Methods**:
