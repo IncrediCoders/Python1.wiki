@@ -10,7 +10,7 @@ For many people, that salary would be 2.5 times what they're currently making (n
 
 # Big Tech Companies
 
-**So, what's a Big Tech Company?** We've had people challenge us, when we recommended everyone to get into technology. But, I think it's changed. Those same people don't challenge us anymore. Why? Because we clarified that we mean "Big Tech Company," and we laid out the facts. Then it becomes easier to swallow (the data becomes too powerful to deny). Our stack ranking below was true in 2021 (when we wrote the book). 
+**So, what's a Big Tech Company?** We've had people challenge us, when we recommended everyone to get into technology. But, I think it's changed. Those same people don't challenge us anymore. Why? Because we clarified that we mean a "Big Tech Company," and we laid out the facts. Then it becomes easier to swallow (the data becomes too powerful to deny). Our stack ranking below was true in 2021 (when we wrote the book). 
 
 Here are our top "Big Tech Companies," in order of amazing compensation and work/life balance (we weighted both equally, using GlassDoor data): (1) Facebook, (2) Google, (3) Microsoft, (4) Apple, (5) Amazon, (6) Oracle Cloud (just Oracle Cloud; the other divisions aren't paying as much). 
 
