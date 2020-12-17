@@ -6,9 +6,9 @@ I mentioned that you'll want to drag your Level1 folder into Visual Studio Code.
 
 # Play the Game
 
-Well, **Turtle Map** is a program, not a game. But you can run the program to see what it looks like, before you build it (or while you're building it). You can see the full instructions on how to download and run the program at [Try the IncrediCoders Games](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games). 
+Well, **Turtle Map** is a program, not a game. But you can run the program to see what the finished program looks like, before you build it (or while you're building it). You can see the full instructions on how to download and run the program at [Try the IncrediCoders Games](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games). 
 
-Here are the downloads for Level 1 - Turtle Map:
+Here are the downloads to run the Level 1 program - Turtle Map:
 * [[Turtle Map for Windows |https://1drv.ms/u/s!AizbfB7o6NaBeI2GaopoqXJrUok?e=AkvYa2]]
 * [[Turtle Map for Mac |https://1drv.ms/u/s!AizbfB7o6NaBc3aJiLQQnT98MVk?e=tkw0Ji]]
 
