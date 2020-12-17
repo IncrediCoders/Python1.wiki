@@ -44,6 +44,10 @@ Each programming language talks to the computer in a different way (much like ho
     * **setx**: the location of the turtle on the x-axis
     * **sety**: the location of the turtle on the y-axis
 
+# Hints on Writing Code
+
+[Fills in more hints on the pages where you're directed to write the code yourself.]
+
 # The Final Code
 
 I included a solution file for Level 1: Turtle Map. This file has all the code filled in, so if you run into any issues with your code (for example, if it doesn't compile/run, or if something isn't working correctly in your program), then you can take a look at the final code file to see what you did differently:
