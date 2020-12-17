@@ -8,7 +8,7 @@ All the files for IncrediCoders are on GitHub. It's free, and you do not need a 
 
    > **NOTES:** To open a zipped file: in Windows Explorer, right-click the zipped file, and either select to **Extract Files** or to **Open With** Windows Explorer (and then copy and paste the contents into a new folder). In the Mac Finder window, double click on a zipped file, and it creates the new folder in the same directory.
 
-You are now ready to open the files in VSC.
+You are now ready to open the files in Visual Studio Code (VSC).
 
 ## **2. Opening the IncrediCoders Files in VSC**
 
