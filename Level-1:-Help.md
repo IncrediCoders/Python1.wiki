@@ -27,7 +27,7 @@ Below are the key definitions for terms that we covered in Level 1. The definiti
 
 1. **Code**:
 1. **Python Language**:
-1. **Module**:
+1. **Module**: A module is a Python file that holds useful code in it, just like how a toolbox is full of useful tools. A module has a specific purpose, like complex math functions, or allowing you to control a turtle.
 1. **Turtle**: The `turtle` module is like a toolbox full of tools. These tools tell the turtle what to do (commands), and describe what the turtle is going to look like (properties). For example, you can tell the turtle to move or rotate. These are commands. You can also change the color of the shape of the turtle. These are properties. In this program, our turtle will be green and be shaped like a turtle (rather than an arrow, which is the default shape).
 1. **Import**: Importing means to load modules (toolboxes full of tools) into a program. For example, we import the _`turtle`_ module to load and access the _`turtle`_ methods (commands and properties). After you import the _`turtle`_ module, you can set the shape and color of the turtle.
 1. **Screen()**: [explains the SCREEN class... there's a chance that we define in the init.py file]
@@ -41,7 +41,7 @@ Below are the key definitions for terms that we covered in Level 1. The definiti
 3. **X and Y Coordinates**:
 3. **F5**: 
 4. **Hashtags**: Hashtags (this symbol: #) before a line of code will turn that line into a comment. A comment will not run when the program is executed. You can comment out some lines of code to test individual pieces of the program to see if they work, and find where your problems are.
-5. **Method**: Methods are built in code so you do not have to write all the code out yourself. For example, turtle.**right** is a method that tells the turtle to go right. You do not have to write out all the code that makes the turtle go right because it is already built in the method "right."
+5. **Method**: Methods are built in code so you do not have to write all the code out yourself. For example, `turtle.**right*`* is a method that tells the turtle to go right. You do not have to write out all the code that makes the turtle go right, because it is already built in the method `**right**`.
 6. **Run the Code** When you are ready to run the code, press F5 where you can see the turtle doing the movements that your wrote in your code.
 7. **Important Methods**:
     * **turtle.right**: moves the turtle to the right
