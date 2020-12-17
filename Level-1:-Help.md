@@ -21,7 +21,9 @@ Here are the downloads to run the Level 1 program - Turtle Map:
 
 # Glossary of Terms
 
-Each programming language talks to the computer in a different way (much like how C-3PO is the only one who can understand R2-D2). Below are some key definitions for terms that we covered in Level 1. The definitions are listed in the order that you'll need to know, as I bring up each topic and idea in the book:
+Each programming language talks to the computer in a different way (much like how C-3PO is the only one who can understand R2-D2). That's called the syntax, which is the set of rules that the Python programming language uses to communicate with the computer. This glossary helps explain each of the Python code statements in depth, for you to see how this syntax works.
+
+Below are the key definitions for terms that we covered in Level 1. The definitions are listed in the order that you'll need to know, as I bring up each topic and idea in the book:
 
 1. **Code**:
 1. **Python Language**:
