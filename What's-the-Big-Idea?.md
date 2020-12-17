@@ -54,7 +54,7 @@ But what if you want to be a sous chef, veterinarian, or stay at home to raise k
 
 # Next Steps
 
-Okay, let's get back to the book! And you should probably head back to our resources, at [IncrediCoders: Python Adventures - All Online Resources](https://github.com/CodaKids/Python1/wiki).
+We hope you took all that to heart, and you're ready to learn (or to continue learning)! Let's get back to the book! And you should probably head back to our resources, at [IncrediCoders: Python Adventures - All Online Resources](https://github.com/CodaKids/Python1/wiki).
 
 [TBD]
 * Education Resources
