@@ -4,6 +4,7 @@ Hello! This page will help you, in case you get stuck while programming your Tur
 3. **[Glossary of Terms](https://github.com/CodaKids/Python1/wiki/Level-1:-Help#glossary-of-terms)** - This list goes through the my instructions I sent you, and it explains every term and idea in depth, one topic at a time, as I bring it up in the book!
 4. **[Hints on Writing Code](https://github.com/CodaKids/Python1/wiki/Level-1:-Help#hints-on-writing-code)** - Eventually, in the book, I ask you to write your own code. Still stuck? Well, here are some hints on how to write the code!
 5. **[Final Code](https://github.com/CodaKids/Python1/wiki/Level-1:-Help#the-final-code)** - After you're done, it might not work the way you expected, or it might not work the same as our version (see [Play the Game](https://github.com/CodaKids/Python1/wiki/Level-1:-Help#play-the-game)). Check out my code to see what you missed! IMPORTANT: Please don't cheat yourself! Finish the game first!
+6. **[Next Steps](https://github.com/CodaKids/Python1/wiki/Level-1:-Help#next-steps)** - Take on the two extra challenges to add to your Turtle Map program and learn more about Turtle Graphics and Loops! I also provided some related articles to read, 
 
 # Opening Your Files in Visual Studio
 
@@ -78,7 +79,7 @@ Next, you can take on the two extra challenges to add to your Turtle Map program
 
 In addition to this Help page and the instructions for our Level 1 challenges, we also have Online Articles, a Learning Quiz, an Unplugged Activity, and a Rewards article:
 
-* **[Level 1: Online Articles](https://github.com/CodaKids/Python1/wiki/Level-1:-Online-Articles)** - I made you a list of different web pages I found, which will help you learn more about creating Turtle Graphics. 
+* **[Level 1: Online Articles](https://github.com/CodaKids/Python1/wiki/Level-1:-Online-Articles)** - I made you a list of different web pages I found, which will help you learn more about making Turtle Maps. 
 
 * **[Level 1: Learning Quiz](https://github.com/CodaKids/Python1/wiki/Level-1:-Learning-Quiz)** - I wrote some questions in case you want to quiz yourself about what you learned. Or you can teach others and quiz them!
 
