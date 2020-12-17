@@ -18,7 +18,7 @@ $100,000 is just starting. There are thousands of people walking around at these
 
 But the truth is that you might not care about getting the salary and benefits up that high. In which case, you don't have to land at the big companies. You can land somewhere in the middle of the industry and be more than content.
 
-It's important to note that you might be able to make bigger money on Wall Street (for example). But a tech job isn't a risky job (all salary; no royalties). This is just an average, normal job, that anyone can get (one out of every one person who puts forth the right effort, and perseveres in it, will get one of these jobs). This isn't like acting or football, where the top 0.01% make it big. This is ripe for the picking for everyone!
+It's important to note that you might be able to make bigger money on Wall Street (for example). But a tech job isn't a risky job (all salary; no royalties). This is just an average, normal job, that anyone can get (one out of every one person who puts forth the right effort, and perseveres in it, will get one of these jobs). This isn't like acting or football, where only the top 0.01% make it big. This is ripe for the picking for everyone!
 
 # But What About Me?
 
