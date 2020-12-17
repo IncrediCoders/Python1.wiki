@@ -1,4 +1,8 @@
-You can try out the IncrediCoders games and programs (Levels 1-7), in order to see what they're like, before you build them (or while you're in progress). Follow these steps to download the programs and try them out!
+You can try out the IncrediCoders games and programs (Levels 1-7), in order to see what they're like, before you build them (or while you're still in progress of developing your programs). 
+
+# Installation
+
+Follow these steps to download the programs and try them out!
 
 1. Download the zip files to your computer. (The links are below.)
 2. Unzip the file, and you will see the folder with the level name (such as "Level1_Win_TurtleMap_Solution" for the Windows version of the Level 1 program, "Turtle Map").
