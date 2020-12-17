@@ -2,7 +2,7 @@
 
 Welcome to the Online Resources for our book, "IncrediCoders: Python Adventures: Paul Python's Power Posse Combats the Cryptic Creeper!"
 
-I'm Grafika Turtle, and I'll be your guide through this online content! If you're wondering why we made the book, and why IncrediCoders Academy exists, see [What's the Big Idea](https://github.com/CodaKids/Python1/wiki/What's-the-Big-Idea%3F) - Why we do what we do.
+I'm Grafika Turtle, and I'll be your guide through this online content! If you're wondering why we made the book, and why IncrediCoders Academy exists, see [What's the Big Idea?](https://github.com/CodaKids/Python1/wiki/What's-the-Big-Idea%3F) - Why we do what we do.
 
 First, you should make sure you have completed these two steps:
 
