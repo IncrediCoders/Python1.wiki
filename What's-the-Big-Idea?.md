@@ -1,6 +1,6 @@
 **What's the Big Idea? Why do we do what we do?**
 
-There are so many reasons! First, there's always been a gold rush! Gold was, well, Gold. But then they called Cotton the White Gold. And Oil was Black Gold. Manufacturing was key in the Industrial Age. And Electronics was #1 in the 1980s. Well, now we live in the Information Age, where Technology is the new Gold Rush!
+There are so many reasons! First, there's always been a gold rush! Gold was, well, Gold. But then they called Cotton the White Gold. And Oil was Black Gold. Manufacturing was key in the Industrial Age (not to mention Steel and Railroads). Later, the Automotive industry thrived, and Electronics was #1 in the 1980s. Well, now we live in the Information Age, where Technology is the new Gold Rush!
 
 # Make $100,000 a Year
 
