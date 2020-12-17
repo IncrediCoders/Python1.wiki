@@ -10,7 +10,7 @@ Additionally, by default VSC will auto-update any extensions, when newer version
 
 ## **2. Python**
 If you would like to update Python to the latest version, navigate to [Python.org](https://www.python.org/downloads/). 
-> **Notes:** We recommend uninstalling your older versions of Python on your system before installing the newest version. Sometimes the **Download Python** button (on the Python Downloads page) sends you to the release notes instead of downloading Python. Refresh the Downloads page, and try again.
+> **NOTES:** We recommend uninstalling your older versions of Python on your system before installing the newest version. Sometimes the **Download Python** button (on the Python Downloads page) sends you to the release notes instead of downloading Python. Refresh the Downloads page, and try again.
 
 This page will always have the latest version of Python, and it automatically selects the operating system (such as Windows, Mac, or Linux) that you are using. For other operating systems, click the appropriate link below the yellow button. You will be taken to a new page that has the list of releases. Locate the most recent version. 
 
@@ -24,7 +24,7 @@ Linux automatically updates with the latest version of Python. However, you can 
     1. `sudo add-apt-repository ppa:deadsnakes/ppa`
     2. `sudo apt update`
     3. Replace the X with the most recent version available: `sudo apt install pythonX`
-> **Note:** To check the most recent version, click [here](https://www.python.org/downloads/). The Python download page will have the newest version number on the yellow button.
+> **NOTE:** To check the most recent version, click [here](https://www.python.org/downloads/). The Python download page will have the newest version number on the yellow button.
 
 ### If You Have Multiple Versions of Python
 
@@ -32,15 +32,15 @@ Sometimes a terminal runs older versions of Python (not the latest version that 
 1. Locate the Status Bar on the bottom of the VSC window. It displays important information about your workspace, including the interpreter you are using for Python. 
 2. Click on the section that starts with `Python`, and it will bring up a drop-down menu with the available Python interpreters. Verify the most recent version is selected. 
 3. If you had VSC Terminal open before downloading a newer version of Python, close the VSC Terminal tab. 
-   > **Note:** The VSC Terminal will be run in the older version of Python and can cause errors while running your code. 
+   > **NOTE:** The VSC Terminal will be run in the older version of Python and can cause errors while running your code. 
 4. Open up a new Terminal. (Click **Terminal** in the file menu at the top of VSC, to open a new Terminal tab.) It will now run your programs using the most updated version of Python. 
-> **Note:** This same issue has been found in other terminals, such as the Mac Terminal and the Linux Terminal. We recommend you run the commands in the VSC Terminal.
+> **NOTE:** This same issue has been found in other terminals, such as the Mac Terminal and the Linux Terminal. We recommend you run the commands in the VSC Terminal.
 
 ## **3. Pygame**
 Make sure you have the latest version of Pygame, to avoid various compatibility issues. In order to update your version of Pygame, you will need to uninstall the current version and then download the newer one. Follow these steps: 
 
 1. In a Terminal in VSC, type and enter the following command: `pip uninstall pygame`. 
-   > **Note:** If you see a "pip: command not found," error, then try running the code as `pipX uninstall pygame` (where "X" is the version number, like `pip3`).
+   > **NOTE:** If you see a "pip: command not found," error, then try running the code as `pipX uninstall pygame` (where "X" is the version number, like `pip3`).
 2. A long list of files related to the `pygame` module will show up, and there will be a prompt confirming uninstallation. Enter `y` for "yes" and Pygame will finish uninstalling.  
 3. From there, you can follow the directions back on our installation page ([Install Visual Studio, Python, and Pygame](https://github.com/CodaKids/Python1/wiki/IncrediCoders:-Install-Visual-Studio,-Python,-and-Pygame#3-install-pygame)), to download the newest version of Pygame. 
 
