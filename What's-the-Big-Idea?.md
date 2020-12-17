@@ -26,7 +26,7 @@ What if you're a girl and aren't being treated fairly? (You might laugh at that 
 
 And education is the toughest part (that's where you come in with the disadvantage over students who have their education paid by family... not to mention getting discouraged in education for being different). Onto the good news...
 
-If you come from that difficult background, and if you're a person that everyone seems to be writing off (because of your underprivileged background, your race, your gender, etc.), then you're the person these big tech companies are looking to hire the most! They're actually looking for you! But you have to get your education and your experience/resume/interview up to par (no free lunches). 
+If you come from that difficult background, and if you're a person that everyone seems to be writing off (because of your underprivileged background, your race, your gender, etc.), then you're the person these big tech companies are looking to hire the most! They're actually looking for you! But you have to get your education and your experience/resume/interview up to par (no free lunches... unless you get hired by Facebook or Google, but you know what we mean!). 
 
 And once you get the job, you might still face some hardships for being different. But we're pretty sure that you will be the one who rises to the top, because you've worked for it and earned it.
 
