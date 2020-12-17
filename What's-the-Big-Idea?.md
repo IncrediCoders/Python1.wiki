@@ -4,7 +4,7 @@ There are so many reasons! First, there's always been a gold rush! Gold was, wel
 
 # Make $100,000 a Year
 
-**What does that mean?** It means with a proper education, you could get a STARTING job, in an engineering role (Dev, PM, UX Design, UR... we'll explain these later) for a large technology company, at $100,000 a year (about $50 an hour), the best insurance and benefits you'll find, and the best vacation hours (and sometimes work hours). It's the best of every possibility! For many people, that would be 2.5 times what they're currently making (not counting the countless benefits)! Yeah, Gold Rush!
+**What does that mean?** It means with a proper education, you could get a STARTING job, in an engineering role (Dev, PM, UX Design, UR... we'll explain these later) for a large technology company, at $100,000 a year (about $50 an hour), with the best insurance and benefits you'll find, and the best vacation hours (and sometimes work hours). It's the best of every possibility! For many people, that would be 2.5 times what they're currently making (not counting the countless benefits)! Yeah, Gold Rush!
 
 # Big Tech Companies
 
