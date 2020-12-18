@@ -101,6 +101,8 @@ On Line 23, uncomment the code, _`turtle.forward(125)`_. When the program runs, 
 
 ![Image of XY Coordinates](https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/XY%20coordinates-L1C1.jpeg)
 
+# Copy the Code
+
 The directions on Line 25 state, _`#TODO: Turn right 90 degrees and move forward 105 steps`_. We will code two separate movements, with one line of code for each movement.
 
 The first movement, _Turn right 90 degrees_, can be represented by the code _`turtle.right(90)`_. Write this code on Line 26, uncommented.
@@ -128,6 +130,8 @@ _`turtle.forward(170)`_
 ]
 
 Leave Line 32 blank with no code.
+
+# Write Your Own Code
 
 On Line 33, _`#TODO: Turn left and move to the end of the road`_, your first step is to locate the end of the road. Then, in order to get there, you have to turn left 90 degrees, then move forward 385 pixels from the current position of your turtle character. Write each movement on a new line.
 
