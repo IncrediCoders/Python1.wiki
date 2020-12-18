@@ -116,7 +116,7 @@ _`turtle.forward(105)`_
 
 Leave Line 28 blank with no code.
 
-On Line 29, _`#TODO: _`Turn right 90 degrees and move forward 185 steps`_, follow the same process as you did for the code on Line 25. For each movement that you have, create a new line. For example, to turn left 45 degrees, you would write the code, _`turtle.left(45)`_ how can you apply this to the code you need to write for this statement? Write the answer on Line 30. After that, create a new line (Line 31) to write the second part of the statement. If _`turtle.forward(-50)`_ moves the turtle character back 50 steps, what would the code be for the second statement?
+On Line 29, _`#TODO: _`Turn right 90 degrees and move forward 185 steps`_, follow the same process as you did for the code on Line 25. For each movement that you have, create a new line. For example, to turn left 45 degrees, you would write the code, _`turtle.left(45)`_ how can you apply this to the code that you need to write for this statement? Write the answer on Line 30. After that, create a new line (Line 31) to write the second part of the statement. If _`turtle.forward(-50)`_ moves the turtle character back 50 steps, what would the code be for the second statement?
 
 [Under the comment #TODO: Turn left and move to the end of the road, tell the turtle to do the following (use even more vague language... "Turn right. Go forward 195 steps. Turn right again. Go forward 80 steps.."):
 _`turtle.right(90)`_
