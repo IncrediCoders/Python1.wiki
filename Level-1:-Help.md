@@ -25,8 +25,8 @@ Each programming language talks to the computer in a different way (much like ho
 
 Below are the key definitions for terms that we covered in Level 1. The definitions are listed in the order that you'll need to know, as I bring up each topic and idea in the book:
 
-1. **Code**:
-1. **Python Language**:
+1. **Code**: This is the symbols and words that you write that follow the guidelines and rules of the coding language you are writing in. Certain combinations of these words and symbols will result in different actions on your screen. 
+1. **Python Language**: There are many coding languages, the one you are using, "Python", has its own unique set of rules and functions in order for you to be able to run your code.
 1. **Module**: A module is a Python file that holds useful code in it, just like how a toolbox is full of useful tools. A module has a specific purpose, like complex math functions, or allowing you to control a turtle.
 1. **Turtle**: The `turtle` module is like a toolbox full of tools. These tools tell the turtle what to do (commands), and describe what the turtle is going to look like (properties). For example, you can tell the turtle to move or rotate. These are commands. You can also change the color of the shape of the turtle. These are properties. In this program, our turtle will be green and be shaped like a turtle (rather than an arrow, which is the default shape).
 1. **Import**: Importing means to load modules (toolboxes full of tools) into a program. For example, we import the _`turtle`_ module to load and access the _`turtle`_ methods (commands and properties). After you import the _`turtle`_ module, you can set the shape and color of the turtle.
@@ -37,11 +37,14 @@ Below are the key definitions for terms that we covered in Level 1. The definiti
 1. **turtle.color()**:
 1. **turtle.penup() and turtle.pendown()**:
 2. **Syntax**: Syntax is the correct way to write code - just like proper spelling and grammar is the correct way to write English. If your syntax is correct, the code you write will be read by the computer and your instructions will be executed. However, if the syntax does not match exactly as the Python language expects it, then the program may not execute your code in the way that you wanted.
+3. **Toolbox**: In this case, a toolbox means a lot of methods all stored under one title. For example, words like "forward", "left", and "right", are the methods that tell the turtle character what to do.
 3. **X and Y Coordinates**:
 3. **setx() and sety()**: The method _`setx`_ represents the position of the turtle to the left and right. The method _`sety`_ represents the up and down position of the turtle. Think of it like a graph with an X and Y axis, where X is the horizontal position and Y is the vertical position. Or, like on a map of the world, where X is latitude and Y is longitude.
-3. **F5**: 
+3. **F5**: This is a button at the top of your keyboard, and when you press it, it will run your code!
 4. **Comment**: Hashtags (this symbol: #) before a line of code will turn that line into a comment. A comment will not run when the program is executed. You can comment out some lines of code to test individual pieces of the program to see if they work, and find where your problems are.
 5. **Method**: Methods are built in code so you do not have to write all the code out yourself. For example, _`right`_ in _`turtle.right`_ is a method that tells the turtle to go right. You do not have to write out all the code that makes the turtle go right, because it is already built in the method _`right`_.
+5. **Mapping**: Laying out the path, using code for the turtle character to follow to its destination.
+6. **Alternate**: This means another way to do something, in this case finding another path to Coda Kids Academy!
 6. **Run the Code** When you are ready to run the code, press F5 where you can see the turtle doing the movements that your wrote in your code.
 7. **Important Methods**:
     * **turtle.right**: moves the turtle to the right
