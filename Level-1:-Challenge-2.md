@@ -112,12 +112,30 @@ On Line 31, you leave it blank with no code as you have reached a location, comp
 
 On Line 32, you want to start the third movement by giving the turtle character its first command. Looking at the map, you will see that the character first needs to turn to the left 90 degrees. As a result, you would write, _`turtle.left(90)`_.
 
-On Line 32, you want to continue the third movement by giving the turtle character its second command. Looking at the map, you will see that the character is facing the correct direction, but now needs to move forward 490 pixels. As a result, you would write, _`turtle.left(90)`_.
+On Line 33, you want to continue the third movement by giving the turtle character its second command. Looking at the map, you will see that the character is facing the correct direction, but now needs to move forward 490 pixels. As a result, you would write, _`turtle.forward(490)`_.
 
-but you are not at a location yet, so you do not leave this line blank, you continue writing commands for this movement until you get to the next location which in this case is the school.
+On Line 34, since you are not at a location yet, you do not leave this line blank, you continue writing commands for this movement until you get to the next location which in this case is the school. The next command for the third movement as you are heading towards the school is to turn to the right 90 degrees. As a result, you would write, _`turtle.right(90)`_.
+
+On Line 35, you continue the third movement, and now that you are facing the correct direction of the school, you just need to write the command that will make the turtle character move forward 250 pixels. As a result, you would write, _`turtle.forward(250)`_.
 
 On Line 36, you leave it blank with no code as you have reached the school, completed a movement and are moving on to the fourth movement.
 
 On Line 37, since you have reached the school, you want to write a commented note to make it clear at what point you have reached the school. Therefore, you would want to write _`#Reached the school, and then go back to the house`_ making sure the "#" is included before the line to make sure that it is not run in the code. This line should also be the same alignment (tab) as the previous lines.
 
+On Line 38, you start the fourth movement which is moving the turtle character from the school back to the house. This movement will have six commands before reaching a location, so you can write Lines 38-42 with no blank spaces in between. The first command that you want to do is to turn the turtle character 180 degrees to the left. As a result, you would write, _`turtle.left(180)`_.
 
+On Line 39, you want to continue the fourth movement, and write out the second command for the turtle character on its journey back to the house. You want to move the turtle character forward 250 pixels. As a result, you would write, _`turtle.forward(250)`_.
+
+On Line 40, you want to continue the fourth movement, and write out the third command for the turtle character that is continuing its journey back to the house. It is facing in the wrong direction, so you want to turn the turtle character to the left 90 degrees. As a result, you would write, _`turtle.left(90)`_.
+
+On Line 41, you want to continue the fourth movement, and write out the fourth command for the turtle character on its journey back to the house. It is now facing the correct direction, but it needs to move forward 490 pixels. As a result, you would write, _`turtle.forward(490)`_. 
+
+On Line 42, you want to end the fourth movement with a fifth command that sets up the fifth movement. After the previous movement, the turtle character is now facing the incorrect direction, and so you want to turn it to the right 90 degrees.  As a result, you would write, _`turtle.right(90)`_.
+
+On Line 43, you leave it blank with no code as you have reached a location, completed a movement and are moving on to the fifth movement.
+
+On Line 44, you want to start the fifth movement with the first command for the turtle character. From Line 42, the turtle character is facing the correct direction, so it just needs to be moved forward 220 pixels. As a result, you would write, _`turtle.forward(220)`_.
+
+If you are running into issues, make sure that Lines 24-47 are all tabbed!
+
+Congratulations! You have made it to the house and back five times!
