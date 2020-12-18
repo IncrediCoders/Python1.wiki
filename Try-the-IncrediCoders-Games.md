@@ -19,8 +19,9 @@ Follow these steps to download the programs and try them out:
 
 ## For Windows:
 * [[Level 1 download link|https://onedrive.live.com/embed?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21120&authkey=AOIwhwvI_CoYPDs]]
-* [[Level 2 download link|https://1drv.ms/u/s!AizbfB7o6NaBdgYCulpaN7f-VR4?e=J4kx4R&download=1]]
-* [[Level 3 download link|https://1drv.ms/u/s!AizbfB7o6NaBd5vOCx0kzC8rHAM?e=tlbwnE]]
+* [[Level 2 download link|https://onedrive.live.com/embed?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21118&authkey=AE3dq4Op2DCBxWs]]
+* [[Level 3 download link|https://onedrive.live.com/embed?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21119&authkey=AA6jLS6mFjPD6jY]]
+* [[Level 4 download link|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21122&authkey=AKTGkJAcM8Un-7k]]
 
 ## For Mac: 
 * [[Level 1 download link|https://1drv.ms/u/s!AizbfB7o6NaBc3aJiLQQnT98MVk?e=tkw0Ji]]
