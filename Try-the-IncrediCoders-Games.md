@@ -24,10 +24,10 @@ Follow these steps to download the programs and try them out:
 * [[Level 4 download link|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21122&authkey=AKTGkJAcM8Un-7k]]
 
 ## For Mac: 
-* [[Level 1 download link|https://1drv.ms/u/s!AizbfB7o6NaBc3aJiLQQnT98MVk?e=tkw0Ji]]
-* [[Level 2 download link|https://1drv.ms/u/s!AizbfB7o6NaBdG08rAN6I_dvnqg?e=lKUz7r]]
-* [[Level 3 download link|https://1drv.ms/u/s!AizbfB7o6NaBdTEBfqx2fG-LqrU?e=7ZfUHb]]
-* [[Level 4 download link|https://1drv.ms/u/s!AizbfB7o6NaBeQ8jmM5p-69O0eE?e=u8dS6D]]
+* [[Level 1 download link|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21115&authkey=ANr-HkShmfLz4vQ]]
+* [[Level 2 download link|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21116&authkey=AHzWO8xlVkFwqgA]]
+* [[Level 3 download link|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21117&authkey=AMfdMoLYA8AvBC8]]
+* [[Level 4 download link|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21121&authkey=AAGlN8MTJ5IELNc]]
 
 # Next Steps
 
