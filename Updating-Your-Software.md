@@ -4,7 +4,7 @@ This page walks you through updating the following software:
 3. [Pygame](https://github.com/CodaKids/Python1/wiki/Updating-Your-Software#3-pygame)
 
 ## **1. Visual Studio Code**
-By default, VSC is set to auto-update for macOS, Windows, and Linux users. Whenever a new release is available, VSC will immediately update itself the next time you launch the program. 
+By default, Visual Studio Code (VSC) is set to auto-update for macOS, Windows, and Linux users. Whenever a new release is available, VSC will immediately update itself the next time you launch the program. 
 
 Additionally, by default VSC will auto-update any extensions, when newer versions become available. 
 
