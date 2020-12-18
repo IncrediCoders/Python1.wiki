@@ -15,7 +15,7 @@ If you would like to update Python to the latest version, navigate to [Python.or
 This page will always have the latest version of Python, and it automatically selects the operating system (such as Windows, Mac, or Linux) that you are using. For other operating systems, click the appropriate link below the yellow button. You will be taken to a new page that has the list of releases. Locate the most recent version. 
 
 ### Windows and macOS
-From there, you can follow the directions back on the [Install Visual Studio, Python, and Pygame](https://github.com/CodaKids/Python1/wiki/IncrediCoders:-Install-Visual-Studio,-Python,-and-Pygame) page to download the new version of Python. 
+From there, you can follow the directions back on the [Install Visual Studio, Python, and Pygame](https://github.com/CodaKids/Python1/wiki/IncrediCoders:-Install-Visual-Studio,-Python,-and-Pygame#2-install-python-and-python-extension-in-vsc) page to download the new version of Python. 
 
 ### Linux
 Linux automatically updates with the latest version of Python. However, you can manually update it yourself. 
