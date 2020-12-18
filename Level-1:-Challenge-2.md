@@ -68,9 +68,9 @@ On Line 21, _`#TODO: Write a loop to go back and forth 5 times`_, you are given 
 >   
 > A loop is a method that will repeat as many times as possible before the condition that started the loop is no longer true. 
 
-On Lines 22-25, _`#To learn more about loops, follow the instructions on the wiki page`_, _`#TODO: In your loop, write the code to go to the school and then to get back`_, and _`#(You can use your code you wrote from the instructions in the book!)`_, you are given resources, one of them being this page to help you understand more about loops and the goal of this challenge. These lines do not need to be uncommented, as they are also not a part of the code that is being run.
+On Lines 22, 24, and 25, _`#To learn more about loops, follow the instructions on the wiki page`_, _`#TODO: In your loop, write the code to go to the school and then to get back`_, and _`#(You can use your code you wrote from the instructions in the book!)`_, you are given resources, one of them being this page to help you understand more about loops and the goal of this challenge. These lines do not need to be uncommented, as they are also not a part of the code that is being run.
 
-On Line 26, this is where you should start your code. Since you are making a loop, you want to set the conditional statement first. Let me describe what a conditional statement is:
+On Line 23, this is where you should start your code. Since you are making a loop, you want to set the conditional statement first. Let me describe what a conditional statement is:
 
 > ### Conditional Statement
 >   
@@ -91,5 +91,33 @@ Next, let me describe what "in range" means, so you can use it for this challeng
 > A variable that you create, such as "trip_number" will always start at 0, then for each set of movements will increase by one. In this case, you want to make 5 trips, so the way you would write this in code would be, _`in range(5)`_.
 
 When you put all of these together, you should write for _`trip_number in range(5):`_ on this line.
+
+For the code on lines 26-47, there are three important things to remember:
+
+1. Always hit tab before writing your code.
+2. There are two commands for each movement, one to turn the turtle character and one to move them forward.
+3. When you get to a location on the map, start the next movement on another line leaving a blank line in between your last line of code and your next line of code. 
+
+On Line 26, you want to start the first movement by giving the first command to the turtle character. Looking at the map, you see that the turtle character needs to turn left at a 180 degree angle. As a result, you would write, _`turtle.left(180)`_.
+
+On Line 27, you want to continue the first movement by giving the second command to the turtle character. Looking at the map to get to the next location, the turtle character needs to move forward 510 pixels. As a result, you would write, _`turtle.forward(510)`_.
+
+On Line 28, you leave it blank with no code as you have reached a location, completed a movement and are moving on to the second movement.
+
+On Line 29, you want to start the second movement by looking at the map for the next location and giving the first command to the turtle character. When you look at the map, you see that the turtle character needs to first turn 90 degrees to the right. As a result, you would write, _`turtle.right(90)`_.
+
+On Line 30, you want to continue the second movement by giving the second command to the turtle character. When you look at the map, you see that the turtle character needs to move forward 220 pixels. As a result, you would write, _`turtle.forward(220)`_.
+
+On Line 31, you leave it blank with no code as you have reached a location, completed a movement and are moving on to the third movement.
+
+On Line 32, you want to start the third movement by giving the turtle character its first command. Looking at the map, you will see that the character first needs to turn to the left 90 degrees. As a result, you would write, _`turtle.left(90)`_.
+
+On Line 32, you want to continue the third movement by giving the turtle character its second command. Looking at the map, you will see that the character is facing the correct direction, but now needs to move forward 490 pixels. As a result, you would write, _`turtle.left(90)`_.
+
+but you are not at a location yet, so you do not leave this line blank, you continue writing commands for this movement until you get to the next location which in this case is the school.
+
+On Line 36, you leave it blank with no code as you have reached the school, completed a movement and are moving on to the fourth movement.
+
+On Line 37, since you have reached the school, you want to write a commented note to make it clear at what point you have reached the school. Therefore, you would want to write _`#Reached the school, and then go back to the house`_ making sure the "#" is included before the line to make sure that it is not run in the code. This line should also be the same alignment (tab) as the previous lines.
 
 
