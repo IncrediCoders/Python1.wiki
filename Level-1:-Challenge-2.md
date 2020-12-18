@@ -136,6 +136,20 @@ On Line 43, you leave it blank with no code as you have reached a location, comp
 
 On Line 44, you want to start the fifth movement with the first command for the turtle character. From Line 42, the turtle character is facing the correct direction, so it just needs to be moved forward 220 pixels. As a result, you would write, _`turtle.forward(220)`_.
 
+On Line 45, you want to end the fifth movement with a second command that sets up the sixth movement. After the previous movement, the turtle character is now facing the incorrect direction, and so in order to get it to face the correct direction, you need to turn the turtle character to the left 90 degrees. As a result, you would write, _`turtle.left(90)`_.
+
+On Line 46, you leave it blank with no code as you have reached a location, completed a movement and are moving on to the sixth movement.
+
+On Line 47, you want to start the sixth, and final movement which has only one command. This command is to move the turtle character forward 510 pixels so it can get back to the house! As a result, you would write, _`turtle.forward`_(510).
+
+On Line 48, _`#End the loop here`_, is not tabbed which means that the loop has ended and you are finished with the main part of the challenge! However, there is still one step left to do.
+
+On Line 49, you leave it blank with no code to separate Line 48 from the end of the code. 
+
+On Line 50, _`#This line stops the window from closing once we make it to the end`_, you are told what the final step of this challenge is, which is to stop the window from closing.
+
+On Line 51, you write the code that accomplishes this goal. As a result, you would write, _`turtle.done()`_.
+
 If you are running into issues, make sure that Lines 24-47 are all tabbed!
 
 Congratulations! You have made it to the house and back five times!
