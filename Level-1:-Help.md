@@ -33,12 +33,12 @@ Below are the key definitions for terms that we covered in Level 1. The definiti
 1. **Screen()**: [explains the SCREEN class... there's a chance that we define in the init.py file]
 1. **TurtleMap.py File**: 
 1. **init.py File**:
-1. **turtle.shape()**:
-1. **turtle.color()**:
-1. **turtle.penup() and turtle.pendown()**:
+1. **turtle.shape()**: This method changes the shape of your turtle character any shape that you put turtle.color(HERE) will make the turtle character be that shape.
+1. **turtle.color()**: This method changes the color of your turtle character any color that you put turtle.color(HERE) will make the turtle character be that color. For example in Challenge 1 that you did or are going to do, you used this method to change the turtles color to green!
+1. **turtle.penup() and turtle.pendown()**: _`turtle.penup()`_ lifts the character off of the screen so that when it is moved, it does not draw a line from its current location to wherever it is being moved to. _`turtle.pendown()`_ puts the character back on the screen so that when it is moved, it does draw a line from its current location to wherever it is being moved to.
 2. **Syntax**: Syntax is the correct way to write code - just like proper spelling and grammar is the correct way to write English. If your syntax is correct, the code you write will be read by the computer and your instructions will be executed. However, if the syntax does not match exactly as the Python language expects it, then the program may not execute your code in the way that you wanted.
 3. **Toolbox**: In this case, a toolbox means a lot of methods all stored under one title. For example, words like "forward", "left", and "right", are the methods that tell the turtle character what to do.
-3. **X and Y Coordinates**:
+3. **X and Y Coordinates**: X and Y coordinates are the directions that you can move the turtle character, Y coordinates move up and down, and X coordinates move left and right.
 3. **setx() and sety()**: The method _`setx`_ represents the position of the turtle to the left and right. The method _`sety`_ represents the up and down position of the turtle. Think of it like a graph with an X and Y axis, where X is the horizontal position and Y is the vertical position. Or, like on a map of the world, where X is latitude and Y is longitude.
 3. **F5**: This is a button at the top of your keyboard, and when you press it, it will run your code!
 4. **Comment**: Hashtags (this symbol: #) before a line of code will turn that line into a comment. A comment will not run when the program is executed. You can comment out some lines of code to test individual pieces of the program to see if they work, and find where your problems are.
