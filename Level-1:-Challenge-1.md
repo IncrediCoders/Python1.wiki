@@ -101,7 +101,7 @@ On Line 23, uncomment the code, _`turtle.forward(125)`_. When the program runs, 
 
 ![Image of XY Coordinates](https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/XY%20coordinates-L1C1.jpeg)
 
-<img src="https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/XY%20coordinates-L1C1.jpeg" width=200>
+<img src="https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/XY%20coordinates-L1C1.jpeg" width=500>
 
 # Copy the Code
 
