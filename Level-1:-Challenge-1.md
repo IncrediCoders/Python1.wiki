@@ -94,17 +94,17 @@ Let me go into more detail about what a sprite is:
 
 > ### Sprite
 >   
-> Your turtle character is a sprite. A sprite is a stand-alone on-screen object in a computer game that can be manipulated in different ways. One way is by changing the sprite's location (x and y position) like you did on lines 17 and 18: _`turtle.setx(460)`_ and _`turtle.sety(-275)`_, but there are other ways to make changes to a sprite, such as changing its color or adding other animation.
+> Your turtle character is a sprite. A sprite is a stand-alone on-screen object in a computer game. It can be manipulated in different ways. One way is by changing the sprite's location (its _x_ and _y_ position), like you did on Lines 17 and 18: _`turtle.setx(460)`_ and _`turtle.sety(-275)`_. However, there are other ways to make changes to a sprite, such as changing its color or adding other animation to it.
 
 On Line 21, _`#TODO: Uncomment these lines by removing the hashtags`_ explains how to uncomment a line... you remove the hashtag in front of the code. By removing the hashtag, you include that line of code to be read when the program runs. When a line of code is commented out (a hashtag is in the front of the line), the program will not read that line of code. Let me go into more detail about what a comment is:
 
 > ### Comment
 >   
-> A comment is a note that you put in your code that describes what you want to accomplish in the line below it. A comment, in code, will not run with the program but it will help you organize your code or help someone else, who did not work with you on the program, understand what your program does.
+> A comment is a note that you put in your code. If you add a hashtag symbol (#), then anything you write after that (on the line of code) becomes a comment. You can have a whole line act as a comment, or you can put a comment at the end of a line of code, to explain what that code does. In our template file, we also use comments to describe what code you should write in the line below it. A comment will not run with the program, but it will help you organize your code. Or it will help someone else, who did not work with you on the program, understand what your program does.
 
-On Line 22, remove the hashtag to uncomment the code, _`turtle.left(180)`_. When the program runs, this line of code will now rotate the turtle character 180 degrees to the left from its current position.
+On Line 22, remove the hashtag to uncomment the code, _`turtle.left(180)`_. When the program runs, this line of code will now rotate the turtle character 180 degrees to the left from its current position. The turtle is now facing left.
 
-On Line 23, uncomment the code, _`turtle.forward(125)`_. When the program runs, this line of code will move the turtle character forward 125 pixels. Since the turtle is facing left, this will change the current x position. The x direction on a graph is the direction that goes from left to right (horizontal). Here is the image again that I sent to you in my text message:
+On Line 23, uncomment the code, _`turtle.forward(125)`_. When the program runs, this line of code will move the turtle character forward 125 pixels. Since the turtle is facing left, this will change the current _x_ position. The _x_ direction on a graph is the direction that goes from left to right (horizontal). Here is the image again that I sent to you in my text message:
 
 <img src="https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/XY%20coordinates-L1C1.jpeg" width=500>
 
