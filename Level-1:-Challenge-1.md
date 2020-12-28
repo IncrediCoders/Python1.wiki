@@ -108,6 +108,8 @@ On Line 23, uncomment the code, _`turtle.forward(125)`_. When the program runs, 
 
 <img src="https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/XY%20coordinates-L1C1.jpeg" width=500>
 
+As you can see in the above image, the _x_ coordinate determines where your turtle is from the left to right axis. If the _x_ coordinate is a positive number, then the turtle is to the right of the middle of the window. If it is a negative number, the turtle is on the left side. Likewise, if _y_ is set to a positive number, the turtle is higher on the screen, and if _y_ is set to a negative number, the turtle is lower.
+
 # Copy the Code
 
 The directions on Line 25 state, _`#TODO: Turn right 90 degrees and move forward 105 steps`_. We will code two separate movements, with one line of code for each movement.
