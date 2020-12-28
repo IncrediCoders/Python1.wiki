@@ -154,6 +154,8 @@ If you are running into issues, make sure that Lines 24-47 are all tabbed!
 
 Congratulations! You have made it to the house and back five times!
 
+# Next Steps
+
 ## More Level 1 Resources
 
 In addition to this Help page and the instructions for our Level 1 challenges, we also have Online Articles, a Learning Quiz, an Unplugged Activity, and a Rewards article:
