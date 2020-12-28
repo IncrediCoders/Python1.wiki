@@ -50,7 +50,7 @@ On Line 12, _`turtle.shape("turtle")`_ creates a new turtle shape on the screen,
 
 > ### Parameter
 >   
-> A value that is passed into your method. For example, when we run _`turtle.shape("turtle")`_, we send the _`"turtle"`_ parameter to the shape method. This is what tells the _`turtle`_ object to change the appearance of the turtle.
+> A value that is passed into your method. For example, when we run _`turtle.shape("turtle")`_, we send the _`"turtle"`_ parameter to the shape method. This is what tells the _`turtle`_ object/module to change the appearance of the turtle.
 
 On Line 13, _`turtle.color("green")`_ changes the color of the turtle (that we created in the code from Line 12) to green, by using the _`.color()`_ method from the imported _`turtle`_ module.
 
