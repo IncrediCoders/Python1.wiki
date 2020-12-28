@@ -44,7 +44,9 @@ On Line 6, where it says _`turtle.Screen()`_, turtle is the module and _`Screen(
 
 # Moving the Turtle
 
-On Line 12, _`turtle.shape("turtle")`_ creates a new turtle shape on the screen, by using the code from the imported turtle class. That turtle shape is going to represent Monty Python's car, showing the path that he needs to drive, in order to get to the IncrediCoders Academy. (If we didn't set the _`turtle.shape()`_ parameter to _`"turtle"`_, then the car would appear as an arrow instead.)
+On Line 12, _`turtle.shape("turtle")`_ creates a new turtle shape on the screen, by using the code from the imported turtle class. That turtle shape is going to represent Monty Python's car, showing the path that he needs to drive, in order to get to the IncrediCoders Academy. 
+
+(If we didn't set the _`turtle.shape()`_ parameter to _`"turtle"`_, then the car would appear as an arrow instead. We could have set the shape as a car, which might make more sense, but because we're teaching turtle graphics, and I'm a turtle, we set the shape as a turtle instead!)
 
 > ### Parameter
 >   
