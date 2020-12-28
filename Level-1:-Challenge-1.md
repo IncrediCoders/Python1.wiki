@@ -159,7 +159,7 @@ For the fifth movement, you want to turn the turtle character to the right 90 de
 
 For the sixth movement, you want to turn the turtle character to the left 90 degrees, then move it forward 170 pixels.
 
-On Line 62, _`#This line stops the window from closing once we make it to the end`_, is a good use of a comment to describe what the next line of code does.
+On Line 62, _`#This line stops the window from closing once we make it to the end`_, is an example of a good use of a comment to describe what the next line of code does.
 
 On Line 63, _`turtle.done()`_, as described in the comment on Line 62, stops the window from closing once we make it to the end. 
 
