@@ -99,8 +99,6 @@ On Line 22, remove the hashtag to uncomment the code, _`turtle.left(180)`_. When
 
 On Line 23, uncomment the code, _`turtle.forward(125)`_. When the program runs, this line of code will move the turtle character forward 125 pixels. Since the turtle is facing left, this will change the current x position. The x direction on a graph is the direction that goes from left to right (horizontal). Here is the image again that I sent to you in my text message:
 
-![Image of XY Coordinates](https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/XY%20coordinates-L1C1.jpeg)
-
 <img src="https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/XY%20coordinates-L1C1.jpeg" width=500>
 
 # Copy the Code
