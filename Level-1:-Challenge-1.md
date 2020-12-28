@@ -62,22 +62,25 @@ The way that these lines of codes are being written is called the syntax. Let me
 >   
 > Syntax is a set and order of words in code, to give the computer instructions it understands. If you break the rules of the syntax, then your code shows you errors. For example, if we wrote "turtle.PENup(up);" instead of _`turtle.penup()`_, then Python would produce errors, to let us know to use the right casing (lowercase), to not write anything in the parentheses, and to not use punctuation (the semicolon) at the end of the line of code.
 
-On Line 17, _`turtle.setx(460)`_ sets the x position of the turtle character created in the code from line twelve to 460 pixels. Let me describe what a pixel is so you can understand more what moving the turtle character does:
+On Line 17, _`turtle.setx(460)`_ sets the _x_ position of the turtle character (that you created in the code, back on Line 12). The turtle is placed at the _x_ location of 460 pixels. Let me describe what a pixel is so you can understand more about what moving the turtle does:
 
 > ### Pixel
 >   
-> A pixel, also known as a picture element, is the smallest controllable element of a picture on a screen. So, _`turtle.setx(460)`_, sets the turtle character 460 of these pixels to the right of the current x-position of that turtle character (which is 0).
+> A pixel, also known as a picture element, is the smallest controllable element of a picture on a screen. When we say an image is the resolution of 460 by 500, we are counting the width and length of the image in pixels. So, _`turtle.setx(460)`_, sets the turtle 460 of these pixels to the right of the turtle's starting _x_ position (which is 0).
 
-On Line 18, _`turtle.sety(-275)`_ sets the y position of the turtle character created in the code from line twelve to -275 pixels.
+On Line 18, _`turtle.sety(-275)`_ sets the _y_ position of the turtle to -275 pixels. That means that the turtle is lowered 275 pixels on your screen (from the 0 _y_ position), before we set it down.
 
-On Line 19, _`turtle.pendown()`_ puts the pen back down on the window and when it is moved, will create a line from its current location to its next locaton.
+On Line 19, _`turtle.pendown()`_ puts the pen back down on the window, so that when it is moved, the turtle will create a line from its current location to its next location.
 
-To review, here are Lines 12-19 that edit and move the sprite:
+To review, here are Lines 12-13, which set the turtle shape and color:
 
 
 > `turtle.shape("turtle")`
 
 > `turtle.color("green")`
+
+And here are Lines 16-19, which move the turtle sprite into its starting position:
+
 
 > `turtle.penup()`
 
