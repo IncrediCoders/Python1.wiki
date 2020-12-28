@@ -158,9 +158,11 @@ Congratulations! You have made it to the house and back five times!
 
 ## More Level 1 Resources
 
-In addition to this page, we also have Level 1 Help (for the main game, in the book), Online Articles, a Learning Quiz, an Unplugged Activity, and a Rewards article:
+In addition to this page, we also have Level 1 Help (for the main game, in the book), the Level 1 Challenge 1 instructions, Online Articles, a Learning Quiz, an Unplugged Activity, and a Rewards article:
 
 * **[Level 1: Help](https://github.com/CodaKids/Python1/wiki/Level-1:-Help)** - This page helps you complete the instructions in the book, in case you get stuck.
+
+* **[Level 1: Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-1:-Challenge-1)** - On this page, I show you how to map a different route to our school, the IncrediCoders Academy. This time, we're going to cross the bridge, over the lake.
 
 * **[Level 1: Online Articles](https://github.com/CodaKids/Python1/wiki/Level-1:-Online-Articles)** - I made you a list of different web pages I found, which will help you learn more about creating Turtle Graphics. 
 
