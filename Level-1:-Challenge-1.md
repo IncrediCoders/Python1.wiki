@@ -60,7 +60,7 @@ The way that these lines of codes are being written is called the syntax. Let me
 
 > ### Syntax
 >   
-> Syntax is a set and order of words in code, to give the computer instructions it understands.
+> Syntax is a set and order of words in code, to give the computer instructions it understands. If you break the rules of the syntax, then your code produces errors. For example, if we wrote "turtle.PENup(up);" instead of _`turtle.penup()`_, then Python would produce errors, to let us know to use the right casing (lowercase), to not write anything in the parentheses, and to not use punctuation (the semicolon) at the end of the line of code.
 
 On Line 17, _`turtle.setx(460)`_ sets the x position of the turtle character created in the code from line twelve to 460 pixels. Let me describe what a pixel is so you can understand more what moving the turtle character does:
 
