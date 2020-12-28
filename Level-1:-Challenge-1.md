@@ -20,7 +20,7 @@ On Line 6, _`SCREEN = turtle.Screen()`_ creates a new window for your turtle pro
 
 On Line 7, _`SCREEN.title("Mapster Spacebook")`_ sets the title name ("Mapster Spacebook") for the window that we created in the last line of code.
 
-[**ED TO DO:** to add an image of what the window title ("Mapster Spacebook") looks like.]
+_(**ED TO DO:** to add an image of what the window title ("Mapster Spacebook") looks like.)_
 
 On Line 8, _`SCREEN.setup(1280, 800)`_ sets the size of the window that we made in the code from Line 6, so that it is 1280 pixels wide and 800 pixels tall.
 
