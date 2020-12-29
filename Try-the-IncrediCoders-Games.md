@@ -10,10 +10,11 @@ Follow these steps to download the programs and try them out:
 4. Open the EXE file to run/play the game.
 > **NOTE:** For Mac, you may see a warning like
 > "TurtleMap_Solution cannot be opened because it is from an unidentified developer."
-> 1. It is a setting that you can change in "Security & Privacy" in "System Preferences", which is "allow apps downloaded from - anywhere".
-> 2. If there is no such choice in your current MacOS version, you can open "Terminal" and change the setting with this command:
+> 1. In your MacOS **System Preferences** window, open **Security & Privacy**, and make sure you're in the **General** tab. At the bottom of the screen, under **Allow apps downloaded from:**, select **Anywhere**. If you don't see this option, proceed to step 2.
+> 2. If there is no such choice in your current MacOS version, you can open the Mac Terminal and change the setting with this command:
 > `sudo spctl --master-disable`
 > * Click Enter. Then you can open the EXE file directly. If you want to change back to the master switch, use this command: `sudo spctl --master-enable`
+> * Note that if you run this command, then you might open the **Allow apps downloaded from Anywhere** option in your settings.
 
 # Download the IncrediCoders Games and Programs
 
