@@ -9,8 +9,7 @@ This page has the following tips/tricks on using Visual Studio Code:
 
 ### Keyboard Shortcuts
 Here are some useful shortcuts to know for VSC: 
-#### For Windows
+> **NOTE:** If you are on MacOS, replace Ctrl with Cmd.
 * Saving all open files: `Ctrl + K S`
 * Start the debugger: `F5`
 * Delete line: `Ctrl + Shift + K`
-#### For MacOS
