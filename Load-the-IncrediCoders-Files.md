@@ -1,6 +1,8 @@
-All the files for IncrediCoders are on GitHub. It's free, and you do not need a GitHub account in order to download them.
+All the files for IncrediCoders are on GitHub. It's free, and you do not need a GitHub account in order to download them. There are only two steps to get your IncrediCoders files into Visual Studio Code:
+1. [Download the IncrediCoders Files](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files#1-downloading-the-incredicoders-files)
+2. [Open the IncrediCoders Files in VSC](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files#2-opening-the-incredicoders-files-in-vsc)
 
-## **1. Downloading the IncrediCoders Files**
+## **1. Download the IncrediCoders Files**
 
 1. Head to the main page of the [Python1 repository](https://github.com/CodaKids/Python1). 
 2. Locate the green **Code** button (in the upper right) and click it. A drop down will appear. Click the **Download Zip** option to download it. 
