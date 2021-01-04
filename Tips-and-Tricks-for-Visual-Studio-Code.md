@@ -13,3 +13,4 @@ Here are some useful shortcuts to know for VSC:
 * Saving all open files: `Ctrl + K S`
 * Start the debugger: `F5`
 * Delete line: `Ctrl + Shift + K`
+#### For MacOS
