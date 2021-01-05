@@ -31,7 +31,7 @@ You are now ready to open the files in Visual Studio Code (VSC).
 2. A file explorer window will appear. Navigate to the *Python1-master* folder and click **Select Folder**. 
 ![](https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/file_explorer.png)
 
-Now all the files should appear in VSC's Explorer pane. 
+Now, all the files should appear in VSC's Explorer pane. 
 
    > <img src=https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/vsc_explorer.png width=250>
 
