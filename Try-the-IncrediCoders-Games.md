@@ -14,7 +14,7 @@ Follow these steps to download the programs and try them out:
 > 2. If there is no such choice in your current MacOS version, you can open the Mac Terminal and change the setting with this command:
 > `sudo spctl --master-disable`
 > * Click Enter. Then you can open the EXE file directly. If you want to change back to the master switch, use this command: `sudo spctl --master-enable`
-> * Note that if you run the `master-disable` command (Step 2 above), then you might enable/add the **Allow apps downloaded from Anywhere** option to your settings.
+> * Note that if you run the `master-disable` command (Step 2 above), then you will likely enable/add the **Allow apps downloaded from Anywhere** option to your settings.
 
 # Download the IncrediCoders Games and Programs
 
