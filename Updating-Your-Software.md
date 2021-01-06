@@ -10,7 +10,7 @@ Additionally, by default VSC will auto-update any extensions, when newer version
 
 ## **2. Python**
 If you would like to update Python to the latest version, navigate to [Python.org](https://www.python.org/downloads/). 
-> **NOTES:** We recommend uninstalling your older versions of Python on your system before installing the newest version. Sometimes the **Download Python** button (on the Python Downloads page) sends you to the release notes instead of downloading Python. Refresh the Downloads page, and try again.
+> **NOTES:** We recommend uninstalling your older versions of Python on your system before installing the newest version. Also, sometimes the **Download Python** button (on the Python Downloads page) sends you to the release notes instead of downloading Python. Refresh the Downloads page, and try again.
 
 This page will always have the latest version of Python, and it automatically selects the operating system (such as Windows, Mac, or Linux) that you are using. For other operating systems, click the appropriate link below the yellow button. You will be taken to a new page that has the list of releases. Locate the most recent version. 
 
