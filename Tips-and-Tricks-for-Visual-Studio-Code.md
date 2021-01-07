@@ -7,7 +7,7 @@ This page has the following tips/tricks on using Visual Studio Code:
 1. Click the gear icon on the bottom left corner of the VSC window and select Settings.
 > <img src=https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/settings_menu_2.png width=300>
 2. A Settings page will open up and an option to change the font size should appear. 
-> <img src=https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/settings_page.png width=500>
+> <img src=https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/settings_page.png width=800>
 
 ### 2. Keyboard Shortcuts
 Here are some useful shortcuts to know for VSC: 
