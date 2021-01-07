@@ -18,4 +18,6 @@ Here are some useful shortcuts to know for VSC:
 
 ### 3. Change Themes and Colors
 1. Click the gear icon on the bottom left of the VSC and select the Color Theme option. 
-2. Pick the theme that suits your need. Once you click on the theme, it will automatically be applied. 
+![settings](https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/settings_menu.png)
+2. A list will appear. Pick the theme that suits your need. Once you click on the theme, it will automatically be applied.
+ ![themes choices](https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/color_theme_list.png)
