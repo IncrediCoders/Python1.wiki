@@ -11,6 +11,7 @@ This page has the following tips/tricks on using Visual Studio Code:
 ### 2. Keyboard Shortcuts
 Here are some useful shortcuts to know for VSC: 
 > **NOTE:** If you are on MacOS, replace Ctrl with Cmd.
+* Copy and Paste: `Ctrl + C` and `Ctrl + V`
 * Saving the file you are currently on: `Ctrl + S`
 * Saving all open files: `Ctrl + K S`
 * Start the debugger: `F5`
