@@ -1,7 +1,7 @@
 This page has the following tips/tricks on using Visual Studio Code: 
 1. [Change Font Size](https://github.com/CodaKids/Python1/wiki/Tips-and-Tricks-for-Visual-Studio-Code#changing-font-size)
 2. [Keyboard Shortcuts](https://github.com/CodaKids/Python1/wiki/Tips-and-Tricks-for-Visual-Studio-Code#keyboard-shortcuts)
-3. Change Themes and Colors
+3. [Change Themes and Colors](https://github.com/CodaKids/Python1/wiki/Tips-and-Tricks-for-Visual-Studio-Code#3-change-themes-and-colors)
 
 ### 1. Change Font Size
 1. Click on **Options** from the **Tools** drop-down menu.
