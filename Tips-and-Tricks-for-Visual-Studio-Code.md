@@ -4,9 +4,9 @@ This page has the following tips/tricks on using Visual Studio Code:
 3. [Change Themes and Colors](https://github.com/CodaKids/Python1/wiki/Tips-and-Tricks-for-Visual-Studio-Code#3-change-themes-and-colors)
 
 ### 1. Change Font Size
-1. Click the gear icon on the bottom left corner of the VSC window and select Settings.
+1. Click the gear icon on the bottom left corner of the VSC window and select **Settings**.
 > <img src=https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/settings_menu_2.png width=300>
-2. A Settings page will open up and an option to change the font size should appear. 
+2. A settings page will open up and an option to change the font size should appear. 
 > <img src=https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/settings_page.png width=800>
 
 ### 2. Keyboard Shortcuts
@@ -19,7 +19,7 @@ Here are some useful shortcuts to know for VSC:
 * Delete line: `Ctrl + Shift + K`
 
 ### 3. Change Themes and Colors
-1. Click the gear icon on the bottom left and select the Color Theme option. 
+1. Click the gear icon on the bottom left and select the **Color Theme** option. 
  > <img src=https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/settings_menu.png width=300>
 
 2. A list will appear. Pick the theme that suits your needs. Once you click on the theme, it will automatically be applied.
