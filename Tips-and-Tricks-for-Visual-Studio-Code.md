@@ -17,6 +17,7 @@ Here are some useful shortcuts to know for VSC:
 * Saving all open files: `Ctrl + K S`
 * Start the debugger: `F5`
 * Delete line: `Ctrl + Shift + K`
+* Running a file (not in debug mode): F5
 
 ### 3. Change Themes and Colors
 1. Click the gear icon on the bottom left and select the **Color Theme** option. 
