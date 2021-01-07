@@ -17,3 +17,5 @@ Here are some useful shortcuts to know for VSC:
 * Delete line: `Ctrl + Shift + K`
 
 ### 3. Change Themes and Colors
+1. Click the gear icon on the bottom left of the VSC and select the Color Theme option. 
+2. Pick the theme that suits your need. Once you click on the theme, it will automatically be applied. 
