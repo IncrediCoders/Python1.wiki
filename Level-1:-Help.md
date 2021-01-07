@@ -8,7 +8,7 @@ Hello! This page will help you, in case you get stuck while programming your Tur
 
 # Opening Your Files in Visual Studio
 
-I mentioned that you'll want to drag your **Level1** folder into Visual Studio Code. For the full instructions on how to do this, please read [Load the IncrediCoders Files](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files).
+You should already have all your **Level1** files loaded into Visual Studio Code. For the full instructions on how to do this, please read [Load the IncrediCoders Files](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files).
 
 # Play the Game
 
