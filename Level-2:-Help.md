@@ -1,5 +1,15 @@
 Hello, class! This page is to help you, in case you get stuck with the instructions that I gave you during class. My class notes are in the book, so please refer to that first.
 
+You'll want to make sure that your Level 2 files are loaded in Visual Studio Code. If you have any problems, please read the instructions at [Load the IncrediCoders Files](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files).
+
+Here are the different sections on this page to help you out with your Class Introductions:
+
+1. **Play the Game** - Run the complete Turtle Map program, to see what the final version looks like (after you go through the instructions).
+Glossary of Terms - This list goes through the my instructions I sent you, and it explains every term and idea in depth, one topic at a time, as I bring it up in the book!
+1. **Hints on Writing Code** - Eventually, in the book, I ask you to write your own code. Still stuck? Well, here are some hints on how to write the code!
+1. **Final Code** - After you're done, it might not work the way you expected, or it might not work the same as our version (see Play the Game). Check out my code to see what you missed! IMPORTANT: Please don't cheat yourself! Finish the game first!
+1. **Next Steps** - Take on the two extra challenges to add to your Turtle Map program and learn more about Turtle Graphics and Loops! I also provided some related articles to read, a quiz to show you what you learned, an unplugged activity, and a rewards page to celebrate your achievement! Then it's on to Level 2: Class Introductions.
+
 Let's start with some definitions so that you know what all the words mean, that I've been telling you during class:
 
 1. **Variable**: A variable in Python is like a drawer in which you can put stuff and take or change the value later. For example, we put Annie's class introduction into the **text_annie_conda** variable.
