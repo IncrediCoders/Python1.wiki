@@ -21,5 +21,6 @@ Here are some useful shortcuts to know for VSC:
  <img src=https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/settings_menu.png width=250>
 
 2. A list will appear. Pick the theme that suits your need. Once you click on the theme, it will automatically be applied.
- ![themes choices](https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/color_theme_list.png)
+ <img src=https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/color_theme_list.png width=400>
+ 
 * If you would like to have a different theme that is not listed, you can download it through the VS Marketplace for free. 
