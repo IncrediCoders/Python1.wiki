@@ -32,6 +32,7 @@ Below are the key definitions for terms that we covered in Level 1. The definiti
 1. **Import**: Importing means to load modules (toolboxes full of tools) into a program. For example, we import the _`turtle`_ module to load and access the _`turtle`_ methods (commands and properties). After you import the _`turtle`_ module, you can set the shape and color of the turtle.
 1. **Screen()**: This module allows you to set the title of your window ("Mapster Spacebook"), the size of your window, and your background image.
 1. **TurtleMap.py File**: This file loads the map of the different locations around Turtle Playground which helps you get to the school and back in Challenge 2.
+1. **Background.gif**: This is the image that is on the back of your screen. You can write code to change the image itself, but you cannot write code to move it. The code you run with the turtle character movements will be displayed on top of the background.
 1. **init.py File**: This is a traditional Python package that checks the syntax of your code to the matching action in the Python language.
 1. **turtle.shape()**: This method changes the shape of your turtle character any shape that you put turtle.color(HERE) will make the turtle character be that shape.
 1. **turtle.color()**: This method changes the color of your turtle character any color that you put turtle.color(HERE) will make the turtle character be that color. For example in Challenge 1 that you did or are going to do, you used this method to change the turtles color to green!
@@ -56,7 +57,6 @@ Below are the key definitions for terms that we covered in Level 1. The definiti
     * **turtle.penup**: picks up the turtle from the map not allowing you to continue drawing with it
     * **setx**: the location of the turtle on the x-axis
     * **sety**: the location of the turtle on the y-axis
-8. **Background**: This is the image that is on the back of your screen. You can write code to change the image itself, but you cannot write code to move it. The code you run with the turtle character movements will be displayed on top of the background.
 9. **Positive Number**: This is any number that is greater than 0. When talking about direction, giving your turtle character a positive amount of steps means the character will move to the right.
 10. **Negative Number**: This is any number that is less than 0. When talking about direction, giving your turtle character a negative amount of steps means the character will move to the left.
 11. **Forward**: This is a method for the turtle character that tells it to move a certain amount of steps upwards on the y-axis.
