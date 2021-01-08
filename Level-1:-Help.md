@@ -38,7 +38,9 @@ Below are the key definitions for terms that we covered in Level 1. The definiti
 1. **turtle.penup() and turtle.pendown()**: _`turtle.penup()`_ lifts the character off of the screen so that when it is moved, it does not draw a line from its current location to wherever it is being moved to. _`turtle.pendown()`_ puts the character back on the screen so that when it is moved, it does draw a line from its current location to wherever it is being moved to.
 2. **Syntax**: Syntax is the correct way to write code - just like proper spelling and grammar is the correct way to write English. If your syntax is correct, the code you write will be read by the computer and your instructions will be executed. However, if the syntax does not match exactly as the Python language expects it, then the program may not execute your code in the way that you wanted.
 3. **Toolbox**: In this case, a toolbox means a lot of methods all stored under one title. For example, words like "forward", "left", and "right", are the methods that tell the turtle character what to do.
+3. **Direction**: This can either be going left, right, forward, or backward and it is the way in which and the location where the turtle character moves.
 3. **X and Y Coordinates**: X and Y coordinates are the directions that you can move the turtle character, Y coordinates move up and down, and X coordinates move left and right.
+3. **Axis**: This is the graph that the turtle character moves on with a y-direction (up and down) and x-direction (left to right).
 3. **setx() and sety()**: The method _`setx`_ represents the position of the turtle to the left and right. The method _`sety`_ represents the up and down position of the turtle. Think of it like a graph with an X and Y axis, where X is the horizontal position and Y is the vertical position. Or, like on a map of the world, where X is latitude and Y is longitude.
 3. **F5**: This is a button at the top of your keyboard, and when you press it, it will run your code!
 4. **Comment**: Hashtags (this symbol: #) before a line of code will turn that line into a comment. A comment will not run when the program is executed. You can comment out some lines of code to test individual pieces of the program to see if they work, and find where your problems are.
@@ -54,6 +56,12 @@ Below are the key definitions for terms that we covered in Level 1. The definiti
     * **turtle.penup**: picks up the turtle from the map not allowing you to continue drawing with it
     * **setx**: the location of the turtle on the x-axis
     * **sety**: the location of the turtle on the y-axis
+8. **Background**: This is the image that is on the back of your screen. You can write code to change the image itself, but you cannot write code to move it. The code you run with the turtle character movements will be displayed on top of the background.
+9. **Positive Number**: This is any number that is greater than 0. When talking about direction, giving your turtle character a positive amount of steps means the character will move to the right.
+10. **Negative Number**: This is any number that is less than 0. When talking about direction, giving your turtle character a negative amount of steps means the character will move to the left.
+11. **Forward**: This is a method for the turtle character that tells it to move a certain amount of steps upwards on the y-axis.
+12. **Left**: This is a method for the turtle character that tells it to move a certain amount of steps to the left on the x-axis.
+13. **Right**: This is a method for the turtle character that tells it to move a certain amount of steps to the right on the x-axis.
 
 # Hints on Writing Code
 
