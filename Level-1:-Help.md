@@ -69,16 +69,16 @@ My instructions get a little trickier as we go through Level 1 in the book. Even
 
 [Fill in more hints on the pages where you're directed to write the code yourself.]
 
-1. Turn to its left.
+1. **Turn to its left**:
 First, you want to think about what method from the imported turtle module you want to use (`.left()`, `.right()`, `.forward()`, etc...). Next, think about what turning to the left means as far as the number that you put in the parentheses from the method that you used in the first part.
 
-2. Go forward 150 steps.
+2. **Go forward 150 steps**:
 First you want to again think about what method from the imported turtle module you want to use (.left(), .right(), .forward(), etc...). Next, you are given how many steps the turtle character should go, refer back to the first movement and where you put the "150" to get the turtle character to move and to move in the right direction.
 
-3. Turn to its right.
+3. **Turn to its right**:
 Refer back to the first movement for direction (Turn to its left). For the first part, you want to find the opposite turtle method that you did for the first movement. Then, put the corresponding number in the parentheses that will complete the movement of the turtle turning to its right. 
 
-4. Go forward the last 75 steps, to get to the school!
+4. **Go forward the last 75 steps, to get to the school!**:
 Refer back to the second movement (Go forward 150 steps). The code will be the same for that movement as it is for this movement except for one change. Think about what change to the code will make the turtle character move 75 steps as opposed to 150 steps from the second movement.
 
 Congratulations! You have successfully mapped our route to IncrediCoders Academy!
