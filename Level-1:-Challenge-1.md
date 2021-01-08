@@ -14,7 +14,7 @@ On Line 3, _`import turtle`_ brings in the _`turtle`_ module, which includes a l
 
 > ### Module
 >   
-> A module is a Python file that holds useful code in it, just like how a toolbox is full of useful tools. A module has a specific purpose, like complex math functions, or allowing you to control a turtle. For example, in _`turtle.shape()`_, the module is _`turtle`_.
+> A module is a Python file that holds useful code in it, just like how a toolbox is full of useful tools. A module has a specific purpose, like complex math functions, or allowing you to control a turtle. For example, in _`turtle.forward(125)`_, the module is _`turtle`_.
 
 On Line 6, _`SCREEN = turtle.Screen()`_ creates a new window for your turtle program.
 
