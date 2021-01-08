@@ -46,7 +46,6 @@ Below are the key definitions for terms that we covered in Level 1. The definiti
 3. **F5**: This is a button at the top of your keyboard, and when you press it, it will run your code!
 4. **Comment**: Hashtags (this symbol: #) before a line of code will turn that line into a comment. A comment will not run when the program is executed. You can comment out some lines of code to test individual pieces of the program to see if they work, and find where your problems are.
 5. **Mapping**: Laying out the path, using code for the turtle character to follow to its destination.
-6. **Alternate**: This means another way to do something, in this case finding another path to Coda Kids Academy!
 6. **Run the Code** When you are ready to run the code, press F5 where you can see the turtle doing the movements that your wrote in your code.
 7. **Important Methods**:
     * **turtle.right**: moves the turtle to the right
@@ -61,6 +60,7 @@ Below are the key definitions for terms that we covered in Level 1. The definiti
 11. **Forward**: This is a method for the turtle character that tells it to move a certain amount of steps upwards on the y-axis.
 12. **Left**: This is a method for the turtle character that tells it to move a certain amount of steps to the left on the x-axis.
 13. **Right**: This is a method for the turtle character that tells it to move a certain amount of steps to the right on the x-axis.
+14. **Alternate**: This means another way to do something, in this case finding another path to Coda Kids Academy!
 
 # Hints on Writing Code
 
