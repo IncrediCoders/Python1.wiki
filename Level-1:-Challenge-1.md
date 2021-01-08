@@ -154,7 +154,7 @@ On Line 41, _`#TODO: Write more lines here to navigate the alternate route to sc
 
 On Line 42, _`#Cross the bridge and stay on the road!`_, it is giving you a hint to go over the bridge, and also setting the rule that you must stay on the road at all times.
 
-On Line 43, you should start with the first movement to accomplish the goal. A movement is turning a certain direction than going forward a certain number of pixels. Create a blank line in between each movement. 
+On Line 43, you should start with the first movement to accomplish the goal of this challenge. A movement is turning a certain direction than going forward a certain number of pixels. Create a blank line in between each movement. 
 
 For the first movement, you want to turn the turtle character to the right 90 degrees then move forward 105 pixels. 
 
