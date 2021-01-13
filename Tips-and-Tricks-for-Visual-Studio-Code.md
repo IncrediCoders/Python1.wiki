@@ -13,10 +13,9 @@ Here are some useful shortcuts to know for VSC:
 * Copy and Paste: `Ctrl + C` and `Ctrl + V`
 * Saving the file you are currently on: `Ctrl + S`
 * Saving all open files: `Ctrl + K S`
-* Start the debugger: `F5`
 * Delete line: `Ctrl + Shift + K`
-* Running a file (not in debug mode): F5
-     > For MacOS, add `Ctrl`
+* Running a file (not in debug mode): `F5`
+     > For MacOS: `Ctrl` + `F5`
 
 
 ### 2. Run Your Program
