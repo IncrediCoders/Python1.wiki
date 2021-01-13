@@ -24,7 +24,7 @@ In addition to using `F5` to run your code, there are other ways to do so.
  > <img src=https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/running_program_with_top_menu.png>
 
 * Right-clicking the file you want to run. 
- ? <img src=https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/run_program_from_file.png width=400>
+ > <img src=https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/run_program_from_file.png>
 
 > You can also set up specific debugging settings through the top menu.
 
