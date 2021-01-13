@@ -1,5 +1,5 @@
 This page has the following tips/tricks on using Visual Studio Code: 
-1. Keyboard Shortcuts
+1. [Keyboard Shortcuts[ (https://github.com/CodaKids/Python1/wiki/Tips-and-Tricks-for-Visual-Studio-Code#1-keyboard-shortcuts)
 2. Run Your Program
 3. Navigate Your Code
 4. Change Font Size
