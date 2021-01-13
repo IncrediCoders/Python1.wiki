@@ -16,13 +16,24 @@ Here are some useful shortcuts to know for VSC:
 * Start the debugger: `F5`
 * Delete line: `Ctrl + Shift + K`
 * Running a file (not in debug mode): F5
+> For MacOS, add `Ctrl`
+
 
 ### 2. Run Your Program
+In addition to using `F5` to run your code, there are other ways to do so.
+> Note: You might need to hold down or toggle function keys. 
+
+1. Run your program through the top menu. 
+
+2. Right-clicking the file you want to run. 
+
+> You can also set up specific debugging settings through the top menu.
 
 
 ### 3. Navigate Your Code
 
 ### 4. Change Font Size
+
 1. Click the gear icon on the bottom left corner of the VSC window and select **Settings**.
 > <img src=https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/settings_menu_2.png width=300>
 2. A settings page will open up and an option to change the font size should appear. 
@@ -42,3 +53,4 @@ Here are some useful shortcuts to know for VSC:
 ### 7. Additional Resources
 * Getting Started with VSC: https://code.visualstudio.com/learn/get-started/basics 
 * More About Extensions: https://code.visualstudio.com/learn/get-started/extensions 
+* More Tips and Trick in VSC: https://code.visualstudio.com/docs/getstarted/tips-and-tricks
