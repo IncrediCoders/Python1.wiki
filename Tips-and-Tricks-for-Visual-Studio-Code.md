@@ -26,7 +26,7 @@ In addition to using `F5` to run your code, there are other ways to do so.
 * Right-clicking the file you want to run and select *Run Python File in Terminal*.
  > <img src=https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/run_program_from_file.png width = 400>
 
-> You can also set up specific debugging settings through the top menu. Debugging is useful for finding errors in how your code runs rather than syntax errors. You can set breakpoints which is a tool for debugging. 
+You can also set up specific debugging settings through the top menu. Debugging is useful for finding errors in how your code runs rather than syntax errors. You can set breakpoints which is a tool for debugging. 
 
 ### 3. Navigate Your Code
 Scrolling through your code can be very time-consuming especially if you have written a lot of it or you do not remember exactly where a line of code is. There are a lot of ways to minimize navigating through a file: 
@@ -43,8 +43,10 @@ Scrolling through your code can be very time-consuming especially if you have wr
 
 * Navigating through Error and Warnings in your file: `Ctrl` + `Shift` + `M`
     * You can cycle through errors with `F8` or `Shift` + `F8`
-
-
+* Navigating History (the files you have opened) 
+    * Navigate entire history: `Ctrl + Tab`
+    * Navigate back a file: `Alt` + `Left`
+    * Navigate forward a file: `Alt` + `Right`  
 
 ### 4. Change Font Size
 If you have vision problems or want to make it easier to read your code, increasing your font size is very helpful. It can decrease potential eye strain and make reading more comfortable while you program.
