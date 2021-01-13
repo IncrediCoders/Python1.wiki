@@ -1,11 +1,11 @@
 This page has the following tips/tricks on using Visual Studio Code: 
-1. [Keyboard Shortcuts] (https://github.com/CodaKids/Python1/wiki/Tips-and-Tricks-for-Visual-Studio-Code#1-keyboard-shortcuts)
-2. [Run Your Program] (https://github.com/CodaKids/Python1/wiki/Tips-and-Tricks-for-Visual-Studio-Code#2-run-your-program)
-3. [Navigate Your Code] (https://github.com/CodaKids/Python1/wiki/Tips-and-Tricks-for-Visual-Studio-Code#3-navigate-your-code)
-4. [Change Font Size] (https://github.com/CodaKids/Python1/wiki/Tips-and-Tricks-for-Visual-Studio-Code#4-change-font-size)
-5. [Change Themes and Colors] (https://github.com/CodaKids/Python1/wiki/Tips-and-Tricks-for-Visual-Studio-Code#5-change-themes-and-colors)
-6. [Compare the Final Code] (https://github.com/CodaKids/Python1/wiki/Tips-and-Tricks-for-Visual-Studio-Code#6-compare-the-final-code)
-7. [Additional Resources] (https://github.com/CodaKids/Python1/wiki/Tips-and-Tricks-for-Visual-Studio-Code#7-additional-resources)
+1. [Keyboard Shortcuts](https://github.com/CodaKids/Python1/wiki/Tips-and-Tricks-for-Visual-Studio-Code#1-keyboard-shortcuts)
+2. [Run Your Program](https://github.com/CodaKids/Python1/wiki/Tips-and-Tricks-for-Visual-Studio-Code#2-run-your-program)
+3. [Navigate Your Code](https://github.com/CodaKids/Python1/wiki/Tips-and-Tricks-for-Visual-Studio-Code#3-navigate-your-code)
+4. [Change Font Size](https://github.com/CodaKids/Python1/wiki/Tips-and-Tricks-for-Visual-Studio-Code#4-change-font-size)
+5. [Change Themes and Colors](https://github.com/CodaKids/Python1/wiki/Tips-and-Tricks-for-Visual-Studio-Code#5-change-themes-and-colors)
+6. [Compare the Final Code](https://github.com/CodaKids/Python1/wiki/Tips-and-Tricks-for-Visual-Studio-Code#6-compare-the-final-code)
+7. [Additional Resources](https://github.com/CodaKids/Python1/wiki/Tips-and-Tricks-for-Visual-Studio-Code#7-additional-resources)
 
 ### 1. Keyboard Shortcuts
 Here are some useful shortcuts to know for VSC: 
