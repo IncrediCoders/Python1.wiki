@@ -30,7 +30,21 @@ In addition to using `F5` to run your code, there are other ways to do so.
 
 ### 3. Navigate Your Code
 Scrolling through your code can be very time-consuming especially if you have written a lot of it or you do not remember exactly where a line of code is. There are a lot of ways to minimize navigating through a file: 
+
+* To find keywords or phrases: `Ctrl` + `F`
+
 * Navigate to the beginning or end of your file: `Ctrl + Home` and `Ctrl + End`
+
+* Use the *Outline Panel* to jump to specific variables or functions in your file.
+
+* Use the `Page Down` and 'Page Up` (if your keyboard has them) to scroll through your code.
+
+* Hold `Alt` while scrolling for fast scrolling. It is 5x the normal speed.
+
+* Navigating through Error and Warnings in your file: `Ctrl` + `Shift` + `M`
+    * You can cycle through errors with `F8` or `Shift` + `F8`
+
+
 
 ### 4. Change Font Size
 If you have vision problems or want to make it easier to read your code, increasing your font size is very helpful. It can decrease potential eye strain and make reading more comfortable while you program.
