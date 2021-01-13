@@ -14,16 +14,15 @@ Here are some useful shortcuts to know for VSC:
 * Saving the file you are currently on: `Ctrl + S`
 * Saving all open files: `Ctrl + K S`
 * Delete line: `Ctrl + Shift + K`
-* Running a file (not in debug mode): `F5`
-     > For MacOS: `Ctrl` + `F5`
+* Running a file (not in debug mode): `Ctrl` + `F5`
 
 ### 2. Run Your Program
 In addition to using `F5` to run your code, there are other ways to do so.
 > Note: You might need to hold down or toggle function keys. 
 
-1. Run your program through the top menu. 
+* Run your program through the top menu. 
 
-2. Right-clicking the file you want to run. 
+* Right-clicking the file you want to run. 
 
 > You can also set up specific debugging settings through the top menu.
 
