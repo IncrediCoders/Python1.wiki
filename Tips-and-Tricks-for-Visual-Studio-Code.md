@@ -26,8 +26,7 @@ In addition to using `F5` to run your code, there are other ways to do so.
 * Right-clicking the file you want to run. 
  > <img src=https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/run_program_from_file.png width = 400>
 
-> You can also set up specific debugging settings through the top menu.
-
+> You can also set up specific debugging settings through the top menu. Debugging is useful for finding errors in how your code runs rather than syntax errors. You can set breakpoints which is a tool for debugging. 
 
 ### 3. Navigate Your Code
 Scrolling through your code can be very time-consuming especially if you have written a lot of it or you do not remember exactly where a line of code is. There are a lot of ways to minimize navigating through a file: 
