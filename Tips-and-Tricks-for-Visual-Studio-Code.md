@@ -16,7 +16,7 @@ Here are some useful shortcuts to know for VSC:
 * Start the debugger: `F5`
 * Delete line: `Ctrl + Shift + K`
 * Running a file (not in debug mode): F5
-> For MacOS, add `Ctrl`
+     > For MacOS, add `Ctrl`
 
 
 ### 2. Run Your Program
