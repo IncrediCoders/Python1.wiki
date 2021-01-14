@@ -16,7 +16,7 @@ Here are some useful shortcuts to know for VSC:
 * Delete line: `Ctrl + Shift + K`
 * Running a file (not in debug mode): `Ctrl + F5`
 
-### 2. Run Your Program
+# 2. Run Your Program
 In addition to using `F5` to run your code, there are other ways to do so.
 > Note: You might need to hold down or toggle function keys. 
 
@@ -28,7 +28,7 @@ In addition to using `F5` to run your code, there are other ways to do so.
 
 You can also set up specific debugging settings through the top menu. Debugging is useful for finding errors in how your code runs rather than syntax errors. You can set breakpoints which is a tool for debugging. 
 
-### 3. Navigate Your Code
+# 3. Navigate Your Code
 Scrolling through your code can be very time-consuming especially if you have written a lot of it or you do not remember exactly where a line of code is. There are a lot of ways to navigating through a single file or many files: 
 
 * To find keywords or phrases: `Ctrl + F`
@@ -56,7 +56,7 @@ Scrolling through your code can be very time-consuming especially if you have wr
     * You can also click the X near the top right corner of the Panel to close it. Use `Ctrl + J` to open it back up again.
 > <img src=https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/open_panel.png width=700>
 
-### 4. Change Font Size
+# 4. Change Font Size
 If you have vision problems or want to make it easier to read your code, increasing your font size is very helpful. It can decrease potential eye strain and make reading more comfortable while you program.
 
 1. Click the gear icon on the bottom left corner of the VSC window and select **Settings**.
@@ -64,7 +64,7 @@ If you have vision problems or want to make it easier to read your code, increas
 2. A settings page will open up and an option to change the font size should appear. 
 > <img src=https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/settings_page.png width=800>
 
-### 5. Change Themes and Colors
+# 5. Change Themes and Colors
 There are many reasons why you would want to change the theme or colors of VSC. If you have visual problems like colorblindness or color sensitivity, changing the theme to have special colors can make it easier to work in VSC. You can also change your theme based on your personal preference. Some people like to leave VSC as its standard dark theme while others change it to its light theme. It depends on what you want! 
 
 1. Click the gear icon on the bottom left and select the **Color Theme** option. 
@@ -75,7 +75,7 @@ There are many reasons why you would want to change the theme or colors of VSC. 
  
 * If you would like to have a different theme, you can download many other themes through the VS Marketplace for free. 
 
-### 6. View Your Code 
+# 6. View Your Code 
 There are several reasons why you would want to view your code in different ways. Sometimes you want to be able to reference two different sections of your code at the same time. Or maybe you want to have multiple files visible so you can compare them. 
 
 **For Viewing in the Same File:**
@@ -89,7 +89,7 @@ This will open up a separate editor of your file.
 2. Click the tab with the name of your file you want to move. Drag the file into the area you would like. There should be a highlighted gray rectangle to show you where it will be displayed. You can move files left/right or up/down from each other. You can view multiple files this way. 
 > <img src=https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/viewing_multiple_files.png width=700>
 
-### 7. Additional Resources
+# 7. Additional Resources
 * Getting Started with VSC: https://code.visualstudio.com/learn/get-started/basics 
 * More About Extensions: https://code.visualstudio.com/learn/get-started/extensions 
 * More Tips and Trick in VSC: https://code.visualstudio.com/docs/getstarted/tips-and-tricks
