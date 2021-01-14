@@ -71,6 +71,7 @@ There are many reasons why you would want to change the theme or colors of VSC. 
 There are several reasons why you would want to view your code in different ways. Sometimes you want to be able to reference two different sections of your code at the same time. Or maybe you want to have multiple files visible so you can compare them. 
 
 **For Viewing in the Same File:**
+
 Side-by-Side Editing: `Ctrl + \`
 > <img src=https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/side_by_side_editing.png width=700>
 
