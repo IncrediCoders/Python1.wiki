@@ -50,9 +50,9 @@ Scrolling through your code can be very time-consuming especially if you have wr
     * Navigate forward a file: `Alt + Right`  
 
 * Collapsing and Expanding the Left Navigation Bar: `Ctrl + B`
-    * Alternatively you can click on the icon of whichever bar is open.
+    * Alternatively, you can click on the icon to open or close it.
 
-*Closing and Opening the Bottom Panel: `Ctrl + J`
+* Closing and Opening the Bottom Panel: `Ctrl + J`
     * You can also click the X near the top right corner of the Panel to close it. Use `Ctrl + J` to open it back up again.
 > <img src=https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/open_panel.png width=400>
 
