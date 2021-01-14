@@ -35,7 +35,7 @@ Scrolling through your code can be very time-consuming especially if you have wr
 
 * Navigate to the beginning or end of your file: `Ctrl + Home` and `Ctrl + End`
 
-* Use the *Outline Panel* to jump to specific variables or functions in your file.
+* Use the **Outline Panel** to jump to specific variables or functions in your file.
 
 * Use the `Page Down` and 'Page Up` (if your keyboard has them) to scroll through your code.
 
@@ -63,7 +63,7 @@ There are many reasons why you would want to change the theme or colors of VSC. 
  > <img src=https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/settings_menu.png width=300>
 
 2. A list will appear. Pick the theme that suits your needs. Once you click on the theme, it will automatically be applied.
- > <img src=https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/color_theme_list.png width=700>
+ > <img src=https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/color_theme_list.png width=500>
  
 * If you would like to have a different theme, you can download many other themes through the VS Marketplace for free. 
 
