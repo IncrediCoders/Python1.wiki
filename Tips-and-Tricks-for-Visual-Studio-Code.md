@@ -16,6 +16,8 @@ Here are some useful shortcuts to know for VSC:
 * Delete line: `Ctrl + Shift + K`
 * Running a file (not in debug mode): `Ctrl + F5`
 
+***
+
 ### 2. Run Your Program
 In addition to using `F5` to run your code, there are other ways to do so.
 > Note: You might need to hold down or toggle function keys. 
