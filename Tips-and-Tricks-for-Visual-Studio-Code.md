@@ -4,7 +4,7 @@ This page has the following tips/tricks on using Visual Studio Code:
 3. [Navigate Your Code](https://github.com/CodaKids/Python1/wiki/Tips-and-Tricks-for-Visual-Studio-Code#3-navigate-your-code)
 4. [Change Font Size](https://github.com/CodaKids/Python1/wiki/Tips-and-Tricks-for-Visual-Studio-Code#4-change-font-size)
 5. [Change Themes and Colors](https://github.com/CodaKids/Python1/wiki/Tips-and-Tricks-for-Visual-Studio-Code#5-change-themes-and-colors)
-6. [Compare the Final Code](https://github.com/CodaKids/Python1/wiki/Tips-and-Tricks-for-Visual-Studio-Code#6-compare-the-final-code)
+6. [View Code](https://github.com/CodaKids/Python1/wiki/Tips-and-Tricks-for-Visual-Studio-Code#6-compare-the-final-code)
 7. [Additional Resources](https://github.com/CodaKids/Python1/wiki/Tips-and-Tricks-for-Visual-Studio-Code#7-additional-resources)
 
 ### 1. Keyboard Shortcuts
@@ -67,7 +67,11 @@ There are many reasons why you would want to change the theme or colors of VSC. 
  
 * If you would like to have a different theme, you can download many other themes through the VS Marketplace for free. 
 
-### 6. Compare the Final Code
+### 6. View Code 
+There are several reasons why you would want to view your code in different ways. Sometimes you want to be able to view two different sections of your code at the same time as a reference. Or maybe you want to have multiple files of code visible to compare them. 
+
+Side-by-Side Editing (in the same file): `Ctrl + \`
+
 
 ### 7. Additional Resources
 * Getting Started with VSC: https://code.visualstudio.com/learn/get-started/basics 
