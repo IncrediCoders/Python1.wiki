@@ -68,14 +68,16 @@ There are many reasons why you would want to change the theme or colors of VSC. 
 * If you would like to have a different theme, you can download many other themes through the VS Marketplace for free. 
 
 ### 6. View Your Code 
-There are several reasons why you would want to view your code in different ways. Sometimes you want to be able to view two different sections of your code at the same time as a reference. Or maybe you want to have multiple files of code visible to compare them. 
+There are several reasons why you would want to view your code in different ways. Sometimes you want to be able to reference two different sections of your code at the same time. Or maybe you want to have multiple files visible so you can compare them. 
 
 Side-by-Side Editing (in the same file): `Ctrl + \`
+> <img src=https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/side_by_side_editing.png width=700>
+
 
 For Viewing Different Files: 
 1. Open the files you want to view. 
 2. Click the tab with the name of your file you want to move. Drag the file into the area you would like. There should be a highlighted gray rectangle to show you where it will be displayed. You can move files left/right or up/down from each other. You can view multiple files this way. 
-
+> <img src=https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/viewing_multiple_files.png width=700>
 
 ### 7. Additional Resources
 * Getting Started with VSC: https://code.visualstudio.com/learn/get-started/basics 
