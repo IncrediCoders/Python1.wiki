@@ -220,3 +220,12 @@ In addition to this Help page and the instructions for our Level 2 challenges, w
 
 * **[Level 2: Rewards](https://github.com/CodaKids/Python1/wiki/Level-2:-Rewards)** - If you completed the Class Introductions project that we talked about, then I set up this page to act as a reward. You can see some illustrations of me and learn more about who I am! You'll also find the Apple Award digital download, to show off your accomplishment!
 
+## Level 3
+
+After you're completely done with Level 2 (did you do the challenges?), then it's time to move on to Level 3! While you read through Level 3 in your book, you can check out the resources from Mrs. Codala, as she teaches you how to build the Classroom Quiz program:
+
+* [Level 3: Classroom Quiz: All Online Resources](https://github.com/CodaKids/Python1/wiki/Level-3:-Classroom-Quiz:-All-Online-Resources)
+
+I hope you had fun learning about class introductions! This is something that is very important for all of the future levels! Enjoy!
+
+-- Mrs. Scratcher
