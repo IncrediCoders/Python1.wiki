@@ -4,7 +4,7 @@ This page has the following tips/tricks on using Visual Studio Code:
 3. [Navigate Your Code](https://github.com/CodaKids/Python1/wiki/Tips-and-Tricks-for-Visual-Studio-Code#3-navigate-your-code)
 4. [Change Font Size](https://github.com/CodaKids/Python1/wiki/Tips-and-Tricks-for-Visual-Studio-Code#4-change-font-size)
 5. [Change Themes and Colors](https://github.com/CodaKids/Python1/wiki/Tips-and-Tricks-for-Visual-Studio-Code#5-change-themes-and-colors)
-6. [View Your Code](https://github.com/CodaKids/Python1/wiki/Tips-and-Tricks-for-Visual-Studio-Code#6-view-your-code)
+6. [Compare Your Code](https://github.com/CodaKids/Python1/wiki/Tips-and-Tricks-for-Visual-Studio-Code#6-compare-your-code)
 7. [Additional Resources](https://github.com/CodaKids/Python1/wiki/Tips-and-Tricks-for-Visual-Studio-Code#7-additional-resources)
 
 # 1. Keyboard Shortcuts
