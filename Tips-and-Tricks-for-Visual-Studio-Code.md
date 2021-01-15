@@ -85,11 +85,11 @@ There are many reasons why you would want to change the theme or colors of VSC. 
 * If you would like to have a different theme, you can download many other themes through the VS Marketplace for free. 
 
 # 6. Compare Your Code
-There are several reasons why you would want to view your code in different ways. Sometimes you want to be able to reference two different sections of your code at the same time. Or maybe you want to have multiple files visible so you can compare them. 
+There are several reasons why you would want to compare your code in different ways. Sometimes you want to be able to reference two different sections of your code at the same time. Or maybe you want to have multiple files visible so you can compare them. 
 
-### View the Same File:
+### Compare the Same File:
 
-Side-by-Side Editing: `Ctrl + \`
+Side-by-Side Editing: `Ctrl + \` 
 This will open up a separate editor of your file. 
 > <img src=https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/side_by_side_editing.png width=700>
 
