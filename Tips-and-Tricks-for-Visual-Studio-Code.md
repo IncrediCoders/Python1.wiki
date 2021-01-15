@@ -45,7 +45,7 @@ Scrolling through your code can be very time-consuming. You might have written a
 
 * Use the **Outline Panel** to jump to specific variables or functions in your file.
 
-* Use the `Page Down` and `Page Up` (if your keyboard has them) to scroll through your code.
+* Use the `Page Down` and `Page Up` keys (if your keyboard has them) to scroll through your code.
 
 * Hold `Alt` while scrolling for fast scrolling. It is 5x the normal speed.
 
