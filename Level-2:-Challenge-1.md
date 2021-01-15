@@ -212,6 +212,8 @@ Next, you can take on Level 2, Challenge 2! This is a challenge where you do not
 
 In addition to this Help page and the instructions for our Level 2 challenges, we also have Online Articles, a Learning Quiz, an Unplugged Activity, and a Rewards article:
 
+* **[Level 2: Help](https://github.com/CodaKids/Python1/wiki/Level-2:-Help)** - This page helps you complete the instructions in the book, in case you get stuck.
+
 * **[Level 2: Online Articles](https://github.com/CodaKids/Python1/wiki/Level-2:-Online-Articles)** - I made you a list of different web pages I found, which will help you learn more about creating Class Introudctions. 
 
 * **[Level 2: Learning Quiz](https://github.com/CodaKids/Python1/wiki/Level-2:-Learning-Quiz)** - I wrote some questions in case you want to quiz yourself about what you learned. Or you can teach others and quiz them!
