@@ -68,7 +68,7 @@ Below are the key definitions for terms that we covered in Level 1. The definiti
 My instructions got a little trickier as we went through Level 1 in the book. Eventually, I asked you to write your own code. This section gives you some hints on how to write your code!
 
 1. **Turn to its left**:
-First, you want to think about what method from the imported turtle module you want to use (`.left()`, `.right()`, `.forward()`, etc...). Next, think about what turning to the left means as far as the number that you put in the parentheses from the method that you used in the first part.
+First, you want to think about what method from the imported turtle module you want to use (`.left()`, `.right()`, `.forward()`, etc...). Next, think about what turning to the left means. What is the number that you put in the parentheses, for the method that you used in the first part?
 
 2. **Go forward 150 steps**:
 First you want to again think about what method from the imported turtle module you want to use (.left(), .right(), .forward(), etc...). Next, you are given how many steps the turtle character should go, refer back to the first movement and where you put the "150" to get the turtle character to move and to move in the right direction.
