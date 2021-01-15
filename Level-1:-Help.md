@@ -1,9 +1,9 @@
 Hello! This page will help you, in case you get stuck while programming your Turtle Map (that I showed you during our car ride). Here are the different sections on this page, which are all built out to help you become a Turtle Map expert:
-1. **[Opening Your Files in Visual Studio](https://github.com/CodaKids/Python1/wiki/Level-1:-Help#opening-your-files-in-visual-studio)** - Learn how to open Turtle Map in Visual Studio Code.
-2. **[Play the Game](https://github.com/CodaKids/Python1/wiki/Level-1:-Help#play-the-game)** - Run the complete Turtle Map program, to see what the final version looks like (after you go through the instructions).
-3. **[Glossary of Terms](https://github.com/CodaKids/Python1/wiki/Level-1:-Help#glossary-of-terms)** - This list goes through the my instructions I sent you, and it explains every term and idea in depth, one topic at a time, as I bring it up in the book!
-4. **[Hints on Writing Code](https://github.com/CodaKids/Python1/wiki/Level-1:-Help#hints-on-writing-code)** - Eventually, in the book, I ask you to write your own code. Still stuck? Well, here are some hints on how to write the code!
-5. **[Final Code](https://github.com/CodaKids/Python1/wiki/Level-1:-Help#the-final-code)** - After you're done, it might not work the way you expected, or it might not work the same as our version (see [Play the Game](https://github.com/CodaKids/Python1/wiki/Level-1:-Help#play-the-game)). Check out my code to see what you missed! IMPORTANT: Please don't cheat yourself! Finish the game first!
+1. **[Opening Your Files in Visual Studio](https://github.com/CodaKids/Python1/wiki/Level-1:-Help#1-opening-your-files-in-visual-studio)** - Learn how to open Turtle Map in Visual Studio Code.
+2. **[Play the Game](https://github.com/CodaKids/Python1/wiki/Level-1:-Help#2-play-the-game)** - Run the complete Turtle Map program, to see what the final version looks like (after you go through the instructions).
+3. **[Glossary of Terms](https://github.com/CodaKids/Python1/wiki/Level-1:-Help#3-glossary-of-terms)** - This list goes through the my instructions I sent you, and it explains every term and idea in depth, one topic at a time, as I bring it up in the book!
+4. **[Hints on Writing Code](https://github.com/CodaKids/Python1/wiki/Level-1:-Help#4-hints-on-writing-code)** - Eventually, in the book, I ask you to write your own code. Still stuck? Well, here are some hints on how to write the code!
+5. **[Final Code](https://github.com/CodaKids/Python1/wiki/Level-1:-Help#5-the-final-code)** - After you're done, it might not work the way you expected, or it might not work the same as our version (see [Play the Game](https://github.com/CodaKids/Python1/wiki/Level-1:-Help#play-the-game)). Check out my code to see what you missed! IMPORTANT: Please don't cheat yourself! Finish the game first!
 
 # 1. Opening Your Files in Visual Studio
 
