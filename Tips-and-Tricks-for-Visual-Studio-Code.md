@@ -19,13 +19,15 @@ Here are some useful shortcuts to know for VSC:
 * Running a file (not in debug mode): `Ctrl + F5`
 
 # 2. Run Your Program
-In addition to using `F5` to run your code, there are other ways to do so.
-> Note: You might need to hold down or toggle function keys. 
+In addition to using `F5` to run your code, there are other ways to do so. 
+> Note: You might need to hold down or toggle function (Fn) keys. 
+
+* Click the green triangle button in the upper right.
 
 * Run your program through the top menu. 
  > <img src=https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/running_program_with_top_menu.png width = 700>
 
-* Right-clicking the file you want to run and select *Run Python File in Terminal*.
+* Right-click the file you want to run, and select *Run Python File in Terminal*.
  > <img src=https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/run_program_from_file.png width = 400>
 
 You can also set up specific debugging settings through the top menu. Debugging is useful for finding errors in how your code runs rather than syntax errors. In the settings, you can set breakpoints which is one tool for debugging. 
