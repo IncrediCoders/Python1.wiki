@@ -62,7 +62,7 @@ Scrolling through your code can be very time-consuming. You might have written a
 
 * Close and Open the Bottom Panel: `Ctrl + J`
     * You can also click the X near the top-right corner of the Panel to close it. Use `Ctrl + J` to open it back up again.
-> <img src=https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/open_panel.png width=700>
+    > <img src=https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/open_panel.png width=700>
 
 # 4. Change Font Size
 If you have vision problems or want to make it easier to read your code, increasing your font size is very helpful. It can decrease potential eye strain and make reading more comfortable while you program.
