@@ -8,27 +8,27 @@ Here are the different sections on this page to help you out with your Class Int
 1. **[Glossary of Terms](https://github.com/CodaKids/Python1/wiki/Level-2:-Help#glossary-of-terms)** - This list goes through the my instructions I sent you, and it explains every term and idea in depth, one topic at a time, as I bring it up in the book!
 1. **Hints on Writing Code** - Eventually, in the book, I ask you to write your own code. Still stuck? Well, here are some hints on how to write the code!
 1. **Final Code** - After you're done, it might not work the way you expected, or it might not work the same as our version (see Play the Game). Check out my code to see what you missed! IMPORTANT: Please don't cheat yourself! Finish the game first!
-1. **Next Steps** - Take on the two extra challenges to add to your Turtle Map program and learn more about Turtle Graphics and Loops! I also provided some related articles to read, a quiz to show you what you learned, an unplugged activity, and a rewards page to celebrate your achievement! Then it's on to Level 2: Class Introductions.
 
-# Play the Game
+# 1. Play the Game
 
 [To fill out this section, based on Level 1]
 
-# Glossary of Terms
+# 2. Glossary of Terms
 
 Let's start with some definitions so that you know what all the words mean, that I've been telling you during class:
 
 1. **Variable**: A variable in Python is like a drawer in which you can put stuff and take or change the value later. For example, we put Annie's class introduction into the **text_annie_conda** variable.
-2. **Import**: Importing files that give us our gaming functions at the beginning of the Python file is to set up the environment (for example, our font size, console size, and so on). In our **ClassIntorudctions_Solution.py** file, we import some code from the **init.py** file on Line 1, and on Line 2, we import **pygame** to get our gaming functions.
+2. **Import**: Importing files that give us our gaming functions, at the beginning of the Python file is to set up the environment (for example, our font size, console size, and so on). In our **ClassIntroductions.py** file, we import some code from the **init.py** file on Line 1. On Line 2, we import **pygame** to get our gaming functions.
+2. **Import**: At the beginning of our Python file, we import files that give us our gaming functions and set up the environment (for example, our font size, console size, and so on). In our **ClassIntroductions.py** file, we import some code from the **init.py** file on Line 1. On Line 2, we import **pygame** to get our gaming functions.
 3. **Important variables**:
    * **current_character**: The person who is currently giving their introduction.
    * **current_text**: The introduction.
    * **event.type**: The keyboard event type, like pygame.QUIT and pygame.KEYDOWN. This tracks whether you're pressing the ESC key to quit the game or one of the number keys to select a classmate.
-   * **event.key**: The keyboard event to select the classmate you want to talk. We first use this variable on Line 44. For example, if you press 1 on the keyboard, you select Annie Conda's introduction, and the 1 key gets captured into this variable.
+   * **event.key**: You use the keyboard event to select the classmate you want to talk. We first use this variable on Line 44. For example, if you press 1 on the keyboard, you select Annie Conda's introduction, and the 1 key gets captured into this variable.
 4. **Select the different classmates**:
-   * **event.key==pygame.K_1**: Choose Annie Conda by using the #1 key
-   * **event.key==pygame.K_2**: Choose Bayo Wolf by using the #2 key
-   * **event.key==pygame.K_3**: Choose Grafika Turtle by using the #3 key
+   * **event.key==pygame.K_1**: Choose Annie Conda by using the #1 key.
+   * **event.key==pygame.K_2**: Choose Bayo Wolf by using the #2 key.
+   * **event.key==pygame.K_3**: Choose Grafika Turtle by using the #3 key.
 5. **Topic**:
 6. **Variables**:
 7. **File Drawer**:
@@ -49,14 +49,13 @@ Let's start with some definitions so that you know what all the words mean, that
 22. **Init/initialization**:
 23. **Remove**:
 
-
-# Hints on Writing Code
+# 3. Hints on Writing Code
 
 My instructions get a little trickier as we go through Level 2 in the book. Eventually, I ask you to write your own code. This section gives you some hints on how to write your code!
 
 [Fill in more hints on the pages where you're directed to write the code yourself.]
 
-# The Final Code
+# 4. The Final Code
 
 I included a solution file for Level 2: Class Introductions. This file has all the code filled in, so if you run into any issues with your code (for example, if it doesn't compile/run, or if something isn't working correctly in your program), then you can take a look at the final code file to see what you did differently:
 
