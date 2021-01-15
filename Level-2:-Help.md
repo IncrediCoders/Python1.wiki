@@ -46,11 +46,14 @@ I included a solution file for Level 2: Class Introductions. This file has all t
 
 # Next Steps
 
-[Similar to Level 1, but for Level 2]
+Next, you can take on the two extra challenges to add to your Class Introductions program and learn more! When you're done, you can move on to Level 3, the Classroom Quiz!
 
 ## Take the Challenges!
 
-[Similar to Level 1, but for Level 2]
+1. **[Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-1:-Challenge-1):** Map an alternate route to IncrediCoders Academy. This time, you'll cross the bridge, over the lake. Be sure to stay on the road!
+
+2. **[Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-1:-Challenge-2):** Use loops to go back and forth between my house and the school, five times. (Paul's father, Monty, has to keep going back because Paul keeps forgetting his school supplies.)
+
 
 ## More Level 2 Resources
 
