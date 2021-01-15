@@ -65,7 +65,7 @@ Below are the key definitions for terms that we covered in Level 1. The definiti
 
 # 4. Hints on Writing Code
 
-My instructions get a little trickier as we go through Level 1 in the book. Eventually, I ask you to write your own code. This section gives you some hints on how to write your code!
+My instructions got a little trickier as we went through Level 1 in the book. Eventually, I asked you to write your own code. This section gives you some hints on how to write your code!
 
 1. **Turn to its left**:
 First, you want to think about what method from the imported turtle module you want to use (`.left()`, `.right()`, `.forward()`, etc...). Next, think about what turning to the left means as far as the number that you put in the parentheses from the method that you used in the first part.
