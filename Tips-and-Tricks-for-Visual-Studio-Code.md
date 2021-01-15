@@ -103,3 +103,14 @@ This will open up a separate editor of your file.
 * Getting Started with VSC: https://code.visualstudio.com/learn/get-started/basics 
 * More About Extensions: https://code.visualstudio.com/learn/get-started/extensions 
 * More Tips and Trick in VSC: https://code.visualstudio.com/docs/getstarted/tips-and-tricks
+
+# Next Steps
+
+If you're still getting your system set up for the book:
+* [Install Visual Studio Code, Python, and Pygame](https://github.com/CodaKids/Python1/wiki/IncrediCoders:-Install-Visual-Studio,-Python,-and-Pygame).
+* [Load the IncrediCoders files into Visual Studio Code](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files).
+* [Try the IncrediCoders Games](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games).
+
+If you're ready to get help on Level 1, head to [Level 1: Help](https://github.com/CodaKids/Python1/wiki/Level-1:-Help). See all the Level 1 articles at [Level 1: Turtle Map: All Online Resources](https://github.com/CodaKids/Python1/wiki/Level-1:-Turtle-Map:-All-Online-Resources).
+
+You can also go back to the main page, [IncrediCoders: Python Adventures - All Online Resources](https://github.com/CodaKids/Python1/wiki).
