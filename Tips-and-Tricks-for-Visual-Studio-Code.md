@@ -74,9 +74,9 @@ If you have vision problems or want to make it easier to read your code, increas
 > <img src=https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/settings_page.png width=800>
 
 # 5. Change Themes and Colors
-There are many reasons why you would want to change the theme or colors of VSC. If you have visual problems like colorblindness or color sensitivity, changing the theme to have special colors can make it easier to work in VSC. You can also change your theme based on your personal preference. Some people like to leave VSC as its standard dark theme while others change it to its light theme. It depends on what you want! 
+There are many reasons why you would want to change the theme or colors of VSC. If you have visual challenges, like colorblindness or color sensitivity, changing the theme to special colors can make it easier to work in VSC. You can also change your theme, based on your personal preference. Some people like to leave VSC as its standard dark theme, while others change it to its light theme. It depends on what you want! 
 
-1. Click the gear icon on the bottom left and select the **Color Theme** option. 
+1. Click the gear icon on the bottom left, and then select the **Color Theme** option. 
  > <img src=https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/settings_menu.png width=300>
 
 2. A list will appear. Pick the theme that suits your needs. Once you click on the theme, it will automatically be applied.
