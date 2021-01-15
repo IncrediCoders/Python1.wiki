@@ -24,6 +24,8 @@ In addition to using `F5` to run your code, there are other ways to do so.
 > Note: You might need to hold down or toggle function (Fn) keys. 
 
 * Click the green triangle button in the upper right.
+ > <img src=https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/GreenTriangle.png width = 400>
+
 
 * Run your program through the top menu. 
  > <img src=https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/running_program_with_top_menu.png width = 700>
