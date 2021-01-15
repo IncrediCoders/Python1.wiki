@@ -4,13 +4,12 @@ Hello! This page will help you, in case you get stuck while programming your Tur
 3. **[Glossary of Terms](https://github.com/CodaKids/Python1/wiki/Level-1:-Help#glossary-of-terms)** - This list goes through the my instructions I sent you, and it explains every term and idea in depth, one topic at a time, as I bring it up in the book!
 4. **[Hints on Writing Code](https://github.com/CodaKids/Python1/wiki/Level-1:-Help#hints-on-writing-code)** - Eventually, in the book, I ask you to write your own code. Still stuck? Well, here are some hints on how to write the code!
 5. **[Final Code](https://github.com/CodaKids/Python1/wiki/Level-1:-Help#the-final-code)** - After you're done, it might not work the way you expected, or it might not work the same as our version (see [Play the Game](https://github.com/CodaKids/Python1/wiki/Level-1:-Help#play-the-game)). Check out my code to see what you missed! IMPORTANT: Please don't cheat yourself! Finish the game first!
-6. **[Next Steps](https://github.com/CodaKids/Python1/wiki/Level-1:-Help#next-steps)** - Take on the two extra challenges to add to your Turtle Map program and learn more about Turtle Graphics and Loops! I also provided some related articles to read, a quiz to show you what you learned, an unplugged activity, and a rewards page to celebrate your achievement! Then it's on to Level 2: Class Introductions.
 
-# Opening Your Files in Visual Studio
+# 1. Opening Your Files in Visual Studio
 
 You should already have all your **Level1** files loaded into Visual Studio Code. For the full instructions on how to do this, please read [Load the IncrediCoders Files](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files).
 
-# Play the Game
+# 2. Play the Game
 
 Well, **Turtle Map** is a program, not a game. But you can run the program to see what the finished program looks like, before you build it (or while you're building it). You can see the full instructions on how to download and run the program at [Try the IncrediCoders Games](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games). 
 
@@ -19,7 +18,7 @@ Here are the downloads to run the Level 1 program - Turtle Map:
 * [[Turtle Map for Mac |https://1drv.ms/u/s!AizbfB7o6NaBc3aJiLQQnT98MVk?e=tkw0Ji]]
 
 
-# Glossary of Terms
+# 3. Glossary of Terms
 
 Each programming language talks to the computer in a different way (much like how C-3PO is the only one who can understand R2-D2). That's called the syntax, which is the set of rules that the Python programming language uses to communicate with the computer. This glossary helps explain each of the Python code statements in depth, and then we also define more general terms that will be useful to you, when learning how to write code.
 
@@ -64,7 +63,7 @@ Below are the key definitions for terms that we covered in Level 1. The definiti
 27. **Right**: This is a method for the turtle character that tells it to move a certain amount of steps to the right on the x-axis.
 28. **Alternate**: This means another way to do something, in this case finding another path to Coda Kids Academy!
 
-# Hints on Writing Code
+# 4. Hints on Writing Code
 
 My instructions get a little trickier as we go through Level 1 in the book. Eventually, I ask you to write your own code. This section gives you some hints on how to write your code!
 
@@ -82,7 +81,7 @@ Refer back to the second movement (Go forward 150 steps). The code will be the s
 
 Congratulations! You have successfully mapped our route to IncrediCoders Academy!
 
-# The Final Code
+# 5. The Final Code
 
 I included a solution file for Level 1: Turtle Map. This file has all the code filled in, so if you run into any issues with your code (for example, if it doesn't compile/run, or if something isn't working correctly in your program), then you can take a look at the final code file to see what you did differently:
 
