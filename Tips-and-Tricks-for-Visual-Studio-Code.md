@@ -90,6 +90,7 @@ There are several reasons why you would want to compare your code in different w
 ### Compare the Same File:
 
 Side-by-Side Editing: `Ctrl + \` 
+
 This will open up a separate editor of your file. 
 > <img src=https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/side_by_side_editing.png width=700>
 
