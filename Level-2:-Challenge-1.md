@@ -189,3 +189,34 @@ On Line 90,
 On Line 91,
 
 On Line 92,
+
+You did it! You created the 14 class introductions!
+
+# The Final Code
+
+I included a solution file for Level 2, Challenge 1. This file has all the code filled in, so if you run into any issues with your code (for example, if it doesn't compile/run, or if something isn't working correctly in your program), then you can take a look at the final code file to see what you did differently:
+
+* [Class Introductions Challenge 1 - Solution file](https://github.com/CodaKids/Python1/blob/master/Solutions/Level2/ClassIntroductionsChallenge1_Solution.py)
+
+> **IMPORTANT:** Please don't cheat yourself! Finish the game first!
+
+# Next Steps
+
+## Take the Next Challenge!
+
+Next, you can take on Level 2, Challenge 2! Using an if/else ladder, put text and images into a Python list.
+
+* [Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-2:-Challenge-2) 
+
+## More Level 2 Resources
+
+In addition to this Help page and the instructions for our Level 2 challenges, we also have Online Articles, a Learning Quiz, an Unplugged Activity, and a Rewards article:
+
+* **[Level 2: Online Articles](https://github.com/CodaKids/Python1/wiki/Level-2:-Online-Articles)** - I made you a list of different web pages I found, which will help you learn more about creating Class Introudctions. 
+
+* **[Level 2: Learning Quiz](https://github.com/CodaKids/Python1/wiki/Level-2:-Learning-Quiz)** - I wrote some questions in case you want to quiz yourself about what you learned. Or you can teach others and quiz them!
+
+* **[Level 2: Unplugged Activity](https://github.com/CodaKids/Python1/wiki/Level-2:-Unplugged-Activity)** - I wrote this page with more details than what you saw in the book. In this game, you'll have one person act as the developer, and one person act as the variable where the developer choose a noun for the variable to say in the story that they tell!
+
+* **[Level 2: Rewards](https://github.com/CodaKids/Python1/wiki/Level-2:-Rewards)** - If you completed the Class Introductions project that we talked about, then I set up this page to act as a reward. You can see some illustrations of me and learn more about who I am! You'll also find the Apple Award digital download, to show off your accomplishment!
+
