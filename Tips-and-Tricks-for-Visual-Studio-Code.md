@@ -52,16 +52,16 @@ Scrolling through your code can be very time-consuming. You might have written a
 * Navigate through Error and Warnings in your file: `Ctrl + Shift + M`
     * You can cycle through errors with `F8` or `Shift + F8`
 
-* Navigating History (the files you have opened) 
-    * Navigate entire history: `Ctrl + Tab`
+* Navigating History (the files you have opened):
+    * Navigate the entire history: `Ctrl + Tab`
     * Navigate back a file: `Alt + Left`
     * Navigate forward a file: `Alt + Right`  
 
-* Collapsing and Expanding the Left Navigation Bar: `Ctrl + B`
+* Collapse and Expand the Left Navigation Bar: `Ctrl + B`
     * Alternatively, you can click on the icon to open or close it.
 
-* Closing and Opening the Bottom Panel: `Ctrl + J`
-    * You can also click the X near the top right corner of the Panel to close it. Use `Ctrl + J` to open it back up again.
+* Close and Open the Bottom Panel: `Ctrl + J`
+    * You can also click the X near the top-right corner of the Panel to close it. Use `Ctrl + J` to open it back up again.
 > <img src=https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/open_panel.png width=700>
 
 # 4. Change Font Size
