@@ -40,6 +40,9 @@ Below are the key definitions for terms that we covered in Level 1. The definiti
 1. **turtle.penup() and turtle.pendown()**: _`turtle.penup()`_ lifts the character off of the screen. That way, when it is moved, it does not draw a line from its current location to wherever it is being moved to. _`turtle.pendown()`_ puts the turtle character back on the screen. Then, when the turtle is moved, it draws a line from its current location to wherever it is being moved to.
 2. **Syntax**: Syntax is the correct way to write code--just like proper spelling and grammar is the correct way to write English. If your syntax is correct, the code you write will be read by the computer, and your instructions will be executed (your code runs like expected). However, if the syntax does not match exactly as the Python language expects it, then the program may not execute your code in the way that you wanted. You might get errors that you've got to fix.
 3. **X and Y Coordinates**: X and Y coordinates are the directions that you can move the turtle character. Y coordinates move up (a positive Y coordinate number) and down (a negative number). Likewise, X coordinates move left (a negative X coordinate number) and right (a positive number).
+
+<img src="https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/XY%20coordinates-L1C1.jpeg" width=500>
+
 3. **Axis**: This is the graph that the turtle character moves on, with a y-direction (up and down) and an x-direction (left to right).
 3. **setx() and sety()**: The method _`setx`_ represents the position of the turtle to the left and right. The method _`sety`_ represents the up and down position of the turtle. Think of it like a graph with an X and Y axis, where X is the horizontal position and Y is the vertical position. Or, like on a map of the world, where X is latitude and Y is longitude.
 3. **F5**: This is a button at the top of your keyboard, and when you press it, it will run your code!
