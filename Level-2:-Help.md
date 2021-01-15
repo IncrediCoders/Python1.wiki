@@ -73,6 +73,6 @@ After you're completely done with Level 2 (did you do the challenges?), then it'
 
 * [Level 3: Classroom Quiz: All Online Resources](https://github.com/CodaKids/Python1/wiki/Level-3:-Classroom-Quiz:-All-Online-Resources)
 
-I hope you had fun learning about class introductions! This is something that is very important for all of the future levels! Enjoy
+I hope you had fun learning about class introductions! This is something that is very important for all of the future levels! Enjoy!
 
 -- Mrs. Scratcher
