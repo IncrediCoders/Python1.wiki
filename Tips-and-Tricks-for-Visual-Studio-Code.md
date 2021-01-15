@@ -37,6 +37,7 @@ You can also set up specific debugging settings through the top menu. Debugging 
 
 # 3. Navigate Your Code
 Scrolling through your code can be very time-consuming. You might have written a lot of code, or you might not remember exactly where a line of code is. There are a lot of ways to navigate through a single file or many files: 
+> **NOTE:** If you are on MacOS, replace Ctrl with Cmd.
 
 * To find keywords or phrases: `Ctrl + F`
 
