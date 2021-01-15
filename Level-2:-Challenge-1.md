@@ -204,7 +204,7 @@ I included a solution file for Level 2, Challenge 1. This file has all the code 
 
 ## Take the Next Challenge!
 
-Next, you can take on Level 2, Challenge 2! Using an if/else ladder, put text and images into a Python list.
+Next, you can take on Level 2, Challenge 2! This is a challenge where you do not use an if/else ladder, and instead put text and images into a Python list.
 
 * [Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-2:-Challenge-2) 
 
