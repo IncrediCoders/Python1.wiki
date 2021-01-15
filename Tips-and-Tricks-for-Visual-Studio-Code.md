@@ -34,7 +34,7 @@ In addition to using `F5` to run your code, there are other ways to do so.
 You can also set up specific debugging settings through the top menu. Debugging is useful for finding errors in how your code runs. In the settings, you can set breakpoints, which is one tool for debugging. 
 
 # 3. Navigate Your Code
-Scrolling through your code can be very time-consuming especially if you have written a lot of it or you do not remember exactly where a line of code is. There are a lot of ways to navigating through a single file or many files: 
+Scrolling through your code can be very time-consuming. You might have written a lot of code, or you might not remember exactly where a line of code is. There are a lot of ways to navigate through a single file or many files: 
 
 * To find keywords or phrases: `Ctrl + F`
 
