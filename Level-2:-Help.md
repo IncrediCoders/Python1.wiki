@@ -29,6 +29,26 @@ Let's start with some definitions so that you know what all the words mean, that
    * **event.key==pygame.K_1**: Choose Annie Conda by using the #1 key
    * **event.key==pygame.K_2**: Choose Bayo Wolf by using the #2 key
    * **event.key==pygame.K_3**: Choose Grafika Turtle by using the #3 key
+5. **Topic**:
+6. **Variables**:
+7. **File Drawer**:
+8. **Open**:
+9. **Replace**:
+10. **Inside**:
+11. **Project**:
+12. **Main Variables**:
+13. **`current_character`**:
+14. **`current_text`**:
+15. **Describe**:
+16. **Switch**:
+17. **Change**:
+18. **Image**:
+19. **Text**:
+20. **.PNG**:
+21. **Functions**:
+22. **Init/initialization**:
+23. **Remove**:
+
 
 # Hints on Writing Code
 
