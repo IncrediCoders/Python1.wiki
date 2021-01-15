@@ -49,8 +49,8 @@ Scrolling through your code can be very time-consuming. You might have written a
 
 * Hold `Alt` while scrolling for fast scrolling. It is 5x the normal speed.
 
-* Navigating through Error and Warnings in your file: `Ctrl + Shift + M`
-    * You can cycle through errors with `F8` or Shift + F8`
+* Navigate through Error and Warnings in your file: `Ctrl + Shift + M`
+    * You can cycle through errors with `F8` or `Shift + F8`
 
 * Navigating History (the files you have opened) 
     * Navigate entire history: `Ctrl + Tab`
