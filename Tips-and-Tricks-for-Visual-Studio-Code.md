@@ -17,7 +17,14 @@ Here are some useful shortcuts to know for VSC:
 * Saving all open files: `Ctrl + K S`
 * Delete line: `Ctrl + Shift + K`
 * Running a file (not in debug mode): `Ctrl + F5`
-> Note: Mac also uses `Ctrl + F5` and not Cmd. 
+* View command suggestions: `?`
+* Move a line up or down: `Alt + Up` or `Alt + Down`
+* Code reformatting: 
+      * Currently selected source code: `Ctrl + K` `Ctrl + F`
+      * Whole document format: `Shift + Alt + F`
+
+If you would like to learn more keyboard shortcuts:
+* 
 
 # 2. Run Your Program
 In addition to using `F5` to run your code, there are other ways to do so. 
