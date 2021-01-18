@@ -23,7 +23,7 @@ Here are some useful shortcuts to know for VSC:
    * Currently selected source code: `Ctrl + K` `Ctrl + F`
    * Whole document format: `Shift + Alt + F`
 
-If you would like to learn more keyboard shortcuts:
+### Accessing more keyboard shortcuts:
 * Displays a list of keyboard shortcuts: `Ctrl + Shift + P`
 * Download the keyboard shortcut reference sheet for your platform: 
    * [macOS](https://code.visualstudio.com/shortcuts/keyboard-shortcuts-macos.pdf)
