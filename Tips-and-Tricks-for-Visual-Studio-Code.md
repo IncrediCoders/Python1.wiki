@@ -27,8 +27,8 @@ If you would like to learn more keyboard shortcuts:
 * Displays a list of keyboard shortcuts: `Ctrl + Shift + P`
 * Download the keyboard shortcut reference sheet for your platform: 
    * [macOS](https://code.visualstudio.com/shortcuts/keyboard-shortcuts-macos.pdf)
-   * [Windows] (https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf)
-   * [Linux] (https://code.visualstudio.com/shortcuts/keyboard-shortcuts-linux.pdf)
+   * [Windows](https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf)
+   * [Linux](https://code.visualstudio.com/shortcuts/keyboard-shortcuts-linux.pdf)
 
 # 2. Run Your Program
 In addition to using `F5` to run your code, there are other ways to do so. 
