@@ -79,7 +79,7 @@ Scrolling through your code can be very time-consuming. You might have written a
 # 4. Change Font Size
 If you have vision problems or want to make it easier to read your code, increasing your font size is very helpful. It can decrease potential eye strain and make reading more comfortable while you program.
 
-1. Click the gear icon on the bottom left corner of the VSC window and select **Settings**.
+1. Click the gear icon on the bottom-left corner of the VSC window and select **Settings**.
 
    > <img src=https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/settings_menu_2.png width=300>
 
@@ -111,7 +111,7 @@ This will open up a separate editor of your file.
 ### View Different Files:
 1. Open the files you want to view. 
 2. Click the tab with the name of your file you want to move. Drag the file into the area you would like. There should be a highlighted gray rectangle to show you where it will be displayed. You can move files left/right or up/down from each other. You can view multiple files this way. 
-> <img src=https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/viewing_multiple_files.png width=700>
+   > <img src=https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/viewing_multiple_files.png width=700>
 
 # 7. Additional Resources
 * Getting Started with VSC: https://code.visualstudio.com/learn/get-started/basics 
