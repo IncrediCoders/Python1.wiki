@@ -8,7 +8,7 @@ This page includes the following tips/tricks on using Visual Studio Code:
 7. [Additional Resources](https://github.com/CodaKids/Python1/wiki/Tips-and-Tricks-for-Visual-Studio-Code#7-additional-resources)
 
 # 1. Keyboard Shortcuts
-Keyboard shortcuts can make you more efficient when you're using Visual Studio Code. It saves time and helps you do more with just your keyboard.
+Keyboard shortcuts can make you more efficient when you're using Visual Studio Code (VSC). It saves time and helps you do more with just your keyboard.
 
 Here are some useful shortcuts to know for VSC: 
 > **NOTE:** If you are on MacOS, replace Ctrl with Cmd.
