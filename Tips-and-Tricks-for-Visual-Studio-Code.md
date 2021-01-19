@@ -110,7 +110,8 @@ This will open up a separate editor of your file.
 
 ### View Different Files:
 1. Open the files you want to view. 
-2. Click the tab with the name of your file you want to move. Drag the file into the area you would like. There should be a highlighted gray rectangle to show you where it will be displayed. You can move files left/right or up/down from each other. You can view multiple files this way. 
+2. Click the tab with the name of your file you want to move. Drag the file into the area you would like. There should be a highlighted gray rectangle to show you where it will be displayed. You can move files left/right or up/down from each other. You can view multiple files this way.
+
    > <img src=https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/viewing_multiple_files.png width=700>
 
 # 7. Additional Resources
