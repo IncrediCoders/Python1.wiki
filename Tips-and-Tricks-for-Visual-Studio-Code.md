@@ -108,7 +108,7 @@ Side-by-Side Editing: `Ctrl + \`
 This will open up a separate editor of your file. 
 > <img src=https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/side_by_side_editing.png width=700>
 
-### View Different Files:
+### Compare Different Files:
 1. Open the files you want to view. 
 2. Click the tab with the name of your file you want to move. Drag the file into the area you would like. There should be a highlighted gray rectangle to show you where it will be displayed. You can move files left/right or up/down from each other. You can view multiple files this way.
 
