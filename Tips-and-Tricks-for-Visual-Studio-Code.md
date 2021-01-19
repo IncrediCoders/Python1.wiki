@@ -19,7 +19,7 @@ Here are some useful shortcuts to know for VSC:
 * Running a file (not in debug mode): `Ctrl + F5`
 * View command suggestions: `?`
 * Move a line up or down: `Alt + Up` or `Alt + Down`
-* Code reformatting: 
+* Code reformatting (like indenting the code properly): 
    * Currently selected source code: `Ctrl + K` `Ctrl + F`
    * Whole document format: `Shift + Alt + F`
 
