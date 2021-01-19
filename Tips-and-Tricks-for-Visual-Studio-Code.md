@@ -35,14 +35,14 @@ In addition to using `F5` to run your code, there are other ways to do so.
 > Note: You might need to hold down or toggle function (Fn) keys. 
 
 * Click the green triangle button in the upper right.
- > <img src=https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/GreenTriangle.png width = 400>
+  > <img src=https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/GreenTriangle.png width = 400>
 
 
 * Run your program through the top menu. 
- > <img src=https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/running_program_with_top_menu.png width = 700>
+  > <img src=https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/running_program_with_top_menu.png width = 700>
 
 * Right-click the file you want to run, and select *Run Python File in Terminal*.
- > <img src=https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/run_program_from_file.png width = 400>
+  > <img src=https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/run_program_from_file.png width = 400>
 
 You can also set up specific debugging settings through the top menu. Debugging is useful for finding errors in how your code runs. In the settings, you can set breakpoints, which is one tool for debugging. 
 
