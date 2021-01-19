@@ -80,8 +80,11 @@ Scrolling through your code can be very time-consuming. You might have written a
 If you have vision problems or want to make it easier to read your code, increasing your font size is very helpful. It can decrease potential eye strain and make reading more comfortable while you program.
 
 1. Click the gear icon on the bottom left corner of the VSC window and select **Settings**.
+
    > <img src=https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/settings_menu_2.png width=300>
+
 2. A settings page will open up and an option to change the font size should appear. Under **Editor: Font Size**, change the font size number to a larger number.
+
    > <img src=https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/settings_page.png width=800>
 
 # 5. Change Themes and Colors
