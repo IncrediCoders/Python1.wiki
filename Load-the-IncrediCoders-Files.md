@@ -13,7 +13,7 @@ All the files for IncrediCoders are on GitHub. It's free, and you do not need a 
 You'll open the zipped file differently, depending on your operating system. 
 
 **For Microsoft Windows computers:**
-   1. Open Windows Explorer, and find the file.
+   1. Open File Explorer, and find the file.
    2. Right-click the zipped file, and either click **Extract Files** or **Open With** Windows Explorer (and then copy and paste the contents into a new folder). 
 
 **For Apple Mac computers:**
