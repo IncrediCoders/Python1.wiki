@@ -14,7 +14,7 @@ You'll open the zipped file differently, depending on your operating system.
 
 **For Microsoft Windows computers:**
    1. Open File Explorer, and find the file.
-   2. Right-click the zipped file, and either click **Extract Files** or **Open With** Windows Explorer (and then copy and paste the contents into a new folder). 
+   2. Right-click the zipped file, and either click **Extract Files** or **Open With** File Explorer (and then copy and paste the contents into a new folder).
 
 **For Apple Mac computers:**
    1. Find the file in the Mac Finder window.
