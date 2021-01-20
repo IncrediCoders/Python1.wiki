@@ -83,7 +83,7 @@ If you have vision problems or want to make it easier to read your code, increas
 
    > <img src=https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/settings_menu_2.png width=300>
 
-2. A settings page will open up and an option to change the font size should appear. Under **Editor: Font Size**, change the font size number to a larger number.
+2. A settings page will open up, and an option to change the font size should appear. Under **Editor: Font Size**, change the font size number to a larger number.
 
    > <img src=https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/settings_page.png width=800>
 
