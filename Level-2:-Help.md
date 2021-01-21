@@ -4,7 +4,7 @@ You'll want to make sure that your Level 2 files are loaded in Visual Studio Cod
 
 Here are the different sections on this page to help you out with your Class Introductions:
 
-1. **Play the Game** - Run the complete Turtle Map program, to see what the final version looks like (after you go through the instructions).
+1. **[Play the Game](https://github.com/CodaKids/Python1/wiki/Level-2:-Help#1-play-the-game)** - Run the complete Turtle Map program, to see what the final version looks like (after you go through the instructions).
 1. **[Glossary of Terms](https://github.com/CodaKids/Python1/wiki/Level-2:-Help#glossary-of-terms)** - This list goes through the my instructions I sent you, and it explains every term and idea in depth, one topic at a time, as I bring it up in the book!
 1. **Hints on Writing Code** - Eventually, in the book, I ask you to write your own code. Still stuck? Well, here are some hints on how to write the code!
 1. **Final Code** - After you're done, it might not work the way you expected, or it might not work the same as our version (see Play the Game). Check out my code to see what you missed! IMPORTANT: Please don't cheat yourself! Finish the game first!
