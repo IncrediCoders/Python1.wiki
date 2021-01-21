@@ -11,7 +11,7 @@ Here are the different sections on this page to help you out with your Class Int
 
 # 1. Play the Game
 
-[To fill out this section, based on Level 1]
+In this game we will create an introduction program for our class (called class introductions). The class introductions include an image of our characters and a piece of text next to it to describe the character. Characters are your classmates and we introduce each character in one page. We have 12 students in our class, so our class introductions will have 12 pages.
 
 # 2. Glossary of Terms
 
