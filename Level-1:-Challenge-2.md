@@ -12,7 +12,7 @@ On Line 6, _`SCREEN = turtle.Screen()`_ creates a new window for your turtle pro
 
 On Line 7, _`SCREEN.title("Mapster Spacebook")`_ sets the title name ("Mapster Spacebook") for the window that we created in the last line of code.
 
-On Line 8, _`SCREEN.setup(1280, 800)`_ sets the size of the window that we made in the code from Line 6.
+On Line 8, _`SCREEN.setup(1280, 800)`_ sets the size of the window that we made in the code from Line 6. 1280 x 800 represent the pixels that determine the size of the window.
 
 On Line 9, _`SCREEN.bgpic(get_file("Assets/Background.gif"))`_ sets up our background image on the window. This image shows the map of the roads that you'll use, to move the turtle from my house to the school.
 
