@@ -100,230 +100,77 @@ On Line 51, _`current_text = text_annie_conda`_
 On Line 52, _`if event.key == pygame.K_2:`_
 
 On Line 53, _`current_character = bayo_wolf`_
-                _`current_text = text_bayo_wolf`_
-            _`if event.key == pygame.K_3:`_
-                _`current_character = grafika_turtle`_
-                _`current_text = text_grafika_turtle`_
-            _`if event.key == pygame.K_4:`_
-                _`current_character = intelli_scents`_
-                _`current_text = text_intelli_scents`_
-            _`if event.key == pygame.K_5:`_
-                _`current_character = java_lynn`_
-                _`current_text = text_java_lynn `_
-            _`if event.key == pygame.K_6:`_
-                _`current_character = captain_javo`_
-                _`current_text = text_captain_javo`_
-            _`if event.key == pygame.K_7:`_
-                _`current_character = jitter_bug`_
-                _`current_text = text_jitter_bug`_
-            _`if event.key == pygame.K_8:`_
-                _`current_character = paul_python`_
-                _`current_text = text_paul_python`_
-            _`if event.key == pygame.K_9:`_
-                _`current_character = quackintosh`_
-                _`current_text = text_quackintosh`_
-            _`if event.key == pygame.K_0:`_
-                _`current_character = sb_turtle`_
-                _`current_text = text_sb_turtle`_
-            _`if event.key == pygame.K_q:`_
-                _`current_character = sidewinder`_
-                _`current_text = text_sidewinder`_
-            _`if event.key == pygame.K_w:`_
-                _`current_character = syntax_turtle`_
-                _`current_text = text_syntax_turtle`_
-            _`#TODO: Add the if statements for RAM & ROM and Amphib Ian here`_
+
+On Line 54, _`current_text = text_bayo_wolf`_
+
+On Line 55, _`if event.key == pygame.K_3:`_
+
+On Line 56, _`current_character = grafika_turtle`_
+
+On Line 57, _`current_text = text_grafika_turtle`_
+
+On Line 58, _`if event.key == pygame.K_4:`_
+
+On Line 59, _`current_character = intelli_scents`_
+
+On Line 60, _`current_text = text_intelli_scents`_
+
+On Line 61, _`if event.key == pygame.K_5:`_
+
+On Line 62, _`current_character = java_lynn`_
+
+On Line 63, _`current_text = text_java_lynn `_
+
+On Line 64, _`if event.key == pygame.K_6:`_
+
+On Line 65, _`current_character = captain_javo`_
+
+On Line 66, _`current_text = text_captain_javo`_
+
+On Line 67, _`if event.key == pygame.K_7:`_
+
+On Line 68, _`current_character = jitter_bug`_
+
+On Line 69, _`current_text = text_jitter_bug`_
+
+On Line 70, _`if event.key == pygame.K_8:`_
+
+On Line 71, _`current_character = paul_python`_
+
+On Line 72, _`current_text = text_paul_python`_
+
+On Line 73, _`if event.key == pygame.K_9:`_
+
+On Line 74, _`current_character = quackintosh`_
+
+On Line 75, _`current_text = text_quackintosh`_
+
+On Line 76, _`if event.key == pygame.K_0:`_
+
+On Line 77, _`current_character = sb_turtle`_
+
+On Line 78, _`current_text = text_sb_turtle`_
+
+On Line 79, _`if event.key == pygame.K_q:`_
+
+On Line 80, _`current_character = sidewinder`_
+
+On Line 81, _`current_text = text_sidewinder`_
+
+On Line 82, _`if event.key == pygame.K_w:`_
+
+On Line 83, _`current_character = syntax_turtle`_
+
+On Line 84, _`current_text = text_syntax_turtle`_
+
+On Line 85, _`#TODO: Add the if statements for RAM & ROM and Amphib Ian here`_
 
             
             
             
             
             
-_`pygame.quit()`_
-
-
-On Line 1,
-
-On Line 2,
-
-On Line 3,
-
-On Line 4,
-
-On Line 5,
-
-On Line 6, 
-
-On Line 7,
-
-On Line 8,
-
-On Line 9,
-
-On Line 10,
-
-On Line 11,
-
-On Line 12,
-
-On Line 13,
-
-On Line 14,
-
-On Line 15,
-
-On Line 16,
-
-On Line 17,
-
-On Line 18,
-
-On Line 19, 
-
-On Line 20,
-
-On Line 21,
-
-On Line 22,
-
-On Line 23,
-
-On Line 24,
-
-On Line 25,
-
-On Line 26,
-
-On Line 27,
-
-On Line 28,
-
-On Line 29, 
-
-On Line 30,
-
-On Line 31,
-
-On Line 32,
-
-On Line 33,
-
-On Line 34,
-
-On Line 35, 
-
-On Line 36, 
-
-On Line 37,
-
-On Line 38,
-
-On Line 39,
-
-On Line 40,
-
-On Line 41,
-
-On Line 42,
-
-On Line 43,
-
-On Line 44,
-
-On Line 45,
-
-On Line 46,
-
-On Line 47,
-
-On Line 48,
-
-On Line 49,
-
-On Line 50,
-
-On Line 51,
-
-On Line 52,
-
-On Line 53,
-
-On Line 54,
-
-On Line 55,
-
-On Line 56,
-
-On Line 57,
-
-On Line 58,
-
-On Line 59,
-
-On Line 60,
-
-On Line 61, 
-
-On Line 62,
-
-On Line 63,
-
-On Line 64,
-
-On Line 65,
-
-On Line 66,
-
-On Line 67,
-
-On Line 68,
-
-On Line 69,
-
-On Line 70,
-
-On Line 71,
-
-On Line 72,
-
-On Line 73,
-
-On Line 74,
-
-On Line 75,
-
-On Line 76,
-
-On Line 77,
-
-On Line 78,
-
-On Line 79,
-
-On Line 80,
-
-On Line 81,
-
-On Line 82,
-
-On Line 83,
-
-On Line 84,
-
-On Line 85,
-
-On Line 86,
-
-On Line 87,
-
-On Line 88,
-
-On Line 89,
-
-On Line 90,
-
-On Line 91,
-
-On Line 92,
+On Line 92, _`pygame.quit()`_
 
 You did it! You created the 14 class introductions!
 
