@@ -4,7 +4,7 @@ In this challenge, your goal is to go back and forth between Grafika's house and
 
 # Explaining the Code
 
-On Line 2, _`from init import *`_ imports the **init.py** file (which grabs the files from your folder)
+On Line 2, _`from init import *`_ imports in the code from the **init.py** file. The code in that file grabs the files from your folder. In other levels, the import files will have more lines of code in them.
 
 On Line 3, _`import turtle`_ brings in the _`turtle`_ module, which includes a lot of code you can use (called methods). For example, you can tell the turtle which direction to go in (and how far to go), you can set the color and shape of the turtle, etc. 
 
