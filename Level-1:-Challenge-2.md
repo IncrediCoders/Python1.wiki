@@ -8,23 +8,25 @@ On Line 2, _`from init import *`_ imports in the code from the **init.py** file.
 
 On Line 3, _`import turtle`_ brings in the _`turtle`_ module, which includes a lot of code you can use (called methods). For example, you can tell the turtle which direction to go in (and how far to go), you can set the color and shape of the turtle, etc. 
 
-On Line 6, _`SCREEN = turtle.Screen()`_ creates a new window for your turtle program.
+On Line 6, _`SCREEN = turtle.Screen()`_ creates a new window for your turtle program. In this case, _`SCREEN`_ is a variable that we are initializing. We put the function _`turtle.Screen()`_ into the variable _`SCREEN`_. Let's review what a variable is.
+
+> ### Variable
+>   
+> A variable is a storage location (kind of like a drawer) that's given a specific name (such as _`SCREEN`_, in this example). A variable contains a known or unknown quantity of information, which is referred to as a value. For example, it could be a number or a string, which is a bunch of text in quotes (like, "Grafika is great at explaining things"). Or it could be other code, like another variable or a function (which is how we're using it).
+
+Now let me explain what we mean when we say that we're initializing a variable.
+
+> ### Initialize
+>   
+> To initialize means to set the value of a variable to something that starts the operation, in case we're constructing the loop. For example, in a loop we use a variable to track which pass of the loop we're on (such as the third time through). 
 
 On Line 7, _`SCREEN.title("Mapster Spacebook")`_ sets the title name ("Mapster Spacebook") for the window that we created in the last line of code.
 
 On Line 8, _`SCREEN.setup(1280, 800)`_ sets the size of the window that we made in the code from Line 6. 1280 x 800 represent the pixels that determine the size of the window.
 
-On Line 9, _`SCREEN.bgpic(get_file("Assets/Background.gif"))`_ sets up our background image on the window. This image shows the map of the roads that you'll use, to move the turtle from my house to the school.
+On Line 9, _`SCREEN.bgpic(get_file("Assets/Background.gif"))`_ sets up our background image on the window. This image shows the map of the roads that you'll use, to move the turtle back and forth, from my house to the school (we'll be making five trips).
 
-> ### Variables
->   
-> A variable is a storage location paired with an associated symbolic name, which contains some known or unknown quantity of information referred to as a value.
-
-> ### Initialize
->   
-> To initialize means to set the value of a variable to something that starts the operation, in case constructing the loop.  
-
-To review, here are Lines 6-9, which set up the window, the title of the window, set the size of the window, and put the background image in the window:
+To review, here are Lines 6-9 again, which set up the window, the title of the window, set the size of the window, and put the background image in the window:
 
 > `SCREEN = turtle.Screen()`
 
