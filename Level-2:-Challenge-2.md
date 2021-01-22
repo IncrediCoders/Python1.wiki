@@ -2,41 +2,41 @@ Let's begin your second challenge for Level 2!
 
 In this challenge, instead of using an if/else ladder, you'll put the text and images into a Python list!
 
-On Line 1, _`from init import * #Gives us many helpful functions`_
+On Line 1, _`from init import * #Gives us many helpful functions`_, like in Level 1, it initializes the functions that will be used throughout this project.
 
-On Line 3, _`#Loads the background and images`_
+On Line 3, _`#Loads the background and images`_, this is a comment as it has a "#" before the text, which means it is describing what will happen in the next lines which is loading the background and images.
 
-On Line 4, _`background = load_file("Assets/Background.png")`_
+On Line 4, _`background = load_file("Assets/Background.png")`_, loads the background picture into the project.
 
-On Line 5, _`annie_conda = load_file("Assets/AnnieConda.png")`_
+On Line 5, _`annie_conda = load_file("Assets/AnnieConda.png")`_, loads the picture of the character Annie Conda into the project.
 
-On Line 6, _`bayo_wolf = load_file("Assets/BayoWolf.png")`_
+On Line 6, _`bayo_wolf = load_file("Assets/BayoWolf.png")`_, loads the picture of the character Bayo Wolf into the project.
 
-On Line 7, _`grafika_turtle = load_file("Assets/GrafikaTurtle.png")`_
+On Line 7, _`grafika_turtle = load_file("Assets/GrafikaTurtle.png")`_, loads the picture of the character Grafika Turtle into the project.
 
-On Line 8, _`intelli_scents = load_file("Assets/IntelliScents.png")`_
+On Line 8, _`intelli_scents = load_file("Assets/IntelliScents.png")`_, loads the picture of the character Intelli Scents into the project.
 
-On Line 9, _`java_lynn = load_file("Assets/JavaLynn.png")`_
+On Line 9, _`java_lynn = load_file("Assets/JavaLynn.png")`_, loads the picture of the character Java Lynn into the project.
 
-On Line 10, _`captain_javo = load_file("Assets/CaptainJavo.png")`_
+On Line 10, _`captain_javo = load_file("Assets/CaptainJavo.png")`_, loads the picture of the character Captain Javo into the project.
 
-On Line 11, _`jitter_bug = load_file("Assets/JitterBug.png")`_
+On Line 11, _`jitter_bug = load_file("Assets/JitterBug.png")`_, loads the picture of the character Jitter Bug into the project.
 
-On Line 12, _`paul_python = load_file("Assets/PaulPython.png")`_
+On Line 12, _`paul_python = load_file("Assets/PaulPython.png")`_, loads the picture of the character Paul Python into the project.
 
-On Line 13, _`quackintosh = load_file("Assets/Quackintosh.png")`_
+On Line 13, _`quackintosh = load_file("Assets/Quackintosh.png")`_, loads the picture of the character Quackintosh into the project.
 
-On Line 14, _`sb_turtle = load_file("Assets/SBTurtle.png")`_
+On Line 14, _`sb_turtle = load_file("Assets/SBTurtle.png")`_, loads the picture of the character SB Turtle into the project.
 
-On Line 15, _`sidewinder = load_file("Assets/SideWinder.png")`_
+On Line 15, _`sidewinder = load_file("Assets/SideWinder.png")`_, loads the picture of the character Side Winder into the project.
 
-On Line 16, _`syntax_turtle = load_file("Assets/SyntaxTurtle.png")`_
+On Line 16, _`syntax_turtle = load_file("Assets/SyntaxTurtle.png")`_, loads the picture of the character Syntax Turtle into the project.
 
-On Line 17, ram_rom = load_file("Assets/RAMROM.png")
+On Line 17, ram_rom = load_file("Assets/RAMROM.png"), loads the picture of the character RAM ROM into the project.
 
-On Line 18, amphib_ian = load_file("Assets/AmphibIan.png")
+On Line 18, amphib_ian = load_file("Assets/AmphibIan.png"), loads the picture of the character Amphib Ian into the project.
 
-On Line 20, _`#Stores the character text into the variables`_
+On Line 20, _`#Stores the character text into the variables`_ is another commented line with the "#" before the text that describes that the next lines will store the character text into the variables.
 
 On Line 21, _`text_annie_conda  = "Hello! I'm Annie Conda. \nI come from Sanfran-Hissco, Cowlifornia. I've done a little coding. My favorite musician is Justin Timbersnake. I'm also partial to Hissy Elliott. My favorite Pigxar movie is Rattle-toulle. I love to make trivia games and word games. "`_
 
