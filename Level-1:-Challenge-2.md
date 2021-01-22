@@ -38,17 +38,17 @@ To review, here are Lines 6-9 again, which set up the window, the title of the w
 
 # Moving the Turtle
 
-On Line 12, _`turtle.shape("turtle")`_ creates a new turtle character using the code from the imported turtle class.
+On Line 12, _`turtle.shape("turtle")`_ creates a new turtle character using the code from the imported _`turtle`_ class.
 
-On Line 13, _`turtle.color("green")`_ changes the color of the turtle character created in the code from line twelve to green using the code from the imported turtle class.
+On Line 13, _`turtle.color("green")`_ changes the color of the turtle character that you created in the code from Line 12. We change it to green using the code that we got from the imported _`turtle`_ class.
 
 On Line 16, _`turtle.penup()`_ lifts the pen off the window so when it is moved, it does not create any lines on the window.
 
-On Line 17, _`turtle.setx(460)`_ sets the x position of the turtle character created in the code from Line 12to 460 pixels.
+On Line 17, _`turtle.setx(460)`_ sets the x position of the turtle character that we created in the code from Line 12. The position is set to 460 pixels (to the right of the middle of the window).
 
-On Line 18, _`turtle.sety(-275)`_ sets the y position of the turtle character created in the code from Line 12 to -275 pixels.
+On Line 18, _`turtle.sety(-275)`_ sets the y position of the turtle character that we created in the code from Line 12. The position is set to -275 pixels (below the middle of the window). Together, Lines 17 and 18 place the turtle at my turtle house!
 
-On Line 19, _`turtle.pendown()`_ puts the pen back down on the window and when it is moved, and will create a line from its current location to its next locaton.
+On Line 19, _`turtle.pendown()`_ puts the pen back down on the window, so that when it is moved, it will create a straight line from its current location to its next location.
 
 To review, here are Lines 12-19 that edit and move the sprite:
 
