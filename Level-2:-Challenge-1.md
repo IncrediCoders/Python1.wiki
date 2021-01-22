@@ -41,7 +41,7 @@ On Line 17, _`#TODO: Add the images for RAM & ROM and Amphib Ian here`_, directs
 On Line 21, _`#Stores the character text into the variables`_, is another commented line with the "#" before the text that describes that the next lines will store the character text into the variables.
 
 On Line 22, _`text_annie_conda  = "Hello! I'm Annie Conda. \nI come from Sanfran-Hissco, Cowlifornia. I've done a little coding. My favorite musician is
- Justin Timbersnake. I'm also partial to Hissy Elliott. My favorite Pigxar movie is Rattle-toulle. I love to make trivia games and word games. "`_, stores the character text of Annie Conda into the variable for Annie Conda's character image.
+Justin Timbersnake. I'm also partial to Hissy Elliott. My favorite Pigxar movie is Rattle-toulle. I love to make trivia games and word games. "`_, stores the character text of Annie Conda into the variable for Annie Conda's character image.
 
 On Line 23, _`text_bayo_wolf  = "I'm Bayo Wolf, from Little Squawk, Barkansas. I'm the best at SpaceWars and great at Mega Mechs in my Grendel mech. My favorite movies are The Dogfather, Jurassic Bark, Citizen Canine, and Stall Wars: The Empire Strikes Cats. My top actors are Brad Pitbull, Howly Berry, and Sandra Bulldog. "`_, stores the character text of Bayo Wolf into the variable for Bayo Wolf's character image.
 
@@ -61,7 +61,7 @@ On Line 30, _`text_quackintosh = "Hello. I'm Quackintosh, from nearby Bill-view,
 
 On Line 31, _`text_sb_turtle = "Hey. I'm SB Turtle, from New-ark, Moo Jersey. My top actresses are Shelly Long and Zooey Deshell. I'm a founding member of the Shell Scouts, and my favorite programming language is Microsoft Small Basic. Oh, and I grow into a giant monster, but that's for a different book. "`_
 
-On Line 32_`text_sidewinder = "I'm SideWinder, from Salt-Snake City, Mewtah. I'm the best at SpaceWars, despite what Bayo thinks. My favorite movie is Snakes on a Glider, my favorite actor is Sylvester Stallion, and my favorite musician is Nine-Inch Snails. Jitter Bug has good taste. "`_, stores the character text of Side Winder into the variable for Side Winder's character image.
+On Line 32, _`text_sidewinder = "I'm SideWinder, from Salt-Snake City, Mewtah. I'm the best at SpaceWars, despite what Bayo thinks. My favorite movie is Snakes on a Glider, my favorite actor is Sylvester Stallion, and my favorite musician is Nine-Inch Snails. Jitter Bug has good taste. "`_, stores the character text of Side Winder into the variable for Side Winder's character image.
 
 On Line 33, _`text_syntax_turtle = "What's up? Syntax Turtle in the house. I'm from here, Red-Mutt, with my twin sis Grafika. My favorite actress is Natalie Porkman, and my favorite artist is Lizardnardo Da Vinci. My top games are \"Skate and Fly\" and Porkymon, and I'm looking forward to making a Codu Kids card game! "`_, stores the character text of Syntax Turtle into the variable for Syntax Turtle's character image.
 
