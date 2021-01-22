@@ -11,8 +11,15 @@ Here are the different sections on this page to help you out with your Class Int
 
 # 1. Play the Game
 
-In this game we will create an introduction program for our class (called class introductions). The class introductions include an image of our characters and a piece of text next to it to describe the character. Characters are your classmates and we introduce each character in one page. We have 12 students in our class, so our class introductions will have 12 pages.
+In this game we will create an introduction program for our class (called class introductions). The class introductions include an image of our characters and a piece of text next to it to describe the character. Characters are your classmates and we introduce each character in one page. Our class introductions will have 12 pages, one for each student. In Challenge 1, you'll add two more students (total 14 introduction pages).
 
+You can run the program to see what the finished program looks like, before you build it (or while you're building it). You can see the full instructions on how to download and run the program at [Try the IncrediCoders Games](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games).
+
+Here are the downloads to run the Level 2 program - Class Introductions:
+
+* [Class Introductions for Windows](https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21118&authkey=AE3dq4Op2DCBxWs)
+* [Class Introductions for Mac](https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21116&authkey=AHzWO8xlVkFwqgA)
+ 
 # 2. Glossary of Terms
 
 Let's start with some definitions so that you know what all the words mean, that I've been telling you during class:
