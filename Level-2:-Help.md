@@ -58,7 +58,16 @@ Let's start with some definitions so that you know what all the words mean, that
 
 My instructions get a little trickier as we go through Level 2 in the book. Eventually, I ask you to write your own code. This section gives you some hints on how to write your code!
 
-[Fill in more hints on the pages where you're directed to write the code yourself.]
+In this section your goal is to write code by writing the keys for the following:
+
+* Java Lynn-5
+* Captain Javo-6
+* Jitter Bug-7
+* Paul Python-8
+* Quackintosh-9
+* SB Turtle-0
+* Side Winder-q
+* Syntax Turtle-w
 
 # 4. The Final Code
 
