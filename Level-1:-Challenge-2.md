@@ -76,9 +76,9 @@ On Line 23, this is where you should start your code. Since you are making a loo
 
 > ### Conditional Statement
 >   
-> Conditional statements perform different computations or actions depending on whether a programmer-specified condition evaluates to true or false.
+> Conditional statements check to see if your condition is true, such as _`for jellybean in range(5)`_, which assigns the number 1 to the _`jellybean`_ variable the first time, and then it adds 1 to the variable each time the loop runs. You exit the loop when _`jellybean`_ equals 5.
 
-Inside of each conditional statement, there has to be a condition that has the ability to evaluate to true or false.
+Inside of each conditional statement, there has to be a condition that has the ability to evaluate to true or false (such as whether _`jellybean`_ is equal to 5).
 
 > ### Condition
 >   
