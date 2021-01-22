@@ -64,13 +64,13 @@ To review, here are Lines 12-19 that edit and move the sprite:
 
 > `turtle.pendown()`
 
-On Line 21, _`#TODO: Write a loop to go back and forth 5 times`_, you are given the goal of the challenge, this line does not need to be uncommented because it is the instructions, not a part of the code.
+On Line 21, you'll see the code _`#TODO: Write a loop to go back and forth 5 times`_. This comment tells you the goal of the challenge. This line does not need to be uncommented because it is the instructions, not a part of the code. So, what's this loop I'm talking about?
 
 > ### Loop
 >   
-> A loop is a method that will repeat as many times as possible before the condition that started the loop is no longer true. 
+> A loop is a group of code that will repeat as many times as possible before the condition that started the loop is no longer true. For example, if the condition is that your variable equals 10, and you're adding one to your variable each time, then your loop runs 10 times. This saves you from writing those lines of code more than one time.
 
-On Lines 22, 24, and 25, _`#To learn more about loops, follow the instructions on the wiki page`_, _`#TODO: In your loop, write the code to go to the school and then to get back`_, and _`#(You can use your code you wrote from the instructions in the book!)`_, you are given resources, one of them being this page to help you understand more about loops and the goal of this challenge. These lines do not need to be uncommented, as they are also not a part of the code that is being run.
+On Lines 22, _`#To learn more about loops, follow the instructions on the wiki page`_, Line 24, _`#TODO: In your loop, write the code to go to the school and then to get back`_, and Line 25, _`#(You can use your code you wrote from the instructions in the book!)`_, you are given more instructions on what code to write, including a suggestion to read this wiki page, to help you understand more about loops and the goal of this challenge. These lines do not need to be uncommented, as they are also not a part of the code that is being run.
 
 On Line 23, this is where you should start your code. Since you are making a loop, you want to set the conditional statement first. Let me describe what a conditional statement is:
 
