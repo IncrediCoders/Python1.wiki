@@ -36,25 +36,23 @@ Let's start with some definitions so that you know what all the words mean, that
    * **event.key==pygame.K_1**: Choose Annie Conda by using the #1 key.
    * **event.key==pygame.K_2**: Choose Bayo Wolf by using the #2 key.
    * **event.key==pygame.K_3**: Choose Grafika Turtle by using the #3 key.
-5. **Topic**:
-6. **Variables**:
-7. **File Drawer**:
-8. **Open**:
-9. **Replace**:
-10. **Inside**:
-11. **Project**:
-12. **Main Variables**:
-13. **`current_character`**:
-14. **`current_text`**:
+5. **Topic**: This is the term that is being discussed. For example in the book, Mrs. Scratcher mentions the topic of variables.
+7. **File Drawer**: This is the variable name that holds a certain amount of information or details, like a file drawer hold files.
+8. **Open**: This is allowing access to something so when you open up the file drawer, you have access to all of the files.
+9. **Replace**: This is taking something out of something, and putting something in its place, like taking out a file that was in the file drawer, and putting in a new one.
+10. **Inside**: This mean within, so the files are within or inside the file drawer.
+11. **Project**: This can be a description of a bunch of events, however, an example would be each of the Challenges you do in this level are projects.
+12. **Main Variables**: These are the variables that hold the most information or at least the most important information that will be used throughout the project. 
+13. **`current_character`**: This is a variable name, and it will return whatever character it has stored in its first position or value.
+14. **`current_text`**: This is a variable name, and it will return whatever text it has stored in its first position or value.
 15. **Describe**:
-16. **Switch**:
-17. **Change**:
-18. **Image**:
-19. **Text**:
-20. **.PNG**:
-21. **Functions**:
-22. **Init/initialization**:
-23. **Remove**:
+16. **Switch**: This means to trade places, for example, if you stop using one variable and use another, then you are switching to that other variable.
+18. **Image**: This is a representation of a certain thing, like the background for the challenges is a representation of the school map.
+19. **Text**: This is information that is spoken by the characters in the challenges, it is a part of the overall project, but it is not code, and will print out exactly how it is written.
+20. **.PNG**: This is a type of image which stands for portable network graphics.
+21. **Functions**: This is what something does, or can do, like if a variable displays the number 1, then its function is displaying the number 1. 
+22. **Init/initialization**: This will give you the current variables to start with such as _`current_text`_ and _`current_character `_that you can use throughout the project.
+23. **Remove**: This means to take something away, for example, you can take a file away from the file drawer.
 
 # 3. Hints on Writing Code
 
