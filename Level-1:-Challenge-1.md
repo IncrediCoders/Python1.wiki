@@ -4,6 +4,13 @@ You are going to map a different route to the school, which will cross the bridg
 
 To find the Level 1 Challenge 1 code template, open the **Level 1** folder, the **Challenges** folder, and then the **Challenge 1** folder. You should already have the files downloaded onto your computer (see [Load the IncrediCoders Files](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files)). Open the [TurtleMapChallenge1.py](https://github.com/CodaKids/Python1/blob/master/Level1/Challenges/Challenge1/TurtleMapChallenge1.py) file in Visual Studio Code to build the program by following along with my instructions below!
 
+I broke these instructions down into a few sections:
+
+* [Explaining the Code](https://github.com/CodaKids/Python1/wiki/Level-1:-Challenge-1#explaining-the-code)
+* [Moving the Turtle](https://github.com/CodaKids/Python1/wiki/Level-1:-Challenge-1#moving-the-turtle)
+* [Copy the Code](https://github.com/CodaKids/Python1/wiki/Level-1:-Challenge-1#copy-the-code)
+* [Write Your Own Code](https://github.com/CodaKids/Python1/wiki/Level-1:-Challenge-1#write-your-own-code)
+
 # Explaining the Code
 
 On Line 2, the code imports the **init.py** file (which grabs the files from your folder):
@@ -186,7 +193,7 @@ I included a solution file for Level 1, Challenge 1. This file has all the code 
 
 ## Take the Next Challenge!
 
-Next, you can take on Level 1, Challenge 2! Use loops to go back and forth between my house and the school, five times. (Paul's father, Monty, has to keep going back because Paul keeps forgetting his school supplies.)
+Next, you can take on Level 1, Challenge 2! Use loops to go back and forth between my house and the school, five times. (Paul's father, Monty, has to keep going back because Paul keeps forgetting his school supplies... at my house, apparently.)
 
 * [Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-1:-Challenge-2) 
 
