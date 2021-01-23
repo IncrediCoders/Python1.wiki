@@ -78,21 +78,23 @@ On Line 23, this is where you should start your code. Since you are making a loo
 >   
 > Conditional statements check to see if your condition is true, such as _`for jellybean in range(5)`_, which assigns the number 1 to the _`jellybean`_ variable the first time, and then it adds 1 to the variable each time the loop runs. You exit the loop when _`jellybean`_ equals 5.
 
-Inside of each conditional statement, there has to be a condition that has the ability to evaluate to true or false (such as whether _`jellybean`_ is equal to 5).
+Inside of each conditional statement, there has to be a condition that has the ability to evaluate to true or false (such as whether _`jellybean`_ is equal to 5). I'll explain what a condition is.
 
 > ### Condition
 >   
-> A condition is a statement that is created by the programmer which evaluates actions in the program and evaluates if it's true or false
+> A condition is a statement that is created by the programmer which evaluates whether an action is true or false. For example, when we run an _``if``_ condition, we might check _`if tacos > 5`_.
 
-In this case, you first want to create a new variable as described earlier. It is helpful to name a variable based on its purpose. In this case, a good name would be, "trip_number".
+You'll want to start your conditional statement (on line 23), by typing the word _`for`_. Then add a space (stay on the same line of code).
+
+Next, you'll want to create a new variable, like I described earlier. It is helpful to name a variable based on its purpose. In this case, a good name would be "trip_number".
 
 Next, let me describe what "in range" means, so you can use it for this challenge:
 
 > ### In Range
 >   
-> A variable that you create, such as "trip_number" will always start at 0, then for each set of movements will increase by one. In this case, you want to make 5 trips, so the way you would write this in code would be, _`in range(5)`_.
+> A variable that you create, such as "trip_number" will always start at 0. Then, for each set of movements, it will increase by one. In this case, you want to make 5 trips, so the way you would write this in code would be, _`in range(5)`_.
 
-When you put all of these together, you should write for _`trip_number in range(5):`_ on this line.
+Make sure you end the line with a colon. When you put all of these together, you should write _`for trip_number in range(5):`_ on Line 23.
 
 For the code on lines 26-47, there are three important things to remember:
 
