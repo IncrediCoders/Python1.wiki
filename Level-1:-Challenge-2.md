@@ -64,6 +64,9 @@ To review, here are Lines 12-19 that edit and move the sprite:
 
 > `turtle.pendown()`
 
+
+# Making the Loop
+
 On Line 21, you'll see the code _`#TODO: Write a loop to go back and forth 5 times`_. This comment tells you the goal of the challenge. This line does not need to be uncommented because it is the instructions, not a part of the code. So, what's this loop I'm talking about?
 
 > ### Loop
