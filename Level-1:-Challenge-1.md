@@ -217,6 +217,6 @@ After you're completely done with Level 1 (did you do Challenge 2?), then it's t
 
 * [Level 2: Class Introductions: All Online Resources](https://github.com/CodaKids/Python1/wiki/Level-2:-Class-Introductions:-All-Online-Resources)
 
-I hope you had fun making this Turtle Maps alternate route, to get to IncrediCoders Academy! I hope to see you at the academy!
+I hope you had fun making this Turtle Maps alternate route, to get to IncrediCoders Academy! I'll see you at the academy!
 
 -- Grafika Turtle  
