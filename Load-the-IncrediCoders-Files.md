@@ -5,7 +5,7 @@ All the files for IncrediCoders are on GitHub. It's free, and you do not need a 
 ## **1. Download the IncrediCoders Files**
 
 1. Head to the main page of the [Python1 repository](https://github.com/CodaKids/Python1). 
-2. Locate the green **Code** button (in the upper right) and click it. A drop down will appear. Click the **Download ZIP** option to download it. 
+2. Locate the green **Code** button (in the upper right) and click it. A drop down will appear. Click the **Download ZIP** option to download it. It will likely be downloaded into a default systems folder, such as your Downloads folder.
 3. Once the file has been downloaded, extract it using your operating system's software. The name of the folder will be *Python1-master*.
 
 ### To Open a Zipped File
