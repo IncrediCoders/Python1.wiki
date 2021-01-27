@@ -20,6 +20,10 @@ You'll open the zipped file differently, depending on your operating system.
    1. Find the file in the Mac Finder window.
    2. Double click on the zipped file. It creates the new folder in the same directory.
 
+**For Linux computers:**
+   1. When you download the ZIP file, Linux asks you what application you want to use. You can use the default **Archive Manager**.
+   2. Once the Archive Manager opens, click the **Extract** button in the upper left.
+
 You are now ready to open the files in Visual Studio Code (VSC).
 
 ## **2. Opening the IncrediCoders Files in VSC**
