@@ -45,6 +45,12 @@ In order to install Python for macOS, we'll be using [Homebrew](https://brew.sh/
 #### For Linux
 Linux should have the latest version of Python already installed (through its manual and automatic updates). You can verify the version on your device by using the steps below. If you would like to update Python to the latest version, see [Updating Your Software](https://github.com/CodaKids/Python1/wiki/Updating-Your-Software).
 
+You should install Pip3, for Pygame and package installation. Run the following script in the Terminal:
+
+* `sudo apt-get install pip3`
+
+> NOTE: As newer versions are released, you may need to check if the command needs to be updated, such as updating "`pip3`" to "`pip4`".
+
 #### Using the Terminal
 At the bottom of the VSC window, there should be a tab called **Terminal** (see the red box in the image below). 
  
@@ -70,15 +76,14 @@ You can install extensions for different coding languages directly in VSC. The P
 Pygame is the last thing you need to download! It's a set of modules designed for creating videogames in Python. It's free and can be used on many different platforms and operating systems. 
 
 #### For Windows
-* In the Terminal window of VSC, enter the following command (for help with the VSC Terminal, see **Using the Terminal** above): `py -m pip install -U pygame --user`
+In the Terminal window of VSC, enter the following command (for help with the VSC Terminal, see **Using the Terminal** above):
 
-#### For MacOS
+* `py -m pip install -U pygame --user`
+
+#### For MacOS and Linux
 * `python3 -m pip install -U pygame --user`
 
-> **Notes:** Like when we downloaded Python, you will need admin access (in your OS) to download Pygame. For later versions of Python (such as Python 4), your pip command should specify the later version instead (such as `python4` instead of `python3`).
-
-#### For Linux
-*  `sudo apt-get install python-pygame`
+> **Notes:** Like when we downloaded Python, you will need admin access (in your OS) to download Pygame. For later versions of Python (such as Python 4), your pip command should specify the later version instead (such as `python4` instead of `python3`). If you're using Linux, make sure you installed Pip first (you run `sudo apt-get install pip3` in the Terminal).
 
 You can also install Pygame by downloading the package from [this website](https://pypi.org/project/pygame/#history) (you would select the most recent version), but we don't recommend it for the newer users (it's a little complicated).
 
