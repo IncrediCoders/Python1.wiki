@@ -51,7 +51,7 @@ Let's start with some definitions so that you know what all the words mean, that
 19. **Text**: This is information that is spoken by the characters in the challenges, it is a part of the overall project, but it is not code, and will print out exactly how it is written.
 20. **.PNG**: This is a type of image which stands for portable network graphics.
 21. **Functions**: This is what something does, or can do, like if a variable displays the number 1, then its function is displaying the number 1. 
-22. **Init/initialization**: This will give you the current variables to start with such as _`current_text`_ and _`current_character `_that you can use throughout the project.
+22. **Init/initialization**: This will give you the current variables to start with such as `current_text` and `current_character `that you can use throughout the project.
 23. **Remove**: This means to take something away, for example, you can take a file away from the file drawer.
 
 # 3. Hints on Writing Code
