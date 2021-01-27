@@ -17,6 +17,8 @@ The first program you will download is Visual Studio Code (VSC). VSC is a code e
  
 ![visual studio welcome page](https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/Installation/Installing_VSC/welcome.png)
 
+> NOTE: This image shows the folders already loaded into Visual Studio Code. After you install the software, the next step is to [load the IncrediCoders files into Visual Studio Code](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files).
+
 ## **2. Install Python and Python Extension in VSC**
 You can code in Python directly from Visual Studio Code (VSC). You will need Python (which includes the Python Interpreter) and the Python Extension installed on your computer.
 
