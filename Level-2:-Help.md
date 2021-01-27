@@ -50,7 +50,7 @@ Let's start with some definitions so that you know what all the words mean, that
 18. **Image**: This is a representation of a certain thing, like the background for the challenges is a representation of the school map.
 19. **Text**: This is information that is spoken by the characters in the challenges, it is a part of the overall project, but it is not code, and will print out exactly how it is written.
 20. **.PNG**: This is a type of image which stands for portable network graphics.
-21. **Functions**: This is what something does, or can do, like if a variable displays the number 1, then its function is displaying the number 1. 
+21. **Functions**: This is a block of code that can do or does something. A function usually performs one or more specific action(s), for example if a variable has value equal to 1, then a function for displaying its value would display the number 1. 
 22. **Init/initialization**: This will give you the current variables to start with such as `current_text` and `current_character `that you can use throughout the project.
 23. **Remove**: This means to take something away, for example, you can take a file away from the file drawer.
 
