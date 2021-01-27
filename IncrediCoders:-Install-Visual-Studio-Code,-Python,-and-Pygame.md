@@ -88,7 +88,7 @@ In the Terminal window of VSC, enter the following command (for help with the VS
 You can also install Pygame by downloading the package from [this website](https://pypi.org/project/pygame/#history) (you would select the most recent version), but we don't recommend it for the newer users (it's a little complicated).
 
 #### Verifying Pygame Installation
-* In the VSC Terminal, enter the command `pip show pygame`. This will display several lines of information about Pygame, like the version and the file location. When you see this, Pygame has successfully installed. 
+* In the VSC Terminal, enter the command `pip show pygame` (for Windows computers). For MacOS and Linux computers, use `pip3 show pygame`. This will display several lines of information about Pygame, like the version and the file location. When you see this, Pygame has successfully installed. 
 
 ## **Other Info**
 
