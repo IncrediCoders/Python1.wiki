@@ -76,6 +76,8 @@ if event.key == pygame.K_3:
     current_text = text_grafika_turtle
 ```
 
+[Need to explain each line of code more... what it does.]
+
 After Line 56, your goal is to write code to add instructions for other students in the class. You should look at how I assigned key 1 for *`annie_conda`* and key 2 for *`bayo_wolf`*, then follow the same pattern by writing the keys for the following students:
 
 * Intelli Scents - assign key 4
@@ -89,6 +91,8 @@ After Line 56, your goal is to write code to add instructions for other students
 * Syntax Turtle - assign key w
 
 Take care to indent lines. Indentation of lines for the second and third line of each if block is important.
+
+[Break down the instructions more for what they'll need to write.]
 
 
 # 4. The Final Code
