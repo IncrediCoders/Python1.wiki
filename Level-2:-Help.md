@@ -58,16 +58,18 @@ Let's start with some definitions so that you know what all the words mean, that
 
 My instructions get a little trickier as we go through Level 2 in the book. Eventually, I ask you to write your own code. This section gives you some hints on how to write your code!
 
-In this section your goal is to write code by writing the keys for the following:
+In this section your goal is to write code to add instructions for other students in the class. You should look at how I assigned key 1 for *`annie_conda`* and key 2 for *`bayo_wolf`*, then follow a same pattern by writing the keys for the following students:
 
-* Java Lynn-5
-* Captain Javo-6
-* Jitter Bug-7
-* Paul Python-8
-* Quackintosh-9
-* SB Turtle-0
-* Side Winder-q
-* Syntax Turtle-w
+* intelli_scents - assign key 4
+* Java Lynn - assign key 5
+* Captain Javo - assign key 6
+* Jitter Bug - assign key 7
+* Paul Python - assign key 8
+* Quackintosh - assign key 9
+* SB Turtle - assign key 0
+* Side Winder - assign key q
+* Syntax Turtle - assign key w
+
 
 # 4. The Final Code
 
