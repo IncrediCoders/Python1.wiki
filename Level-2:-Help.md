@@ -60,7 +60,7 @@ My instructions get a little trickier as we go through Level 2 in the book. Even
 
 In this section your goal is to write code to add instructions for other students in the class. You should look at how I assigned key 1 for *`annie_conda`* and key 2 for *`bayo_wolf`*, then follow a same pattern by writing the keys for the following students:
 
-* intelli_scents - assign key 4
+* Intelli Scents - assign key 4
 * Java Lynn - assign key 5
 * Captain Javo - assign key 6
 * Jitter Bug - assign key 7
