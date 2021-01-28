@@ -24,6 +24,7 @@ Here are the downloads to run the Level 2 program - Class Introductions:
 
 Let's start with some definitions so that you know what all the words mean, that I've been telling you during class:
 
+1. **ClassIntroductions.py**: This is the file that you'll use as your template. You should have downloaded the file and loaded it into Visual Studio Code. Here is the file on GitHub: [ClassIntroductions.py](https://github.com/CodaKids/Python1/blob/master/Level2/ClassIntroductions.py)
 1. **Variable**: A variable in Python is like a drawer in which you can put stuff and take or change the value later. For example, we put Annie's class introduction into the **text_annie_conda** variable.
 2. **Import**: Importing files that give us our gaming functions, at the beginning of the Python file is to set up the environment (for example, our font size, console size, and so on). In our **ClassIntroductions.py** file, we import some code from the **init.py** file on Line 1. On Line 2, we import **pygame** to get our gaming functions.
 2. **Import**: At the beginning of our Python file, we import files that give us our gaming functions and set up the environment (for example, our font size, console size, and so on). In our **ClassIntroductions.py** file, we import some code from the **init.py** file on Line 1. On Line 2, we import **pygame** to get our gaming functions.
