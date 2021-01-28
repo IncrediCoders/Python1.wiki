@@ -58,7 +58,7 @@ Let's start with some definitions so that you know what all the words mean, that
 
 My instructions get a little trickier as we go through Level 2 in the book. Eventually, I ask you to write your own code. This section gives you some hints on how to write your code!
 
-In this section your goal is to write code to add instructions for other students in the class. You should look at how I assigned key 1 for *`annie_conda`* and key 2 for *`bayo_wolf`*, then follow a same pattern by writing the keys for the following students:
+In this section your goal is to write code to add instructions for other students in the class. You should look at how I assigned key 1 for *`annie_conda`* and key 2 for *`bayo_wolf`*, then follow the same pattern by writing the keys for the following students:
 
 * Intelli Scents - assign key 4
 * Java Lynn - assign key 5
@@ -70,7 +70,7 @@ In this section your goal is to write code to add instructions for other student
 * Side Winder - assign key q
 * Syntax Turtle - assign key w
 
-Take care/ notice to indent spaces. Indent of lines for second and third line of each if block is important.
+Take care to indent lines. Indentation of lines for the second and third line of each if block is important.
 
 
 # 4. The Final Code
