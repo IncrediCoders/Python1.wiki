@@ -70,13 +70,10 @@ My instructions get a little trickier as we go through Level 2 in the book. Even
 
 After Line 51, in your [template file](https://github.com/CodaKids/Python1/blob/master/Level2/ClassIntroductions.py), I have you copy three lines of code. I included them in my message. Here they are again:
 
-`if event.key == pygame.K_3:`
-`current_character = grafika_turtle`
-`current_text = text_grafika_turtle`
-
 ```python
-s = "Python syntax highlighting"
-print s
+if event.key == pygame.K_3:
+current_character = grafika_turtle
+current_text = text_grafika_turtle
 ```
 
 After Line 56, your goal is to write code to add instructions for other students in the class. You should look at how I assigned key 1 for *`annie_conda`* and key 2 for *`bayo_wolf`*, then follow the same pattern by writing the keys for the following students:
