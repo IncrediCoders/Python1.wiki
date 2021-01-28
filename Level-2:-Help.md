@@ -70,6 +70,8 @@ In this section your goal is to write code to add instructions for other student
 * Side Winder - assign key q
 * Syntax Turtle - assign key w
 
+Take care/ notice to indent spaces. Indent of lines for second and third line of each if block is important.
+
 
 # 4. The Final Code
 
