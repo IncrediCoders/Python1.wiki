@@ -70,7 +70,7 @@ My instructions get a little trickier as we go through Level 2 in the book. Even
 
 After Line 51, in your [template file](https://github.com/CodaKids/Python1/blob/master/Level2/ClassIntroductions.py), I have you copy three lines of code. I included them in my message. Here they are again:
 
-`if event.key == pygame.K_3:`
+`if event.key == pygame.K_3:` 
 `current_character = grafika_turtle`
 `current_text = text_grafika_turtle`
 
