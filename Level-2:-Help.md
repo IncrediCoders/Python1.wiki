@@ -27,11 +27,16 @@ Let's start with some definitions so that you know what all the words mean, that
 1. **ClassIntroductions.py**: This is the file that you'll use as your template. You should have downloaded the file and loaded it into Visual Studio Code. Here is the file on GitHub: [ClassIntroductions.py](https://github.com/CodaKids/Python1/blob/master/Level2/ClassIntroductions.py)
 1. **Variable**: A variable in Python is like a drawer (a location where you can store values). You can put stuff into it, take something out of it, or change the value later. The variable _`X`_ can have the value 10, but then you can change the value later to 15. We refer to this as _assigning a new value_. For example, we put Annie's class introduction into the _`text_annie_conda`_ variable.
 2. **Import**: In our _**ClassIntroductions.py**_ file, we import some code from the _**init.py**_ file on Line 1. We put extra code in this file that you don't need to write yourself. For Level 2, we import Pygame to give us some gaming functions. It also includes functions that load our image files, display text to the screen, set up the font that we use, and set up the size and placement of the images.
+2. **Comments**: [To explain what a comment is, and how we use them. Our first comment is on Line 3 and explains what that code does.]
+2. **background**: We use this variable to store the background image. This way, you can change the image easily, in one place. 
+2. **annie_conda**: This is our first variable for a character's image (where we store the picture of Annie). The image of Annie is shown on top of the background image.
+2. **load_file()**: [To write this]
 3. **Important variables**:
-   * **current_character**: The person who is currently giving their introduction.
-   * **current_text**: The introduction.
+   * **current_character**: The person who is currently giving their introduction. We set Annie Conda's image in this variable first.
+   * **current_text**: The introduction text. We set Annie's introduction into this variable at the beginning. This way, Annie's intro appears when on the screen, before you press any keys.
    * **event.type**: The keyboard event type, like pygame.QUIT and pygame.KEYDOWN. This tracks whether you're pressing the ESC key to quit the game or one of the number keys to select a classmate.
-   * **event.key**: You use the keyboard event to select the classmate you want to talk. We first use this variable on Line 44. For example, if you press 1 on the keyboard, you select Annie Conda's introduction, and the 1 key gets captured into this variable.
+   * **event.key**: You use the keyboard event to select the classmate you want to talk. We first use this variable on Line 43. For example, if you press 1 on the keyboard, you select Annie Conda's introduction, and the 1 key gets captured into this variable.
+4. **TODO Comment**: [Explain that Line 46 is a TODO comment, which shows where the instructions are in the book. In this case, the instructions are to remove the hash tag at the front of the next two lines of code, to uncomment them so that they run.]
 4. **Select the different classmates**:
    * **event.key==pygame.K_1**: Choose Annie Conda by using the #1 key.
    * **event.key==pygame.K_2**: Choose Bayo Wolf by using the #2 key.
@@ -53,12 +58,23 @@ Let's start with some definitions so that you know what all the words mean, that
 21. **Functions**: This is a block of code that does something. A function usually performs one or more specific action(s), for example if a variable has value equal to 1, then a function for displaying its value would display the number 1. 
 22. **Init/initialization**: This will give you the current variables to start with such as *`current_text`* and *`current_character`* that you can use throughout the project.
 23. **Remove**: This means to take something away, for example, you can take a file away from the file drawer.
+24. **While loop**: [Need to define this]
+25. **Event**: [Need to define this]
+26. **pygame.QUIT**: [Need to explain this]
+27. **If Ladder**: [Need to explain this]
+
 
 # 3. Hints on Writing Code
 
 My instructions get a little trickier as we go through Level 2 in the book. Eventually, I ask you to write your own code. This section gives you some hints on how to write your code!
 
-In this section your goal is to write code to add instructions for other students in the class. You should look at how I assigned key 1 for *`annie_conda`* and key 2 for *`bayo_wolf`*, then follow the same pattern by writing the keys for the following students:
+After Line 51, in your [template file](https://github.com/CodaKids/Python1/blob/master/Level2/ClassIntroductions.py), I have you copy three lines of code. I included them in my message. Here they are again:
+
+> if event.key == pygame.K_3:
+>     current_character = grafika_turtle
+>     current_text = text_grafika_turtle
+
+After Line 56, your goal is to write code to add instructions for other students in the class. You should look at how I assigned key 1 for *`annie_conda`* and key 2 for *`bayo_wolf`*, then follow the same pattern by writing the keys for the following students:
 
 * Intelli Scents - assign key 4
 * Java Lynn - assign key 5
