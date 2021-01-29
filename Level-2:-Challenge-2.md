@@ -2,7 +2,7 @@ Let's begin your second challenge for Level 2!
 
 In this challenge, instead of using an if/else ladder, you'll put the text and images into a Python list!
 
-On Line 1, _`from init import * #Gives us many helpful functions`_, like in Level 1, it initializes the functions that will be used throughout this project.
+On Line 1, _`from init import * #Gives us many helpful functions`_, like in Level 1, it initializes each of the functions that will be used throughout this project.
 
 On Line 3, _`#Loads the background and images`_, this is a comment as it has a "#" before the text, which means it is describing what will happen in the next lines which is loading the background and images.
 
