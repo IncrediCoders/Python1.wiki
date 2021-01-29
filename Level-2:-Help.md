@@ -41,11 +41,6 @@ Let's start with some definitions so that you know what all the words mean, that
    * **event.key==pygame.K_1**: Choose Annie Conda by using the #1 key.
    * **event.key==pygame.K_2**: Choose Bayo Wolf by using the #2 key.
    * **event.key==pygame.K_3**: Choose Grafika Turtle by using the #3 key.
-5. **Topic**: This is the term that is being discussed. For example in the book, Mrs. Scratcher mentions the topic of variables.
-7. **File Drawer**: This is the variable name that holds a certain amount of information or details, like a file drawer hold files.
-8. **Open**: This is allowing access to something so when you open up the file drawer, you have access to all of the files.
-9. **Replace**: This is taking something out of something, and putting something in its place, like taking out a file that was in the file drawer, and putting in a new one.
-10. **Inside**: This mean within, so the files are within or inside the file drawer.
 11. **Project**: This can be a description of a bunch of events, however, an example would be each of the Challenges you do in this level are projects.
 12. **Main Variables**: These are the variables that hold the most information or at least the most important information that will be used throughout the project. 
 13. **`current_character`**: This is a variable name, and it will return whatever character it has stored in its first position or value.
@@ -57,7 +52,6 @@ Let's start with some definitions so that you know what all the words mean, that
 20. **.PNG**: This is a type of image which stands for portable network graphics.
 21. **Functions**: This is a block of code that does something. A function usually performs one or more specific action(s), for example if a variable has value equal to 1, then a function for displaying its value would display the number 1. 
 22. **Init/initialization**: This will give you the current variables to start with such as *`current_text`* and *`current_character`* that you can use throughout the project.
-23. **Remove**: This means to take something away, for example, you can take a file away from the file drawer.
 24. **While loop**: [Need to define this]
 25. **Event**: [Need to define this]
 26. **pygame.QUIT**: [Need to explain this]
