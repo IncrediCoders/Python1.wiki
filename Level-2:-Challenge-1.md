@@ -41,7 +41,7 @@ On Line 15, _`sidewinder = load_file("Assets/SideWinder.png")`_, loads the pictu
 
 On Line 16, _`syntax_turtle = load_file("Assets/SyntaxTurtle.png")`_, loads the picture of your classmate Syntax Turtle into the project.
 
-# Adding in the RAM & ROM and Amphib Ian Images
+# Adding the RAM & ROM and Amphib Ian Images
 
 On Line 17, _`#TODO: Add the images for RAM & ROM and Amphib Ian here`_, directs you to add the images (like the previous lines) for RAM and ROM and Amphib Ian.
 
@@ -50,6 +50,10 @@ On Line 18, copy the following code:
 > ```python
 > ram_rom = load_file("Assets/RAMROM.png")
 >```
+
+That loaded in the RAM & ROM image. (They presented to our class together.)
+
+On Line 19, type in _`amphib_ian`_. That's the variable that you'll use to load in Amphib Ian's image. Press the Spacebar, and then type the equals symbol (=). Add another space, and then type in the _`loadfile()`_ function. Inside the parentheses, include the image path, _`"Assets/AmphibIan.png"`_. Make sure the path is in quotes and there's a closing parenthesis after the end quote.
 
 On Line 21, _`#Stores the character text into the variables`_, is another commented line with the "#" before the text that describes that the next lines will store the character text into the variables.
 
