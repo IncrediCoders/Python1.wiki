@@ -6,6 +6,11 @@ We're going to add the keyboard keys "E" and "R."
 
 To find the Level 2 Challenge 1 code template, open the **Level 2** folder, the **Challenges** folder, and then the **Challenge 1** folder. You should already have the files downloaded onto your computer (see [Load the IncrediCoders Files](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files)). Open the [ClassIntroductionsChallenge1.py](https://github.com/CodaKids/Python1/blob/master/Level2/Challenges/ClassIntroductionsChallenge1/ClassIntroductionsChallenge1.py) file in Visual Studio Code to build the program by following along with my instructions below!
 
+I broke these instructions down into a few sections:
+* [To add the TOC here]
+
+# Explaining the Code
+
 On Line 1, _`from init import * #Gives us many helpful functions`_, like in Level 1, it initializes the functions that will be used throughout this project.
 
 On Line 3, _`#Loads the background and images`_, this is a comment as it has a "#" before the text, which means it is describing what will happen in the next lines which is loading the background and images.
