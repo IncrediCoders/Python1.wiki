@@ -9,39 +9,47 @@ To find the Level 2 Challenge 1 code template, open the **Level 2** folder, the 
 I broke these instructions down into a few sections:
 * [To add the TOC here]
 
-# Explaining the Code
+# Loading the Images
 
-On Line 1, _`from init import * #Gives us many helpful functions`_, like in Level 1, it initializes the functions that will be used throughout this project.
+On Line 1, you'll find the code _`from init import * #Gives us many helpful functions`_. Like in Level 1, it initializes the functions that will be used throughout this project. (That's why we call it the _init_ file.) It imports _`pygame`_ and a lot of other functions, including bringing in our image files, displaying text, setting up our font, and setting the size and placement of our images.
 
-On Line 3, _`#Loads the background and images`_, this is a comment as it has a "#" before the text, which means it is describing what will happen in the next lines which is loading the background and images.
+On Line 3, _`#Loads the background and images`_, this is a comment, as it has a "#" before the text, which means it is describing what will happen in the next lines: Lines 4-16 load the background and the classmates' images.
 
-On Line 4, _`background = load_file("Assets/Background.png")`_, loads the background picture into the project.
+On Line 4, _`background = load_file("Assets/Background.png")`_, loads the background picture into the project. This way you can see my classroom in your window.
 
-On Line 5, _`annie_conda = load_file("Assets/AnnieConda.png")`_, loads the picture of the character Annie Conda into the project.
+On Line 5, _`annie_conda = load_file("Assets/AnnieConda.png")`_, loads the picture of your classmate Annie Conda into the project.
 
-On Line 6, _`bayo_wolf = load_file("Assets/BayoWolf.png")`_, loads the picture of the character Bayo Wolf into the project.
+On Line 6, _`bayo_wolf = load_file("Assets/BayoWolf.png")`_, loads the picture of your classmate Bayo Wolf into the project.
 
-On Line 7, _`grafika_turtle = load_file("Assets/GrafikaTurtle.png")`_, loads the picture of the character Grafika Turtle into the project.
+On Line 7, _`grafika_turtle = load_file("Assets/GrafikaTurtle.png")`_, loads the picture of your classmate Grafika Turtle into the project.
 
-On Line 8, _`intelli_scents = load_file("Assets/IntelliScents.png")`_, loads the picture of the character Intelli Scents into the project.
+On Line 8, _`intelli_scents = load_file("Assets/IntelliScents.png")`_, loads the picture of your classmate Intelli Scents into the project.
 
-On Line 9, _`java_lynn = load_file("Assets/JavaLynn.png")`_, loads the picture of the character Java Lynn into the project.
+On Line 9, _`java_lynn = load_file("Assets/JavaLynn.png")`_, loads the picture of your classmate Java Lynn into the project.
 
-On Line 10, _`captain_javo = load_file("Assets/CaptainJavo.png")`_, loads the picture of the character Captain Javo into the project.
+On Line 10, _`captain_javo = load_file("Assets/CaptainJavo.png")`_, loads the picture of your classmate Captain Javo into the project.
 
-On Line 11, _`jitter_bug = load_file("Assets/JitterBug.png")`_, loads the picture of the character Jitter Bug into the project.
+On Line 11, _`jitter_bug = load_file("Assets/JitterBug.png")`_, loads the picture of your classmate Jitter Bug into the project.
 
-On Line 12, _`paul_python = load_file("Assets/PaulPython.png")`_, loads the picture of the character Paul Python into the project.
+On Line 12, _`paul_python = load_file("Assets/PaulPython.png")`_, loads the picture of your classmate Paul Python into the project.
 
-On Line 13, _`quackintosh = load_file("Assets/Quackintosh.png")`_, loads the picture of the character Quackintosh into the project.
+On Line 13, _`quackintosh = load_file("Assets/Quackintosh.png")`_, loads the picture of your classmate Quackintosh into the project.
 
-On Line 14, _`sb_turtle = load_file("Assets/SBTurtle.png")`_, loads the picture of the character SB Turtle into the project.
+On Line 14, _`sb_turtle = load_file("Assets/SBTurtle.png")`_, loads the picture of your classmate SB Turtle into the project.
 
-On Line 15, _`sidewinder = load_file("Assets/SideWinder.png")`_, loads the picture of the character Side Winder into the project.
+On Line 15, _`sidewinder = load_file("Assets/SideWinder.png")`_, loads the picture of your classmate SideWinder into the project.
 
-On Line 16, _`syntax_turtle = load_file("Assets/SyntaxTurtle.png")`_, loads the picture of the character Syntax Turtle into the project.
+On Line 16, _`syntax_turtle = load_file("Assets/SyntaxTurtle.png")`_, loads the picture of your classmate Syntax Turtle into the project.
+
+# Adding in the RAM & ROM and Amphib Ian Images
 
 On Line 17, _`#TODO: Add the images for RAM & ROM and Amphib Ian here`_, directs you to add the images (like the previous lines) for RAM and ROM and Amphib Ian.
+
+On Line 18, copy the following code:
+
+> ```python
+> ram_rom = load_file("Assets/RAMROM.png")
+>```
 
 On Line 21, _`#Stores the character text into the variables`_, is another commented line with the "#" before the text that describes that the next lines will store the character text into the variables.
 
