@@ -44,10 +44,8 @@ Let's start with some definitions so that you know what all the words mean, that
    * **event.key==pygame.K_3**: Choose Grafika Turtle by using the #3 key.
 11. **Project**: This can be a description of a bunch of events, however, an example would be each of the Challenges you do in this level are projects.
 12. **Main Variables**: These are the variables that hold the most information or at least the most important information that will be used throughout the project. 
-13. **`current_character`**: This is a variable name, and it will return whatever character it has stored in its first position or value.
-14. **`current_text`**: This is a variable name, and it will return whatever text it has stored in its first position or value.
-15. **Describe**:
-16. **Switch**: This means to trade places, for example, if you stop using one variable and use another, then you are switching to that other variable.
+13. **current_character**: This is a variable name, and it will return whatever character it has stored in its first position or value.
+14. **current_text**: This is a variable name, and it will return whatever text it has stored in its first position or value.
 18. **Image**: This is a representation of a certain thing, like the background for the challenges is a representation of the school map.
 19. **Text**: This is information that is spoken by the characters in the challenges, it is a part of the overall project, but it is not code, and will print out exactly how it is written.
 20. **.PNG**: This is a type of image which stands for portable network graphics.
