@@ -117,35 +117,35 @@ On Line 59, _`current_character = intelli_scents`_, if Line 58 is true, then the
 
 On Line 60, _`current_text = text_intelli_scents`_, if Line 58 is true, then the variable "current_text" will be set to the text from Intelli Scents.
 
-On Line 61, _`if event.key == pygame.K_5:`_, this is another evaluation of true or false assuming that Lines 49, 52,55 and 55 were false, and then after this line, there will be more commands of what each of these loops create or assign.
+On Line 61, _`if event.key == pygame.K_5:`_, this is another evaluation of true or false assuming that Lines 49, 52, 55 and 58 were false, and then after this line, there will be more commands of what each of these loops create or assign.
 
-On Line 62, _`current_character = java_lynn`_
+On Line 62, _`current_character = java_lynn`_, if Line 61 is true, then the variable "current_character" will be set to be the character of Java Lynn, and if Line 61 is false, it will move on to the next loop statement on Line 64.
 
-On Line 63, _`current_text = text_java_lynn `_
+On Line 63, _`current_text = text_java_lynn `_, if Line 61 is true, then the variable "current_text" will be set to the text from Java Lynn.
 
-On Line 64, _`if event.key == pygame.K_6:`_
+On Line 64, _`if event.key == pygame.K_6:`_, this is another evaluation of true or false assuming that Lines 49, 52, 55, 58 and 61 were false, and then after this line, there will be more commands of what each of these loops create or assign.
 
-On Line 65, _`current_character = captain_javo`_
+On Line 65, _`current_character = captain_javo`_, if Line 64 is true, then the variable "current_character" will be set to be the character of Captain Javo, and if Line 64 is false, it will move on to the next loop statement on Line 67.
 
-On Line 66, _`current_text = text_captain_javo`_
+On Line 66, _`current_text = text_captain_javo`_, if Line 64 is true, then the variable "current_text" will be set to the text from Captain Javo.
 
-On Line 67, _`if event.key == pygame.K_7:`_
+On Line 67, _`if event.key == pygame.K_7:`_, this is another evaluation of true or false assuming that Lines 49, 52, 55, 58, 61 and 64 were false, and then after this line, there will be more commands of what each of these loops create or assign.
 
-On Line 68, _`current_character = jitter_bug`_
+On Line 68, _`current_character = jitter_bug`_, if Line 67 is true, then the variable "current_character" will be set to be the character of Jitter Bug, and if Line 67 is false, it will move on to the next loop statement on Line 70.
 
-On Line 69, _`current_text = text_jitter_bug`_
+On Line 69, _`current_text = text_jitter_bug`_, if Line 67 is true, then the variable "current_text" will be set to the text from Jitter Bug.
 
-On Line 70, _`if event.key == pygame.K_8:`_
+On Line 70, _`if event.key == pygame.K_8:`_, this is another evaluation of true or false assuming that Lines 49, 52, 55, 58, 61, 64 and 67 were false, and then after this line, there will be more commands of what each of these loops create or assign.
 
-On Line 71, _`current_character = paul_python`_
+On Line 71, _`current_character = paul_python`_, if Line 70 is true, then the variable "current_character" will be set to be the character of Paul Python, and if Line 70 is false, it will move on to the next loop statement on Line 73.
 
-On Line 72, _`current_text = text_paul_python`_
+On Line 72, _`current_text = text_paul_python`_, if Line 70 is true, then the variable "current_text" will be set to the text from Paul Python.
 
-On Line 73, _`if event.key == pygame.K_9:`_
+On Line 73, _`if event.key == pygame.K_9:`_, this is another evaluation of true or false assuming that Lines 49, 52, 55, 58, 61, 64, 67 and 70 were false, and then after this line, there will be more commands of what each of these loops create or assign.
 
-On Line 74, _`current_character = quackintosh`_
+On Line 74, _`current_character = quackintosh`_, if Line 73 is true, then the variable "current_character" will be set to be the character of Quackintosh, and if Line 73 is false, it will move on to the next loop statement on Line 76.
 
-On Line 75, _`current_text = text_quackintosh`_
+On Line 75, _`current_text = text_quackintosh`_, if Line 73 is true, then the variable "current_text" will be set to the text from Quackintosh.
 
 On Line 76, _`if event.key == pygame.K_0:`_
 
