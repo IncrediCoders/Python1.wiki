@@ -65,57 +65,59 @@ On Line 32, _`text_sidewinder = "I'm SideWinder, from Salt-Snake City, Mewtah. I
 
 On Line 33, _`text_syntax_turtle = "What's up? Syntax Turtle in the house. I'm from here, Red-Mutt, with my twin sis Grafika. My favorite actress is Natalie Porkman, and my favorite artist is Lizardnardo Da Vinci. My top games are \"Skate and Fly\" and Porkymon, and I'm looking forward to making a Codu Kids card game! "`_, stores the character text of Syntax Turtle into the variable for Syntax Turtle's character image.
 
-On Line 34, _`#TODO: Uncomment the introduction for RAM & ROM and Amphib Ian below`_
+On Line 34, _`#TODO: Uncomment the introduction for RAM & ROM and Amphib Ian below`_ means that when you uncomment Lines 36 and 37, they will run as code just like the text in Line 33.
 
-On Line 35, _`##text_ram_rom = "Heya! We're RAM and ROM. We came from the other side of the country, Woolshington DC. We like Meryl Sheep, Dustin Hoofman, and Eva Longhornia. Our favorite musician is Lady Baa-Baa, and our sensei is the Dali Llama. We're working on a top-secret project! "`_
+On Line 35, _`##text_ram_rom = "Heya! We're RAM and ROM. We came from the other side of the country, Woolshington DC. We like Meryl Sheep, Dustin Hoofman, and Eva Longhornia. Our favorite musician is Lady Baa-Baa, and our sensei is the Dali Llama. We're working on a top-secret project! "`_, you need to uncomment this as this is a description of the text said by RAM and ROM.
 
-On Line 36, _`##text_amphib_ian  = "Yo, yo. What's hopping, peeps? Name's Amphib Ian. My launchpad is Croaklahoma City. My choice singer is Demi Lovatoad. And my fave artwork is \"Mourning Son\" by Edwart Hopper. My go-to game to code is Froggy Road. That's it. I'll catch you on the flip flop! "`_
+On Line 36, _`##text_amphib_ian  = "Yo, yo. What's hopping, peeps? Name's Amphib Ian. My launchpad is Croaklahoma City. My choice singer is Demi Lovatoad. And my fave artwork is \"Mourning Son\" by Edwart Hopper. My go-to game to code is Froggy Road. That's it. I'll catch you on the flip flop! "`_, this is the second line you need to uncomment and this is the text that is said by Amphib Ian.
 
-On Line 38, _`#Assigns our character and text variables`_
+On Line 38, _`#Assigns our character and text variables`_, tells you what the next lines will do which is set variable names to each of the characters. 
 
-On Line 39, _`current_character = annie_conda`_
+On Line 39, _`current_character = annie_conda`_ sets the variable "current_character" to the character Annie Conda.
 
-On Line 40, _`current_text = text_annie_conda`_
+On Line 40, _`current_text = text_annie_conda`_ sets the variable "current_character" to the text of the character Annie Conda.
 
-On Line 42, _`while running:`_
+On Line 42, _`while running:`_, starts the while loop that will repeat the text a total of five times.
 
-On Line 43, _`display(background, current_text, current_character)`_
+On Line 43, _`display(background, current_text, current_character)`_, the current text and the current character will be displayed on the background that was loaded in earlier.
 
-On Line 44, _`EVENTS = pygame.event.get()`_
+On Line 44, _`EVENTS = pygame.event.get()`_ sets the variable "EVENTS" to the pygame.event that was downloaded earlier.
 
-On Line 45, _`for event in EVENTS:`_
+On Line 45, _`for event in EVENTS:`_ is a nested loop inside of the while loop that will run when there is an event in the variable "EVENTS".
 
-On Line 46, _`if event.type == pygame.QUIT:`_
+HERE IS WHAT A NESTED LOOP IS
 
-On Line 47, _`running = False`_
+On Line 46, _`if event.type == pygame.QUIT:`_, this will evaluate to true or false, if it is true, then the code will continue to run and skip past Line 47.
 
-On Line 48, _`if event.type == pygame.KEYDOWN:`_
+On Line 47, _`running = False`_, if Line 46 was flase, then the variable "running" will be set to false.
 
-On Line 49, _`if event.key == pygame.K_1:`_
+On Line 48, _`if event.type == pygame.KEYDOWN:`_, this is another evaluation of true or false whether the variable "event.type" is equal to a certain command from the pygame file which in this case is KEYDOWN.
 
-On Line 50, _`current_character = annie_conda`_
+On Line 49, _`if event.key == pygame.K_1:`_, this is another evaluation of true or false assuming that Line 48 was true, and then after this line, there will be more commands of what each of these loops create or assign.
 
-On Line 51, _`current_text = text_annie_conda`_
+On Line 50, _`current_character = annie_conda`_, if Line 49 is true, then the variable "current_character" will be set to be the character of Annie Conda, and if Line 49 is false, it will move on to the next loop statement on Line 52.
 
-On Line 52, _`if event.key == pygame.K_2:`_
+On Line 51, _`current_text = text_annie_conda`_, if Line 49 is true, then the variable "current_text" will be set to the text from Annie Conda.
 
-On Line 53, _`current_character = bayo_wolf`_
+On Line 52, _`if event.key == pygame.K_2:`_, this is another evaluation of true or false assuming that Line 49 was false, and then after this line, there will be more commands of what each of these loops create or assign.
 
-On Line 54, _`current_text = text_bayo_wolf`_
+On Line 53, _`current_character = bayo_wolf`_, if Line 52 is true, then the variable "current_character" will be set to be the character of Bayo Wolf, and if Line 49 is false, it will move on to the next loop statement on Line 55.
 
-On Line 55, _`if event.key == pygame.K_3:`_
+On Line 54, _`current_text = text_bayo_wolf`_, if Line 52 is true, then the variable "current_text" will be set to the text from Annie Conda.
 
-On Line 56, _`current_character = grafika_turtle`_
+On Line 55, _`if event.key == pygame.K_3:`_, this is another evaluation of true or false assuming that Lines 49 and 52 were false, and then after this line, there will be more commands of what each of these loops create or assign.
 
-On Line 57, _`current_text = text_grafika_turtle`_
+On Line 56, _`current_character = grafika_turtle`_, if Line 55 is true, then the variable "current_character" will be set to be the character of Grafika Turtle, and if Line 55 is false, it will move on to the next loop statement on Line 58.
 
-On Line 58, _`if event.key == pygame.K_4:`_
+On Line 57, _`current_text = text_grafika_turtle`_, if Line 55 is true, then the variable "current_text" will be set to the text from Grafika Turtle.
 
-On Line 59, _`current_character = intelli_scents`_
+On Line 58, _`if event.key == pygame.K_4:`_, this is another evaluation of true or false assuming that Lines 49, 52 and 55 were false, and then after this line, there will be more commands of what each of these loops create or assign.
 
-On Line 60, _`current_text = text_intelli_scents`_
+On Line 59, _`current_character = intelli_scents`_, if Line 58 is true, then the variable "current_character" will be set to be the character of Intelli Scents, and if Line 58 is false, it will move on to the next loop statement on Line 61.
 
-On Line 61, _`if event.key == pygame.K_5:`_
+On Line 60, _`current_text = text_intelli_scents`_, if Line 58 is true, then the variable "current_text" will be set to the text from Intelli Scents.
+
+On Line 61, _`if event.key == pygame.K_5:`_, this is another evaluation of true or false assuming that Lines 49, 52,55 and 55 were false, and then after this line, there will be more commands of what each of these loops create or assign.
 
 On Line 62, _`current_character = java_lynn`_
 
