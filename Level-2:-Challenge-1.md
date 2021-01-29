@@ -147,32 +147,32 @@ On Line 74, _`current_character = quackintosh`_, if Line 73 is true, then the va
 
 On Line 75, _`current_text = text_quackintosh`_, if Line 73 is true, then the variable "current_text" will be set to the text from Quackintosh.
 
-On Line 76, _`if event.key == pygame.K_0:`_
+On Line 76, _`if event.key == pygame.K_0:`_, this is another evaluation of true or false assuming that Lines 49, 52, 55, 58, 61, 64, 67, 70 and 73 were false, and then after this line, there will be more commands of what each of these loops create or assign.
 
-On Line 77, _`current_character = sb_turtle`_
+On Line 77, _`current_character = sb_turtle`_, if Line 76 is true, then the variable "current_character" will be set to be the character of SB Turtle, and if Line 76 is false, it will move on to the next loop statement on Line 79.
 
-On Line 78, _`current_text = text_sb_turtle`_
+On Line 78, _`current_text = text_sb_turtle`_, if Line 76 is true, then the variable "current_text" will be set to the text from SB Turtle.
 
-On Line 79, _`if event.key == pygame.K_q:`_
+On Line 79, _`if event.key == pygame.K_q:`_, this is another evaluation of true or false assuming that Lines 49, 52, 55, 58, 61, 64, 67, 70, 73 and 76 were false, and then after this line, there will be more commands of what each of these loops create or assign.
 
-On Line 80, _`current_character = sidewinder`_
+On Line 80, _`current_character = sidewinder`_, if Line 79 is true, then the variable "current_character" will be set to be the character of Side Winder, and if Line 79 is false, it will move on to the next loop statement on Line 82.
 
-On Line 81, _`current_text = text_sidewinder`_
+On Line 81, _`current_text = text_sidewinder`_, if Line 79 is true, then the variable "current_text" will be set to the text from Side Winder.
 
-On Line 82, _`if event.key == pygame.K_w:`_
+On Line 82, _`if event.key == pygame.K_w:`_, this is another evaluation of true or false assuming that Lines 49, 52, 55, 58, 61, 64, 67, 70, 73, 76 and 79 were false, and then after this line, there will be more commands of what each of these loops create or assign.
 
-On Line 83, _`current_character = syntax_turtle`_
+On Line 83, _`current_character = syntax_turtle`_, if Line 82 is true, then the variable "current_character" will be set to be the character of Syntax Turtle, and if Line 82 is false, it will move on to the next loop statement on Line 86 which is what you will make yourself.
 
-On Line 84, _`current_text = text_syntax_turtle`_
+On Line 84, _`current_text = text_syntax_turtle`_, if Line 82 is true, then the variable "current_text" will be set to the text from Syntax Turtle.
 
-On Line 85, _`#TODO: Add the if statements for RAM & ROM and Amphib Ian here`_
+On Line 85, _`#TODO: Add the if statements for RAM & ROM and Amphib Ian here`_, on the next Line, you write out the text for RAM and ROM and Amphib Ian just like on the previous lines for each of the characters.
 
             
             
             
             
             
-On Line 92, _`pygame.quit()`_
+On Line 92, _`pygame.quit()`_, this ends the program.
 
 You did it! You created the 14 class introductions!
 
