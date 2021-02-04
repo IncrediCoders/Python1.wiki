@@ -82,10 +82,10 @@ After Line 56, your goal is to write code to add instructions for other students
 * Side Winder - assign key q
 * Syntax Turtle - assign key w
 
-Take care to indent lines. Indentation of lines for the second and third line of each if block is important.
 
 For each student you have to write a piece of code similar to the code you already paste for Grafika Turtle. Let's call this piece "if condition piece".
 Each if condition piece has three lines including an if condition to check the value of the key down, and two other lines to assigns appropriate values to *`current_character`* and *`current_text`* variables.
+
 Take care to indent lines. Indentation of lines for the second and third line of each if condition piece is important.
 
 # 4. The Final Code
