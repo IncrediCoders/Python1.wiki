@@ -54,8 +54,8 @@ Let's start with some definitions so that you know what all the words mean, that
 24. **While loop**: [Need to define this]
 25. **Event**: [Need to define this]
 26. **pygame.QUIT**: [Need to explain this]
-27. **If Ladder**: [Need to explain this]
-
+27. **If Ladder**: This is a sequence of ```Python if``` statements. Each statement has a condition, and if the condition is qualified to true, the part of the code that is indented under that if condition runs. For example ```python
+if event.key == pygame.K_3:``` is a if condition or if statement. When you write some of these if statements sequentially in your code, it is called **If Ladder**.
 
 # 3. Hints on Writing Code
 
