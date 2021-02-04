@@ -68,8 +68,7 @@ if event.key == pygame.K_3:
     current_character = grafika_turtle
     current_text = text_grafika_turtle
 ```
-
-[Need to explain each line of code more... what it does.]
+This section assigns Key 3 to Grafika Turtle. It means if pressed key is equal to 3, then sets `current_character` variable to `grafika_turtle` and sets `current_text` variable to `text_grafika_turtle`.
 
 After Line 56, your goal is to write code to add instructions for other students in the class. You should look at how I assigned key 1 for *`annie_conda`* and key 2 for *`bayo_wolf`*, then follow the same pattern by writing the keys for the following students:
 
