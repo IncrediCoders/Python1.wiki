@@ -125,38 +125,47 @@ On Line 64, you want to add Quackintosh's class introduction to the text list, w
 
 On Line 65, you want to add SB Turtle to the character list, what will you change from line 47 so that you add SB Turtle into the characters list, and not Bayo Wolf?
 
+On Line 66, you want to add SB Turtle's class introduction to the text list, what will you change from Line 48 so that you add SB Turtle's class introduction into the text list, and not Bayo Wolf's class introduction? 
 
 On Line 67, you want to add Sidewinder to the character list, what will you change from line 47 so that you add Sidewinder into the characters list, and not Bayo Wolf?
 
+On Line 68, you want to add Sidewinder's class introduction to the text list, what will you change from Line 48 so that you add Sidewinder's class introduction into the text list, and not Bayo Wolf's class introduction? 
+
 On Line 69, you want to add Syntax Turtle to the character list, what will you change from line 47 so that you add Syntax Turtle into the characters list, and not Bayo Wolf?
+
+On Line 70, you want to add Syntax Turtle's class introduction to the text list, what will you change from Line 48 so that you add Syntax Turtle's class introduction into the text list, and not Bayo Wolf's class introduction? 
 
 On Line 71, you want to add RAM and ROM to the character list, what will you change from line 47 so that you add RAM and ROM into the characters list, and not Bayo Wolf?
 
+On Line 72, you want to add RAM and ROM's class introduction to the text list, what will you change from Line 48 so that you add thier class introduction into the text list, and not Bayo Wolf's class introduction? 
+
 On Line 73, you want to add Amphib Ian to the character list, what will you change from line 47 so that you add Amphib into the characters list, and not Bayo Wolf?
+
+On Line 74, you want to add Amphib Ian's class introduction to the text list, what will you change from Line 48 so that you add Amphib Ian's class introduction into the text list, and not Bayo Wolf's class introduction? 
 
 # Copy the Code
 
-On Line 76, _`running = True`_
+On Line 76, _`running = True`_, this creates a new variable "running" and sets its value to true.
 
-On Line 77, _`#Starts at the first character in the list`_
+On Line 77, _`#Starts at the first character in the list`_, this is a comment that states that the loop will start at the first character.
 
-On Line 78, _`index_number = 0`_
+On Line 78, _`index_number = 0`_, this creates a new variable to keep track of where you are at in the list, and as the comment in Line 77 stated, it starts at the first character which is the 0th item in the list.
 
-On Line 79, _`while running:`_
+On Line 79, _`while running:`_, this starts the loop, and since you set the variable, "running", to true, then it is also saying "while true."
 
-On Line 80, _`current_character = CHARACTERS[index_number]`_
+On Line 80, _`current_character = CHARACTERS[index_number]`_, this sets the current character that you wrote out earlier equal to current index or place in the character list.
 
-On Line 81, _`current_text = TEXT[index_number]`_
+On Line 81, _`current_text = TEXT[index_number]`_, this sets the current text or class introduction that you wrote out earlier equal to current index or place in the text list.
 
-On Line 82, _`display(background, current_text, current_character)`_
+On Line 82, _`display(background, current_text, current_character)`_, this displays the image of the current character with them saying their class introudction.
 
-On Line 83, _`EVENTS = pygame.event.get()`_
+On Line 83, _`EVENTS = pygame.event.get()`_, this sets the events variable to the pygame folder where all the characters and class introductions are stored.
 
-On Line 84, _`for event in EVENTS:`_
+On Line 84, _`for event in EVENTS:`_, this creates a new loop, saying "for every character in the pygame folder".
 
-On Line 85, _`if event.type == pygame.QUIT:`_
+On Line 85, _`if event.type == pygame.QUIT:`_, this will quit out of the folder, and end the program if their are no characters or class introductions left.
 
-On Line 86, _`running = False`_
+On Line 86, _`running = False`_, this sets the previously created "running" variable to false.
 
 On Line 87, _`if event.type == pygame.KEYDOWN: #Checks if the player presses a key`_
 
