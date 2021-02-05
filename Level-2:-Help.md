@@ -46,7 +46,9 @@ Let's start with some definitions so that you know what all the words mean, that
       background = load_file("Assets/Background.png")
 ```
  
-   > You call *`load_file`* and pass *`"Assets/Background.png"`* to this function and store the function's output in the *`background `* variable.
+* You call *`load_file`* and pass *`"Assets/Background.png"`* to this function and store the function's output in the *`background `* variable.
+   * You call *`load_file`* and pass *`"Assets/Background.png"`* to this function and store the function's output in the *`background `* variable.
+** You call *`load_file`* and pass *`"Assets/Background.png"`* to this function and store the function's output in the *`background `* variable.
 
 
 3. **Important variables**:
