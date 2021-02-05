@@ -54,7 +54,7 @@ Let's start with some definitions so that you know what all the words mean, that
 24. **While loop**: [Need to define this]
 25. **Event**: [Need to define this]
 
-26. **pygame.QUIT**: *`quit()`* is a pre defined function in the pygame package. When you say *`quit()`* it means that you are calling *`quit`* function. This piece of code, *`pygame.quit()`*, closes the program and you will quit the game by running this line of code.
+26. **pygame.quit()**: *`quit()`* is a pre defined function in the pygame package. When you say *`quit()`* it means that you are calling *`quit`* function. This piece of code, *`pygame.quit()`*, closes the program and you will quit the game by running this line of code.
 
 27. **If Ladder**: This is a sequence of *`if`* statements. Each statement has a condition, and if the condition is qualified to true, the part of the code that is indented under that if condition runs. For example *`
 if event.key == pygame.K_3:`* is an if condition or if statement. When you write some of these if statements sequentially in your code, it is called **If Ladder**.
