@@ -35,11 +35,15 @@ Let's start with some definitions so that you know what all the words mean, that
 2. **background**: We use this variable to store the background image. This way, you can change the image easily, in one place. 
 2. **annie_conda**: This is our first variable for a character's image (where we store the picture of Annie). The image of Annie is shown on top of the background image.
 
-2. **load_file()**: If you look at the init.py file, you can see 
+2. **load_file()**: If you look at the init.py file, in line 10 you can see 
 > ```python
 > def load_file(fileName):
 > ```
-
+This is a definition of a function called *`load_file`*. In the template file, you are calling this function on lines 4 to 16. For example, on line 4:
+>> ```python
+>> background = load_file("Assets/Background.png")
+>> `
+ you call *`load_file`* and pass *`"Assets/Background.png"`* to this function and store the function's output in the *`background `* variable.
 
 
 3. **Important variables**:
