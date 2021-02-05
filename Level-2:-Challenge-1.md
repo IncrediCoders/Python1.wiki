@@ -7,7 +7,7 @@ We're going to add the keyboard keys "E" and "R."
 To find the Level 2 Challenge 1 code template, open the **Level 2** folder, the **Challenges** folder, and then the **Challenge 1** folder. You should already have the files downloaded onto your computer (see [Load the IncrediCoders Files](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files)). Open the [ClassIntroductionsChallenge1.py](https://github.com/CodaKids/Python1/blob/master/Level2/Challenges/ClassIntroductionsChallenge1/ClassIntroductionsChallenge1.py) file in Visual Studio Code to build the program by following along with my instructions below!
 
 I broke these instructions down into a few sections:
-* [To add the TOC here]
+* [Loading the Images](https://github.com/CodaKids/Python1/wiki/Level-2:-Challenge-1#loading-the-images)
 
 # Loading the Images
 
@@ -55,10 +55,10 @@ That loaded in the RAM & ROM image. (They presented to our class together.)
 
 On Line 19, type in _`amphib_ian`_. That's the variable that you'll use to load in Amphib Ian's image. Press the Spacebar, and then type the equals symbol (=). Add another space, and then type in the _`load_file()`_ function. Inside the parentheses, include the image path, _`"Assets/AmphibIan.png"`_. Make sure the path is in quotes and there's a closing parenthesis after the end quote.
 
-On Line 21, you'll see the comment, _`#Stores the character text into the variables`_. The "#" symbol, before the text, means that the line of code won't run (it's a comment). This comment explains that the next section of code (Lines22-36) will store the character text into the variables.
+On Line 21, you'll see the comment, _`#Stores the character text into the variables`_. The "#" symbol, before the text, means that the line of code won't run (it's a comment). This comment explains that the next section of code (Lines 22-36) will store the character text into the variables.
 
-On Line 22, _`text_annie_conda  = "Hello! I'm Annie Conda. \nI come from Sanfran-Hissco, Cowlifornia. I've done a little coding. My favorite musician is
-Justin Timbersnake. I'm also partial to Hissy Elliott. My favorite Pigxar movie is Rattle-toulle. I love to make trivia games and word games. "`_, stores the character text of Annie Conda into the variable for Annie Conda's character image.
+On Line 22, you'll find the code, _`text_annie_conda  = "Hello! I'm Annie Conda. \nI come from Sanfran-Hissco, Cowlifornia. I've done a little coding. My favorite musician is
+Justin Timbersnake. I'm also partial to Hissy Elliott. My favorite Pigxar movie is Rattle-toulle. I love to make trivia games and word games."`_. This code stores the character text of Annie Conda into the variable for Annie Conda's introduction (_`text_annie_conda`_).
 
 On Line 23, _`text_bayo_wolf  = "I'm Bayo Wolf, from Little Squawk, Barkansas. I'm the best at SpaceWars and great at Mega Mechs in my Grendel mech. My favorite movies are The Dogfather, Jurassic Bark, Citizen Canine, and Stall Wars: The Empire Strikes Cats. My top actors are Brad Pitbull, Howly Berry, and Sandra Bulldog. "`_, stores the character text of Bayo Wolf into the variable for Bayo Wolf's character image.
 
