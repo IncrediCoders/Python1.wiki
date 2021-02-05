@@ -9,7 +9,7 @@ To find the Level 2 Challenge 1 code template, open the **Level 2** folder, the 
 I broke these instructions down into a few sections:
 * [Loading the Images](https://github.com/CodaKids/Python1/wiki/Level-2:-Challenge-1#loading-the-images)
 * [Adding RAM & ROM and AmphibIan Images](https://github.com/CodaKids/Python1/wiki/Level-2:-Challenge-1#adding-the-ram--rom-and-amphib-ian-images)
-* [Loading the Introduction Text](https://github.com/CodaKids/Python1/blob/master/Level2/ClassIntroductions.py)
+* [Loading the Introduction Text](https://github.com/CodaKids/Python1/wiki/Level-2:-Challenge-1#loading-the-introduction-text)
 
 # Loading the Images
 
