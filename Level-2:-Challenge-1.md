@@ -53,9 +53,9 @@ On Line 18, copy the following code:
 
 That loaded in the RAM & ROM image. (They presented to our class together.)
 
-On Line 19, type in _`amphib_ian`_. That's the variable that you'll use to load in Amphib Ian's image. Press the Spacebar, and then type the equals symbol (=). Add another space, and then type in the _`loadfile()`_ function. Inside the parentheses, include the image path, _`"Assets/AmphibIan.png"`_. Make sure the path is in quotes and there's a closing parenthesis after the end quote.
+On Line 19, type in _`amphib_ian`_. That's the variable that you'll use to load in Amphib Ian's image. Press the Spacebar, and then type the equals symbol (=). Add another space, and then type in the _`load_file()`_ function. Inside the parentheses, include the image path, _`"Assets/AmphibIan.png"`_. Make sure the path is in quotes and there's a closing parenthesis after the end quote.
 
-On Line 21, _`#Stores the character text into the variables`_, is another commented line with the "#" before the text that describes that the next lines will store the character text into the variables.
+On Line 21, you'll see the comment, _`#Stores the character text into the variables`_. The "#" symbol, before the text, means that the line of code won't run (it's a comment). This comment explains that the next section of code (Lines22-36) will store the character text into the variables.
 
 On Line 22, _`text_annie_conda  = "Hello! I'm Annie Conda. \nI come from Sanfran-Hissco, Cowlifornia. I've done a little coding. My favorite musician is
 Justin Timbersnake. I'm also partial to Hissy Elliott. My favorite Pigxar movie is Rattle-toulle. I love to make trivia games and word games. "`_, stores the character text of Annie Conda into the variable for Annie Conda's character image.
