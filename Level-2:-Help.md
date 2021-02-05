@@ -51,7 +51,9 @@ Let's start with some definitions so that you know what all the words mean, that
 20. **.PNG**: This is a type of image which stands for portable network graphics.
 21. **Functions**: This is a block of code that does something. A function usually performs one or more specific action(s), for example if a variable has value equal to 1, then a function for displaying its value would display the number 1. 
 22. **Init/initialization**: This will give you the current variables to start with such as *`current_text`* and *`current_character`* that you can use throughout the project.
-24. **While loop**: [Need to define this]
+
+24. **While Loop**: You can use *`While`* statement to create a loop. The While Loop statement has two parts, first part is the word *`While`*, and second part is a condition. The section of code that is inside the While Loop runs repeatedly, as long as this condition is true. For exiting from this loop, you need to make this condition false. For example, in the game you can see `While running`, means that repeat the inside code as long as `running` is true. When you set `running = false`, you make the condition false, and break the loop.
+
 25. **Event**: In programming and writing code world, event has a specific meaning. Event is an action and usually your code should react to this action or handle this action. In our game any action done by the player is an event such as clicking on an image, or pressing a key on the keyboard.
 
 26. **pygame.quit()**: *`quit()`* is a pre defined function in the pygame package. When you say *`quit()`* it means that you are calling *`quit`* function. This piece of code, *`pygame.quit()`*, closes the program and you will quit the game by running this line of code.
