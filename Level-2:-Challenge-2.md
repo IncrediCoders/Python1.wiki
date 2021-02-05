@@ -2,6 +2,10 @@ Let's begin your second challenge for Level 2!
 
 In this challenge, instead of using an if/else ladder, you'll put the text and images into a Python list!
 
+To find the Level 2 Challenge 2 code template, open the **Level 2** folder, the **Challenges** folder, and then the **Challenge 2** folder. You should already have the files downloaded onto your computer (see [Load the IncrediCoders Files](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files)). Open the [ClassIntroductionsChallenge2.py](https://github.com/CodaKids/Python1/blob/master/Level2/Challenges/ClassIntroductionsChallenge2/ClassIntroductionsChallenge2.py) file in Visual Studio Code to build the program by following along with my instructions below!
+
+# Explaining the Code
+
 On Line 1, _`from init import * #Gives us many helpful functions`_, like in Level 1, it initializes each of the functions that will be used throughout this project.
 
 On Line 3, _`#Loads the background and images`_, this is a comment as it has a "#" before the text, which means it is describing what will happen in the next lines which is loading the background and images.
