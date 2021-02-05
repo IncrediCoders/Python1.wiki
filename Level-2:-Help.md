@@ -36,9 +36,9 @@ Let's start with some definitions so that you know what all the words mean, that
 2. **annie_conda**: This is our first variable for a character's image (where we store the picture of Annie). The image of Annie is shown on top of the background image.
 
 2. **load_file()**: If you look at the init.py file, you can see 
-```python
-def load_file(fileName):
-```
+> ```python
+> def load_file(fileName):
+> ```
 
 
 
