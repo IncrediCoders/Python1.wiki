@@ -30,15 +30,22 @@ Let's start with some definitions so that you know what all the words mean, that
    * **current_character**: The classmate who is currently giving their introduction. We set Annie Conda's image in this variable first. This way, when you open the program, Annie's image is up, before you press any keys. Whenever you press a key to switch the classmate, you're changing the value of this variable (you're swapping in a different classmate's image).
    * **current_text**: The introduction text. We set Annie's introduction into this variable at the beginning. This way, Annie's intro speech appears on the screen, before you press any keys. Similarly, when you press a key to switch classmates, you are swapping in a different classmate's introduction text.
 2. **Import**: In our _**ClassIntroductions.py**_ file, we import some code from the _**init.py**_ file on Line 1. We put extra code in this file that you don't need to write yourself. For Level 2, we import Pygame to give us some gaming functions. It also includes functions that load our image files, display text to the screen, set up the font that we use, and set up the size and placement of the images.
-2. **Comments**: In software programming, a comment is a part of code that is added with the purpose of giving explanation to the person who is reading the code. This part of code doesn't run or doesn't have any impact on the program. Putting a hashtags (symbol #) at the beginning of a line of code will turn that line into a comment. A comment will not run when the program is executed. You can comment out some lines of code to test individual pieces of the program to see if they work, and find where your problems are. For example, in your case on line 3, you can see `#Loads the background and images`. This is a comment to tell you what the following lines are doing.
+2. **Comments**: In software programming, a comment is a part of code that is added with the purpose of giving explanation to the person who is reading the code. This part of code doesn't run or doesn't have any impact on the program. Putting a hashtags (symbol #) at the beginning of a line of code will turn that line into a comment. A comment will not run when the program is executed. You can comment out some lines of code to test individual pieces of the program to see if they work, and find where your problems are. For example, in your case on line 3, you can see *`#Loads the background and images`*. This is a comment to tell you what the following lines are doing.
 
 2. **background**: We use this variable to store the background image. This way, you can change the image easily, in one place. 
 2. **annie_conda**: This is our first variable for a character's image (where we store the picture of Annie). The image of Annie is shown on top of the background image.
-2. **load_file()**: [To write this]
+
+2. **load_file()**: If you look at the init.py file, you can see 
+```python
+def load_file(fileName):
+```
+
+
+
 3. **Important variables**:
    * **event.type**: The keyboard event type, like pygame.QUIT and pygame.KEYDOWN. This tracks whether you're pressing the ESC key to quit the game or one of the number keys to select a classmate.
    * **event.key**: You use the keyboard event to select the classmate you want to talk. We first use this variable on Line 43. For example, if you press 1 on the keyboard, you select Annie Conda's introduction, and the 1 key gets captured into this variable.
-4. **TODO Comment**: [Explain that Line 46 is a TODO comment, which shows where the instructions are in the book. In this case, the instructions are to remove the hash tag at the front of the next two lines of code, to uncomment them so that they run.]
+4. **TODO Comment**: [Explain that Line 46 is a TODO comment, which shows where the instructions are in the book. In this case, the instructions are to remove the hashtag at the front of the next two lines of code, to uncomment them so that they run.]
 4. **Select the different classmates**:
    * **event.key==pygame.K_1**: Choose Annie Conda by using the #1 key.
    * **event.key==pygame.K_2**: Choose Bayo Wolf by using the #2 key.
