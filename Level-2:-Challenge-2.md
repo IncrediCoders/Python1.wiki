@@ -91,7 +91,11 @@ On Line 47, _`#CHARACTERS.append(bayo_wolf)`_
 
 On Line 48, _`#TEXT.append(text_bayo_wolf)`_
 
+# Write Your Own Code
+
 On Line 50, _`#TODO: Add the rest of the characters to the lists`_
+
+# Copy the Code
 
 On Line 76, _`running = True`_
 
