@@ -67,33 +67,72 @@ On Line 31, _`text_sidewinder = "I'm SideWinder, from Salt-Snake City, Mewtah. I
 
 On Line 32, _`text_syntax_turtle = "What's up? Syntax Turtle in the house. I'm from here, Red-Mutt, with my twin sis Grafika. My favorite actress is Natalie Porkman, and my favorite artist is Lizardnardo Da Vinci. My top games are \"Skate and Fly\" and Porkymon, and I'm looking forward to making a Codu Kids card game! "`_, stores the character text of Syntax Turtle into the variable for Syntax Turtle's character image.
 
-On Line 33, _`text_ram_rom = "Heya! We're RAM and ROM. We came from the other side of the country, Woolshington DC. We like Meryl Sheep, Dustin Hoofman, and Eva Longhornia. Our favorite musician is Lady Baa-Baa, and our sensei is the Dali Llama. We're working on a top-secret project! "`_
+On Line 33, _`text_ram_rom = "Heya! We're RAM and ROM. We came from the other side of the country, Woolshington DC. We like Meryl Sheep, Dustin Hoofman, and Eva Longhornia. Our favorite musician is Lady Baa-Baa, and our sensei is the Dali Llama. We're working on a top-secret project! "`_, stores the character text of RAM and ROM into the variable for their character images.
 
-On Line 34, _`text_amphib_ian  = "Yo, yo. What's hopping, peeps? Name's Amphib Ian. My launchpad is Croaklahoma City. My choice singer is Demi Lovatoad. And my fave artwork is \"Mourning Son\" by Edwart Hopper. My go-to game to code is Froggy Road. That's it. I'll catch you on the flip flop! "`_
+On Line 34, _`text_amphib_ian  = "Yo, yo. What's hopping, peeps? Name's Amphib Ian. My launchpad is Croaklahoma City. My choice singer is Demi Lovatoad. And my fave artwork is \"Mourning Son\" by Edwart Hopper. My go-to game to code is Froggy Road. That's it. I'll catch you on the flip flop! "`_, stores the character text of Amphib Ian into the variable for Amphib Ian's character image.
 
-On Line 37, _`#Initializes the lists`_
+On Line 37, _`#Initializes the lists`_, this is a comment that shows what the following lines do which is initializing the lists.
 
-On Line 38, _`CHARACTERS = []`_
+On Line 38, _`CHARACTERS = []`_, initalizes the list for the different characters introduced in the previous lines.
 
-On Line 39, _`#TODO: Uncomment the line below to initialize the TEXT list`_
+On Line 39, _`#TODO: Uncomment the line below to initialize the TEXT list`_, this instructs you to keep this line commented, but to uncomment the next line so it is included when you run the code.
 
-On Line 40, _`#TEXT = []`_
+On Line 40, _`#TEXT = []`_, uncomment this line, then it will initialize the list for the text said by the characters.
 
-On Line 42, _`#Adds the characters and text to the lists`_
+On Line 42, _`#Adds the characters and text to the lists`_, the next lines are described as adding the characters and their texts to the lists.
 
-On Line 43, _`CHARACTERS.append(annie_conda)`_
+On Line 43, _`CHARACTERS.append(annie_conda)`_, this adds the character Annie Conda to the character list.
 
-On Line 44, _`TEXT.append(text_annie_conda)`_
+On Line 44, _`TEXT.append(text_annie_conda)`_, this adds the introduction text from Annie Conda to the text list.
 
-On Line 46, _`#TODO: Uncomment the two lines below`_
+On Line 46, _`#TODO: Uncomment the two lines below`_, you are instructed to uncomment the next two lines so that they are included when you run your code.
 
-On Line 47, _`#CHARACTERS.append(bayo_wolf)`_
+On Line 47, _`#CHARACTERS.append(bayo_wolf)`_, after you uncomment this line, this adds the character Bayo Wolf to the character list.
 
-On Line 48, _`#TEXT.append(text_bayo_wolf)`_
+On Line 48, _`#TEXT.append(text_bayo_wolf)`_, after you uncomment this line, this adds the introduction text from Bayo Wolf to the text list.
 
 # Write Your Own Code
 
-On Line 50, _`#TODO: Add the rest of the characters to the lists`_
+On Line 50, _`#TODO: Add the rest of the characters to the lists`_, you are instructed to add the the rest of characters to the character list and the text to the text list just like in Lines 44 and 45 and 47 and 48.
+
+On Line 51, you first want to add Grafika Turtle to the character list, what will you change from line 47 so that you add Grafika Turtle into the characters list, and not Bayo Wolf?
+
+On Line 52, you first want to add Grafika Turtle's class introduction to the text list, what will you change from Line 48 so that you add Grafika Turtle's class introduction into the text list, and not Bayo Wolf's class introduction? 
+
+On Line 53, you want to add Intelli Scents to the character list, what will you change from line 47 so that you add Intelli Scents into the characters list, and not Bayo Wolf?
+
+On Line 54, you want to add Intelli Scents' class introduction to the text list, what will you change from Line 48 so that you add Intelli Scents' class introduction into the text list, and not Bayo Wolf's class introduction? 
+
+On Line 55, you want to add Java Lynn to the character list, what will you change from line 47 so that you add Java Lynn into the characters list, and not Bayo Wolf?
+
+On Line 56, you want to add Java Lynn's class introduction to the text list, what will you change from Line 48 so that you add Java Lynn's class introduction into the text list, and not Bayo Wolf's class introduction? 
+
+On Line 57, you want to add Captain Javo to the character list, what will you change from line 47 so that you add Captain Javo into the characters list, and not Bayo Wolf?
+
+On Line 58, you want to add Captain Javo's class introduction to the text list, what will you change from Line 48 so that you add Captain Javo's class introduction into the text list, and not Bayo Wolf's class introduction? 
+
+On Line 59, you want to add Jitter Bug to the character list, what will you change from line 47 so that you add Jitter Bug into the characters list, and not Bayo Wolf?
+
+On Line 60, you want to add Jitter Bug's class introduction to the text list, what will you change from Line 48 so that you add Jitter Bug's class introduction into the text list, and not Bayo Wolf's class introduction? 
+
+On Line 61, you want to add Paul Python to the character list, what will you change from line 47 so that you add Paul Python into the characters list, and not Bayo Wolf?
+
+On Line 62, you want to add Paul Python's class introduction to the text list, what will you change from Line 48 so that you add Paul Python's class introduction into the text list, and not Bayo Wolf's class introduction? 
+
+On Line 63, you want to add Quackintosh to the character list, what will you change from line 47 so that you add Quackintosh into the characters list, and not Bayo Wolf?
+
+On Line 64, you want to add Quackintosh's class introduction to the text list, what will you change from Line 48 so that you add Quackintosh's class introduction into the text list, and not Bayo Wolf's class introduction? 
+
+On Line 65, you want to add SB Turtle to the character list, what will you change from line 47 so that you add SB Turtle into the characters list, and not Bayo Wolf?
+
+
+On Line 67, you want to add Sidewinder to the character list, what will you change from line 47 so that you add Sidewinder into the characters list, and not Bayo Wolf?
+
+On Line 69, you want to add Syntax Turtle to the character list, what will you change from line 47 so that you add Syntax Turtle into the characters list, and not Bayo Wolf?
+
+On Line 71, you want to add RAM and ROM to the character list, what will you change from line 47 so that you add RAM and ROM into the characters list, and not Bayo Wolf?
+
+On Line 73, you want to add Amphib Ian to the character list, what will you change from line 47 so that you add Amphib into the characters list, and not Bayo Wolf?
 
 # Copy the Code
 
