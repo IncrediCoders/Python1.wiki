@@ -40,9 +40,9 @@ Let's start with some definitions so that you know what all the words mean, that
 > def load_file(fileName):
 > ```
 This is a definition of a function called *`load_file`*. In the template file, you are calling this function on lines 4 to 16. For example, on line 4:
->> ```python
->> background = load_file("Assets/Background.png")
->> `
+> ```python
+> background = load_file("Assets/Background.png")
+> ```
  you call *`load_file`* and pass *`"Assets/Background.png"`* to this function and store the function's output in the *`background `* variable.
 
 
