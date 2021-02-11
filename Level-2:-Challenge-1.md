@@ -100,7 +100,7 @@ On Line 40, _`current_text = text_annie_conda`_ sets the variable "current_chara
 
 On Line 42, _`while running:`_, starts the while loop that will repeat the text a total of five times.
 
-On Line 43, _`display(background, current_text, current_character)`_, the current text and the current character will be displayed on the background that was loaded in earlier.
+On Line 43, you can see _`display(background, current_text, current_character)`_, that is a function call. If you look at the _**inti.py**_ file, you will see this function on line 45. This function displays the current text and the current character on the background image that was loaded in earlier.
 
 On Line 44, _`EVENTS = pygame.event.get()`_ sets the variable "EVENTS" to the pygame.event that was downloaded earlier.
 
