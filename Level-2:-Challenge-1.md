@@ -92,7 +92,7 @@ On Line 35, you'll find the code, _`##text_ram_rom = "Heya! We're RAM and ROM. W
 
 On Line 36, you'll find the code, _`##text_amphib_ian  = "Yo, yo. What's hopping, peeps? Name's Amphib Ian. My launchpad is Croaklahoma City. My choice singer is Demi Lovatoad. And my fave artwork is \"Mourning Son\" by Edwart Hopper. My go-to game to code is Froggy Road. That's it. I'll catch you on the flip flop! "`_, this is the second line you need to uncomment and this is the text that is said by Amphib Ian.
 
-On Line 38, the comment _`#Assigns our character and text variables`_, tells you what the next lines will do which is set variable names to each of the characters. 
+On Line 38, you see a comment _`#Assigns our character and text variables`_, that tells you what the next lines will do which is set variable names to each of the characters. 
 
 On Line 39, _`current_character = annie_conda`_ sets the variable "current_character" to the character Annie Conda.
 
