@@ -112,7 +112,7 @@ On Line 46, _`if event.type == pygame.QUIT:`_, this will evaluate to true or fal
 
 On Line 47, _`running = False`_, if Line 46 was flase, then the variable "running" will be set to false.
 
-On Line 48, _`if event.type == pygame.KEYDOWN:`_, this is another evaluation of true or false whether the variable "event.type" is equal to a certain command from the pygame file which in this case is KEYDOWN.
+On Line 48, _`if event.type == pygame.KEYDOWN:`_, this is another evaluation of true or false whether the variable _`event.type`_ is equal to a certain command from the pygame file which in this case is KEYDOWN.
 
 On Line 49, _`if event.key == pygame.K_1:`_, this is another evaluation of true or false assuming that Line 48 was true, and then after this line, there will be more commands of what each of these loops create or assign.
 
