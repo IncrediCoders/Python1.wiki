@@ -31,6 +31,8 @@ Let's start with some definitions so that you know what all the words mean, that
    * **current_text**: The introduction text. We set Annie's introduction into this variable on Line 34. This way, Annie's intro speech appears on the screen, before you press any keys. Similarly, when you press a key to switch classmates, you are swapping in a different classmate's introduction text.
 2. **Import**: In our _**ClassIntroductions.py**_ file, we import some code from the _**init.py**_ file on Line 1. We put extra code in this file that you don't need to write yourself. For Level 2, we import Pygame to give us some gaming functions. It also includes functions that load our image files, display text to the screen, set up the font that we use, and set up the size and placement of the images.
 2. **Comments**: In software programming, a comment is a part of code that is added in order to explain what the code does. This way, the person reading your code, can know what changes to make and can learn from what you're doing. Comments don't run and don't have any impact on the program. Putting a hashtag (# symbol) at the beginning of a line of code will turn that line into a comment. You can comment out some lines of code to test individual pieces of the program to see if they work, and find where your problems are. For example, on Line 3, you can see _`#Loads the background and images`_. This is a comment to tell you what the following lines are doing (Lines 4-16).
+2. **Image**: This is a representation of a certain thing, like how the background for the challenges is a representation of the school map.
+2. **.PNG**: This is a type of image that stands for _portable network graphics_. It is often a low file size, so it is used in games like this.
 2. **background**: We use this variable to store the background image. This way, you can change the image easily, in one place. 
 2. **annie_conda**: This is our first variable for a character's image (where we store the picture of Annie). The image of Annie is shown on top of the background image.
 2. **load_file()**: If you look at the **init.py** file, in Line 10 you can see the code, _`def load_file(fileName):`_ This is a definition of a function called _`load_file`_. In the template file, you are calling this function on Lines 4 to 16. For example, on Line 4, in our **ClassIntroductions.py** file, it says _`background = load_file("Assets/Background.png")`_. You call the _`load_file()`_ function and pass the _`"Assets/Background.png"`_ string to this function. This stores the function's output in the _`background `_ variable. 
@@ -39,6 +41,8 @@ Let's start with some definitions so that you know what all the words mean, that
 3. **Important variables**:
    * **event.type**: The keyboard event type, like _`pygame.QUIT`_ (Line 40) and _`pygame.KEYDOWN`_ (Line 42). This tracks whether you're quitting the game (by pressing the ESC key or by clicking the Close button in the window) or whether you're pressing a key on the keyboard, to select a classmate.
    * **event.key**: You use the keyboard event to select the classmate you want to talk. We first use this variable on Line 43. For example, if you press 1 on the keyboard, you select Annie Conda's introduction, and the 1 key gets captured into this variable.
+27. **If Ladder**: This is a sequence of *`if`* statements. Each statement has a condition, and if the condition is qualified to true, the part of the code that is indented under that if condition runs. For example *`
+if event.key == pygame.K_3:`* is an if condition or if statement. When you write some of these if statements sequentially in your code, it is called **If Ladder**.
 4. **TODO Comment**: Line 46 is our first TODO comment, for this file. A TODO comment shows you where to write the code. In this case, the instructions are to remove the hashtag at the front of the next three lines of code (Lines 47-49). You will uncomment these lines so that they run.
 4. **Select the different classmates**:
    * **event.key==pygame.K_1**: Choose Annie Conda by using the #1 key.
@@ -46,16 +50,9 @@ Let's start with some definitions so that you know what all the words mean, that
    * **event.key==pygame.K_3**: Choose Grafika Turtle by using the #3 key.
 13. **current_character**: This is a variable name, and it will return whatever character it has stored in its first position or value.
 14. **current_text**: This is a variable name, and it will return whatever text it has stored in its first position or value.
-18. **Image**: This is a representation of a certain thing, like the background for the challenges is a representation of the school map.
-19. **Text**: This is information that is spoken by the characters in the challenges, it is a part of the overall project, but it is not code, and will print out exactly how it is written.
-20. **.PNG**: This is a type of image which stands for portable network graphics.
-21. **Functions**: This is a block of code that does something. A function usually performs one or more specific action(s), for example if a variable has value equal to 1, then a function for displaying its value would display the number 1. 
-22. **Init/initialization**: This will give you the current variables to start with such as *`current_text`* and *`current_character`* that you can use throughout the project.
+21. **Functions**: This is a block of code that does something. A function usually performs one or more specific action(s), for example if a variable's value is equal to 1, then a function for displaying its value would display the number 1. One example is the `_display()_` function.
 
 26. **pygame.quit()**: *`quit()`* is a pre defined function in the pygame package. When you say *`quit()`* it means that you are calling *`quit`* function. This piece of code, *`pygame.quit()`*, closes the program and you will quit the game by running this line of code.
-
-27. **If Ladder**: This is a sequence of *`if`* statements. Each statement has a condition, and if the condition is qualified to true, the part of the code that is indented under that if condition runs. For example *`
-if event.key == pygame.K_3:`* is an if condition or if statement. When you write some of these if statements sequentially in your code, it is called **If Ladder**.
 
 # 3. Hints on Writing Code
 
