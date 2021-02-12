@@ -43,8 +43,11 @@ Below are the key definitions for terms that we covered in Level 1. The definiti
     <img src="https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/XY%20coordinates-L1C1.jpeg" width=500>
 
 17. **setx() and sety()**: The method _`setx`_ represents the position of the turtle to the left and right. The method _`sety`_ represents the up and down position of the turtle. Think of it like a graph with an X and Y axis, where X is the horizontal position and Y is the vertical position. Or, like on a map of the world, where X is latitude and Y is longitude.
-18. **F5**: This is a button at the top of your keyboard, and when you press it, it will run your code!
-19. **Comment**: Hashtags (this symbol: #) before a line of code will turn that line into a comment. A comment will not run when the program is executed. You can comment out some lines of code to test individual pieces of the program to see if they work, and find where your problems are.
+18. **F5**: This is a button at the top of your keyboard, and when you press it, it will run your code! (You might need to hold down or toggle your Function key. For more ways to run your code, see [Run Your Program](https://github.com/CodaKids/Python1/wiki/Tips-and-Tricks-for-Visual-Studio-Code#2-run-your-program).
+19. **Comment**: Hashtags (the # symbol) before a line of code will turn that line into a comment. A comment will not run when the program is executed. You can comment out some lines of code to test individual pieces of the program to see if they work, and then you can find where your problems are. For example, this comment in our **TurtleMap.py** file, won't run (it just tells us what the next new lines of code do):
+
+    `#Creates our screen`
+
 20. **Mapping**: Laying out the path, using code for the turtle character to follow to its destination.
 21. **Run the Code** When you are ready to run the code, press F5 where you can see the turtle doing the movements that your wrote in your code.
 22. **Important Methods**:
