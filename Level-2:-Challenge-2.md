@@ -36,9 +36,9 @@ On Line 15, _`sidewinder = load_file("Assets/SideWinder.png")`_, loads the pictu
 
 On Line 16, _`syntax_turtle = load_file("Assets/SyntaxTurtle.png")`_, loads the picture of the character Syntax Turtle into the project.
 
-On Line 17, ram_rom = load_file("Assets/RAMROM.png"), loads the picture of the character RAM ROM into the project.
+On Line 17, _` ram_rom = load_file("Assets/RAMROM.png")`_, loads the picture of the character RAM ROM into the project.
 
-On Line 18, amphib_ian = load_file("Assets/AmphibIan.png"), loads the picture of the character Amphib Ian into the project.
+On Line 18, _`amphib_ian = load_file("Assets/AmphibIan.png")`_, loads the picture of the character Amphib Ian into the project.
 
 On Line 20, _`#Stores the character text into the variables`_ is another commented line with the "#" before the text that describes that the next lines will store the character text into the variables.
 
