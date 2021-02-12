@@ -48,6 +48,10 @@ Below are the key definitions for terms that we covered in Level 1. The definiti
 
     `#Creates our screen`
 
+    ```python
+    #Creates our screen
+    ```
+
 20. **Mapping**: Laying out the path, using code for the turtle character to follow to its destination.
 21. **Run the Code** When you are ready to run the code, press F5 where you can see the turtle doing the movements that your wrote in your code.
 22. **Important Methods**:
