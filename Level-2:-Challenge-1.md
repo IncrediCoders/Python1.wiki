@@ -114,7 +114,7 @@ On Line 47, as mentioned _`running = False`_ runs when the _`event.type == pygam
 
 On Line 48, _`if event.type == pygame.KEYDOWN:`_, this is another evaluation of true or false whether the variable _`event.type`_ is equal to a certain command from the pygame file which in this case is KEYDOWN.
 
-On Line 49, _`if event.key == pygame.K_1:`_, this is another evaluation of true or false assuming that Line 48 was true, and then after this line, there will be more commands of what each of these loops create or assign.
+On Line 49, _`if event.key == pygame.K_1:`_, this evaluation of true or false (and all following code on Lines 49 to 84) assuming that Line 48 was true, and then after this line, there will be more commands of what each of these loops create or assign. It is said that all code on Line 49 to 84 are inside the _`if event.type == pygame.KEYDOWN:`_ block.
 
 On Line 50, _`current_character = annie_conda`_, if Line 49 is true, then the variable "current_character" will be set to be the character of Annie Conda, and if Line 49 is false, it will move on to the next loop statement on Line 52.
 
