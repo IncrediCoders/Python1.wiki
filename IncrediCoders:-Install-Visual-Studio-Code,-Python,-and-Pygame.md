@@ -20,7 +20,7 @@ The first program you will download is Visual Studio Code (VSC). VSC is a code e
 > NOTE: This image shows the folders already loaded into Visual Studio Code. After you install the software, the next step is to [load the IncrediCoders files into Visual Studio Code](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files).
 
 ## **2. Install Python and Python Extension in VSC**
-You can code in Python directly from Visual Studio Code (VSC). You will need Python (which includes the Python Interpreter) and the Python Extension installed on your computer.
+You can code in Python directly from Visual Studio Code (VSC). You will need to install both **Python** (which includes the Python Interpreter) and the **Python Extension for VSC**.
 
 ### Install Python
 
@@ -68,13 +68,15 @@ Once Python is downloaded, go back to VSC. We want to verify that it successfull
 When you see the line that lists the version(s) of Python (such as `Installed Pythons found by py Launcher...`), we know that Python is on your computer. (If you have multiple versions of Python and are experiencing setup issues, see [Updating Your Software](https://github.com/CodaKids/Python1/wiki/Updating-Your-Software).)
 
 ### **Install the Python Extension in VSC**
-You can install extensions for different coding languages directly in VSC. The Python Extension set we will install is created by Microsoft and is free to use. It includes a linter, debugging, IntelliSense, and other helpful features for writing code. 
+You can install extensions for different coding languages directly in VSC. The Python Extension set that we will install is created by Microsoft and is free to use. It includes a linter, debugging, IntelliSense, and other helpful features for writing code. 
 1. Within VSC, click the **Extensions** tab on the far left sidebar. (It's on the bottom, and the symbol is four squares.)
 2. Search for "python" in the search bar. Click the first/top result (the one from Microsoft), called "Python." Verify it's the extension from Microsoft. (There are more extensions for Python, created by the community. You're welcome to explore them to see if you want any additional features.)
 3. Click **Install**.
 * Alternatively, you can find the Python extension in the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=ms-python.python). Click the green **Install** button, which will take you back into VSC, to the page for the Python extension. You'll also need to click **Install** on this page, inside VSC.
 
 ## **3. Install Pygame**
+
+> **NOTE:** You should have already installed Python and the Python Extension for VSC. If you haven't installed the extension, then when you open Visual Studio Code, you'll be prompted to install the Python Extension and to select the Python Interpreter (which version of Python you're using).
 
 Pygame is the last thing you need to download! It's a set of modules designed for creating videogames in Python. It's free and can be used on many different platforms and operating systems. 
 
