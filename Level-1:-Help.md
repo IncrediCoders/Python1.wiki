@@ -46,8 +46,6 @@ Below are the key definitions for terms that we covered in Level 1. The definiti
 18. **F5**: This is a button at the top of your keyboard, and when you press it, it will run your code! (You might need to hold down or toggle your Function key. For more ways to run your code, see [Run Your Program](https://github.com/CodaKids/Python1/wiki/Tips-and-Tricks-for-Visual-Studio-Code#2-run-your-program).
 19. **Comment**: Hashtags (the # symbol) before a line of code will turn that line into a comment. A comment will not run when the program is executed. You can comment out some lines of code to test individual pieces of the program to see if they work, and then you can find where your problems are. For example, this comment in our **TurtleMap.py** file, won't run (it just tells us what the next new lines of code do):
 
-    `#Creates our screen`
-
     ```python
     #Creates our screen
     ```
