@@ -4,102 +4,183 @@ In this challenge, you are going to add a third fake answer to every question wh
 
 To find the Level 3 Challenge 2 code template, open the **Level 2** folder, the **Challenges** folder, and then the **Challenge 2** folder. You should already have the files downloaded onto your computer (see [Load the IncrediCoders Files](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files)). Open the [ClassroomQuizChallenge2.py](https://github.com/CodaKids/Python1/blob/IncrediCoders/Level3/Challenges/Challenge2/ClassroomQuizChallenge2.py) file in Visual Studio Code to build the program by following along with my instructions below!
 
+# Explaining the Code
 
+On Line 1, _`from init import *`_,
 
-from init import *
+On Line 3, _`#We pull each line of text from the file into a list`_,
 
-#We pull each line of text from the file into a list
-TRIVIA = read_file('Assets/Trivia.txt')
+On Line 4, _`TRIVIA = read_file('Assets/Trivia.txt')`_,
 
-#We now have a list that holds our current question, correct answer, and the two wrong choices, in that order
-#We use these variables to display the text on the screen
-question = TRIVIA[0]
-answer = TRIVIA[1]
-wrong_choice_1 = TRIVIA[2]
-wrong_choice_2 = TRIVIA[3]
+On Line 6, _`#We create a list of variables that holds the text for our current question, the correct answer, and`_,
 
-ANSWER_CHOICES = [answer, wrong_choice_1, wrong_choice_2]
-randomize_answers(ANSWER_CHOICES) #Shuffles the first set of answer choices
+On Line 7, _`#the two wrong choices, in that order. We use this list to display text on the screen`_,
 
-line_number = 0
-number_of_questions = 12
+On Line 8, _`question = TRIVIA[0]`_,
 
-display_intro_screen() #Displays the intro screen
+On Line 9, _`answer = TRIVIA[1]`_,
 
-running = True 
+On Line 10, _`wrong_choice_1 = TRIVIA[2]`_,
 
-#This displays question screen until the last question or the player closes the window
-while running:
-    display_question(question, ANSWER_CHOICES) #Displays the new question and the three answer choices
-    EVENTS = pygame.event.get()
-    for event in EVENTS:
-        if event.type == pygame.QUIT: #If clicks the close button, it exits the game
-            running = False
-        mouse_position = pygame.mouse.get_pos() 
-        if event.type == pygame.MOUSEBUTTONDOWN: #If the player clicks the mouse
-            if answer_1_rect.collidepoint(mouse_position): #If the player clicks the 1st answer on the top
-                if ANSWER_CHOICES[0] == answer: #If it's the correct answer
-                    #Uncommented these lines to add interactive effect
-                    #Change color from blue to green
-                    answer_1_text = my_font.render(answer, True, (0,128,0))
-                    screen.blit(answer_1_text, answer_1_rect)
-                    pygame.display.update()
-                    pygame.event.get()
-                    time.sleep(1)
-                    display_codala(correct_a, "correct_text") #Displays codala and text for correct answer
-                else: #If it's an incorrect answer
-                    #Add interactive effect
-                    #Change color from blue to red
-                    answer_1_text = my_font.render(ANSWER_CHOICES[0], True, (255,0,0))
-                    screen.blit(answer_1_text, answer_1_rect)
-                    pygame.display.update()
-                    pygame.event.get()
-                    time.sleep(1)
-                    display_codala(incorrect_a, "incorrect_text") #Display codala and text for incorrect answer
-            if answer_2_rect.collidepoint(mouse_position): #If the player clicks the 2nd answer
-                if ANSWER_CHOICES[1] == answer: 
-                    #Add interactive effect
-                    #Change color from blue to green
-                    answer_2_text = my_font.render(answer, True, (0,128,0))
-                    screen.blit(answer_2_text, answer_2_rect)
-                    pygame.display.update()
-                    pygame.event.get()
-                    time.sleep(1)
-                    display_codala(correct_b, "correct_text")
-                else:
-                    #Add interactive effect
-                    #Change color from blue to red
-                    answer_2_text = my_font.render(ANSWER_CHOICES[1], True, (255,0,0))
-                    screen.blit(answer_2_text, answer_2_rect)
-                    pygame.display.update()
-                    pygame.event.get()
-                    time.sleep(1)
-                    display_codala(incorrect_b, "incorrect_text")
-            if answer_3_rect.collidepoint(mouse_position): #If the player clicks the 3rd answer
-                if ANSWER_CHOICES[2] == answer: 
-                    #Add interactive effect
-                    #Change color from blue to green
-                    answer_3_text = my_font.render(answer, True, (0,128,0))
-                    screen.blit(answer_3_text, answer_3_rect)
-                    pygame.display.update()
-                    pygame.event.get()
-                    time.sleep(1)
-                    display_codala(correct_a, "correct_text")
-                else:
-                    #Add interactive effect
-                    #Change color from blue to red
-                    answer_3_text = my_font.render(ANSWER_CHOICES[2], True, (255,0,0))
-                    screen.blit(answer_3_text, answer_3_rect)
-                    pygame.display.update()
-                    pygame.event.get()
-                    time.sleep(1)
-                    display_codala(incorrect_a, "incorrect_text")
+On Line 11, _`wrong_choice_2 = TRIVIA[3]`_,
 
-            #Checks if it's the last question and display end screen
-            running = check_if_last_question(line_number, running, number_of_questions)
-            #If it's the not the last question, we display the next question
-            line_number, question, answer, ANSWER_CHOICES = move_to_next_question(TRIVIA, question, line_number, ANSWER_CHOICES)
-pygame.quit()
+On Line 13, _`ANSWER_CHOICES = [answer, wrong_choice_1, wrong_choice_2]`_,
+
+On Line 14, _`randomize_answers(ANSWER_CHOICES) #Shuffles the first set of answer choices`_,
+
+On Line 16, _`line_number = 0`_,
+
+On Line 17, _`number_of_questions = 12`_,
+
+On Line 19, _`display_intro_screen() #Displays the intro screen`_,
+
+On Line 21, _`running = True`_,
+
+On Line 23, _`#This displays the question screen until the last question or until the player closes the window`_,
+
+On Line 24, _`while running:`_,
+
+On Line 25, _`display_question(question, ANSWER_CHOICES) #Displays the new question and the three answer choices`_,
+
+On Line 26, _`EVENTS = pygame.event.get()`_,
+
+On Line 27, _`for event in EVENTS:`_,
+
+On Line 28, _`if event.type == pygame.QUIT: #If the player clicks the Close button, it exits the game`_,
+
+On Line 29, _`running = False`_,
+
+On Line 30, _`mouse_position = pygame.mouse.get_pos()`_,
+
+On Line 31, _`if event.type == pygame.MOUSEBUTTONDOWN: #If the player clicks the mouse`_,
+
+On Line 32, _`if answer_1_rect.collidepoint(mouse_position): #If the player clicks the 1st answer on the top`_, 
+
+On Line 33, _` if ANSWER_CHOICES[0] == answer: #If it's the correct answer`_,
+
+On Line 34, _`#TODO: Uncomment these lines to add interactive effect`_,
+
+On Line 35, _`##Change color from blue to green`_,
+
+On Line 36, _`#answer_1_text = my_font.render(answer, True, (0,128,0))`_,
+
+On Line 37, _`#screen.blit(answer_1_text, answer_1_rect)`_,
+
+On Line 38, _`#pygame.display.update()`_,
+
+On Line 39, _`#pygame.event.get()`_,
+
+On Line 40, _`#time.sleep(1)`_,
+
+On Line 41, _`display_codala(correct_a, "correct_text") #Displays codala and text for correct answer`_
+
+On Line 42, _`else: #If it's an incorrect answer`_,
+
+# Write Your Own Code
+
+On Line 43, _`#TODO: Add interactive effect`_,
+
+On Line 44, _`#Change color from blue to red`_,
+
+On Line 45, 
+
+On Line 46,
+
+On Line 47,
+
+On Line 48,
+
+On Line 49,
+
+On Line 50, _` display_codala(incorrect_a, "incorrect_text") #Display codala and text for incorrect answer`_,
+
+On Line 51, _`if answer_2_rect.collidepoint(mouse_position): #If the player clicks the 2nd answer`_
+
+On Line 52, _`if ANSWER_CHOICES[1] == answer:`_
+
+On Line 53, _`#TODO: Add interactive effect`_
+
+On Line 54, _`#Change color from blue to green`_
+
+On Line 55,
+
+On Line 56,
+
+On Line 57,
+
+On Line 58,
+
+On Line 59,
+
+On Line 60, _`display_codala(correct_b, "correct_text")`_
+
+On Line 61, _`else:`_
+
+On Line 62, _`#TODO: Add interactive effect`_
+
+On Line 63, _`#Change color from blue to red`_
+
+On Line 64,
+
+On Line 65,
+
+On Line 66,
+
+On Line 67,
+
+On Line 68, 
+
+On Line 69, _`display_codala(incorrect_b, "incorrect_text")`_
+
+On Line 70, _`if answer_3_rect.collidepoint(mouse_position): #If the player clicks the 3rd answer`_
+
+On Line 71, _`if ANSWER_CHOICES[2] == answer:`_
+
+On Line 72, _`#TODO: Add interactive effect `_
+
+On Line 73, _`#Change color from blue to green`_
+
+On Line 74, 
+
+On Line 75, 
+
+On Line 76, 
+
+On Line 77, 
+
+On Line 78, 
+
+On Line 79, _`display_codala(correct_a, "correct_text")`_,
+
+On Line 80, _`else:`_,
+
+On Line 81, _`#TODO: Add interactive effect`_,
+
+On Line 82, _`#Change color from blue to red`_,
+
+On Line 83, 
+
+On Line 84,
+
+On Line 85,
+
+On Line 86,
+
+On Line 87, 
+
+# Copy the Code
+
+On Line 88, _`display_codala(incorrect_a, "incorrect_text")`_, 
+            
+On Line 90, _`#Checks if it's the last question and display end screen`_, 
+            
+On Line 91, _`running = check_if_last_question(line_number, running, number_of_questions)`_, 
+
+On Line 92, _`#If it's the not the last question, we display the next question`_
+
+On Line 93, _`line_number, question, answer, ANSWER_CHOICES = move_to_next_question(TRIVIA, question, line_number, ANSWER_CHOICES)`_
+
+On Line 94, _`pygame.quit()`_
 
 ## More Level 3 Resources
 
