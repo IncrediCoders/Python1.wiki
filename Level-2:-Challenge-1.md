@@ -7,9 +7,13 @@ We're going to add the keyboard keys "E" and "R."
 To find the Level 2 Challenge 1 code template, open the **Level 2** folder, the **Challenges** folder, and then the **Challenge 1** folder. You should already have the files downloaded onto your computer (see [Load the IncrediCoders Files](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files)). Open the [ClassIntroductionsChallenge1.py](https://github.com/CodaKids/Python1/blob/master/Level2/Challenges/ClassIntroductionsChallenge1/ClassIntroductionsChallenge1.py) file in Visual Studio Code to build the program by following along with my instructions below!
 
 I broke these instructions down into a few sections:
-* [Loading the Images](https://github.com/CodaKids/Python1/wiki/Level-2:-Challenge-1#loading-the-images)
-* [Adding RAM & ROM and AmphibIan Images](https://github.com/CodaKids/Python1/wiki/Level-2:-Challenge-1#adding-the-ram--rom-and-amphib-ian-images)
-* [Loading the Introduction Text](https://github.com/CodaKids/Python1/wiki/Level-2:-Challenge-1#loading-the-introduction-text)
+* [Explaining the Code: Load the Images](https://github.com/CodaKids/Python1/wiki/Level-2:-Challenge-1#explaining-the-code-load-the-images)
+* [Write the Code: Add New Images](https://github.com/CodaKids/Python1/wiki/Level-2:-Challenge-1#write-the-code-add-new-images)
+* [Explaining the Code: Set the Introduction Text](https://github.com/CodaKids/Python1/wiki/Level-2:-Challenge-1#explaining-the-code-set-the-introduction-text)
+* [Uncomment the Code: Add More Introduction Text](https://github.com/CodaKids/Python1/wiki/Level-2:-Challenge-1#uncomment-the-code-add-more-introduction-text)
+* [Explaining the Code: Set the Key Events](https://github.com/CodaKids/Python1/wiki/Level-2:-Challenge-1#explaining-the-code-set-the-key-events)
+* [Copy the Code: Add RAM & ROM](https://github.com/CodaKids/Python1/wiki/Level-2:-Challenge-1#copy-the-code-add-ram--rom)
+* [Write Your Own Code: Add Amphib Ian](https://github.com/CodaKids/Python1/wiki/Level-2:-Challenge-1#write-your-own-code-add-amphib-ian)
 
 # Explaining the Code: Load the Images
 
