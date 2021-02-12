@@ -43,7 +43,7 @@ On Line 15, _`sidewinder = load_file("Assets/SideWinder.png")`_, loads the pictu
 
 On Line 16, _`syntax_turtle = load_file("Assets/SyntaxTurtle.png")`_, loads the picture of your classmate Syntax Turtle into the project.
 
-# Adding the RAM & ROM and Amphib Ian Images
+# Write the Code: Add New Images
 
 On Line 17, _`#TODO: Add the images for RAM & ROM and Amphib Ian here`_, directs you to add the images (like the previous lines) for RAM and ROM and Amphib Ian.
 
@@ -85,6 +85,8 @@ On Line 31, you'll find the code, _`text_sb_turtle = "Hey. I'm SB Turtle, from N
 On Line 32, you'll find the code, _`text_sidewinder = "I'm SideWinder, from Salt-Snake City, Mewtah. I'm the best at SpaceWars, despite what Bayo thinks. My favorite movie is Snakes on a Glider, my favorite actor is Sylvester Stallion, and my favorite musician is Nine-Inch Snails. Jitter Bug has good taste. "`_, stores the character text of Side Winder into the variable for Side Winder's character image.
 
 On Line 33, you'll find the code, _`text_syntax_turtle = "What's up? Syntax Turtle in the house. I'm from here, Red-Mutt, with my twin sis Grafika. My favorite actress is Natalie Porkman, and my favorite artist is Lizardnardo Da Vinci. My top games are \"Skate and Fly\" and Porkymon, and I'm looking forward to making a Codu Kids card game! "`_, stores the character text of Syntax Turtle into the variable for Syntax Turtle's character image.
+
+* Uncomment the Code: Introduction Text
 
 On Line 34, you'll find the code, _`#TODO: Uncomment the introduction for RAM & ROM and Amphib Ian below`_ means that when you uncomment Lines 36 and 37, they will run as code just like the text in Line 33.
 
