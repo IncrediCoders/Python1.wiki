@@ -11,7 +11,7 @@ I broke these instructions down into a few sections:
 * [Adding RAM & ROM and AmphibIan Images](https://github.com/CodaKids/Python1/wiki/Level-2:-Challenge-1#adding-the-ram--rom-and-amphib-ian-images)
 * [Loading the Introduction Text](https://github.com/CodaKids/Python1/wiki/Level-2:-Challenge-1#loading-the-introduction-text)
 
-# Explaining the Code
+# Loading the Images
 
 On Line 1, you'll find the code _`from init import * #Gives us many helpful functions`_. Like in Level 1, it initializes the functions that will be used throughout this project. (That's why we call it the _init_ file.) It imports _`pygame`_ and a lot of other functions, including bringing in our image files, displaying text, setting up our font, and setting the size and placement of our images.
 
