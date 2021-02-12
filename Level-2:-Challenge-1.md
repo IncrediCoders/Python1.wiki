@@ -86,13 +86,15 @@ On Line 32, you'll find the code, _`text_sidewinder = "I'm SideWinder, from Salt
 
 On Line 33, you'll find the code, _`text_syntax_turtle = "What's up? Syntax Turtle in the house. I'm from here, Red-Mutt, with my twin sis Grafika. My favorite actress is Natalie Porkman, and my favorite artist is Lizardnardo Da Vinci. My top games are \"Skate and Fly\" and Porkymon, and I'm looking forward to making a Codu Kids card game! "`_, stores the character text of Syntax Turtle into the variable for Syntax Turtle's character image.
 
-* Uncomment the Code: Introduction Text
+# Uncomment the Code: Introduction Text
 
 On Line 34, you'll find the code, _`#TODO: Uncomment the introduction for RAM & ROM and Amphib Ian below`_ means that when you uncomment Lines 36 and 37, they will run as code just like the text in Line 33.
 
 On Line 35, you'll find the code, _`##text_ram_rom = "Heya! We're RAM and ROM. We came from the other side of the country, Woolshington DC. We like Meryl Sheep, Dustin Hoofman, and Eva Longhornia. Our favorite musician is Lady Baa-Baa, and our sensei is the Dali Llama. We're working on a top-secret project! "`_, you need to uncomment this as this is a description of the text said by RAM and ROM.
 
 On Line 36, you'll find the code, _`##text_amphib_ian  = "Yo, yo. What's hopping, peeps? Name's Amphib Ian. My launchpad is Croaklahoma City. My choice singer is Demi Lovatoad. And my fave artwork is \"Mourning Son\" by Edwart Hopper. My go-to game to code is Froggy Road. That's it. I'll catch you on the flip flop! "`_, this is the second line you need to uncomment and this is the text that is said by Amphib Ian.
+
+# Explaining the Code: Setting the Key Events
 
 On Line 38, you see a comment _`#Assigns our character and text variables`_, that tells you what the next lines will do which is set variable names to each of the characters. 
 
@@ -191,10 +193,16 @@ On Line 83, _`current_character = syntax_turtle`_, if Line 82 is true, then the 
 
 On Line 84, _`current_text = text_syntax_turtle`_, if Line 82 is true, then the variable "current_text" will be set to the text from Syntax Turtle.
 
+# Copy the Code: Add RAM & ROM
+
 On Line 85, _`#TODO: Add the if statements for RAM & ROM and Amphib Ian here`_, on the next Line, you write out the text for RAM and ROM and Amphib Ian just like on the previous lines for each of the characters.
 
-            
-            
+[Explain Lines 86-88]
+
+# Write Your Own Code: Add Amphib Ian
+
+[Explain Lines 89-91]
+      
             
             
             
