@@ -90,6 +90,7 @@ You can also install Pygame by downloading the package from [this website](https
 #### Verifying Pygame Installation
 * In the VSC Terminal, enter the command `pip show pygame` (for Windows computers). 
 * For MacOS and Linux computers, use `pip3 show pygame`. The script `pip show pygame` also works for MacOS, but we recommend it if you have only one version of Python on your computer, or if the latest version of Python is your default.
+
 This will display several lines of information about Pygame, like the version and the file location. When you see this, Pygame has successfully installed. 
 
 ## **Other Info**
