@@ -1,4 +1,4 @@
-Hello! This page will help you when you get stuck with the instructions I gave you on programming the Classroom Quiz Game. Please make sure you go through the notes in the book first.
+Hello! This page will help you when you get stuck with the instructions I gave you on programming the Classroom Quiz game. Please make sure you go through the notes in the book first.
 
 Here are the different sections on this page to help you out with your Classroom Quiz game:
 
