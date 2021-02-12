@@ -11,7 +11,7 @@ I broke these instructions down into a few sections:
 * [Adding RAM & ROM and AmphibIan Images](https://github.com/CodaKids/Python1/wiki/Level-2:-Challenge-1#adding-the-ram--rom-and-amphib-ian-images)
 * [Loading the Introduction Text](https://github.com/CodaKids/Python1/wiki/Level-2:-Challenge-1#loading-the-introduction-text)
 
-# Loading the Images
+# Explaining the Code: Load the Images
 
 On Line 1, you'll find the code _`from init import * #Gives us many helpful functions`_. Like in Level 1, it initializes the functions that will be used throughout this project. (That's why we call it the _init_ file.) It imports _`pygame`_ and a lot of other functions, including bringing in our image files, displaying text, setting up our font, and setting the size and placement of our images.
 
@@ -57,7 +57,7 @@ That loaded in the RAM & ROM image. (They presented to our class together.)
 
 On Line 19, type in _`amphib_ian`_. That's the variable that you'll use to load in Amphib Ian's image. Press the Spacebar, and then type the equals symbol (=). Add another space, and then type in the _`load_file()`_ function. Inside the parentheses, include the image path, _`"Assets/AmphibIan.png"`_. Make sure the path is in quotes and there's a closing parenthesis after the end quote.
 
-# Loading the Introduction Text
+# Explaining the Code: Load the Introduction Text
 
 On Line 21, you'll see the comment, _`#Stores the character text into the variables`_. The "#" symbol, before the text, means that the line of code won't run (it's a comment). This comment explains that the next section of code (Lines 22-36) will store the character text into the variables.
 
