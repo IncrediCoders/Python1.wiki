@@ -64,7 +64,7 @@ In addition to this Help page and the instructions for our Level 3 challenges, w
 
 After you're completely done with Level 3 (did you do the challenges?), then it's time to move on to Level 4! While you read through Level 4 in your book, you can check out the resources from SideWinder, as she teaches you how to build the Space Wars game:
 
-* [Level 4: Space Wars: All Online Resources](https://github.com/CodaKids/Python1/wiki/Level-4:-Classroom-Quiz:-All-Online-Resources)
+* [Level 4: Space Wars: All Online Resources](https://github.com/CodaKids/Python1/wiki/Level-4:-Space-Wars:-All-Online-Resources)
 
 I hope you had fun learning about Classroom Quiz! This is something that is very important for all of the future levels! Enjoy!
 
