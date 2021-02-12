@@ -197,14 +197,11 @@ On Line 84, _`current_text = text_syntax_turtle`_, if Line 82 is true, then the 
 
 On Line 85, _`#TODO: Add the if statements for RAM & ROM and Amphib Ian here`_, on the next Line, you write out the text for RAM and ROM and Amphib Ian just like on the previous lines for each of the characters.
 
-[Explain Lines 86-88]
+[Write instructions for Lines 86-88]
 
 # Write Your Own Code: Add Amphib Ian
 
-[Explain Lines 89-91]
-      
-            
-            
+[Write instructions for Lines 89-91]       
             
 On Line 92, _`pygame.quit()`_, this ends the program.
 
