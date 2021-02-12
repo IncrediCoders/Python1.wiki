@@ -40,7 +40,7 @@ I included a solution file for Level 3: Classroom Quiz. This file has all the co
 
 # Next Steps
 
-Next, you can take on the two extra challenges to add to your Turtle Map program and learn more! When you're done, you can move on to Level 2, the Class Introductions program!
+Next, you can take on the two extra challenges to add to your Turtle Map program and learn more! When you're done, you can move on to Level 4, the Class Introductions program!
 
 ## Take the Challenges!
 
