@@ -86,7 +86,7 @@ On Line 32, you'll find the code, _`text_sidewinder = "I'm SideWinder, from Salt
 
 On Line 33, you'll find the code, _`text_syntax_turtle = "What's up? Syntax Turtle in the house. I'm from here, Red-Mutt, with my twin sis Grafika. My favorite actress is Natalie Porkman, and my favorite artist is Lizardnardo Da Vinci. My top games are \"Skate and Fly\" and Porkymon, and I'm looking forward to making a Codu Kids card game! "`_, stores the character text of Syntax Turtle into the variable for Syntax Turtle's character image.
 
-# Uncomment the Code: Introduction Text
+# Uncomment the Code: Add More Introduction Text
 
 On Line 34, you'll find the code, _`#TODO: Uncomment the introduction for RAM & ROM and Amphib Ian below`_ means that when you uncomment Lines 36 and 37, they will run as code just like the text in Line 33.
 
@@ -94,7 +94,7 @@ On Line 35, you'll find the code, _`##text_ram_rom = "Heya! We're RAM and ROM. W
 
 On Line 36, you'll find the code, _`##text_amphib_ian  = "Yo, yo. What's hopping, peeps? Name's Amphib Ian. My launchpad is Croaklahoma City. My choice singer is Demi Lovatoad. And my fave artwork is \"Mourning Son\" by Edwart Hopper. My go-to game to code is Froggy Road. That's it. I'll catch you on the flip flop! "`_, this is the second line you need to uncomment and this is the text that is said by Amphib Ian.
 
-# Explaining the Code: Setting the Key Events
+# Explaining the Code: Set the Key Events
 
 On Line 38, you see a comment _`#Assigns our character and text variables`_, that tells you what the next lines will do which is set variable names to each of the characters. 
 
@@ -156,7 +156,6 @@ On Line 66, _`current_text = text_captain_javo`_, if Line 64 is true, then the v
 
 On Line 67, _`if event.key == pygame.K_7:`_, this is another if statement that checks whether key 7 is pressed or not. If this condition is true, then code on Line 68 and 69 will run, otherwise the program will move on to Line 70.
 
-
 On Line 68, _`current_character = jitter_bug`_, if Line 67 is true, then the variable _`current_character`_ will be set to be the character of Jitter Bug, and if Line 67 is false, it will move on to the next if statement on Line 70.
 
 On Line 69, _`current_text = text_jitter_bug`_, if Line 67 is true, then the variable _`current_text`_ will be set to the text from Jitter Bug.
@@ -166,7 +165,6 @@ On Line 70, _`if event.key == pygame.K_8:`_, this is another if statement that c
 On Line 71, _`current_character = paul_python`_, if Line 70 is true, then the variable _`current_character`_ will be set to be the character of Paul Python, and if Line 70 is false, it will move on to the next if statement on Line 73.
 
 On Line 72, _`current_text = text_paul_python`_, if Line 70 is true, then the variable _`current_text`_ will be set to the text from Paul Python.
-
 
 **[Updated up to this part]**
 On Line 73, _`if event.key == pygame.K_9:`_, this is another evaluation of true or false assuming that Lines 49, 52, 55, 58, 61, 64, 67 and 70 were false, and then after this line, there will be more commands of what each of these loops create or assign.
