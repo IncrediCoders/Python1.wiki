@@ -70,16 +70,16 @@ Below are the key definitions for terms that we covered in Level 1. The definiti
 My instructions got a little trickier as we went through Level 1 in the book. Eventually, I asked you to write your own code. This section gives you some hints on how to write your code!
 
 1. **Turn to its left**:
-You want to think about what method from the imported turtle module you want to use (`.left()`, `.right()`, `.forward()`, etc...). Next, think about what turning to the left means. What is the number that you put in the parentheses, for the method that you used in the first part?
+You want to think about what method, from the imported turtle module, that you want to use (`.left()`, `.right()`, `.forward()`, etc...). Next, think about what turning to the left means. What is the number that you put in the parentheses, for the method that you used in the first part?
 
-2. **Go forward 150 steps**:
-Now, you want to again think about what method from the imported turtle module you want to use (`.left()`, `.right()`, `.forward()`, etc...). Next, you are given how many steps the turtle character should go. Refer back to the first movement and where you put the "150" to get the turtle character to move forward.
+2. **Go forward 490 steps**:
+Now, you want to again think about what method, from the imported turtle module, that you want to use (`.left()`, `.right()`, `.forward()`, etc...). Next, you are given how many steps the turtle character should go. Refer back to the first movement (on Line 23) and where you had put the "510" to get the turtle character to move forward.
 
 3. **Turn to its right**:
-Refer back to the first movement for direction (#1. Turn to its left). For the first part, you want to find the turtle method that that's the opposite of what you did for the first movement. (You want the turtle to turn to the right instead.) Then, put the corresponding number in the parentheses that will complete the movement of the turtle turning to its right. (We're using right turns, which are 90 degrees.)
+Refer back to the first movement for direction (#1. Turn to its left). For the first part, you want to find the turtle method that's the opposite of what you did for the first movement. (You want the turtle to turn to the right instead.) Then, put the number in the parentheses that will make the turtle turn to its right. (We're using right turns, which are 90 degrees.)
 
-4. **Go forward the last 75 steps, to get to the school!**:
-Refer back to the second movement (#2. Go forward 150 steps). This code will be the same for that movement, except for one change. Think about what change to the code will make the turtle character move 75 steps, as opposed to 150 steps from the second movement.
+4. **Go forward the last 250 steps, to get to the school!**:
+Refer back to the second movement (#2. Go forward 490 steps). This code will be the same for that movement, except for one change. Think about what change to the code will make the turtle character move 250 steps, as opposed to 490 steps from the second movement.
 
 Congratulations! You have successfully mapped our route to IncrediCoders Academy!
 
