@@ -114,13 +114,13 @@ On Line 47, as mentioned _`running = False`_ runs when the _`event.type == pygam
 
 On Line 48, _`if event.type == pygame.KEYDOWN:`_, this is another evaluation of true or false whether the variable _`event.type`_ is equal to a certain command from the pygame file which in this case is KEYDOWN.
 
-On Line 49, _`if event.key == pygame.K_1:`_, this evaluation of true or false (and all following code on Lines 49 to 84) assuming that Line 48 was true, and then after this line, there will be more commands of what each of these loops create or assign. It is said that all code on Line 49 to 84 are inside the _`if event.type == pygame.KEYDOWN:`_ block.
+On Line 49, _`if event.key == pygame.K_1:`_, this evaluation of true or false (and all following code on Lines 49 to 84) assuming that Line 48 was true, and then after this line, there will be more commands of what each of these loops create or assign. It is said that all code on Line 49 to 84 are inside the _`if event.type == pygame.KEYDOWN:`_ block. The if condition _`event.key == pygame.K_1`_ is true when you pressed key 1 on the keyboard.
 
-On Line 50, _`current_character = annie_conda`_, if Line 49 is true, then the variable "current_character" will be set to be the character of Annie Conda, and if Line 49 is false, it will move on to the next loop statement on Line 52.
+On Line 50, _`current_character = annie_conda`_, if Line 49 is true, then the variable _`current_character`_ will be set to be the character of Annie Conda, and if Line 49 is false, it will move on to the next if statement on Line 52.
 
-On Line 51, _`current_text = text_annie_conda`_, if Line 49 is true, then the variable "current_text" will be set to the text from Annie Conda.
+On Line 51, _`current_text = text_annie_conda`_, if Line 49 is true, after running Line 50 and set the _`current_character`_, then the variable "current_text" will be set to the text from Annie Conda.
 
-On Line 52, _`if event.key == pygame.K_2:`_, this is another evaluation of true or false assuming that Line 49 was false, and then after this line, there will be more commands of what each of these loops create or assign.
+On Line 52, _`if event.key == pygame.K_2:`_, this is another if statement that check whether key 2 is pressed or not. If this condition is true, then code on Line 53 and 54 will run, otherwise will move on to Line 55.
 
 On Line 53, _`current_character = bayo_wolf`_, if Line 52 is true, then the variable "current_character" will be set to be the character of Bayo Wolf, and if Line 49 is false, it will move on to the next loop statement on Line 55.
 
