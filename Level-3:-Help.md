@@ -6,7 +6,7 @@ Here are the different sections on this page to help you out with your Classroom
 2. **[Play the Game](https://github.com/CodaKids/Python1/wiki/Level-3:-Help#2-play-the-game)** - Run the complete Classroom Quiz game, to see what the final version looks like (after you go through the instructions).
 3. **[Glossary of Terms](https://github.com/CodaKids/Python1/wiki/Level-3:-Help#3-glossary-of-terms)** - This list goes through the my instructions I sent you, and it explains every term and idea in depth, one topic at a time, as I bring it up in the book!
 4. **[Hints on Writing Code](https://github.com/CodaKids/Python1/wiki/Level-3:-Help#4-hints-on-writing-code)** - Eventually, in the book, I ask you to write your own code. Still stuck? Well, here are some hints on how to write the code!
-5. **[Final Code](https://github.com/CodaKids/Python1/wiki/Level-3:-Help#5-the-final-code)** - After you're done, it might not work the way you expected, or it might not work the same as our version (see [Play the Game](https://github.com/CodaKids/Python1/wiki/Level-3:-Help#2play-the-game)). Check out my code to see what you missed! IMPORTANT: Please don't cheat yourself! Finish the game first!
+5. **[Final Code](https://github.com/CodaKids/Python1/wiki/Level-3:-Help#5-the-final-code)** - After you're done, it might not work the way you expected, or it might not work the same as our version (see [Play the Game](https://github.com/CodaKids/Python1/wiki/Level-3:-Help#2-play-the-game)). Check out my code to see what you missed! IMPORTANT: Please don't cheat yourself! Finish the game first!
 
 
 
