@@ -42,30 +42,28 @@ Below are the key definitions for terms that we covered in Level 1. The definiti
 
     <img src="https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/XY%20coordinates-L1C1.jpeg" width=500>
 
-17. **setx() and sety()**: The method _`setx`_ represents the position of the turtle to the left and right. The method _`sety`_ represents the up and down position of the turtle. Think of it like a graph with an X and Y axis, where X is the horizontal position and Y is the vertical position. Or, like on a map of the world, where X is latitude and Y is longitude.
-18. **F5**: This is a button at the top of your keyboard, and when you press it, it will run your code! (You might need to hold down or toggle your Function key. For more ways to run your code, see [Run Your Program](https://github.com/CodaKids/Python1/wiki/Tips-and-Tricks-for-Visual-Studio-Code#2-run-your-program).
-19. **Comment**: Hashtags (the # symbol) before a line of code will turn that line into a comment. A comment will not run when the program is executed. You can comment out some lines of code to test individual pieces of the program to see if they work, and then you can find where your problems are. For example, this comment in our **TurtleMap.py** file, won't run (it just tells us what the next new lines of code do):
+16. **setx() and sety()**: The method _`setx`_ represents the position of the turtle to the left and right. The method _`sety`_ represents the up and down position of the turtle. Think of it like a graph with an X and Y axis, where X is the horizontal position and Y is the vertical position. Or, like on a map of the world, where X is latitude and Y is longitude.
+17. **F5**: This is a button at the top of your keyboard, and when you press it, it will run your code! (You might need to hold down or toggle your Function key. For more ways to run your code, see [Run Your Program](https://github.com/CodaKids/Python1/wiki/Tips-and-Tricks-for-Visual-Studio-Code#2-run-your-program).
+18. **Comment**: Hashtags (the # symbol) before a line of code will turn that line into a comment. A comment will not run when the program is executed. You can comment out some lines of code to test individual pieces of the program to see if they work, and then you can find where your problems are. For example, this comment in our **TurtleMap.py** file, won't run (it just tells us what the next new lines of code do):
 
     ```python
     #Creates our screen
     ```
 
-20. **Mapping**: Laying out the path, using code for the turtle character to follow to its destination.
-21. **Run the Code** When you are ready to run the code, press F5 where you can see the turtle doing the movements that your wrote in your code.
+21. **Run the Code** When I say to run the code, I mean to press F5 (like I mentioned on item #17 above). This runs the code.
 22. **Important Methods**:
-    * **turtle.right**: moves the turtle to the right
-    * **turtle.left**: moves the turtle to the left
-    * **turtle.forward**: moves the turtle forward
-    * **turtle.pendown**: sets the turtle on the map allowing you to draw with it again
-    * **turtle.penup**: picks up the turtle from the map not allowing you to continue drawing with it
-    * **setx**: the location of the turtle on the x-axis
-    * **sety**: the location of the turtle on the y-axis
-23. **Positive Number**: This is any number that is greater than 0. When talking about direction, giving your turtle character a positive amount of steps means the character will move to the right.
-24. **Negative Number**: This is any number that is less than 0. When talking about direction, giving your turtle character a negative amount of steps means the character will move to the left.
+    * **turtle.right**: Moves the turtle to the right.
+    * **turtle.left**: Moves the turtle to the left.
+    * **turtle.forward**: Moves the turtle forward.
+    * **turtle.penup**: Picks up the turtle from the map. You cannot draw with the turtle, when the pen is up.
+    * **turtle.pendown**: Sets the turtle back down on the map, allowing you to draw with it again.
+    * **setx**: The location of the turtle on the x-axis.
+    * **sety**: The location of the turtle on the y-axis.
+23. **Positive Number**: This is any number that is greater than 0. Your turtle faces right by default. When talking about direction, giving your turtle a positive amount of steps means the turtle will move to the right.
+24. **Negative Number**: This is any number that is less than 0. When talking about direction, giving your turtle a negative amount of steps means the turtle will move to the left.
 25. **Forward**: This is a method for the turtle character that tells it to move a certain amount of steps upwards on the y-axis.
 26. **Left**: This is a method for the turtle character that tells it to move a certain amount of steps to the left on the x-axis.
 27. **Right**: This is a method for the turtle character that tells it to move a certain amount of steps to the right on the x-axis.
-28. **Alternate**: This means another way to do something, in this case finding another path to Coda Kids Academy!
 
 # 4. Hints on Writing Code
 
