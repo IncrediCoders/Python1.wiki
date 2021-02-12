@@ -1,9 +1,9 @@
 Hello! This page will help you when you get stuck with the instructions I gave you on programming the Classroom Quiz Game. Please make sure you go through the notes in the book first.
 
-Here are the different sections on this page to help you out with your Classroom Quiz Game:
+Here are the different sections on this page to help you out with your Classroom Quiz game:
 
 1. **[Opening Your Files in Visual Studio](https://github.com/CodaKids/Python1/wiki/Level-3:-Help#1-opening-your-files-in-visual-studio)** - Learn how to open Classroom Quiz in Visual Studio Code.
-2. **[Play the Game](https://github.com/CodaKids/Python1/wiki/Level-3:-Help#2-play-the-game)** - Run the complete Classroom Quiz Game, to see what the final version looks like (after you go through the instructions).
+2. **[Play the Game](https://github.com/CodaKids/Python1/wiki/Level-3:-Help#2-play-the-game)** - Run the complete Classroom Quiz game, to see what the final version looks like (after you go through the instructions).
 3. **[Glossary of Terms](https://github.com/CodaKids/Python1/wiki/Level-3:-Help#3-glossary-of-terms)** - This list goes through the my instructions I sent you, and it explains every term and idea in depth, one topic at a time, as I bring it up in the book!
 4. **[Hints on Writing Code](https://github.com/CodaKids/Python1/wiki/Level-3:-Help#4-hints-on-writing-code)** - Eventually, in the book, I ask you to write your own code. Still stuck? Well, here are some hints on how to write the code!
 5. **[Final Code](https://github.com/CodaKids/Python1/wiki/Level-3:-Help#5-the-final-code)** - After you're done, it might not work the way you expected, or it might not work the same as our version (see [Play the Game](https://github.com/CodaKids/Python1/wiki/Level-3:-Help#play-the-game)). Check out my code to see what you missed! IMPORTANT: Please don't cheat yourself! Finish the game first!
@@ -33,7 +33,7 @@ Here are the downloads to run the Level 3 program – Classroom Quiz:
 
 I included a solution file for Level 3: Classroom Quiz. This file has all the code filled in, so if you run into any issues with your code (for example, if it doesn't compile/run, or if something isn't working correctly in your program), then you can take a look at the final code file to see what you did differently:
 
-* [Turtle Map Solution file](https://github.com/CodaKids/Python1/blob/master/Solutions/Level1/TurtleMap_Solution.py)
+* [Classroom Quiz Solution file](https://github.com/CodaKids/Python1/tree/IncrediCoders/Solutions/Level3/ClassroomQuiz_Solution.py)
 
  
 > **IMPORTANT:** Please don't cheat yourself! Finish the game first!
@@ -47,4 +47,26 @@ Next, you can take on the two extra challenges to add to your Turtle Map program
 1. **[Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-3:-Challenge-1):** Add a score to the game, so you can try to get all the questions right. When the game ends, display the score!
 
 2. **[Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-3:-Challenge-2):** Make the text of the answer choices turn red and green to show which one is the correct answer, as a visual feedback effect.
+
+## More Level 3 Resources
+
+In addition to this Help page and the instructions for our Level 2 challenges, we also have Online Articles, a Learning Quiz, an Unplugged Activity, and a Rewards article:
+
+* **[Level 3: Online Articles](https://github.com/CodaKids/Python1/wiki/Level-2:-Online-Articles)** - I made you a list of different web pages I found, which will help you learn more about creating Class Introudctions. 
+
+* **[Level 3: Learning Quiz](https://github.com/CodaKids/Python1/wiki/Level-2:-Learning-Quiz)** - I wrote some questions in case you want to quiz yourself about what you learned. Or you can teach others and quiz them!
+
+* **[Level 3: Unplugged Activity](https://github.com/CodaKids/Python1/wiki/Level-2:-Unplugged-Activity)** - I wrote this page with more details than what you saw in the book. In this game, you'll have one person act as the developer, and one person act as the variable where the developer choose a noun for the variable to say in the story that they tell!
+
+* **[Level 3: Rewards](https://github.com/CodaKids/Python1/wiki/Level-2:-Rewards)** - If you completed the Class Introductions project that we talked about, then I set up this page to act as a reward. You can see some illustrations of me and learn more about who I am! You'll also find the Apple Award digital download, to show off your accomplishment!
+
+## Level 3
+
+After you're completely done with Level 3 (did you do the challenges?), then it's time to move on to Level 4! While you read through Level 4 in your book, you can check out the resources from Mrs. Codala, as she teaches you how to build the Space Wars game:
+
+* [Level 4: Space Wars: All Online Resources](https://github.com/CodaKids/Python1/wiki/Level-4:-Classroom-Quiz:-All-Online-Resources)
+
+I hope you had fun learning about Classroom Quiz! This is something that is very important for all of the future levels! Enjoy!
+
+-- Annie
 
