@@ -62,7 +62,7 @@ In addition to this Help page and the instructions for our Level 3 challenges, w
 
 ## Level 4
 
-After you're completely done with Level 3 (did you do the challenges?), then it's time to move on to Level 4! While you read through Level 4 in your book, you can check out the resources from Mrs. Codala, as she teaches you how to build the Space Wars game:
+After you're completely done with Level 3 (did you do the challenges?), then it's time to move on to Level 4! While you read through Level 4 in your book, you can check out the resources from SideWinder, as she teaches you how to build the Space Wars game:
 
 * [Level 4: Space Wars: All Online Resources](https://github.com/CodaKids/Python1/wiki/Level-4:-Classroom-Quiz:-All-Online-Resources)
 
