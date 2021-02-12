@@ -108,9 +108,9 @@ On Line 45, _`for event in EVENTS:`_ is a nested loop inside of the while loop t
 
 HERE IS WHAT A NESTED LOOP IS
 
-On Line 46, _`if event.type == pygame.QUIT:`_, this will evaluate to true or false, if it is true, then the code will continue to run and skip past Line 47.
+On Line 46, the if statement _`if event.type == pygame.QUIT:`_, will evaluate to true or false. When the condition is false, then the code will skip on Line 47 and move to Line 48. Otherwise Line 47 will run.
 
-On Line 47, _`running = False`_, if Line 46 was flase, then the variable "running" will be set to false.
+On Line 47, as mentioned _`running = False`_ runs when the _`event.type == pygame.QUIT`_ condition is true. The _`running = False`_ will store false value in the "running" variable.
 
 On Line 48, _`if event.type == pygame.KEYDOWN:`_, this is another evaluation of true or false whether the variable _`event.type`_ is equal to a certain command from the pygame file which in this case is KEYDOWN.
 
