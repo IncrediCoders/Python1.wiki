@@ -1,3 +1,9 @@
+Paul,
+
+Hi! This is Annie again. I'm so excited to be making this quiz game with you! Like I mentioned, I've made a LOT of quiz games! So I'm happy to help you out and show you how I build them. 
+
+Our class assignment from Mrs. Codala is to create a quiz game that will ask questions about our classmates. So we're going to be asking the player of our game one question about each classmate (total of 12 questions). We'll let the players know whether they got each question right or wrong.
+
 Here are all our Level 3 online resources:
 
 * **[Level 3: Help](https://github.com/CodaKids/Python1/wiki/Level-3:-Help)** - This page will help you if you get stuck on any of the ideas in Level 3 as well as going a bit deeper on someone of the topics discussed in class.
