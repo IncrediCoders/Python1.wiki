@@ -119,7 +119,7 @@ As you can see in the above image, the _x_ coordinate determines where your turt
 
 # Copy the Code
 
-The directions on Line 25 state, _`#TODO: Turn right 90 degrees and move forward 105 steps`_. We will code two separate movements, with one line of code for each movement.
+The directions on Line 25 states, _`#TODO: Turn right 90 degrees and move forward 105 steps`_. We will code two separate movements, with one line of code for each movement.
 
 The first movement, _Turn right 90 degrees_, can be represented by the code _`turtle.right(90)`_. Write this code on Line 26, uncommented.
 
