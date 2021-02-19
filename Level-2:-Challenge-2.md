@@ -10,7 +10,7 @@ On Line 1, you'll see _`from init import *  #Gives us many helpful functions`_. 
 
 On Line 3, _`#Loads the background and images`_, this is a comment as it has a "#" before the text, which means it is describing what will happen in the next lines: Lines 4 loads the background image, and Lines 5-18 load the classmates' images.
 
-On Line 4, _`background = load_file("Assets/Background.png")`_, loads the background picture into the project.
+On Line 4, _`background = load_file("Assets/Background.png")`_, loads the background picture into the project. This way you can see the image of my classroom on your window as the background.
 
 On Line 5, _`annie_conda = load_file("Assets/AnnieConda.png")`_, loads the picture of the character Annie Conda into the project.
 
@@ -40,7 +40,7 @@ On Line 17, _` ram_rom = load_file("Assets/RAMROM.png")`_, loads the picture of 
 
 On Line 18, _`amphib_ian = load_file("Assets/AmphibIan.png")`_, loads the picture of the character Amphib Ian into the project.
 
-On Line 20, _`#Stores the character text into the variables`_ is another commented line with the "#" before the text that describes that the next lines will store the character text into the variables.
+On Line 20, _`#Stores the character text into the variables`_ is another commented line with the "#" before the text that describes what the next lines will do. As this comment tells, next lines (Line 21 to 34) will store the character texts into the variables.
 
 On Line 21, _`text_annie_conda  = "Hello! I'm Annie Conda. \nI come from Sanfran-Hissco, Cowlifornia. I've done a little coding. My favorite musician is
 Justin Timbersnake. I'm also partial to Hissy Elliott. My favorite Pigxar movie is Rattle-toulle. I love to make trivia games and word games. "`_, stores the character text of Annie Conda into the variable for Annie Conda's character image.
