@@ -6,16 +6,16 @@ We've randomly chosen 12 of your 28 classmates for each one of you to include in
 
 Here are all our Level 2 online resources:
 
-1. **[Level 2: Help](https://github.com/CodaKids/Python1/wiki/Level-2:-Help)** - This page will guide you through developing the Level 2 application, with some details that are in addition to what we're talking about in class.
+* **[Level 2: Help](https://github.com/CodaKids/Python1/wiki/Level-2:-Help)** - This page will guide you through developing the Level 2 application, with some details that are in addition to what we're talking about in class.
 
-2. **[Level 2: Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-2:-Challenge-1)** - For this challenge, you're going to add two more introductions to your app... one for RAM & ROM (the twins presented together) and one for Amphib Ian (totaling 14 introductions). This page will guide you through the additional code that you'll need to write.
+* **[Level 2: Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-2:-Challenge-1)** - For this challenge, you're going to add two more introductions to your app... one for RAM & ROM (the twins presented together) and one for Amphib Ian (totaling 14 introductions). This page will guide you through the additional code that you'll need to write.
 
-3. **[Level 2: Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-2:-Challenge-2)** - This challenge will show you how to build your code using a Python list of variables, rather than an If/Else Ladder (like we used in class). This page walks you through the new code in the challenge.
+* **[Level 2: Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-2:-Challenge-2)** - This challenge will show you how to build your code using a Python list of variables, rather than an If/Else Ladder (like we used in class). This page walks you through the new code in the challenge.
 
-4. **[Level 2: Online Articles](https://github.com/CodaKids/Python1/wiki/Level-2:-Online-Articles)** - I provided a list of articles that will you learn more about our assignment's core concepts. 
+* **[Level 2: Online Articles](https://github.com/CodaKids/Python1/wiki/Level-2:-Online-Articles)** - I provided a list of articles that will you learn more about our assignment's core concepts. 
 
-5. **[Level 2: Learning Quiz](https://github.com/CodaKids/Python1/wiki/Level-2:-Learning-Quiz)** - These questions are for a quiz you can take that will tell us what you've learned from today's assignment.
+* **[Level 2: Learning Quiz](https://github.com/CodaKids/Python1/wiki/Level-2:-Learning-Quiz)** - These questions are for a quiz you can take that will tell us what you've learned from today's assignment.
 
-6. **[Level 2: Unplugged Activity](https://github.com/CodaKids/Python1/wiki/Level-2:-Unplugged-Activity)** - It's important to get some exercise and to think of coding from a fresh perspective. In today's Unplugged Activity, you're going to play a game with the class, in order to remember what variables are. This page will show you how to play the game!
+* **[Level 2: Unplugged Activity](https://github.com/CodaKids/Python1/wiki/Level-2:-Unplugged-Activity)** - It's important to get some exercise and to think of coding from a fresh perspective. In today's Unplugged Activity, you're going to play a game with the class, in order to remember what variables are. This page will show you how to play the game!
 
-7. **[Level 2: Rewards](https://github.com/CodaKids/Python1/wiki/Level-2:-Rewards)** - If you're able to complete the class assignment in our book, then we want you to access this page as a reward, in order to see all the exploratory art and backstory for how we created the Class Introductions program! In addition, I provided the Apple Award emblem as a digital download, on this page. This is for you, if you completed the Level 2 program! You can print it out as an award, to physically show your progress through the book, to your family and friends!
+* **[Level 2: Rewards](https://github.com/CodaKids/Python1/wiki/Level-2:-Rewards)** - If you're able to complete the class assignment in our book, then we want you to access this page as a reward, in order to see all the exploratory art and backstory for how we created the Class Introductions program! In addition, I provided the Apple Award emblem as a digital download, on this page. This is for you, if you completed the Level 2 program! You can print it out as an award, to physically show your progress through the book, to your family and friends!
