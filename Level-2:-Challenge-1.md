@@ -205,8 +205,11 @@ On Line 86 to 88, to add RAM & ROM image and introduction text, you should write
 ```python
             if event.key == pygame.K_e:
                 current_character = ram_rom
-                current_text = text_ram_rom``` 
+                current_text = text_ram_rom
+``` 
+
 On Line 89 to 91, to add Amphib Ian image and introduction text, you should write this code:
+
 ```python
             if event.key == pygame.K_r:
                 current_character = amphib_ian
