@@ -170,14 +170,13 @@ On Line 71, _`current_character = paul_python`_, if Line 70 is true, then the va
 
 On Line 72, _`current_text = text_paul_python`_, if Line 70 is true, then the variable _`current_text`_ will be set to the text from Paul Python.
 
-**[Updated up to this part]**
-On Line 73, _`if event.key == pygame.K_9:`_, this is another evaluation of true or false assuming that Lines 49, 52, 55, 58, 61, 64, 67 and 70 were false, and then after this line, there will be more commands of what each of these loops create or assign.
+On Line 73, _`if event.key == pygame.K_9:`_, this is another if statement that checks whether key 9 is pressed or not. If this condition is true, then code on Line 74 and 75 will run, otherwise the program will move on to Line 76.
 
-On Line 74, _`current_character = quackintosh`_, if Line 73 is true, then the variable "current_character" will be set to be the character of Quackintosh, and if Line 73 is false, it will move on to the next loop statement on Line 76.
+On Line 74, _`current_character = quackintosh`_, if Line 73 is true, then the variable _`current_character`_ will be set to be the character of Quackintosh, and if Line 73 is false, it will move on to the next if statement on Line 76.
 
-On Line 75, _`current_text = text_quackintosh`_, if Line 73 is true, then the variable "current_text" will be set to the text from Quackintosh.
+On Line 75, _`current_text = text_quackintosh`_, if Line 73 is true, then the variable _`current_text`_ will be set to the text from Quackintosh.
 
-On Line 76, _`if event.key == pygame.K_0:`_, this is another evaluation of true or false assuming that Lines 49, 52, 55, 58, 61, 64, 67, 70 and 73 were false, and then after this line, there will be more commands of what each of these loops create or assign.
+On Line 76, _`if event.key == pygame.K_0:`_, this is another if statement that checks whether key 0 is pressed or not. If this condition is true, then code on Line 77 and 78 will run, otherwise the program will move on to Line 79.
 
 On Line 77, _`current_character = sb_turtle`_, if Line 76 is true, then the variable "current_character" will be set to be the character of SB Turtle, and if Line 76 is false, it will move on to the next loop statement on Line 79.
 
