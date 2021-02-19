@@ -40,7 +40,7 @@ On Line 17, _` ram_rom = load_file("Assets/RAMROM.png")`_, loads the picture of 
 
 On Line 18, _`amphib_ian = load_file("Assets/AmphibIan.png")`_, loads the picture of the character Amphib Ian into the _`amphib_ian `_ variable. This variable will be used later to display the character Amphib Ian image on the window.
 
-On Line 20, _`#Stores the character text into the variables`_ is another commented line with the "#" before the text that describes what the next lines will do. As this comment tells, next lines (Line 21 to 34) will store the character texts into the variables.
+On Line 20, _`#Stores the character text into the variables`_ you can see there is a "#" before the text, and as you remember this is a commented line. This comment describes what the next lines will do. As the comment tells, next lines (Line 21 to 34) will store the character texts into the variables.
 
 On Line 21, _`text_annie_conda  = "Hello! I'm Annie Conda. \nI come from Sanfran-Hissco, Cowlifornia. I've done a little coding. My favorite musician is
 Justin Timbersnake. I'm also partial to Hissy Elliott. My favorite Pigxar movie is Rattle-toulle. I love to make trivia games and word games. "`_, stores the character text of Annie Conda into the _`text_annie_conda`_ variable to use with the Annie Conda's character image.
@@ -77,9 +77,9 @@ On Line 38, _`CHARACTERS = []`_, initializes a list variable. A list variable is
 
 On Line 39, _`#TODO: Uncomment the line below to initialize the TEXT list`_, this comment instructs you to uncomment the next line, so Line 40 will be included when you run the code.
 
-On Line 40, _`#TEXT = []`_, uncomment this line, then it will initialize the list for the text said by the characters.
+On Line 40, _`#TEXT = []`_, uncomment this line, then it will initialize the a list called _`TEXT`_ for storing all the texts that were said by the characters.
 
-On Line 42, _`#Adds the characters and text to the lists`_, the next lines are described as adding the characters and their texts to the lists.
+On Line 42, _`#Adds the characters and text to the lists`_, is a comment that explains what the code will do on the next lines. As the comment says next lines add the characters and their texts to their associate lists.
 
 On Line 43, _`CHARACTERS.append(annie_conda)`_, this adds the character Annie Conda to the character list.
 
