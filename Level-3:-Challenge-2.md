@@ -2,7 +2,7 @@ Let's begin your second challenge for Level 3!
 
 In this challenge, you are going to add a third fake answer to every question which will total 4 choices!
 
-To find the Level 3 Challenge 2 code template, open the **Level 2** folder, the **Challenges** folder, and then the **Challenge 2** folder. You should already have the files downloaded onto your computer (see [Load the IncrediCoders Files](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files)). Open the [ClassroomQuizChallenge2.py](https://github.com/CodaKids/Python1/blob/IncrediCoders/Level3/Challenges/Challenge2/ClassroomQuizChallenge2.py) file in Visual Studio Code to build the program by following along with my instructions below!
+To find the Level 3 Challenge 2 code template, open the **Level 3** folder, the **Challenges** folder, and then the **Challenge 2** folder. You should already have the files downloaded onto your computer (see [Load the IncrediCoders Files](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files)). Open the [ClassroomQuizChallenge2.py](https://github.com/CodaKids/Python1/blob/IncrediCoders/Level3/Challenges/Challenge2/ClassroomQuizChallenge2.py) file in Visual Studio Code to build the program by following along with my instructions below!
 
 # Explaining the Code
 
