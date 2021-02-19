@@ -182,17 +182,17 @@ On Line 77, _`current_character = sb_turtle`_, if Line 76 is true, then the vari
 
 On Line 78, _`current_text = text_sb_turtle`_, if Line 76 is true, then the variable "current_text" will be set to the text from SB Turtle.
 
-On Line 79, _`if event.key == pygame.K_q:`_, this is another evaluation of true or false assuming that Lines 49, 52, 55, 58, 61, 64, 67, 70, 73 and 76 were false, and then after this line, there will be more commands of what each of these loops create or assign.
+On Line 79, _`if event.key == pygame.K_q:`_, this is another if statement that checks whether key q is pressed or not. If this condition is true, then code on Line 80 and 81 will run, otherwise the program will move on to Line 82.
 
-On Line 80, _`current_character = sidewinder`_, if Line 79 is true, then the variable "current_character" will be set to be the character of Side Winder, and if Line 79 is false, it will move on to the next loop statement on Line 82.
+On Line 80, _`current_character = sidewinder`_, if Line 79 is true, then the variable _`current_character`_ will be set to be the character of Side Winder, and if Line 79 is false, it will move on to the next if statement on Line 82.
 
-On Line 81, _`current_text = text_sidewinder`_, if Line 79 is true, then the variable "current_text" will be set to the text from Side Winder.
+On Line 81, _`current_text = text_sidewinder`_, if Line 79 is true, then the variable _`current_text`_ will be set to the text from Side Winder.
 
-On Line 82, _`if event.key == pygame.K_w:`_, this is another evaluation of true or false assuming that Lines 49, 52, 55, 58, 61, 64, 67, 70, 73, 76 and 79 were false, and then after this line, there will be more commands of what each of these loops create or assign.
+On Line 82, _`if event.key == pygame.K_w:`_, this is another if statement that checks whether key w is pressed or not. If this condition is true, then code on Line 83 and 84 will run, otherwise the program will move on to Line 85.
 
-On Line 83, _`current_character = syntax_turtle`_, if Line 82 is true, then the variable "current_character" will be set to be the character of Syntax Turtle, and if Line 82 is false, it will move on to the next loop statement on Line 86 which is what you will make yourself.
+On Line 83, _`current_character = syntax_turtle`_, if Line 82 is true, program will move to this line and set the variable _`current_character`_ to be the character of Syntax Turtle. If Line 82 is false, it will move on to the next statement after the if block, on Line 85, which is a comment that tells what you will make yourself.
 
-On Line 84, _`current_text = text_syntax_turtle`_, if Line 82 is true, then the variable "current_text" will be set to the text from Syntax Turtle.
+On Line 84, _`current_text = text_syntax_turtle`_, if Line 82 is true, then the variable _`current_text`_ will be set to the text from Syntax Turtle.
 
 # Copy the Code: Add RAM & ROM
 
