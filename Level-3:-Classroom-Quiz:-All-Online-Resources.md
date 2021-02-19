@@ -1,6 +1,6 @@
 Here are all our Level 3 online resources:
 
-* **[Level 3: Help](https://github.com/CodaKids/Python1/wiki/Level-3:-Help)** - This page will help you if you get stuck on any of the ideas in Chapter 3 as well as going a bit deeper on someone of the topics discussed in class.
+* **[Level 3: Help](https://github.com/CodaKids/Python1/wiki/Level-3:-Help)** - This page will help you if you get stuck on any of the ideas in Level 3 as well as going a bit deeper on someone of the topics discussed in class.
 
 * **[Level 3: Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-3:-Challenge-1)** - For this challenge, you're going to add a score to the game for the classroom quiz. Then, when the game ends, you will display that score!
 
