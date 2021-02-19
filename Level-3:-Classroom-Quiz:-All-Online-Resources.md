@@ -1,17 +1,18 @@
-**[Level 3: Help](https://github.com/CodaKids/Python1/wiki/Level-3:-Help)** - This page will help you if you get stuck on any of the ideas in Chapter 3 as well as going a bit deeper on someone of the topics discussed in class.
+Here are all our Level 3 online resources:
 
-**[Level 3: Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-3:-Challenge-1)** - For this challenge, you're going to add a score to the game for the classroom quiz. Then, when the game ends, you will display that score!
+* **[Level 3: Help](https://github.com/CodaKids/Python1/wiki/Level-3:-Help)** - This page will help you if you get stuck on any of the ideas in Chapter 3 as well as going a bit deeper on someone of the topics discussed in class.
 
-**[Level 3: Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-3:-Challenge-2)** - In this challenge, you will add a third answer that is fake! This will total four choices for each question.
+* **[Level 3: Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-3:-Challenge-1)** - For this challenge, you're going to add a score to the game for the classroom quiz. Then, when the game ends, you will display that score!
 
-**[Level 3: Online Articles](https://github.com/CodaKids/Python1/wiki/Level-3:-Online-Articles)** - I provided a list of articles that will you learn more about our assignment's core concepts.
+* **[Level 3: Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-3:-Challenge-2)** - In this challenge, you will add a third answer that is fake! This will total four choices for each question.
 
-**[Level 3: Learning Quiz](https://github.com/CodaKids/Python1/wiki/Level-3:-Learning-Quiz)** - These questions are for a quiz you can take that will tell us what you've learned from today's assignment.
+* **[Level 3: Online Articles](https://github.com/CodaKids/Python1/wiki/Level-3:-Online-Articles)** - I provided a list of articles that will you learn more about our assignment's core concepts.
+
+* **[Level 3: Learning Quiz](https://github.com/CodaKids/Python1/wiki/Level-3:-Learning-Quiz)** - These questions are for a quiz you can take that will tell us what you've learned from today's assignment.
  
-**[Level 3: Unplugged Activity](https://github.com/CodaKids/Python1/wiki/Level-3:-Unplugged-Activity)** - It's important to get some exercise and to think of coding from a fresh perspective. In today's Unplugged Activity, you're going to get a bunch of people together and practice using if else statements!
+* **[Level 3: Unplugged Activity](https://github.com/CodaKids/Python1/wiki/Level-3:-Unplugged-Activity)** - It's important to get some exercise and to think of coding from a fresh perspective. In today's Unplugged Activity, you're going to get a bunch of people together and practice using if else statements!
 
-
-**[Level 3: Rewards](https://github.com/CodaKids/Python1/wiki/Level-3:-Rewards)** - If you're able to complete the class assignment in our book, then we want you to access this page as a reward, in order to see all the exploratory art and backstory for how we created the Classroom Quiz program! You will also receive a digital bow award for completing this level!
+* **[Level 3: Rewards](https://github.com/CodaKids/Python1/wiki/Level-3:-Rewards)** - If you're able to complete the class assignment in our book, then we want you to access this page as a reward, in order to see all the exploratory art and backstory for how we created the Classroom Quiz program! You will also receive a digital bow award for completing this level!
  
 
 
