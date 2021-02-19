@@ -71,11 +71,11 @@ On Line 33, _`text_ram_rom = "Heya! We're RAM and ROM. We came from the other si
 
 On Line 34, _`text_amphib_ian  = "Yo, yo. What's hopping, peeps? Name's Amphib Ian. My launchpad is Croaklahoma City. My choice singer is Demi Lovatoad. And my fave artwork is \"Mourning Son\" by Edwart Hopper. My go-to game to code is Froggy Road. That's it. I'll catch you on the flip flop! "`_, stores the character text of Amphib Ian into the _`text_amphib_ian `_ variable to use with the Amphib Ian's character image.
 
-On Line 37, _`#Initializes the lists`_, this is a comment that shows what the following lines do which is initializing the lists.
+On Line 37, _`#Initializes the lists`_, this is a comment that shows what the following lines do which is initializing two lists for characters and texts.
 
-On Line 38, _`CHARACTERS = []`_, initalizes the list for the different characters introduced in the previous lines.
+On Line 38, _`CHARACTERS = []`_, initializes a list variable. A list variable is a kind of variable that stores a list of items. Here items in the CHARACTER list are the different characters introduced in the previous lines. The name of the list variable is _`CHARACTERS `_.
 
-On Line 39, _`#TODO: Uncomment the line below to initialize the TEXT list`_, this instructs you to keep this line commented, but to uncomment the next line so it is included when you run the code.
+On Line 39, _`#TODO: Uncomment the line below to initialize the TEXT list`_, this comment instructs you to uncomment the next line, so Line 40 will be included when you run the code.
 
 On Line 40, _`#TEXT = []`_, uncomment this line, then it will initialize the list for the text said by the characters.
 
