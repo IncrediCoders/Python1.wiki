@@ -6,7 +6,7 @@ To find the Level 2 Challenge 2 code template, open the **Level 2** folder, the 
 
 # Explaining the Code
 
-On Line 1, you'll see _`from init import * #Gives us many helpful functions`_. Like in Level 1, this line of code initializes each of the functions that will be used throughout this project.
+On Line 1, you'll see _`from init import *  #Gives us many helpful functions`_. Like in Level 1, this line of code initializes each of the functions that will be used throughout this project.
 
 On Line 3, _`#Loads the background and images`_, this is a comment as it has a "#" before the text, which means it is describing what will happen in the next lines: Lines 4 loads the background image, and Lines 5-18 load the classmates' images.
 
