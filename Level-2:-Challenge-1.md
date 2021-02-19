@@ -197,19 +197,20 @@ On Line 84, _`current_text = text_syntax_turtle`_, if Line 82 is true, then the 
 
 # Copy the Code: Add RAM & ROM
 
-On Line 85, _`#TODO: Add the if statements for RAM & ROM and Amphib Ian here`_, is a comment that tells you what you need to write on the following empty lines. As the comment says, on the next Lines, you have to write out the text for RAM and ROM and Amphib Ian just like on the previous lines for each of the characters.
-
 [Write instructions for Lines 86-88]
 
-# Write Your Own Code: Add Amphib Ian
-
-[Write instructions for Lines 89-91]   
-
-
+# Write Your Own Code: Add RAM & ROM and Amphib Ian
+On Line 85, _`#TODO: Add the if statements for RAM & ROM and Amphib Ian here`_, is a comment that tells you what you need to write on the following empty lines. As the comment says, on the next Lines, you have to write out the text for RAM and ROM and Amphib Ian just like on the previous lines for each of the characters.
+On Line 86 to 88, to add RAM & ROM image and introduction text, you should write this code:
 ```python
-if event.key == pygame.K_e:
+            if event.key == pygame.K_e:
                 current_character = ram_rom
-                current_text = text_ram_rom
+                current_text = text_ram_rom``` 
+On Line 89 to 91, to add Amphib Ian image and introduction text, you should write this code:
+```python
+            if event.key == pygame.K_r:
+                current_character = amphib_ian
+                current_text = text_amphib_ian
 ```    
             
 On Line 92, _`pygame.quit()`_, call the _`quit()`_ function in pygame library. This function ends the program.
