@@ -204,7 +204,7 @@ On Line 86 to 88, to add RAM & ROM image and introduction text, you should write
                 current_text = text_ram_rom
 ``` 
 
-# Write Your Own Code: Add RAM & ROM and Amphib Ian
+# Write Your Own Code: Add Amphib Ian
 
 On Line 89 to 91, to add Amphib Ian image and introduction text, you should write this code:
 
