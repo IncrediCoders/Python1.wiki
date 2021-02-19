@@ -10,35 +10,35 @@ On Line 1, you'll see _`from init import *  #Gives us many helpful functions`_. 
 
 On Line 3, _`#Loads the background and images`_, this is a comment as it has a "#" before the text, which means it is describing what will happen in the next lines: Lines 4 loads the background image, and Lines 5-18 load the classmates' images.
 
-On Line 4, _`background = load_file("Assets/Background.png")`_, loads the background picture into the project. This way you can see the image of my classroom on your window as the background.
+On Line 4, _`background = load_file("Assets/Background.png")`_, loads the background picture into the _`background `_ variable. This way you can see the image of my classroom on your window as the background.
 
-On Line 5, _`annie_conda = load_file("Assets/AnnieConda.png")`_, loads the picture of the character Annie Conda into the project.
+On Line 5, _`annie_conda = load_file("Assets/AnnieConda.png")`_, loads the picture of the character Annie Conda into the _`annie_conda `_ variable. This variable will be used later to display the character Annie Conda image on the window.
 
-On Line 6, _`bayo_wolf = load_file("Assets/BayoWolf.png")`_, loads the picture of the character Bayo Wolf into the project.
+On Line 6, _`bayo_wolf = load_file("Assets/BayoWolf.png")`_, loads the picture of the character Bayo Wolf into the _`bayo_wolf `_ variable. This variable will be used later to display the character Bayo Wolf image on the window.
 
-On Line 7, _`grafika_turtle = load_file("Assets/GrafikaTurtle.png")`_, loads the picture of the character Grafika Turtle into the project.
+On Line 7, _`grafika_turtle = load_file("Assets/GrafikaTurtle.png")`_, loads the picture of the character Grafika Turtle into the _`grafika_turtle `_ variable. This variable will be used later to display the character Grafika Turtle image on the window.
 
-On Line 8, _`intelli_scents = load_file("Assets/IntelliScents.png")`_, loads the picture of the character Intelli Scents into the project.
+On Line 8, _`intelli_scents = load_file("Assets/IntelliScents.png")`_, loads the picture of the character Intelli Scents into the _`intelli_scents `_ variable. This variable will be used later to display the character Intelli Scents image on the window.
 
-On Line 9, _`java_lynn = load_file("Assets/JavaLynn.png")`_, loads the picture of the character Java Lynn into the project.
+On Line 9, _`java_lynn = load_file("Assets/JavaLynn.png")`_, loads the picture of the character Java Lynn into the _`java_lynn `_ variable. This variable will be used later to display the character Java Lynn image on the window.
 
-On Line 10, _`captain_javo = load_file("Assets/CaptainJavo.png")`_, loads the picture of the character Captain Javo into the project.
+On Line 10, _`captain_javo = load_file("Assets/CaptainJavo.png")`_, loads the picture of the character Captain Javo into the _`captain_javo `_ variable. This variable will be used later to display the character Captain Javo image on the window.
 
-On Line 11, _`jitter_bug = load_file("Assets/JitterBug.png")`_, loads the picture of the character Jitter Bug into the project.
+On Line 11, _`jitter_bug = load_file("Assets/JitterBug.png")`_, loads the picture of the character Jitter Bug into the _`jitter_bug `_ variable. This variable will be used later to display the character Jitter Bug image on the window.
 
-On Line 12, _`paul_python = load_file("Assets/PaulPython.png")`_, loads the picture of the character Paul Python into the project.
+On Line 12, _`paul_python = load_file("Assets/PaulPython.png")`_, loads the picture of the character Paul Python into the _`paul_python `_ variable. This variable will be used later to display the character Paul Python image on the window.
 
-On Line 13, _`quackintosh = load_file("Assets/Quackintosh.png")`_, loads the picture of the character Quackintosh into the project.
+On Line 13, _`quackintosh = load_file("Assets/Quackintosh.png")`_, loads the picture of the character Quackintosh into the _`quackintosh `_ variable. This variable will be used later to display the character Quackintosh image on the window.
 
-On Line 14, _`sb_turtle = load_file("Assets/SBTurtle.png")`_, loads the picture of the character SB Turtle into the project.
+On Line 14, _`sb_turtle = load_file("Assets/SBTurtle.png")`_, loads the picture of the character SB Turtle into the _`sb_turtle `_ variable. This variable will be used later to display the character SB Turtle image on the window.
 
-On Line 15, _`sidewinder = load_file("Assets/SideWinder.png")`_, loads the picture of the character Side Winder into the project.
+On Line 15, _`sidewinder = load_file("Assets/SideWinder.png")`_, loads the picture of the character Side Winder into the _`sidewinder `_ variable. This variable will be used later to display the character Side Winder image on the window.
 
-On Line 16, _`syntax_turtle = load_file("Assets/SyntaxTurtle.png")`_, loads the picture of the character Syntax Turtle into the project.
+On Line 16, _`syntax_turtle = load_file("Assets/SyntaxTurtle.png")`_, loads the picture of the character Syntax Turtle into the _`syntax_turtle `_ variable. This variable will be used later to display the character Syntax Turtle image on the window.
 
-On Line 17, _` ram_rom = load_file("Assets/RAMROM.png")`_, loads the picture of the character RAM ROM into the project.
+On Line 17, _` ram_rom = load_file("Assets/RAMROM.png")`_, loads the picture of the character RAM & ROM into the _`ram_rom `_ variable. This variable will be used later to display the character RAM & ROM image on the window.
 
-On Line 18, _`amphib_ian = load_file("Assets/AmphibIan.png")`_, loads the picture of the character Amphib Ian into the project.
+On Line 18, _`amphib_ian = load_file("Assets/AmphibIan.png")`_, loads the picture of the character Amphib Ian into the _`amphib_ian `_ variable. This variable will be used later to display the character Amphib Ian image on the window.
 
 On Line 20, _`#Stores the character text into the variables`_ is another commented line with the "#" before the text that describes what the next lines will do. As this comment tells, next lines (Line 21 to 34) will store the character texts into the variables.
 
