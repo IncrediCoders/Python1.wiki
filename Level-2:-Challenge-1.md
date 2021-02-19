@@ -197,15 +197,22 @@ On Line 84, _`current_text = text_syntax_turtle`_, if Line 82 is true, then the 
 
 # Copy the Code: Add RAM & ROM
 
-On Line 85, _`#TODO: Add the if statements for RAM & ROM and Amphib Ian here`_, on the next Line, you write out the text for RAM and ROM and Amphib Ian just like on the previous lines for each of the characters.
+On Line 85, _`#TODO: Add the if statements for RAM & ROM and Amphib Ian here`_, is a comment that tells you what you need to write on the following empty lines. As the comment says, on the next Lines, you have to write out the text for RAM and ROM and Amphib Ian just like on the previous lines for each of the characters.
 
 [Write instructions for Lines 86-88]
 
 # Write Your Own Code: Add Amphib Ian
 
-[Write instructions for Lines 89-91]       
+[Write instructions for Lines 89-91]   
+
+
+```python
+if event.key == pygame.K_e:
+                current_character = ram_rom
+                current_text = text_ram_rom
+```    
             
-On Line 92, _`pygame.quit()`_, this ends the program.
+On Line 92, _`pygame.quit()`_, call the _`quit()`_ function in pygame library. This function ends the program.
 
 You did it! You created the 14 class introductions!
 
