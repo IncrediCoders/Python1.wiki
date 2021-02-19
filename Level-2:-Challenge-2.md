@@ -71,6 +71,8 @@ On Line 33, _`text_ram_rom = "Heya! We're RAM and ROM. We came from the other si
 
 On Line 34, _`text_amphib_ian  = "Yo, yo. What's hopping, peeps? Name's Amphib Ian. My launchpad is Croaklahoma City. My choice singer is Demi Lovatoad. And my fave artwork is \"Mourning Son\" by Edwart Hopper. My go-to game to code is Froggy Road. That's it. I'll catch you on the flip flop! "`_, stores the character text of Amphib Ian into the _`text_amphib_ian `_ variable to use with the Amphib Ian's character image.
 
+# Uncomment the Code
+
 On Line 37, _`#Initializes the lists`_, this is a comment that shows what the following lines do which is initializing two lists for characters and texts.
 
 On Line 38, _`CHARACTERS = []`_, initializes a list variable. A list variable is a kind of variable that stores a list of items. Here items in the CHARACTER list are the different characters introduced in the previous lines. The name of the list variable is _`CHARACTERS `_.
@@ -91,7 +93,7 @@ On Line 47, _`#CHARACTERS.append(bayo_wolf)`_, after you uncomment this line, th
 
 On Line 48, _`#TEXT.append(text_bayo_wolf)`_, after you uncomment this line, this adds the introduction text from Bayo Wolf to the text list.
 
-# Write Your Own Code
+# Copy the Code: Add Grafika and Intelli-Scents
 
 On Line 50, _`#TODO: Add the rest of the characters to the lists`_, you are instructed to add the the rest of characters to the character list and the text to the text list just like in Lines 44 and 45 and 47 and 48.
 
@@ -102,6 +104,8 @@ On Line 52, you first want to add Grafika Turtle's class introduction to the tex
 On Line 53, you want to add Intelli Scents to the character list, what will you change from line 47 so that you add Intelli Scents into the characters list, and not Bayo Wolf?
 
 On Line 54, you want to add Intelli Scents' class introduction to the text list, what will you change from Line 48 so that you add Intelli Scents' class introduction into the text list, and not Bayo Wolf's class introduction? 
+
+# Write Your Own Code: Adding the Other Characters
 
 On Line 55, you want to add Java Lynn to the character list, what will you change from line 47 so that you add Java Lynn into the characters list, and not Bayo Wolf?
 
@@ -143,7 +147,7 @@ On Line 73, you want to add Amphib Ian to the character list, what will you chan
 
 On Line 74, you want to add Amphib Ian's class introduction to the text list, what will you change from Line 48 so that you add Amphib Ian's class introduction into the text list, and not Bayo Wolf's class introduction? 
 
-# Copy the Code
+# Explaining the Code: Set the Key Events
 
 On Line 76, _`running = True`_, this creates a new variable "running" and sets its value to true.
 
@@ -169,15 +173,25 @@ On Line 86, _`running = False`_, this sets the previously created "running" vari
 
 On Line 87, _`if event.type == pygame.KEYDOWN: #Checks if the player presses a key`_
 
+# Copy the Code: Switch Between Pages
+
+Next, you're going to add an event for the Right key, in order to switch between pages.
+
 On Line 89, _`#TODO: Write two lines that check if the player presses the RIGHT key, to go to the next character`_
             
 On Line 93, _`#TODO: Write two lines that check if the player presses the LEFT key, to go to the previous character`_
-            
+
+# Write Your Own Code: Cycle Through Introductions           
+
+These next lines of code help you cycle through the introductions, meaning that when you get to the last student in our list, Amphib Ian, and you press Right again, then you cycle back to the first person, Annie. 
+
 On Line 97, _`#If we reach the end of the list, we start from the beginning again`_
 
 On Line 98, _`if index_number == #TODO: Finish this if-statement to check if "index_number" equals the last character in the list`_
 
 On Line 99, _`#TODO: Add a statement to set "index_number" back to the first character in the list`_
+
+Next, you'll add an if statement that moves cycles from the first student (Annie) to the last one (Amphib Ian), when you press the Left arrow.
 
 On Line 100, _`if index_number == #TODO: Finish this if-statement to check if "index_number" equals the first character in the list`_
 
