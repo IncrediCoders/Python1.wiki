@@ -6,35 +6,35 @@ To find the Level 3 Challenge 2 code template, open the **Level 2** folder, the 
 
 # Explaining the Code
 
-On Line 1, _`from init import *`_, initializes the program (init)
+On Line 1, _`from init import *`_, initializes the program (init) and it will allow to use other information for the rest of the program.
 
-On Line 3, _`#We pull each line of text from the file into a list`_,
+On Line 3, _`#We pull each line of text from the file into a list`_, this is a comment that tells you what you will be doing for the next lines. In this case, you will put the text from the file into a list.
 
-On Line 4, _`TRIVIA = read_file('Assets/Trivia.txt')`_,
+On Line 4, _`TRIVIA = read_file('Assets/Trivia.txt')`_, you are taking the trivia text from the file and putting in the "TRIVIA" list variable.
 
-On Line 6, _`#We create a list of variables that holds the text for our current question, the correct answer, and`_,
+On Line 6, _`#We create a list of variables that holds the text for our current question, the correct answer, and`_, this is also a comment that continues onto Line 7, where I will describe what it means.
 
-On Line 7, _`#the two wrong choices, in that order. We use this list to display text on the screen`_,
+On Line 7, _`#the two wrong choices, in that order. We use this list to display text on the screen`_, and including the information from Line 6, saying that you will create a list variable that has the text from the file for the current question, the correct answer (Line 6), and the two wrong choices and it has to be in that order (Line 7).
 
-On Line 8, _`question = TRIVIA[0]`_,
+On Line 8, _`question = TRIVIA[0]`_, you are creating a variable for the question which was the first task from Line 6, and setting it to the first place in the "TRIVIA" list you created on Line 4.
 
-On Line 9, _`answer = TRIVIA[1]`_,
+On Line 9, _`answer = TRIVIA[1]`_, you are creating a variable for the answer which was the second task from Line 6, and setting it to the second place in the "TRIVIA" list you created on Line 4.
 
-On Line 10, _`wrong_choice_1 = TRIVIA[2]`_,
+On Line 10, _`wrong_choice_1 = TRIVIA[2]`_, you are creating a variable for the first wrong choice which was the third task from Line 7, and setting it to the third place in the "TRIVIA" list you created on Line 4.
 
-On Line 11, _`wrong_choice_2 = TRIVIA[3]`_,
+On Line 11, _`wrong_choice_2 = TRIVIA[3]`_, you are creating a variable for the second wrong choice which was the fourth task from Line 7 and setting it to the fourth place in the "TRIVIA" list you created on Line 4.
 
-On Line 13, _`ANSWER_CHOICES = [answer, wrong_choice_1, wrong_choice_2]`_,
+On Line 13, _`ANSWER_CHOICES = [answer, wrong_choice_1, wrong_choice_2]`_, you are creating a new variable called "ANSWER_CHOICES" where the first place in this list is the correct answer, the second place is the first wrong choice, and the third place is the second wrong choice, all from the variables you created on Lines 9-11.
 
-On Line 14, _`randomize_answers(ANSWER_CHOICES) #Shuffles the first set of answer choices`_,
+On Line 14, _`randomize_answers(ANSWER_CHOICES) #Shuffles the first set of answer choices`_, this randomizes where the answer, and the wrong choices are when displayed making it unknown to the user where the correct answer is.
 
-On Line 16, _`line_number = 0`_,
+On Line 16, _`line_number = 0`_, this creates a new variable "line_number" and sets it to ), which is the starting place for later when you go through each of the different lines.
 
-On Line 17, _`number_of_questions = 12`_,
+On Line 17, _`number_of_questions = 12`_, this creates a new variable "number_of_questions" which is the amount of questions that there are going to be, in this case, the number of questions is set to 12.
 
-On Line 19, _`display_intro_screen() #Displays the intro screen`_,
+On Line 19, _`display_intro_screen() #Displays the intro screen`_, the first part does what the second part (a comment) describes which is to display the intro screen which is the screen before the questions.
 
-On Line 21, _`running = True`_,
+On Line 21, _`running = True`_, this creates a new variable, "running", setting it to "True" which means that the program is running.
 
 On Line 23, _`#This displays the question screen until the last question or until the player closes the window`_,
 
