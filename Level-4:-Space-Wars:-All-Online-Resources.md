@@ -1,3 +1,11 @@
+Paul,
+
+Hi! This is SideWinder. I'm so excited to make this space wars game with you! Like I mentioned, I've already initialized the file, so there are just a few things to add to get this running! So I'm happy to help you out and show you how to continue building out the code.. 
+
+Our class assignment from Mr. Mutt is to add code to the already initialized SpaceWars.py file, then, after you do that she wants you to write out code that will allow the game to be played by 2 players!
+
+Here are all our Level 4 online resources:
+
 **[Level 4: Help](https://github.com/CodaKids/Python1/wiki/Level-4:-Help)** - This page will help you if you get stuck on any of the ideas in Level 4 as well as going a bit deeper on someone of the topics discussed in class.
 
 **[Level 4: Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-4:-Challenge-1)** - In this challenge, you are going to write more code on the SpaceWars.py file!
