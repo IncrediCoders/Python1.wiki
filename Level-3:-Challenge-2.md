@@ -6,7 +6,7 @@ To find the Level 3 Challenge 2 code template, open the **Level 3** folder, the 
 
 # Explaining the Code
 
-On Line 1, _`from init import *`_, initializes the program (init) and it will allow to use other information for the rest of the program.
+On Line 1, _`from init import *`_, initializes the program (init) and it allows you to use other information for the rest of the program.
 
 On Line 3, _`#We pull each line of text from the file into a list`_, this is a comment that tells you what you will be doing for the next lines. In this case, you will put the text from the file into a list.
 
