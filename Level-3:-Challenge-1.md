@@ -16,11 +16,11 @@ On Line 6, you'll see the comment, _`#We now have a list of variables that holds
 
 On Line 7, we have the comment, _`#We use these variables to display text on the screen`_. and including the information from Line 6, saying that you will create a list variable that has the text from the file for the current question, the correct answer (Line 9), and the two wrong choices (Lines 10-11). It has to be in that order.
 
-On Line 8 (_`question = TRIVIA[0]`_), you create the `question` variable for the first quiz question. You're going to update the `question` variable, each time that you ask a different trivia question. The code on Line 8 assigns the `0` spot/index in the `TRIVIA` list, to the question `variable`. Back on Line 4, you assigned every line from the **Trivia.txt** file into the `TRIVIA` list, where each line from the TXT file is assigned to a different index number (such as `TRIVIA[0]` and `TRIVIA[1]`). This means that the first line in the text file gets placed into the TRIVIA[0] index.
+On Line 8 (_`question = TRIVIA[0]`_), you create the _`question`_ variable for the first quiz question. You're going to update the _`question`_ variable, each time that you ask a different trivia question. The code on Line 8 assigns the _`0`_ spot/index in the _`TRIVIA`_ list, to the question _`variable`_. Back on Line 4, you assigned every line from the **Trivia.txt** file into the `TRIVIA` list, where each line from the TXT file is assigned to a different index number (such as _`TRIVIA[0]`_ and _`TRIVIA[1]`_). This means that the first line in the text file gets placed into the _`TRIVIA[0]`_ index.
 
-On Line 9 (_`answer = TRIVIA[1]`_), you create the `answer` variable and assign it the `TRIVIA[1]` index in the `TRIVIA` list. for the answer that was the second task from Line 6, and setting it to the second place in the "TRIVIA" list you created on Line 4.
+On Line 9 (_`answer = TRIVIA[1]`_), you create the ``answer`` variable and assign it the _`TRIVIA[1]`_ index in the _`TRIVIA`_ list. The second line of text from the **Trivia.txt** file, was assigned to the number _`1`_ spot/index in the _`TRIVIA`_ list. It's the correct answer to the first question.
 
-On Line 10, _`wrong_choice_1 = TRIVIA[2]`_, you are creating a variable for the first wrong choice which was the third task from Line 7, and setting it to the third place in the "TRIVIA" list you created on Line 4.
+On Line 10 (_`wrong_choice_1 = TRIVIA[2]`_), you create the _`wrong_choice_1`_ variable. The TRIVIA[2] index is assigned to the _`wrong_choice_1`_ variable. That's the third line of text from the **Trivia.txt** file. It's the first incorrect answer.
 
 On Line 11, _`wrong_choice_2 = TRIVIA[3]`_, you are creating a variable for the second wrong choice which was the fourth task from Line 7 and setting it to the fourth place in the "TRIVIA" list you created on Line 4.
 
