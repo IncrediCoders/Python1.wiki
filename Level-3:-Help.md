@@ -1,20 +1,15 @@
 Hello! This page will help you when you get stuck with the instructions I gave you on programming the Classroom Quiz game. Please make sure you go through the notes in the book first.
 
+You'll want to make sure that your Level 3 files are loaded in Visual Studio Code. If you have any problems, please read the instructions at [Load the IncrediCoders Files](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files).
+
 Here are the different sections on this page to help you out with your Classroom Quiz game:
 
-1. **[Opening Your Files in Visual Studio](https://github.com/CodaKids/Python1/wiki/Level-3:-Help#1-opening-your-files-in-visual-studio)** - Learn how to open Classroom Quiz in Visual Studio Code.
-2. **[Play the Game](https://github.com/CodaKids/Python1/wiki/Level-3:-Help#2-play-the-game)** - Run the complete Classroom Quiz game, to see what the final version looks like (after you go through the instructions).
-3. **[Glossary of Terms](https://github.com/CodaKids/Python1/wiki/Level-3:-Help#3-glossary-of-terms)** - This list goes through the my instructions I sent you, and it explains every term and idea in depth, one topic at a time, as I bring it up in the book!
-4. **[Hints on Writing Code](https://github.com/CodaKids/Python1/wiki/Level-3:-Help#4-hints-on-writing-code)** - Eventually, in the book, I ask you to write your own code. Still stuck? Well, here are some hints on how to write the code!
-5. **[Final Code](https://github.com/CodaKids/Python1/wiki/Level-3:-Help#5-the-final-code)** - After you're done, it might not work the way you expected, or it might not work the same as our version (see [Play the Game](https://github.com/CodaKids/Python1/wiki/Level-3:-Help#2-play-the-game)). Check out my code to see what you missed! IMPORTANT: Please don't cheat yourself! Finish the game first!
+1. **[Play the Game](https://github.com/CodaKids/Python1/wiki/Level-3:-Help#1-play-the-game)** - Run the complete Classroom Quiz game, to see what the final version looks like (after you go through the instructions).
+2. **[Glossary of Terms](https://github.com/CodaKids/Python1/wiki/Level-3:-Help#2-glossary-of-terms)** - This list goes through the my instructions I sent you, and it explains every term and idea in depth, one topic at a time, as I bring it up in the book!
+3. **[Hints on Writing Code](https://github.com/CodaKids/Python1/wiki/Level-3:-Help#3-hints-on-writing-code)** - Eventually, in the book, I ask you to write your own code. Still stuck? Well, here are some hints on how to write the code!
+4. **[Final Code](https://github.com/CodaKids/Python1/wiki/Level-3:-Help#4-the-final-code)** - After you're done, it might not work the way you expected, or it might not work the same as our version (see [Play the Game](https://github.com/CodaKids/Python1/wiki/Level-3:-Help#1-play-the-game)). Check out my code to see what you missed! IMPORTANT: Please don't cheat yourself! Finish the game first!
 
-
-
-# 1. Opening Your Files in Visual Studio
-
-You should already have all your **Level3** files loaded into Visual Studio Code. For the full instructions on how to do this, please read [Load the IncrediCoders Files](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files).
-
-# 2. Play the Game
+# 1. Play the Game
 
 In this game, we will create a quiz for our class (called Classroom Quiz) to examine how well you know about your classmates (the characters). The quiz includes an intro page, question page and an end page. In the question page, we will put the question and its three answer choices there for the player to choose from. All the questions are about the information of the characters and there is only one correct answer for each question.
 
@@ -25,9 +20,9 @@ Here are the downloads to run the Level 3 program – Classroom Quiz:
 * [[Classroom Quiz for Mac | https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21117&authkey=AMfdMoLYA8AvBC8]]
 
 
-# 3. Glossary of Terms
+# 2. Glossary of Terms
 
-# 4. Hints on Writing Code
+# 3. Hints on Writing Code
 
 This section provides some hints on how to write your code!
 
@@ -39,7 +34,7 @@ else:
 ```
 This if-else statement from Line 32 to 37 is for the first answer choice, after Line 39, there are 2 TODOs for you to copy the first statement for the second and third answer choices. Don't forget change the answer number to the according one for the variable names.
 
-# 5. The Final Code
+# 4. The Final Code
 
 I included a solution file for Level 3: Classroom Quiz. This file has all the code filled in, so if you run into any issues with your code (for example, if it doesn't compile/run, or if something isn't working correctly in your program), then you can take a look at the final code file to see what you did differently:
 
