@@ -40,101 +40,101 @@ On Line 21, _`display_intro_screen() #Displays the intro screen`_, the first par
 
 On Line 23, _`running = True`_, this creates a new variable, "running", setting it to "True" which means that the program is running.
 
-On Line 25, _`#This displays the question screen until the last question or until the player closes the window`_,
+On Line 25, _`#This displays the question screen until the last question or until the player closes the window`_, this is a commented line that will not run in the code but tells you what will happen in the next lines of code which is displaying the question screen until the last question or the player closes the window.
 
-On Line 26, _`while running:`_,
+On Line 26, _`while running:`_, starts the while loop, and looking back to Line 23, which sets the variable "running" to true, this line means that the following code will run as long as running is true.
 
-On Line 27, _`display_question(question, ANSWER_CHOICES) #Displays the new question and the three answer choices`_,
+On Line 27, _`display_question(question, ANSWER_CHOICES) #Displays the new question and the three answer choices`_, as the comment describes, displays the new question and the three answer choices which is the starting screen for this game.
 
-On Line 28, _`EVENTS = pygame.event.get()`_,
+On Line 28, _`EVENTS = pygame.event.get()`_, sets the variable "EVENTS" to the list that came from pygame.
 
-On Line 29, _`for event in EVENTS:`_,
+On Line 29, _`for event in EVENTS:`_, is a nested "for loop" which means it is a "for" loop within another loop, in this case within a "while" loop. The following code will run until there are no more events in the list "EVENTS".
 
-On Line 30, _`if event.type == pygame.QUIT: #If the player clicks the Close button, it exits the game`_,
+On Line 30, _`if event.type == pygame.QUIT: #If the player clicks the Close button, it exits the game`_, is a nested "if" loop which means it is an "if loop" within another loop which similar to Line 29, it is within the "while" loop. This checks to see if the "type" of command in this list is "pygame.QUIT", if it is, then the program will quit out.
 
-On Line 31, _`running = False`_,
+On Line 31, _`running = False`_, sets the variable "running" to False, originally it had been set to True.
 
-On Line 32, _`mouse_position = pygame.mouse.get_pos()`_,
+On Line 32, _`mouse_position = pygame.mouse.get_pos()`_, sets the variable "mouse_position" to a function on pygame which tracks where your mouse is on the screen.
 
-On Line 33, _`if event.type == pygame.MOUSEBUTTONDOWN: #If the player clicks the mouse`_,
+On Line 33, _`if event.type == pygame.MOUSEBUTTONDOWN: #If the player clicks the mouse`_, is another nested if loop which I described on Line 30, and this will be true whenever you click your mouse button down which be helpful for determining which answer is selected.
 
-On Line 34, _`if answer_1_rect.collidepoint(mouse_position): #If the player clicks the 1st answer on the top`_, 
+On Line 34, _`if answer_1_rect.collidepoint(mouse_position): #If the player clicks the 1st answer on the top`_, is another nested if loop which checks to see if the answer selected was the first answer on the top, if so it will run the code below it that is indented.
 
-On Line 35, _` if ANSWER_CHOICES[0] == answer: #If it's the correct answer`_,
+On Line 35, _` if ANSWER_CHOICES[0] == answer: #If it's the correct answer`_, is telling you that if the answer that you chose is correct, it will run the code below it that is indented.
 
-On Line 36, _`#TODO: Uncomment this line to add 1 score`_,
+On Line 36, _`#TODO: Uncomment this line to add 1 score`_, is a comment that instructs you to uncomment the "#score += 1" part on the next line.
 
-On Line 37, _`#score += 1 #The player gets one score`_,
+On Line 37, _`#score += 1 #The player gets one score`_, uncomment the part "#score += 1" and it will give the player one score or one point.
 
-On Line 38, _`display_codala(correct_a, "correct_text") #Displays codala and text for correct answer`_,
+On Line 38, _`display_codala(correct_a, "correct_text") #Displays codala and text for correct answer`_, this will display Codala with her text bubble saying that you got the correct answer.
 
-On Line 39, _`else: #If it's an incorrect answer`_,
+On Line 39, _`else: #If it's an incorrect answer`_, the only part that is code is "else:" which implies that the answer first selected was incorrect.
 
-On Line 40, _` display_codala(incorrect_a, "incorrect_text") #Display codala and text for incorrect answer`_,
+On Line 40, _` display_codala(incorrect_a, "incorrect_text") #Display codala and text for incorrect answer`_, if the answer is incorrect, Codala will be displayed with a text bubble saying that you got the incorrect answer.
 
-On Line 41, _`if answer_2_rect.collidepoint(mouse_position): #If the player clicks the 2nd answer`_
+On Line 41, _`if answer_2_rect.collidepoint(mouse_position): #If the player clicks the 2nd answer`_, similar to Line 34, the program will read if the player selected the second answer from the top.
 
-On Line 42, _` if ANSWER_CHOICES[1] == answer:`_,
+On Line 42, _` if ANSWER_CHOICES[1] == answer:`_, means that if that selection from Line 41 is correct, then the following indented code will run.
 
-On Line 43, _`#TODO: Add 1 score`_,
+On Line 43, _`#TODO: Add 1 score`_, this is something for you to do! Look back to Line 37 for information on how to add one score.
 
-On Line 45, _`display_codala(correct_b, "correct_text")`_, 
+On Line 45, _`display_codala(correct_b, "correct_text")`_, since this was the correct answer, Codala will be displayed with her text bubble saying that the player got the correct answer.
 
-On Line 46, _`else:`_
+On Line 46, _`else:`_, implies that you got the wrong answer, and the following indented text will be run.
 
-On Line 47, _`display_codala(incorrect_b, "incorrect_text")`_
+On Line 47, _`display_codala(incorrect_b, "incorrect_text")`_, since this was the incorrect answer, Codala will be displayed with her text bubble saying that the player got the incorrect answer.
 
-On Line 48, _`if answer_3_rect.collidepoint(mouse_position): #If the player clicks the 3rd answer`_
+On Line 48, _`if answer_3_rect.collidepoint(mouse_position): #If the player clicks the 3rd answer`_, checks to see if the player selected the third option from the top, and if they did, the program will run the following indented code.
 
-On Line 49, _`if ANSWER_CHOICES[2] == answer:`_
+On Line 49, _`if ANSWER_CHOICES[2] == answer:`_, if the answer that the player selected was correct, the following indented code will be run.
 
-On Line 50, _`#TODO: Add 1 score`_,
+On Line 50, _`#TODO: Add 1 score`_, like in Line 34, what code should you write to add one score?
 
-On Line 52, _` display_codala(correct_a, "correct_text")`_
+On Line 52, _` display_codala(correct_a, "correct_text")`_, since this was the correct answer choice, Codala will be displayed with her text bubble saying that the player got the correct answer.
 
-On Line 53, _`else:`_
+On Line 53, _`else:`_, implies that the answer choice selected was incorrect, and will run the following indented code.
 
-On Line 54, _`display_codala(incorrect_a, "incorrect_text")`_
+On Line 54, _`display_codala(incorrect_a, "incorrect_text")`_, since this was the incorrect answer choice, Codala will be displayed with her text bubble saying that the player got the incorrect answer.
 
-On Line 56, _`#TODO: Check if it's the last question and display end screen with scores`_,
+# Write Your Own Code
 
-On Line 57,_` #Modified from the check_if_last_question function in init.py`_,
+On Line 56, _`#TODO: Check if it's the last question and display end screen with scores`_, instructs you to write the code for the case that the last answer from the top is the correct answer. 
 
-On Line 58,
+On Line 57,_` #Modified from the check_if_last_question function in init.py`_, tells you that you can use the "check_if_last_question" function from init.py.
 
-On Line 59,
+On Line 58, you first want to check to see if the number of questions is greater than or equal to that number times four (the number of questions) and the minus the number of questions (4). What functions from the past lines of code have you seen that can help you achieve this goal?
 
-On Line 60,
+On Line 59, you want to display the end screen, what functions have you seen that will help you do that?
 
-On Line 61,
+On Line 60, write _`#Display the final score on the end screen`_ to organize what you are doing and help you to know what the next lines of code will be.
 
-On Line 62,
+On Line 61, what code should you write if your goal is to check if the score is equal to the number of questions? Think about the variables that have been used previously.
 
-On Line 63,
+On Line 62, from Line 61 it is implied that the player got all the questions right! What variable should you set equal to the text that displays that the player got all of their answers right.
 
-On Line 64,
+On Line 63, what function combines else and if? You want to start this line with this function and do the same thing as Line 61, except if the player got all of the answers wrong.
 
-On Line 65,
+On Line 64, from Line 63 it is implied that the player got all the questions wrong. Looking back at Line 62, what can you change to make it reflect getting all the answers wrong as opposed to getting them all right?
 
-On Line 66,
+On Line 65, since this is last statement, you can just write _`else:`_ which will be for any other case where the player got more than 0 and less than 12 answers correct.
 
-On Line 67,
+On Line 66, you want to write out the code that will display the text that they got a certain amount of questions correct, what can you change from Line 64 so it achieves this goal?
 
-On Line 68, 
+On Line 67, what code can you right to set the score text size to (200,90)?
 
-On Line 69,
+On Line 68, using the pygame function, how do you update the score of the player?
 
-On Line 70,
+On Line 69, write the code that uses the pygame function that gets the event.
 
-On Line 71,
+On Line 70, use the "time.sleep" function to set the screen to show up for just five seconds before it turns off after the game has been played.
 
-On Line 72,
+On Line 71, set the "running" variable to "False" so that the program does not run again.
 
-On Line 73, _`#If it's the not the last question, we display the next question`_
+On Line 73, _`#If it's the not the last question, we display the next question`_, is a commented line that describes if there are more than twelve questions, then line 74 will be displayed.
 
-On Line 74, _`line_number, question, answer, ANSWER_CHOICES = move_to_next_question(TRIVIA, question, line_number, ANSWER_CHOICES)`_,
+On Line 74, _`line_number, question, answer, ANSWER_CHOICES = move_to_next_question(TRIVIA, question, line_number, ANSWER_CHOICES)`_, displays the text for if there is more than twelve lines of code.
 
-On Line 75, _`pygame.quit()`_,
+On Line 75, _`pygame.quit()`_, is the pygame function that quits out of the program.
 
 
 # The Final Code
