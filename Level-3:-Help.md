@@ -22,8 +22,18 @@ Here are the downloads to run the Level 3 program – Classroom Quiz:
 
 # 2. Glossary of Terms
 
+1.**Trivia.txt**:
 1. **ClassroomQuiz.py**: This is the file that you'll use as your template. You should have downloaded the file and loaded it into Visual Studio Code. Here is the file on GitHub: [ClassroomQuiz.py](https://github.com/CodaKids/Python1/blob/IncrediCoders/Level3/ClassroomQuiz.py)
+1. **init.py**:
 2. **List**:
+2. **TRIVIA list**:
+2. **TRIVIA[0]**:
+2. **wrong_choice_1**:
+3. **wrong_choice_1**:
+3. **question = TRIVIA[0]**: 
+3. **answer = TRIVIA[1]**:
+3. **wrong_choice_1 = TRIVIA[2]**:
+3. **wrong_choice_2 = TRIVIA[3]**:
 3. **If-Else**:
 4. **mouse.get_pos()**:
 5. **collidepoint()**:
