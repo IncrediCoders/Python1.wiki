@@ -32,7 +32,11 @@ After Line 35, in your [template file](https://github.com/CodaKids/Python1/blob/
 else: 
     display_codala(incorrect_a, "incorrect_text") 
 ```
-This if-else statement from Line 32 to 37 is for the first answer choice, after Line 39, there are 2 TODOs for you to copy the first statement for the second and third answer choices. Don't forget change the answer number to the according one for the variable names.
+This "if-else" statement from Line 32 to 37 is for the first answer choice, after Line 39, there are two "TODO"s for you to copy the first statement for the second and third answer choices. Don't forget to change the answer number to the according one for the variable names.
+
+* answer_1_rect - Answer Choice 1
+* answer_2_rect - Answer Choice 2
+* answer_3_rect - Answer Choice 3
 
 # 4. The Final Code
 
