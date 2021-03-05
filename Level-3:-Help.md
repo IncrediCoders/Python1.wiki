@@ -29,6 +29,16 @@ Here are the downloads to run the Level 3 program – Classroom Quiz:
 
 # 4. Hints on Writing Code
 
+This section provides some hints on how to write your code!
+
+After Line 35, in your [template file](https://github.com/CodaKids/Python1/blob/IncrediCoders/Level3/ClassroomQuiz.py), you are asked to uncomment these two lines below, to make the "else" statement for checking if it is an incorrect answer.
+
+```python
+else: 
+    display_codala(incorrect_a, "incorrect_text") 
+```
+This if-else statement from Line 32 to 37 is for the first answer choice, after Line 39, there are 2 TODOs for you to copy the first statement for the second and third answer choices. Don't forget change the answer number to the according one for the variable names.
+
 # 5. The Final Code
 
 I included a solution file for Level 3: Classroom Quiz. This file has all the code filled in, so if you run into any issues with your code (for example, if it doesn't compile/run, or if something isn't working correctly in your program), then you can take a look at the final code file to see what you did differently:
