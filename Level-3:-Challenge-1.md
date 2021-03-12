@@ -118,7 +118,7 @@ On Line 64, from Line 63 it is implied that the player got all the questions wro
 
 On Line 65, since this is last statement, you can just write _`else:`_ which will be for any other case where the player got more than 0 and less than 12 answers correct.
 
-On Line 66, you want to write out the code that will display the text that they got a certain amount of questions correct, what can you change from Line 64 so it achieves this goal?
+On Line 66, you want to write out the code that will display the text that they got a certain amount of questions correct, and think about what can you change from Line 64 so it achieves this goal?
 
 On Line 67, what code can you right to set the score text size to (200,90)?
 
