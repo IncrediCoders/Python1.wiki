@@ -98,9 +98,9 @@ On Line 51, _`if answer_2_rect.collidepoint(mouse_position): #If the player clic
 
 On Line 52, _`if ANSWER_CHOICES[1] == answer:`_, if the answer that the player selected was correct, the following indented code will be run.
 
-On Line 53, _`#TODO: Add interactive effect`_
+On Line 53, _`#TODO: Add interactive effect`_, is what you are going to do on the next lines which I describe on Line 54.
 
-On Line 54, _`#Change color from blue to green`_
+On Line 54, _`#Change color from blue to green`_, is what you will do on the following lines, changing the color from blue to green.
 
 On Line 55, you first want to display the text like you did on previous lines look back to what you did on Line 45 for guidance.
 
