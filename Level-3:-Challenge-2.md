@@ -82,35 +82,35 @@ On Line 43, _`#TODO: Add interactive effect`_, in the next lines, you will be ad
 
 On Line 44, _`#Change color from blue to red`_, you want to write out in the next lines the code that will change the color from blue to red.
 
-On Line 45, 
+On Line 45, look back at Line 36 to write out the first step for changing the color from blue to red. 
 
-On Line 46,
+On Line 46, look back at the second step to changing the color on Line 37 that makes sense to go after what you wrote on Line 45.
 
-On Line 47,
+On Line 47, next you want to write the code to update the color from pygame looking back at Line 38.
 
-On Line 48,
+On Line 48, the next step you want to do is get the information from pygame looking back at Line 39.
 
-On Line 49,
+On Line 49, the final step is setting the timer for if the player is inactive, to do this look back at Line 40.
 
-On Line 50, _` display_codala(incorrect_a, "incorrect_text") #Display codala and text for incorrect answer`_,
+On Line 50, _` display_codala(incorrect_a, "incorrect_text") #Display codala and text for incorrect answer`_, since this was the incorrect answer choice, Codala will be displayed with her text bubble saying that the player got the incorrect answer.
 
-On Line 51, _`if answer_2_rect.collidepoint(mouse_position): #If the player clicks the 2nd answer`_
+On Line 51, _`if answer_2_rect.collidepoint(mouse_position): #If the player clicks the 2nd answer`_, similar to Line 32, the program will read if the player selected the second answer from the top.
 
-On Line 52, _`if ANSWER_CHOICES[1] == answer:`_
+On Line 52, _`if ANSWER_CHOICES[1] == answer:`_, if the answer that the player selected was correct, the following indented code will be run.
 
 On Line 53, _`#TODO: Add interactive effect`_
 
 On Line 54, _`#Change color from blue to green`_
 
-On Line 55,
+On Line 55, you first want to display the text like you did on previous lines look back to what you did on Line 45 for guidance.
 
-On Line 56,
+On Line 56, next you want to draw on the screen the text like you did on previous lines look back to what you did on Line 46 for guidance.
 
-On Line 57,
+On Line 57, next you want to update the pygame program like you did on Line 47.
 
-On Line 58,
+On Line 58, the next step that you want to write out is getting the information from the pygame file like on Line 48.
 
-On Line 59,
+On Line 59, the final step is you want to write out the code for a timer in case the player does not continue with the game like on Line 49.
 
 On Line 60, _`display_codala(correct_b, "correct_text")`_
 
@@ -120,15 +120,15 @@ On Line 62, _`#TODO: Add interactive effect`_
 
 On Line 63, _`#Change color from blue to red`_
 
-On Line 64,
+On Line 64, you first want to display the text like you did on previous lines look back to what you did on Line 45 for guidance.
 
-On Line 65,
+On Line 65, next you want to draw on the screen the text like you did on previous lines look back to what you did on Line 46 for guidance.
 
-On Line 66,
+On Line 66, next you want to update the pygame program like you did on Line 47.
 
-On Line 67,
+On Line 67, the next step that you want to write out is getting the information from the pygame file like on Line 48.
 
-On Line 68, 
+On Line 68, the final step is you want to write out the code for a timer in case the player does not continue with the game like on Line 49.
 
 On Line 69, _`display_codala(incorrect_b, "incorrect_text")`_
 
@@ -140,47 +140,53 @@ On Line 72, _`#TODO: Add interactive effect `_
 
 On Line 73, _`#Change color from blue to green`_
 
-On Line 74, 
+On Line 74, you first want to display the text like you did on previous lines look back to what you did on Line 45 for guidance.
 
-On Line 75, 
+On Line 75, next you want to draw on the screen the text like you did on previous lines look back to what you did on Line 46 for guidance.
 
-On Line 76, 
+On Line 76, next you want to update the pygame program like you did on Line 47.
 
-On Line 77, 
+On Line 77, the next step that you want to write out is getting the information from the pygame file like on Line 48.
 
-On Line 78, 
+On Line 78, the final step is you want to write out the code for a timer in case the player does not continue with the game like on Line 49.
 
-On Line 79, _`display_codala(correct_a, "correct_text")`_,
+On Line 79, _`display_codala(correct_a, "correct_text")`_, since this was the correct answer, Codala will be displayed with her text bubble saying that the player got the correct answer.
 
-On Line 80, _`else:`_,
+On Line 80, _`else:`_, the following lines will run if it is the incorrect answer which you will write yourself.
 
-On Line 81, _`#TODO: Add interactive effect`_,
+On Line 81, _`#TODO: Add interactive effect`_, as you did before, you will be writing code for an interactive effect described on Line 81.
 
-On Line 82, _`#Change color from blue to red`_,
+On Line 82, _`#Change color from blue to red`_, your goal for the next lines is to change the color from blue to red.
 
-On Line 83, 
+ answer_3_text = my_font.render(ANSWER_CHOICES[2], True, (255,0,0))
+                    screen.blit(answer_3_text, answer_3_rect)
+                    pygame.display.update()
+                    pygame.event.get()
+                    time.sleep(1)
+                    display_codala(incorrect_a, "incorrect_text")
+On Line 83, you first want to display the text like you did on previous lines look back to what you did on Line 45 for guidance.
 
-On Line 84,
+On Line 84, next you want to draw on the screen the text like you did on previous lines look back to what you did on Line 46 for guidance.
 
-On Line 85,
+On Line 85, next you want to update the pygame program like you did on Line 47.
 
-On Line 86,
+On Line 86, the next step that you want to write out is getting the information from the pygame file like on Line 48.
 
-On Line 87, 
+On Line 87, the final step is you want to write out the code for a timer in case the player does not continue with the game like on Line 49.
 
 # Copy the Code
 
-On Line 88, _`display_codala(incorrect_a, "incorrect_text")`_, 
+On Line 88, _`display_codala(incorrect_a, "incorrect_text")`_, since this was the incorrect answer, Codala will be displayed with her text bubble saying that the player got the incorrect answer.
             
-On Line 90, _`#Checks if it's the last question and display end screen`_, 
+On Line 90, _`#Checks if it's the last question and display end screen`_, This is describing what the next line of code which I will describe on that line.
             
-On Line 91, _`running = check_if_last_question(line_number, running, number_of_questions)`_, 
+On Line 91, _`running = check_if_last_question(line_number, running, number_of_questions)`_, this is a true or false question, if false, the program will quit, and if true it will continue on to the next question.
 
-On Line 92, _`#If it's the not the last question, we display the next question`_
+On Line 92, _`#If it's the not the last question, we display the next question`_, is a commented line that describes if there are more than twelve questions, then line 74 will be displayed.
 
-On Line 93, _`line_number, question, answer, ANSWER_CHOICES = move_to_next_question(TRIVIA, question, line_number, ANSWER_CHOICES)`_
+On Line 93, _`line_number, question, answer, ANSWER_CHOICES = move_to_next_question(TRIVIA, question, line_number, ANSWER_CHOICES)`_, displays the text for if there is more than twelve lines of code.
 
-On Line 94, _`pygame.quit()`_
+On Line 94, _`pygame.quit()`_, this line of code quits of the pygame program.
 
 ## More Level 3 Resources
 
