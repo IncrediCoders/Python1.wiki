@@ -36,51 +36,51 @@ On Line 19, _`display_intro_screen() #Displays the intro screen`_, the first par
 
 On Line 21, _`running = True`_, this creates a new variable, "running", setting it to "True" which means that the program is running.
 
-On Line 23, _`#This displays the question screen until the last question or until the player closes the window`_,
+On Line 23, _`#This displays the question screen until the last question or until the player closes the window`_, this is a commented line that describes what will be run in this program. In this case it is the question screen that will be shown, and then it is closed when that last question is shown or when the player closes the window.
 
-On Line 24, _`while running:`_,
+On Line 24, _`while running:`_, is the start of a while loop and since in Line 21, you set "running" to True, this line can also be read as "while True" and then the following lines of code will run when this is the case. 
 
-On Line 25, _`display_question(question, ANSWER_CHOICES) #Displays the new question and the three answer choices`_,
+On Line 25, _`display_question(question, ANSWER_CHOICES) #Displays the new question and the three answer choices`_, as the comment describes, displays the new question and the three answer choices which is the starting screen for this game.
 
-On Line 26, _`EVENTS = pygame.event.get()`_,
+On Line 26, _`EVENTS = pygame.event.get()`_, sets the variable "EVENTS" to the list that came from pygame.
 
-On Line 27, _`for event in EVENTS:`_,
+On Line 27, _`for event in EVENTS:`_, is a nested "for loop" which means it is a "for" loop within another loop, in this case within a "while" loop. The following code will run until there are no more events in the list "EVENTS".
 
-On Line 28, _`if event.type == pygame.QUIT: #If the player clicks the Close button, it exits the game`_,
+On Line 28, _`if event.type == pygame.QUIT: #If the player clicks the Close button, it exits the game`_, is a nested "if" loop which means it is an "if loop" within another loop which similar to Line 29, it is within the "while" loop. This checks to see if the "type" of command in this list is "pygame.QUIT", if it is, then the program will quit out.
 
-On Line 29, _`running = False`_,
+On Line 29, _`running = False`_, sets the variable "running" to False, originally it had been set to True.
 
-On Line 30, _`mouse_position = pygame.mouse.get_pos()`_,
+On Line 30, _`mouse_position = pygame.mouse.get_pos()`_, sets the variable "mouse_position" to a function on pygame which tracks where your mouse is on the screen.
 
-On Line 31, _`if event.type == pygame.MOUSEBUTTONDOWN: #If the player clicks the mouse`_,
+On Line 31, _`if event.type == pygame.MOUSEBUTTONDOWN: #If the player clicks the mouse`_, is another nested if loop which I described on Line 30, and this will be true whenever you click your mouse button down which be helpful for determining which answer is selected.
 
-On Line 32, _`if answer_1_rect.collidepoint(mouse_position): #If the player clicks the 1st answer on the top`_, 
+On Line 32, _`if answer_1_rect.collidepoint(mouse_position): #If the player clicks the 1st answer on the top`_, is another nested if loop which checks to see if the answer selected was the first answer on the top, if so it will run the code below it that is indented. 
 
-On Line 33, _` if ANSWER_CHOICES[0] == answer: #If it's the correct answer`_,
+On Line 33, _` if ANSWER_CHOICES[0] == answer: #If it's the correct answer`_, is telling you that if the answer that you chose is correct, it will run the code below it that is indented.
 
-On Line 34, _`#TODO: Uncomment these lines to add interactive effect`_,
+On Line 34, _`#TODO: Uncomment these lines to add interactive effect`_, is a comment that instructs you to uncomment the following lines which I will describe what they do on each of the individual lines.
 
-On Line 35, _`##Change color from blue to green`_,
+On Line 35, _`##Change color from blue to green`_, you want to change the current color (blue) to green.
 
-On Line 36, _`#answer_1_text = my_font.render(answer, True, (0,128,0))`_,
+On Line 36, _`#answer_1_text = my_font.render(answer, True, (0,128,0))`_, you want to uncomment this line which will display and load the text for the first question.
 
-On Line 37, _`#screen.blit(answer_1_text, answer_1_rect)`_,
+On Line 37, _`#screen.blit(answer_1_text, answer_1_rect)`_, you want to uncomment this line as well which will draw out the answer to the first question that was displayed on Line 36.
 
-On Line 38, _`#pygame.display.update()`_,
+On Line 38, _`#pygame.display.update()`_, you will want to uncomment this line as well, and it will update the display to show the question and the answer.
 
-On Line 39, _`#pygame.event.get()`_,
+On Line 39, _`#pygame.event.get()`_, after you uncomment it, will get the next event in the "pygame.event" list.
 
-On Line 40, _`#time.sleep(1)`_,
+On Line 40, _`#time.sleep(1)`_, after this line is uncommented, it will start the timer to close the window if the player does not continue on interacting with the game. 
 
-On Line 41, _`display_codala(correct_a, "correct_text") #Displays codala and text for correct answer`_
+On Line 41, _`display_codala(correct_a, "correct_text") #Displays codala and text for correct answer`_, since this was the correct answer choice, Codala will be displayed with her text bubble saying that the player got the correct answer.
 
-On Line 42, _`else: #If it's an incorrect answer`_,
+On Line 42, _`else: #If it's an incorrect answer`_, since this was the incorrect answer choice, Codala will be displayed with her text bubble saying that the player got the incorrect answer which is something that you will write in yourself.
 
 # Write Your Own Code
 
-On Line 43, _`#TODO: Add interactive effect`_,
+On Line 43, _`#TODO: Add interactive effect`_, in the next lines, you will be adding the interactive effect described on Line 44.
 
-On Line 44, _`#Change color from blue to red`_,
+On Line 44, _`#Change color from blue to red`_, you want to write out in the next lines the code that will change the color from blue to red.
 
 On Line 45, 
 
