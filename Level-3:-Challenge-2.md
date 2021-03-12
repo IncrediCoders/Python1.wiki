@@ -112,13 +112,13 @@ On Line 58, the next step that you want to write out is getting the information 
 
 On Line 59, the final step is you want to write out the code for a timer in case the player does not continue with the game like on Line 49.
 
-On Line 60, _`display_codala(correct_b, "correct_text")`_
+On Line 60, _`display_codala(correct_b, "correct_text")`_, this will display Codala's speech bubble saying that the answer was correct!
 
-On Line 61, _`else:`_
+On Line 61, _`else:`_, if the answer is incorrect, the following lines that are indented will be run.
 
-On Line 62, _`#TODO: Add interactive effect`_
+On Line 62, _`#TODO: Add interactive effect`_, this is a comment that describes what you will do on the next lines which I described on Line 63. 
 
-On Line 63, _`#Change color from blue to red`_
+On Line 63, _`#Change color from blue to red`_, is the goal you want to achieve on the next lines.
 
 On Line 64, you first want to display the text like you did on previous lines look back to what you did on Line 45 for guidance.
 
@@ -130,15 +130,14 @@ On Line 67, the next step that you want to write out is getting the information 
 
 On Line 68, the final step is you want to write out the code for a timer in case the player does not continue with the game like on Line 49.
 
-On Line 69, _`display_codala(incorrect_b, "incorrect_text")`_
-
+On Line 69, _`display_codala(incorrect_b, "incorrect_text")`_, this will display Codala's speech bubble saying that the answer was incorrect.
 On Line 70, _`if answer_3_rect.collidepoint(mouse_position): #If the player clicks the 3rd answer`_
 
-On Line 71, _`if ANSWER_CHOICES[2] == answer:`_
+On Line 71, _`if ANSWER_CHOICES[2] == answer:`_ this is a true or false statement checking to see if the answer choice is the correct answer (true) or not (false).
 
-On Line 72, _`#TODO: Add interactive effect `_
+On Line 72, _`#TODO: Add interactive effect `_, this describes what you will be writing on the next lines which I describe more on Line 73.
 
-On Line 73, _`#Change color from blue to green`_
+On Line 73, _`#Change color from blue to green`_, is the goal for the next lines, to change the color from blue to green.
 
 On Line 74, you first want to display the text like you did on previous lines look back to what you did on Line 45 for guidance.
 
