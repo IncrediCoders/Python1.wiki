@@ -194,27 +194,23 @@ On Line 83, _`current_character = syntax_turtle`_, if Line 82 is true, program w
 
 On Line 84, _`current_text = text_syntax_turtle`_, if Line 82 is true, then the variable _`current_text`_ will be set to the text from Syntax Turtle.
 
-# Copy the Code: Add RAM & ROM
+# Write Your Own Code: Add RAM & ROM
 
 On Line 85, _`#TODO: Add the if statements for RAM & ROM and Amphib Ian here`_, is a comment that tells you what you need to write on the following empty lines. As the comment says, on the next Lines, you have to write out the text for RAM and ROM and Amphib Ian just like on the previous lines for each of the characters.
-On Line 86 to 88, to add RAM & ROM image and introduction text, you should write this code:
-```python
-            if event.key == pygame.K_e:
-                current_character = ram_rom
-                current_text = text_ram_rom
-``` 
+
+On Line 86, you are creating an if statement to complete the goal set on Line 85. Look back to how we wrote it out for other characters and think about what you need to change.
+
+On Line 87, you want to set the variable of the character to the character that you are adding in which in this case is RAM and ROM.
+
+On Line 88, you want to set the variable of the text to the character that you are adding in which like in Line 87 is RAM and ROM. 
 
 # Write Your Own Code: Add Amphib Ian
 
-On Line 89 to 91, to add Amphib Ian image and introduction text, you should write this code:
+On Line 89, you are creating an if statement to complete the goal of adding in Amphib Ian. Look back to how we wrote it out for other characters and how you wrote it for RAM and ROM and think about what you need to change.
 
-```python
-            if event.key == pygame.K_r:
-                current_character = amphib_ian
-                current_text = text_amphib_ian
-```    
-            
-On Line 92, _`pygame.quit()`_, call the _`quit()`_ function in pygame library. This function ends the program.
+On Line 90, you want to set the variable of the character to the character that you are adding in which in this case is Amphib Ian. This is the same process that you did for adding in RAM and ROM.
+
+On Line 91, you want to set the variable of the text to the character that you are adding in which like in Line 90 is Amphib Ian. 
 
 You did it! You created the 14 class introductions!
 
