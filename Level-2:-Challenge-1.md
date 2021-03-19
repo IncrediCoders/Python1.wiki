@@ -206,9 +206,9 @@ On Line 88, _**set the**_ _`current_text`_ _**variable to contain the text for t
 
 # Write Your Own Code: Add Amphib Ian
 
-On Line 89, create an if statement to complete the goal of adding in Amphib Ian. Look back to how we wrote it out for other characters and how you wrote it for RAM and ROM and think about what you need to change.
+On Line 89, _**create an**_ _`if`_ _**statement to add Amphib Ian to your program**_. Look back to see how we wrote it out for the other characters and how you wrote it for RAM and ROM. Think about what you need to change. For example, you just wrote the statement (for RAM and ROM) on Line 86. Pygame uses the keyword _`K_r`_ to represent the R key.
 
-On Line 90, you want to set the variable of the character to the character that you are adding in which in this case is Amphib Ian. This is the same process that you did for adding in RAM and ROM.
+On Line 90, set the variable of the character to the character that you are adding in which in this case is Amphib Ian. This is the same process that you did for adding in RAM and ROM.
 
 On Line 91, you want to set the variable of the text to the character that you are adding in which like in Line 90 is Amphib Ian. 
 
