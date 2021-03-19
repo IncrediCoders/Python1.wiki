@@ -196,17 +196,17 @@ On Line 84, _`current_text = text_syntax_turtle`_, if Line 82 is true, then the 
 
 # Write Your Own Code: Add RAM & ROM
 
-On Line 85, _`#TODO: Add the if statements for RAM & ROM and Amphib Ian here`_, is a comment that tells you what you need to write on the following empty lines. As the comment says, on the next Lines, you have to write out the text for RAM and ROM and Amphib Ian just like on the previous lines for each of the characters.
+On Line 85, you'll find the code comment, _`#TODO: Add the if statements for RAM & ROM and Amphib Ian here`_. As the comment says, on the next three lines (Lines 86-88), you'll need to write out the text for RAM and ROM (they're together), and the text for Amphib Ian, just like on we previously did for each of the characters.
 
-On Line 86, you are creating an if statement to complete the goal set on Line 85. Look back to how we wrote it out for other characters and think about what you need to change.
+On Line 86, _**write the first**_ _`if`_ _**statement**_, as mentioned in the comment on Line 85. Write the _`if`_ statement to check whether or not the user presses the E key. Pygame uses the keyword _`K_e`_ to represent the E key. Look back to see how we wrote it out for the other characters, and think about what you need to change. For example, take a look at Line 82, for Syntax Turtle's _`if`_ statement.
 
-On Line 87, you want to set the variable of the character to the character that you are adding in which in this case is RAM and ROM.
+On Line 87, set the current character's variable (_`current_character`_) to the new character that you are adding in, which in this case is RAM and ROM (they are doing their presentation together). This displays the image of RAM and ROM, on the background. Use the variable, _`ram_rom`_, which is where we stored their image. For an example of how to write this line of code, see Line 83, where you had set Syntax Turtle as the current character.
 
-On Line 88, you want to set the variable of the text to the character that you are adding in which like in Line 87 is RAM and ROM. 
+On Line 88, _**set the**_ _`current_text`_ _**variable to contain the text for the character that you are adding in**_, which is RAM and ROM. This displays the text from RAM and ROM's class introduction, on the background. Use the variable, _`text_ram_rom`_, which is where we stored the string of text for RAM and ROM. For an example of how to write this line of code, see Line 84, where you had set Syntax Turtle's class intro text as the current text.
 
 # Write Your Own Code: Add Amphib Ian
 
-On Line 89, you are creating an if statement to complete the goal of adding in Amphib Ian. Look back to how we wrote it out for other characters and how you wrote it for RAM and ROM and think about what you need to change.
+On Line 89, create an if statement to complete the goal of adding in Amphib Ian. Look back to how we wrote it out for other characters and how you wrote it for RAM and ROM and think about what you need to change.
 
 On Line 90, you want to set the variable of the character to the character that you are adding in which in this case is Amphib Ian. This is the same process that you did for adding in RAM and ROM.
 
