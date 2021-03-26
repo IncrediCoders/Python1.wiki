@@ -24,8 +24,16 @@ Here are the downloads to run the Level 4 program - Class Introductions:
 
 Let's start with some definitions so that you know what all the words mean, that I've been telling you during class:
 
-1. **def update**-
-2. 
+1. **def update**:
+2. **elif**:
+3. **Mouse Down**:
+4. **Mouse Up**:
+5. **Key Down**:
+6. **Rotation**:
+7. **Velocity**:
+8. **Register**:
+9. **Modules**:
+10. **Manger.run**:
 
 # 3. Hints on Writing Code
 
