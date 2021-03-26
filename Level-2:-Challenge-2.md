@@ -73,7 +73,7 @@ On Line 34, _`text_amphib_ian  = "Yo, yo. What's hopping, peeps? Name's Amphib I
 
 # Uncomment the Code
 
-On Line 37, _`#Initializes the lists`_, this is a comment that shows what the following lines do which is initializing two lists for characters and texts.
+On Line 37, _`#Initializes the lists`_, this is a comment that shows what the following lines do which is initializing the two list variables for characters and texts.
 
 On Line 38, _`CHARACTERS = []`_, initializes a list variable. A list variable is a kind of variable that stores a list of items. Here items in the CHARACTER list are the different characters introduced in the previous lines. The name of the list variable is _`CHARACTERS `_.
 
