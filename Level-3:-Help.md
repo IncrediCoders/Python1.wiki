@@ -35,10 +35,12 @@ Here are the downloads to run the Level 3 program – Classroom Quiz:
 11. **wrong_choice_1 = TRIVIA[2]**: The variable of the first wrong answer is copied from the third value of the TRIVIA list.
 12. **wrong_choice_2 = TRIVIA[3]**: The variable of the second wrong answer is copied from the forth value of the TRIVIA list.
 13. **If-Else**: In If-Else statements of Python conditions, the If statement contains the block of statements that will be executed under the If expression. The Else statement contains the other block of statements that will be executed under the Else expression. The syntax is like this:
-_`if expression:
+```python
+if expression:
    statement(s)
 else:
-   statement(s)_`
+   statement(s)
+```
 
 14. **mouse.get_pos()**: This is a pre-defined function in the mouse module of pygame package, which is to get the mouse cursor position. 
 15. **collidepoint()**: This is also a pre-defined function in pygame package, which is to test if a point is inside a rectangle.
