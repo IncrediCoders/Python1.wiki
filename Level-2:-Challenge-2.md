@@ -81,7 +81,7 @@ On Line 39, _`#TODO: Uncomment the line below to initialize the TEXT list`_, thi
 
 On Line 40, _`#TEXT = []`_, uncomment this line, then it will initialize the a list called _`TEXT`_ for storing all the texts that were said by the characters.
 
-On Line 42, _`#Adds the characters and text to the lists`_, is a comment that explains what the code will do on the next lines. As the comment says next lines add the characters and their texts to their associate lists.
+On Line 42, _`#Adds the characters and text to the lists`_, is a comment that explains what the code will do on the next lines. As the comment says, in next lines add the characters and their texts to their associate lists.
 
 On Line 43, _`CHARACTERS.append(annie_conda)`_, this code adds the _`annie_conda`_  variable which stores the character Annie Conda image to the _`CHARACTERS`_ list. The word append you see in this code is a function in python that used for adding new items into a list.
 
