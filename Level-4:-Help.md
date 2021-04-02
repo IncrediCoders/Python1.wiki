@@ -33,10 +33,14 @@ Let's start with some definitions so that you know what all the words mean, that
 7. **Velocity**:
 8. **Register**:
 9. **Modules**:
-10. **Manger.run**:
+10. **Manager.run**:
 
 # 3. Hints on Writing Code
+This section provides you hints on how to write your own code!
 
+On Line 16, you want write the code to add the laser sound for player one. In order to accomplish this, you want to look at the functions that you have and think about what objects are involved with this laser sound. For example, this laser sound is going to come from firing a bullet. Then, you want to make sure that you are only writing the code for player one on this line.
+
+On Line 19, you want to write the code for the sound of the laser for player two. Look back to what you wrote for Line 16, and using the same steps, figure out what part(s) are different that you are writing the code for player two. 
 
 # 4. The Final Code
 
