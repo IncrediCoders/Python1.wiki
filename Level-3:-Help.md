@@ -22,22 +22,29 @@ Here are the downloads to run the Level 3 program – Classroom Quiz:
 
 # 2. Glossary of Terms
 
-1. **Trivia.txt**:
 1. **ClassroomQuiz.py**: This is the file that you'll use as your template. You should have downloaded the file and loaded it into Visual Studio Code. Here is the file on GitHub: [ClassroomQuiz.py](https://github.com/CodaKids/Python1/blob/IncrediCoders/Level3/ClassroomQuiz.py)
-1. **init.py**:
-2. **List**:
-2. **TRIVIA list**:
-2. **TRIVIA[0]**:
-2. **wrong_choice_1**:
-3. **wrong_choice_1**:
-3. **question = TRIVIA[0]**: 
-3. **answer = TRIVIA[1]**:
-3. **wrong_choice_1 = TRIVIA[2]**:
-3. **wrong_choice_2 = TRIVIA[3]**:
-3. **If-Else**:
-4. **mouse.get_pos()**:
-5. **collidepoint()**:
-6. **Functions that return values**:
+2. **Trivia.txt**: This is the file that contains multiple sets of the question and its three answer choices. Every four lines have the question, the correct answer and two wrong answers. 
+3. **init.py**: This is the file that contains the settings of the layout and format for the game, and other functions for more operations to be used in ClassroomQuiz.py.
+4. **List**: This is a Python data structure that stores a collection of values, like numbers, words or variables. For example, TRIVIA list below is storing the text (strings).
+5. **TRIVIA list**: This is the list we create for storing the questions and answers from Trivia.txt line by line.
+6. **TRIVIA[0]**: This is how we get the first value from the TRIVIA list. 0 is an index, and the index of a list is started from number 0.
+7. **wrong_choice_1**: This is the variable of the first wrong answer choice of the current question.
+8. **wrong_choice_2**: This is the variable of the second wrong answer choice of the current question.
+9. **question = TRIVIA[0]**: This is the variable of the current question, which is copied from the first value of the TRIVIA list.
+10. **answer = TRIVIA[1]**: This is the variable of the correct answer, which is copied from the second value of the TRIVIA list.
+11. **wrong_choice_1 = TRIVIA[2]**: The variable of the first wrong answer is copied from the third value of the TRIVIA list.
+12. **wrong_choice_2 = TRIVIA[3]**: The variable of the second wrong answer is copied from the forth value of the TRIVIA list.
+13. **If-Else**: In If-Else statements of Python conditions, the If statement contains the block of statements that will be executed under the If expression. The Else statement contains the other block of statements that will be executed under the Else expression. The syntax is like this:
+_`if expression:
+   statement(s)
+else:
+   statement(s)_`
+
+14. **mouse.get_pos()**: This is a pre-defined function in the mouse module of pygame package, which is to get the mouse cursor position. 
+15. **collidepoint()**: This is also a pre-defined function in pygame package, which is to test if a point is inside a rectangle.
+16. **if answer_1_rect.collidepoint(mouse_position)**: This is the If expression to check whether the mouse position is inside the rectangle of the text of our first answer choice (when the player clicks the answer).
+17. **Function and its parameter(s)**: A function can be computing or executing one or more jobs. The parameter(s) can be a variable, number, or string that is passed into the function. 
+18. **display_codala(correct_a, "correct_text")**: In the function we already wrote in the init.py file, display_codala() is to display an image of Mrs. Codala and the text of letting the player know that the answer is correct or not, which is determined by the parameters. In this line of code, correct_a is the variable of image of CorrectAnswerA, and "correct_text" is the string of if condition that will display correct text of “That is correct”. We call the function here with the parameters to let the player know that the answer choice is correct.
 
 # 3. Hints on Writing Code
 
