@@ -46,7 +46,7 @@ else:
 15. **collidepoint()**: This is also a pre-defined function in pygame package, which is to test if a point is inside a rectangle.
 16. **if answer_1_rect.collidepoint(mouse_position)**: This is the If expression to check whether the mouse position is inside the rectangle of the text of our first answer choice (when the player clicks the answer).
 17. **Function and its parameter(s)**: A function can be computing or executing one or more jobs. The parameter(s) can be a variable, number, or string that is passed into the function. 
-18. **display_codala(correct_a, "correct_text")**: In the function we already wrote in the init.py file, display_codala() is to display an image of Mrs. Codala and the text of letting the player know that the answer is correct or not, which is determined by the parameters. In this line of code, correct_a is the variable of image of CorrectAnswerA, and "correct_text" is the string of if condition that will display correct text of “That is correct”. We call the function here with the parameters to let the player know that the answer choice is correct.
+18. **display_codala(correct_a, "correct_text")**: In the function we already wrote in the init.py file, display_codala() is to display an image of Mrs. Codala and the text of letting the player know whether the answer is correct or not, which is determined by the parameters when we call the function. In this line of code, correct_a is the variable of image CorrectAnswerA, and "correct_text" is the string of if condition that will display correct text of “That is correct”. We call the function here with the parameters to let the player know that the answer choice is correct.
 
 # 3. Hints on Writing Code
 
