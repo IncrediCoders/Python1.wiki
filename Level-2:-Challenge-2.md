@@ -171,33 +171,43 @@ On Line 85, _`if event.type == pygame.QUIT:`_, this will quit out of the folder,
 
 On Line 86, _`running = False`_, this sets the previously created "running" variable to false.
 
-On Line 87, _`if event.type == pygame.KEYDOWN: #Checks if the player presses a key`_
+On Line 87, _`if event.type == pygame.KEYDOWN: #Checks if the player presses a key`_, this line checks if the player playing this game pressed a key and if so, it runs the indented code below. 
 
 # Copy the Code: Switch Between Pages
 
 Next, you're going to add an event for the Right key, in order to switch between pages.
 
-On Line 89, _`#TODO: Write two lines that check if the player presses the RIGHT key, to go to the next character`_
+On Line 89, _`#TODO: Write two lines that check if the player presses the RIGHT key, to go to the next character`_, this is something that you are going to do, but keep the goal in mind of checking if the player presses the RIGHT key (first line) and if so, going to the next character (second line).
+
+On Line 90, you want to do the first part of the "#TODO" comment on Line 89, check IF the player uses the RIGHT key. Look back on the program for other checks to see if a button was pressed or if a mouse was clicked and use that to write out this situation of a player pressing the RIGHT key.
+
+On Line 91, you want to accomplish the second part of the "#TODO" comment on Line 89, remember to indent (tab) this line! Using the variable "index_number" what can you change its value to so that it is equal to the next number in the list? Look back in the program for incrementing variables up and down and use that to write a solution for this situation. 
             
-On Line 93, _`#TODO: Write two lines that check if the player presses the LEFT key, to go to the previous character`_
+On Line 93, _`#TODO: Write two lines that check if the player presses the LEFT key, to go to the previous character`_, this is something that you are going to do, but keep the goal in mind of checking if the player presses the LEFT key (first line) and if so, going to the previous character (second line).
+
+On Line 94, you want to do the first part of the "#TODO" comment on Line 93, check IF the player uses the LEFT key. Look back on the program for other checks to see if a button was pressed or if a mouse was clicked and use that to write out this situation of a player pressing the LEFT key.
+
+On Line 95, you want to accomplish the second part of the "#TODO" comment on Line 93, remember to indent (tab) this line! Using the variable "index_number" what can you change its value to so that it is equal to the previous number in the list? Look back in the program for incrementing variables up and down and use that to write a solution for this situation. 
 
 # Write Your Own Code: Cycle Through Introductions           
 
 These next lines of code help you cycle through the introductions, meaning that when you get to the last student in our list, Amphib Ian, and you press Right again, then you cycle back to the first person, Annie. 
 
-On Line 97, _`#If we reach the end of the list, we start from the beginning again`_
+On Line 97, _`#If we reach the end of the list, we start from the beginning again`_, this tells you what the next lines are going to check for which is the end of the list, follow the instructions on the next lines for what information you fill in on your own. 
 
-On Line 98, _`if index_number == #TODO: Finish this if-statement to check if "index_number" equals the last character in the list`_
+On Line 98, _`if index_number == #TODO: Finish this if-statement to check if "index_number" equals the last character in the list`_, in place of the "#TODO" at the end of the if statement, you want to write check to see if you have gone through all the characters, all 14 of them. What number can you put in this spot to check to see if that is true?
 
-On Line 99, _`#TODO: Add a statement to set "index_number" back to the first character in the list`_
+On Line 99, _`#TODO: Add a statement to set "index_number" back to the first character in the list`_, for lists, the first value is stored in the "0" spot, so since there have been no modifications, what number should you set the variable "index_number" to be to equal the first value in the list? Write that code in front of the comment on the same line.
 
 Next, you'll add an if statement that moves cycles from the first student (Annie) to the last one (Amphib Ian), when you press the Left arrow.
 
-On Line 100, _`if index_number == #TODO: Finish this if-statement to check if "index_number" equals the first character in the list`_
+On Line 100, _`if index_number == #TODO: Finish this if-statement to check if "index_number" equals the first character in the list`_, your goal is to finish this statement. If you want the index to be the first character in the list, what number does the variable "inedx_number" have to be remembering that you set it back in Line 99? Write that in place of "#TODO".
 
-On Line 101, _`#TODO: Add a statement to set "index_number" to the last character in the list`_
+On Line 101, _`#TODO: Add a statement to set "index_number" to the last character in the list`_, this is something that you will write on this line next to this comment. Look back at the rest of the program and see how you can set or change a variable to something else. In this case you want to change it to equal the last character in the list (13).
 
-On Line 103, _`pygame.quit()`_
+On Line 103, _`pygame.quit()`_, this ends the program and quits out of all the resources used to run the program.
+
+Congratulations! You have completed the second challenge of Level 2!
 
 
 ## More Level 2 Resources
