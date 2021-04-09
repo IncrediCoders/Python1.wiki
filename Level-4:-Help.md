@@ -25,6 +25,7 @@ Here are the downloads to run the Level 4 program - Class Introductions:
 Let's start with some definitions so that you know what all the words mean, that I've been telling you during class:
 
 1. **def update**: The format of this line of code will usually have a parentheses after it looking like _`def update()`_. What this function does is update whatever is inside of the parentheses. For example, in the reading you will find _`def update(delta_time)`_ which updates the delta time.
+ 
 2. **elif**: This is a combination of two words: "else" and "if". There also exists "if statements" as well as "else statements" that you have seen before in previous levels. "Elif" is used when you have more than two conditions. You would start with an "if statement" and then every subsequent statement that is similar to an "if statement" you would instead but "elif" and then the last statement you would still put an "else statement."
 3. **Mouse Down**: This is a command that can be checked and it is something that the user will do. "Mouse down" is true when the user clicks their mouse button implying that they have selected one of the options in the program.
 4. **Mouse Up**: This is a command that can be checked and it is something that the user will do. "Mouse up" is true when the user releases the mouse and it is no longer being pressed which implies a final selection of the option that they chose when the user's mouse was down.
