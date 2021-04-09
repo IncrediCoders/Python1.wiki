@@ -24,16 +24,17 @@ Here are the downloads to run the Level 4 program - Class Introductions:
 
 Let's start with some definitions so that you know what all the words mean, that I've been telling you during class:
 
-1. **def update**:
-2. **elif**:
-3. **Mouse Down**:
-4. **Mouse Up**:
-5. **Key Down**:
-6. **Rotation**:
-7. **Velocity**:
-8. **Register**:
-9. **Modules**:
-10. **Manager.run**:
+1. **def update**: The format of this line of code will usually have a parentheses after it looking like _`def update()`_. What this function does is update whatever is inside of the parentheses. For example, in the reading you will find _`def update(delta_time)`_ which updates the delta time.
+2. **elif**: This is a combination of two words: "else" and "if". There also exists "if statements" as well as "else statements" that you have seen before in previous levels. "Elif" is used when you have more than two conditions. You would start with an "if statement" and then every subsequent statement that is similar to an "if statement" you would instead but "elif" and then the last statement you would still put an "else statement."
+3. **Mouse Down**: This is a command that can be checked and it is something that the user will do. "Mouse down" is true when the user clicks their mouse button implying that they have selected one of the options in the program.
+4. **Mouse Up**: This is a command that can be checked and it is something that the user will do. "Mouse up" is true when the user releases the mouse and it is no longer being pressed which implies a final selection of the option that they chose when the user's mouse was down.
+5. **Key Down**: This is similar to "mouse up" and "mouse down" except for keys (letter keys, number keys, special character keys, etc...). This is also something that can be checked but once it is pressed, the selection is automatically made, so there is no option or need for "key up."
+6. **Rotation**: This is the act of turning an object. In this level you are "rotating" a ship which means that you are turning it on its axis, not moving it in any direction, just turning it in one direction or the other.
+7. **Velocity**: This is the speed of something, in this level the speed of the ship. The higher the velocity of something is, the faster it goes, no matter what direction it is travelling in.
+8. **State**: Everything that the computer remembers about the variables and the objects in your game, at one point in time.
+8. **Register**: This is similar to the state, in that "registering" stores the data that the state collects for later use.
+9. **Modules**: This is a set of standardized parts or independent units that can be used to construct a more complex structure think of it like building a house, it is the tools and equipment that you need to build a house, you just need to assemble it yourself using those tools.
+10. **Manager.run**: This is a function that allows you to run the code and test the code as you are building it so that you make sure it works along the way.
 
 # 3. Hints on Writing Code
 This section provides you hints on how to write your own code!
