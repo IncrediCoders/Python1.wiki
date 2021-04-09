@@ -23,7 +23,7 @@ Here are the downloads to run the Level 3 program – Classroom Quiz:
 # 2. Glossary of Terms
 
 1. **ClassroomQuiz.py**: This is the file that you'll use as your template. You should have downloaded the file and loaded it into Visual Studio Code. Here is the file on GitHub: [ClassroomQuiz.py](https://github.com/CodaKids/Python1/blob/IncrediCoders/Level3/ClassroomQuiz.py)
-2. **init.py**: This is the file that contains the settings of the layout and format for the game, and other functions for more operations to be used in ClassroomQuiz.py. 
+1. **init.py**: This is the file that contains the settings of the layout and format for the game, and other functions for more operations to be used in ClassroomQuiz.py. 
 3. **Trivia.txt**: This is the file that contains multiple sets of the question and its three answer choices. Every four lines have the question, the correct answer and two wrong answers.
 4. **List**: This is a Python data structure that stores a collection of values, like numbers, words or variables. For example, TRIVIA list below is storing the text (strings).
 5. **TRIVIA list**: This is the list we create for storing the questions and answers from Trivia.txt line by line.
