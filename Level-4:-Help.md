@@ -27,13 +27,37 @@ Let's start with some definitions so that you know what all the words mean, that
 1. **from init import ***: This code imports the **init.py** file, which sets up the game and includes game features and functions that you'll use throughout this game.
 
 1. **def update**: The format of this line of code will usually have a parentheses after it looking like _`def update()`_. This function updates whatever is inside of the parentheses. For example, on Line 5, you will find _`def update(delta_time)`_, which updates the delta time.
+
+1. **delta_time**: [Ed to explain this parameter better.]
+
+1. **for loop**: [Kaleb to explain what a for loop is in general, and then how we use it here.
+
+1. **Event**: When the player interacts with the computer, like pressing a key on the keyboard or clicking a mouse. For example, if you pressed the Down Arrow on the keyboard, that would send an event to your game, for your game to decide what to do when the player presses that key. In this case, the ship moves down. Similarly, when the player click the mouse, the location of the mouse click on the screen is sent to the game to determine what to do. For example, if your mouse cursor is over a button, then that event is sent to your game, which then registers the click as pressing the button.
+
+1. **pygame.event.get()**: [Kaleb to explain.]
+
+1. **if event.type == pygame.QUIT**: [Kaleb to explain.]
+
+1. **stop()**: [Kaleb to explain.]
  
 2. **elif**: This is a combination of two words: "else" and "if". There also exists "if statements" as well as "else statements" that you have seen before in previous levels. "Elif" is used when you have more than two conditions. You would start with an "if statement" and then every subsequent statement that is similar to an "if statement" you would instead but "elif" and then the last statement you would still put an "else statement."
+
 3. **Mouse Down**: This is a command that can be checked and it is something that the user will do. "Mouse down" is true when the user clicks their mouse button implying that they have selected one of the options in the program.
 4. **Mouse Up**: This is a command that can be checked and it is something that the user will do. "Mouse up" is true when the user releases the mouse and it is no longer being pressed which implies a final selection of the option that they chose when the user's mouse was down.
-4. **Event**: When the player interacts with the computer, like pressing a key on the keyboard or down on the mouse
 5. **Key Down**: This is similar to "mouse up" and "mouse down" except for keys (letter keys, number keys, special character keys, etc...). This is also something that can be checked but once it is pressed, the selection is automatically made, so there is no option or need for "key up."
+
+5. **K_SPACE**: [Kaleb to explain.]
+
+5. **fire_bullet()**: [Kaleb to explain.]
+
+5. **K_RETURN**: [Kaleb to explain.]
+
+5. **key_held_down()*: [Kaleb to explain.]
+
 6. **Rotation**: This is the act of turning an object. In this level you are "rotating" a ship which means that you are turning it on its axis, not moving it in any direction, just turning it in one direction or the other.
+
+6. **-ship_rotate**: [Kaleb to explain.]
+
 7. **Velocity**: This is the speed of something, in this level the speed of the ship. The higher the velocity of something is, the faster it goes, no matter what direction it is travelling in.
 8. **State**: Everything that the computer remembers about the variables and the objects in your game, at one point in time.
 8. **Register**: This is similar to the state, in that "registering" stores the data that the state collects for later use.
