@@ -24,13 +24,13 @@ Here are the downloads to run the Level 4 program - Class Introductions:
 
 Let's start with some definitions so that you know what all the words mean, that I've been telling you during class:
 
-1. **from init import **: This code imports the **init.py** file, which sets up the game and includes game features and functions that you'll use throughout this game.
+1. **from init import**: This code imports the **init.py** file, which sets up the game and includes game features and functions that you'll use throughout this game.
 
 1. **def update**: The format of this line of code will usually have a parentheses after it looking like _`def update()`_. This function updates whatever is inside of the parentheses. For example, on Line 5, you will find _`def update(delta_time)`_, which updates the delta time.
 
 1. **delta_time**: [Ed to explain this parameter better.]
 
-1. **for loop**: [Kaleb to explain what a for loop is in general, and then how we use it here.
+1. **for loop**: A for loop is something that runs the code within it as many times as the statement inside of the for loop is true. In this program, you will see _`for event in pygame.event.get():`_, which means while the statement `event in pygame.event.get()` is true, the code below it will run. When it is not true, then the program will run the next line of code that is outside of the for loop code.
 
 1. **Event**: When the player interacts with the computer, like pressing a key on the keyboard or clicking a mouse. For example, if you pressed the Down Arrow on the keyboard, that would send an event to your game, for your game to decide what to do when the player presses that key. In this case, the ship moves down. Similarly, when the player click the mouse, the location of the mouse click on the screen is sent to the game to determine what to do. For example, if your mouse cursor is over a button, then that event is sent to your game, which then registers the click as pressing the button.
 
