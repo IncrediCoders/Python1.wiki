@@ -100,7 +100,7 @@ On Line 47, _`update_players(delta_time)`_
 
 On Line 49, _`#Checks if bullets have been fired and updates their behavior on screen`_
 
-On Line 50, update_bullets(delta_time)
+On Line 50, _`update_bullets(delta_time)`_
 
 On Line 52, _`# Check win condition`_
 
