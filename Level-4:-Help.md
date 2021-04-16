@@ -67,7 +67,11 @@ Let's start with some definitions so that you know what all the words mean, that
 # 3. Hints on Writing Code
 This section provides you hints on how to write your own code!
 
-On Line 16, you want write the code to add the laser sound for player one. In order to accomplish this, you want to look at the functions that you have and think about what objects are involved with this laser sound. For example, this laser sound is going to come from firing a bullet. Then, you want to make sure that you are only writing the code for player one on this line.
+First, we'll go back over the code that you copied from the book. 
+
+On Line 34, you want to write the code for Player 2 to rotate the Nocturn ship counterclockwise (to the left). This line checks if Player 2 presses and holds the left arrow on the keyboard:
+
+> `if key_held_down(pygame.K_LEFT):`
 
 On Line 19, you want to write the code for the sound of the laser for player two. Look back to what you wrote for Line 16, and using the same steps, figure out what part(s) are different that you are writing the code for player two. 
 
