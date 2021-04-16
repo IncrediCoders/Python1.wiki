@@ -73,7 +73,13 @@ On Line 34, you want to write the code for Player 2 to rotate the Nocturn ship c
 
 > `if key_held_down(pygame.K_LEFT):`
 
-On Line 19, you want to write the code for the sound of the laser for player two. Look back to what you wrote for Line 16, and using the same steps, figure out what part(s) are different that you are writing the code for player two. 
+Be sure to include the colon at the end of the line!
+
+On Line 35, indent to the right (so that the line is seen by Python as part of the _'if'_ statement). Then, copy this line of code, which rotates the ship: 
+
+> `MY.player2.add_rotation(ship_rotate * delta_time)`
+
+
 
 # 4. The Final Code
 
