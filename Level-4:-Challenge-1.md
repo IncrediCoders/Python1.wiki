@@ -12,109 +12,109 @@ I broke these instructions down into a few sections:
 
 # Explaining the Code
 
-On Line 1, 
+On Line 1, _`#Runs the Init.py file and imports the libraries`_
 
-On Line 2,
+On Line 2, _`from init import *`_
 
-On Line 4, 
+On Line 4, _`#The Update method checks for all the key presses and button clicks`_
 
-On Line 5
+On Line 5, _`def update(delta_time):`_
 
-On Line 6, 
+On Line 6, _`for event in pygame.event.get():`_
 
-On Line 7,
+On Line 7, _`#Checks if you click the Replay button to play again`_
 
-On Line 8,
+On Line 8, _`check_replay_click(event)`_
 
-On Line 9, 
+On Line 9, _`#Checks if you closed the window`_
 
-On Line 10, 
+On Line 10, _`if event.type == pygame.QUIT:`_
 
-On Line 11, 
+On Line 11, _`stop()`_
 
 # Write Your Own Code
 
-On Line 12,
+On Line 12, _`#Fires the two ships' weapons`_
 
-On Line 13,
+On Line 13, _`elif key_down(event, pygame.K_SPACE):`_
 
-On Line 14, 
+On Line 14, _`#TODO: add code to sound laser for Player 1`_
 
 On Line 15, 
 
-On Line 16, 
+On Line 16, _`fire_bullet(1)`_
 
-On Line 17,
+On Line 17, _`elif key_down(event, pygame.K_RETURN):`_
 
-On Line 18,
+On Line 18, _`#TODO: add code to sound laser for Player 2`_
 
 On Line 19,
 
-On Line 20,
+On Line 20, _`fire_bullet(2)`_
 
 # Copy the Code
 
-On Line 22,
+On Line 22, _`#Rotates the Player 1 ship`_     
 
-On Line 23,
+On Line 23, _`if key_held_down(pygame.K_a):`_
 
-On Line 24,
+On Line 24, _`MY.player1.add_rotation(ship_rotate * delta_time)`_
 
-On Line 25,
+On Line 25, _`elif key_held_down(pygame.K_d):`_
 
-On Line 26,
+On Line 26, _`MY.player1.add_rotation(-ship_rotate * delta_time)`_
 
-On Line 28,
+On Line 28, _`#Moves the Player 1 ship forward and backward`_
 
-On Line 29,
+On Line 29, _`if key_held_down(pygame.K_w):`_
 
-On Line 30,
+On Line 30, _`MY.player1.add_velocity(MY.player1.rotation, ship_accel, ship_max_speed)`_
 
-On Line 31,
+On Line 31, _`elif key_held_down(pygame.K_s):`_
 
-On Line 32,
+On Line 32, _`MY.player1.add_velocity(MY.player1.rotation, -ship_accel, ship_max_speed)`_
 
-On Line 34,
+On Line 34, _`#Rotates the Player 2 ship`_
 
-On Line 35,
+On Line 35, _`if key_held_down(pygame.K_LEFT):`_
 
-On Line 36,
+On Line 36, _`MY.player2.add_rotation(ship_rotate * delta_time)`_
 
-On Line 37,
+On Line 37, _`elif key_held_down(pygame.K_RIGHT):`_
 
-On Line 38,
+On Line 38, _`MY.player2.add_rotation(-ship_rotate * delta_time)`_
 
-On Line 40,
+On Line 40, _`#Moves the Player 2 ship forward and backward`_
 
-On Line 41,
+On Line 41, _`if key_held_down(pygame.K_UP):`_
 
-On Line 42,
+On Line 42, _`MY.player2.add_velocity(MY.player2.rotation, ship_accel, ship_max_speed)`_
 
-On Line 43,
+On Line 43, _`elif key_held_down(pygame.K_DOWN):`_
 
-On Line 44,
+On Line 44, _`MY.player2.add_velocity(MY.player2.rotation, -ship_accel, ship_max_speed)`_
 
-On Line 46,
+On Line 46, _`#Updates player objects on screen`_
 
-On Line 47,
+On Line 47, _`update_players(delta_time)`_
 
-On Line 49,
+On Line 49, _`#Checks if bullets have been fired and updates their behavior on screen`_
 
-On Line 50,
+On Line 50, update_bullets(delta_time)
 
-On Line 52,
+On Line 52, _`# Check win condition`_
 
-On Line 53,
+On Line 53, _`check_win()`_
 
-On Line 56,
+On Line 56, _`#states`_
 
-On Line 57,
+On Line 57, _`Manager.register(sys.modules[__name__]) #The current file`_
 
-On Line 58,
+On Line 58, _`Manager.register(GameOver)`_
 
-On Line 60,
+On Line 60, _`#run the game!`_
 
-On Line 61,
+On Line 61, _`Manager.run(SCREEN, WINDOW, BLACK)`_
 
 You did it! You have successfully added the sounds of the bullet for Player 1 and Player 2 in the Space Wars game!"
 
