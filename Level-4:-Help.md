@@ -34,11 +34,11 @@ Let's start with some definitions so that you know what all the words mean, that
 
 1. **Event**: When the player interacts with the computer, like pressing a key on the keyboard or clicking a mouse. For example, if you pressed the Down Arrow on the keyboard, that would send an event to your game, for your game to decide what to do when the player presses that key. In this case, the ship moves down. Similarly, when the player click the mouse, the location of the mouse click on the screen is sent to the game to determine what to do. For example, if your mouse cursor is over a button, then that event is sent to your game, which then registers the click as pressing the button.
 
-1. **pygame.event.get()**: [Kaleb to explain.]
+1. **pygame.event.get()**: This command gets all of the information for the space wars game to work including the commands for firing the bullets, and the sounds it makes as well as the bullets themselves, and the ships.
 
-1. **if event.type == pygame.QUIT**: [Kaleb to explain.]
+1. **if event.type == pygame.QUIT**: This is a command checking to see if the player has closed the window screen of the program, and if they have to run the following indented code which in this case is _`stop()`_ which I will explain as the next definition.
 
-1. **stop()**: [Kaleb to explain.]
+1. **stop()**: This command stops the program completely, and in this program, this will be done if the player closes the window to the program itself.
  
 2. **elif**: This is a combination of two words: "else" and "if". There also exists "if statements" as well as "else statements" that you have seen before in previous levels. "Elif" is used when you have more than two conditions. You would start with an "if statement" and then every subsequent statement that is similar to an "if statement" you would instead but "elif" and then the last statement you would still put an "else statement."
 
@@ -46,17 +46,17 @@ Let's start with some definitions so that you know what all the words mean, that
 4. **Mouse Up**: This is a command that can be checked and it is something that the user will do. "Mouse up" is true when the user releases the mouse and it is no longer being pressed which implies a final selection of the option that they chose when the user's mouse was down.
 5. **Key Down**: This is similar to "mouse up" and "mouse down" except for keys (letter keys, number keys, special character keys, etc...). This is also something that can be checked but once it is pressed, the selection is automatically made, so there is no option or need for "key up."
 
-5. **K_SPACE**: [Kaleb to explain.]
+5. **K_SPACE**: This is a variable that represents the space (SPACE) key (K) and in this program will most often be inside of the parentheses for this line of code - _`key_held_down()`_.
 
-5. **fire_bullet()**: [Kaleb to explain.]
+5. **fire_bullet()**: This is a call to run the code that fires the bullet, in the parentheses for this program, you will be putting in a "1" or a "2" representing firing Player 1's bullet or Player 2's bullet.
 
-5. **K_RETURN**: [Kaleb to explain.]
+5. **K_RETURN**: This is a variable that represents the return (RETURN) key (K) and in this program will most often be inside of the parentheses for this line of code - _`key_held_down()`_.
 
-5. **key_held_down()*: [Kaleb to explain.]
+5. **key_held_down()*: This is a command that checks to see if the key variable inside of the parentheses has been pressed, if it has, then it will run the indented code below it. 
 
 6. **Rotation**: This is the act of turning an object. In this level you are "rotating" a ship which means that you are turning it on its axis, not moving it in any direction, just turning it in one direction or the other.
 
-6. **-ship_rotate**: [Kaleb to explain.]
+6. **-ship_rotate**: This is a variable that represents turning the ship the number of degrees it is set to. However, since there is a "-" before the variable, it will rotate the opposite direction, but still the same amount.
 
 7. **Velocity**: This is the speed of something, in this level the speed of the ship. The higher the velocity of something is, the faster it goes, no matter what direction it is travelling in.
 8. **State**: Everything that the computer remembers about the variables and the objects in your game, at one point in time.
