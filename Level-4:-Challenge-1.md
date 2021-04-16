@@ -6,9 +6,9 @@ To find the Level 4 Challenge 1 code template, open the **Level 4** folder, the 
 
 I broke these instructions down into a few sections:
 
-* [Explaining the Code](https://github.com/CodaKids/Python1/wiki/Level-1:-Challenge-1#explaining-the-code)
-* [Write Your Own Code](https://github.com/CodaKids/Python1/wiki/Level-1:-Challenge-1#write-your-own-code)
-* [Copy the Code](https://github.com/CodaKids/Python1/wiki/Level-1:-Challenge-1#copy-the-code)
+* [Explaining the Code](https://github.com/CodaKids/Python1/wiki/Level-4:-Challenge-1#explaining-the-code)
+* [Write Your Own Code](https://github.com/CodaKids/Python1/wiki/Level-4:-Challenge-1#write-your-own-code)
+* [Copy the Code](https://github.com/CodaKids/Python1/wiki/Level-4:-Challenge-1#copy-the-code)
 
 # Explaining the Code
 
