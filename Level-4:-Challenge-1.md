@@ -26,11 +26,11 @@ On Line 7, you will see the comment, _`#Checks if you click the Replay button to
 
 On Line 8, _`check_replay_click(event)`_, is the actual code that runs and it checks to see if the user clicked the replay button (replay_click).
 
-On Line 9, you will see the comment, _`#Checks if you closed the window`_
+On Line 9, you will see the comment, _`#Checks if you closed the window`_, which describes what the next line of code will do which is check to see if the user closed the window to the game.
 
-On Line 10, _`if event.type == pygame.QUIT:`_
+On Line 10, _`if event.type == pygame.QUIT:`_, will check to see if the user closed the window, however, this line does not stop the program, it is just a check.
 
-On Line 11, _`stop()`_
+On Line 11, _`stop()`_, actually stops the program from running if the previous line's statement is true.
 
 # Write Your Own Code
 
