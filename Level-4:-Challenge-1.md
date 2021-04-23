@@ -12,21 +12,21 @@ I broke these instructions down into a few sections:
 
 # Explaining the Code
 
-On Line 1, _`#Runs the Init.py file and imports the libraries`_
+On Line 1, you will see a comment, _`#Runs the Init.py file and imports the libraries`_, that describes what the next line of code will do which is importing the libraries and running the init.py file.
 
-On Line 2, _`from init import *`_
+On Line 2, _`from init import *`_, initializes the program (init). This includes code that sets up the file path for the images and text file, gets the fonts ready for this game, sets the window size, and loads the images. This statement allows you to use all the information in that file, for the rest of your program.
 
-On Line 4, _`#The Update method checks for all the key presses and button clicks`_
+On Line 4, you will see the comment, _`#The Update method checks for all the key presses and button clicks`_, that describes what the next line of code will do which is check for all key presses and button clicks.
 
-On Line 5, _`def update(delta_time):`_
+On Line 5, _`def update(delta_time):`_, updates each time that a key is pressed or that a button clicks and it will continue to check throughout the program.
 
-On Line 6, _`for event in pygame.event.get():`_
+On Line 6, _`for event in pygame.event.get():`_, starts a for loop that runs for every event in the pygame file.
 
-On Line 7, _`#Checks if you click the Replay button to play again`_
+On Line 7, you will see the comment, _`#Checks if you click the Replay button to play again`_, which describes what the next line of code will do which is checking to see if the user clicked the replay event.
 
-On Line 8, _`check_replay_click(event)`_
+On Line 8, _`check_replay_click(event)`_, is the actual code that runs and it checks to see if the user clicked the replay button (replay_click).
 
-On Line 9, _`#Checks if you closed the window`_
+On Line 9, you will see the comment, _`#Checks if you closed the window`_
 
 On Line 10, _`if event.type == pygame.QUIT:`_
 
