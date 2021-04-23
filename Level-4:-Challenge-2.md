@@ -126,7 +126,7 @@ You did it! You have successfully made the Space Wars game for two players!"
 
 I included a solution file for Level 4, Challenge 2. This file has all the code filled in, so if you run into any issues with your code (for example, if it doesn't compile/run, or if something isn't working correctly in your program), then you can take a look at the final code file to see what you did differently:
 
-* [Space Wars Challenge 1 - Solution file](https://github.com/CodaKids/Python1/blob/IncrediCoders/Solutions/Level4/SpaceWarsChallenge2_Solution.py)
+* [Space Wars Challenge 2 - Solution file](https://github.com/CodaKids/Python1/blob/IncrediCoders/Solutions/Level4/SpaceWarsChallenge2_Solution.py)
 
 > **IMPORTANT:** Please don't cheat yourself! Finish the game first!
 
@@ -134,7 +134,7 @@ I included a solution file for Level 4, Challenge 2. This file has all the code 
 
 ## More Level 4 Resources
 
-In addition to this page, we also have Level 1 Help (for the main game, in the book), Online Articles, a Learning Quiz, an Unplugged Activity, and a Rewards article:
+In addition to this page, we also have Level 4 Help (for the main game, in the book), Online Articles, a Learning Quiz, an Unplugged Activity, and a Rewards article:
 
 * **[Level 4: Help](https://github.com/CodaKids/Python1/wiki/Level-4:-Help)** - This page helps you complete the instructions in the book, in case you get stuck.
 
