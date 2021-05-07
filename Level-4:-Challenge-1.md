@@ -34,15 +34,17 @@ On Line 11, _`stop()`_, actually stops the program from running if the previous 
 
 # Write Your Own Code
 
-On Line 12, _`#Fires the two ships' weapons`_
+On Line 12, _`#Fires the two ships' weapons`_, will not run in the code, but it describes what the next lines of code will do which is fire the two ships' weapons.
 
-On Line 13, _`elif key_down(event, pygame.K_SPACE):`_
+On Line 13, _`elif key_down(event, pygame.K_SPACE):`_, this is a check to see if the space key has been pressed, if it has, then the indented code will be run below this line.
 
-On Line 14, _`#TODO: add code to sound laser for Player 1`_
+On Line 14, _`#TODO: add code to sound laser for Player 1`_, this is a description of what you will be doing on this line of code which is adding the code to fire the ships' bullets for Player 1. Think about what variables you can use to fire a bullet, and then think about what Player's ship you are doing this action for.
 
 On Line X, you want write the code to add the laser sound for player one. In order to accomplish this, you want to look at the functions that you have and think about what objects are involved with this laser sound. For example, this laser sound is going to come from firing a bullet. Then, you want to make sure that you are only writing the code for player one on this line.
 
-On Line 15, 
+On Line 15, _`elif key_down(event, pygame.K_RETURN): `_, this is a check to see if the return key has been pressed, and if it has, then the following indented code will be run. 
+
+On Line 16, you want to write out the code that fires the bullet for Player 2's ship. What from Line 14 needs to be changed to complete this?
 
 On Line 16, _`fire_bullet(1)`_
 
@@ -55,6 +57,10 @@ On Line 19, you want to write the code for the sound of the laser for player two
 On Line 19,
 
 On Line 20, _`fire_bullet(2)`_
+
+**ARE WE DOING BOTH THE SOUND AND THE BULLET? OR JUST ONE?**
+
+**IS THIS SOMETHING THAT WE GIVE TO THEM, OR DO THEY HAVE TO FIGURE IT OUT THEMSELVES?**
 
 # Copy the Code
 
