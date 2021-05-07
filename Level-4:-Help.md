@@ -79,6 +79,28 @@ On Line 35, indent to the right (so that the line is seen by Python as part of t
 
 > `MY.player2.add_rotation(ship_rotate * delta_time)`
 
+On Line 36, match the indentation from Line 34. This line is similar to Line 34 where you want to write the code for Player 2 to rotate the Nocturn ship, except this time, you want to rotate it clockwise (to the right). Also, different from Line 34, you want to use an "else-if" statement since there is already an "if" statement on Line 34. This line checks if Player 2 presses and holds the right arrow on the keyboard:
+
+> `elif key_held_down(pygame.K_RIGHT):`
+
+Once again, do not forget the colon!
+
+On Line 37, indent to the right so that this line lines up with Line 35. Then, the code for this line is almost the same as Line 35, except since the ship is being rotated the opposite way, there needs to be a "-" next to the "ship_rotate" variable:
+
+> `MY.player2.add_rotation(-ship_rotate * delta_time)`
+
+On Line 38, leave this line blank so it separates the code for rotating the ship, and moving the ship.
+
+On Line 39, you are told the goal of the next few lines which is to move the ship forwards and backwards:
+
+> `#Moves the Player 2 ship forward and backward`
+
+On Line 40, you are shown where to write the code for moving the ship which is on the next four lines (Lines 41, 42, 43 and Line 44):
+
+> `#TODO: Write the code here to move the Player 2 ship`
+
+
+
 
 
 # 4. The Final Code
