@@ -64,67 +64,67 @@ On Line 20, _`fire_bullet(2)`_
 
 # Copy the Code
 
-On Line 22, _`#Rotates the Player 1 ship`_     
+On Line 22, _`#Rotates the Player 1 ship`_, describes what the next lines of code will do which is rotate Player 1's ship.     
 
-On Line 23, _`if key_held_down(pygame.K_a):`_
+On Line 23, _`if key_held_down(pygame.K_a):`_, checks to see if the "a" button has been pressed, and if it has, then it will run the following indented code.
 
-On Line 24, _`MY.player1.add_rotation(ship_rotate * delta_time)`_
+On Line 24, _`MY.player1.add_rotation(ship_rotate * delta_time)`_, since the "a" key was pressed, this code will rotate Player 1's ship counter-clockwise.
 
-On Line 25, _`elif key_held_down(pygame.K_d):`_
+On Line 25, _`elif key_held_down(pygame.K_d):`_, checks to see if the "d" key has been pressed, and if it has, then it will run the following indented code.
 
-On Line 26, _`MY.player1.add_rotation(-ship_rotate * delta_time)`_
+On Line 26, _`MY.player1.add_rotation(-ship_rotate * delta_time)`_, rotates Player 1's ships clockwise since there is a "-" next to the variable "ship_rotate" and also this code runs because the "d" key was pressed on the keyboard.
 
-On Line 28, _`#Moves the Player 1 ship forward and backward`_
+On Line 28, _`#Moves the Player 1 ship forward and backward`_, this describes what will be done in the next lines of code which is to move Player 1's ship forward and backward.
 
-On Line 29, _`if key_held_down(pygame.K_w):`_
+On Line 29, _`if key_held_down(pygame.K_w):`_, checks to see if the "w" key has been pressed, and if it has, the following indented line of code will be run.
 
-On Line 30, _`MY.player1.add_velocity(MY.player1.rotation, ship_accel, ship_max_speed)`_
+On Line 30, _`MY.player1.add_velocity(MY.player1.rotation, ship_accel, ship_max_speed)`_, moves Player 1's ship forward, since the "w" key was pressed, using the acceleration and maximum speed variables.
 
-On Line 31, _`elif key_held_down(pygame.K_s):`_
+On Line 31, _`elif key_held_down(pygame.K_s):`_, checks to see if the "s" key has been pressed, and as in Line 29, if it has, then the following line of indented code will run.
 
-On Line 32, _`MY.player1.add_velocity(MY.player1.rotation, -ship_accel, ship_max_speed)`_
+On Line 32, _`MY.player1.add_velocity(MY.player1.rotation, -ship_accel, ship_max_speed)`_, moves Player 1's ship backward, since there is a "-" next to the "ship_accel" variable.
 
-On Line 34, _`#Rotates the Player 2 ship`_
+On Line 34, _`#Rotates the Player 2 ship`_, you want to write the code for Player 2 to rotate the Nocturn ship counterclockwise (to the left). This line checks if Player 2 presses and holds the left arrow on the keyboard:
 
-On Line 35, _`if key_held_down(pygame.K_LEFT):`_
+On Line 35, _`if key_held_down(pygame.K_LEFT):`_, checks if Player 2 presses and holds the left arrow on the keyboard.
 
-On Line 36, _`MY.player2.add_rotation(ship_rotate * delta_time)`_
+On Line 36, _`MY.player2.add_rotation(ship_rotate * delta_time)`_, rotates Player 2's ship counter-clockwise, make sure to indent to the right (so that the line is seen by Python as part of the 'if' statement). 
 
-On Line 37, _`elif key_held_down(pygame.K_RIGHT):`_
+On Line 37, _`elif key_held_down(pygame.K_RIGHT):`_, checks is Player 2 presses and holds the right arrow on the keyboard, and if so, runs the following indented code. 
 
-On Line 38, _`MY.player2.add_rotation(-ship_rotate * delta_time)`_
+On Line 38, _`MY.player2.add_rotation(-ship_rotate * delta_time)`_, rotates Player 2's ship clockwise, since there is a "-" next the the "ship_rotate" varaible.
 
-On Line 40, _`#Moves the Player 2 ship forward and backward`_
+On Line 40, _`#Moves the Player 2 ship forward and backward`_, describes what the next lines of code will do which is to move Player 2's ship forward and backward.
 
-On Line 41, _`if key_held_down(pygame.K_UP):`_
+On Line 41, _`if key_held_down(pygame.K_UP):`_, checks to see if the up arrow on the keyboard is being pressed by Player 2, and if so, runs the following indented code. 
 
-On Line 42, _`MY.player2.add_velocity(MY.player2.rotation, ship_accel, ship_max_speed)`_
+On Line 42, _`MY.player2.add_velocity(MY.player2.rotation, ship_accel, ship_max_speed)`_, since the up arrow is being pressed, the ship for Player 2 moves forward.
 
-On Line 43, _`elif key_held_down(pygame.K_DOWN):`_
+On Line 43, _`elif key_held_down(pygame.K_DOWN):`_, checks to see if Player 2 is pressing the down arrow on the keyboard, and if so, the following indented code will be run.
 
-On Line 44, _`MY.player2.add_velocity(MY.player2.rotation, -ship_accel, ship_max_speed)`_
+On Line 44, _`MY.player2.add_velocity(MY.player2.rotation, -ship_accel, ship_max_speed)`_, since the down arrow is being pressed by Player 2, this line moves Player 2's ship backwards, since there is a "-" before the variable "ship_accel."
 
-On Line 46, _`#Updates player objects on screen`_
+On Line 46, _`#Updates player objects on screen`_, describes what the next line of code does, which is to update the player objects on the screen.
 
-On Line 47, _`update_players(delta_time)`_
+On Line 47, _`update_players(delta_time)`_, is the actual code for updating the players on the screen, so that the scene displays all the players that are actually playing in the game. 
 
-On Line 49, _`#Checks if bullets have been fired and updates their behavior on screen`_
+On Line 49, _`#Checks if bullets have been fired and updates their behavior on screen`_, describes what the next line of code does, which is checking and updating if the bullets have been fired.
 
-On Line 50, _`update_bullets(delta_time)`_
+On Line 50, _`update_bullets(delta_time)`_, is the actually code for checking and updating if the bullets have been fired, and also the behavior of those bullets, once they have been confirmed to have been fired. 
 
-On Line 52, _`# Check win condition`_
+On Line 52, _`# Check win condition`_, describes the next line of code, which is seeing which of the players won the game.
 
-On Line 53, _`check_win()`_
+On Line 53, _`check_win()`_, is the actual code that displays who won based on the winning conditions.
 
-On Line 56, _`#states`_
+On Line 56, _`#states`_, describes what the next lines of code do which is creating states that will eventually end the game.
 
-On Line 57, _`Manager.register(sys.modules[__name__]) #The current file`_
+On Line 57, _`Manager.register(sys.modules[__name__]) #The current file`_, registers the name of the current file and stores that in the manager module.
 
-On Line 58, _`Manager.register(GameOver)`_
+On Line 58, _`Manager.register(GameOver)`_, this is the code that tells the program that the game is over, and to restart the program which is what Lines 60 and 61 will do. 
 
-On Line 60, _`#run the game!`_
+On Line 60, _`#run the game!`_, is a commented out line that describes that Line 61 will restart the game, allowing each player to play again.
 
-On Line 61, _`Manager.run(SCREEN, WINDOW, BLACK)`_
+On Line 61, _`Manager.run(SCREEN, WINDOW, BLACK)`_, resets the game back to beginning of the program, allowing the player, or players to play again.
 
 You did it! You have successfully added the sounds of the bullet for Player 1 and Player 2 in the Space Wars game!"
 
