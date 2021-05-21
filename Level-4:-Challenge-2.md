@@ -34,27 +34,17 @@ On Line 11, _`stop()`_, actually stops the program from running if the previous 
 
 # Write Your Own Code
 
-On Line 12, _`#Fires the two ships' weapons`_
+On Line 12, _`#Fires the two ships' weapons`_, will not run in the code, but it describes what the next lines of code will do which is fire the two ships' weapons.
 
-On Line 13, _`elif key_down(event, pygame.K_SPACE):`_
+On Line 13, _`elif key_down(event, pygame.K_SPACE):`_, this is a check to see if the space key has been pressed, if it has, then the indented code will be run below this line.
 
-On Line 14, _`#TODO: add code to sound laser for Player 1`_
+On Line 14 and 15, you want write the code to add the laser sound for player one. In order to accomplish this, you want to look at the functions that you have and think about what objects are involved with this laser sound. For example, this laser sound is going to come from firing a bullet _`(sound_laser[random.randint(0, len(sound_laser) - 1)]`_). Then, you want to make sure that you are only writing the code for player one on this line and that this sound will play (_`.play()`_).
 
-On Line X, you want write the code to add the laser sound for player one. In order to accomplish this, you want to look at the functions that you have and think about what objects are involved with this laser sound. For example, this laser sound is going to come from firing a bullet. Then, you want to make sure that you are only writing the code for player one on this line.
+On Line 16, _`elif key_down(event, pygame.K_RETURN):`_, this is a check to see if the return key has been pressed, if it has, then the indented code will be run below this line.
 
-On Line 15, 
+On Line 17, you want to write out the code that fires the bullet for Player 2's ship. What from Line 14 needs to be changed to complete this?
 
-On Line 16, _`fire_bullet(1)`_
-
-On Line 17, _`elif key_down(event, pygame.K_RETURN):`_
-
-On Line 18, _`#TODO: add code to sound laser for Player 2`_
-
-On Line 19, you want to write the code for the sound of the laser for player two. Look back to what you wrote for Line 16, and using the same steps, figure out what part(s) are different that you are writing the code for player two. 
-
-On Line 19,
-
-On Line 20, _`fire_bullet(2)`_
+On Line 18, you want to fire the bullet for player 2, look back at Line 15 and see what you need to change to make it fire the bullet for Player 2 instead of Player 1. 
 
 # Copy the Code
 
