@@ -10,7 +10,7 @@ Here are some more helpful Online Articles that will explain and show more examp
 
 * [Turtle Programming in Python - GeeksforGeeks](https://www.geeksforgeeks.org/turtle-programming-python/) - This site starts with the different turtle graphic code commands and a brief description of what they are and their function. Then, it gives a few examples of shapes that are drawn using turtle graphics such as a star, hexagon, and a few others.
 
-* [The History of the Logo Turtle](https://techcommunity.microsoft.com/t5/small-basic-blog/small-basic-the-history-of-the-logo-turtle/ba-p/337073) - This page explains where the turtle graphics concept came from. It started back in 1948.
+* [The History of the Logo Turtle - Microsoft Tech Community](https://techcommunity.microsoft.com/t5/small-basic-blog/small-basic-the-history-of-the-logo-turtle/ba-p/337073) - This page explains where the turtle graphics concept came from. It started back in 1948.
 
 # Python Turtle Graphics Examples:
 
