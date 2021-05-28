@@ -1,6 +1,6 @@
 Let's begin your second challenge for Level 4!
 
-You are going to write code that will allow two players to play the Space Wars game together!!
+You are going to write code that will update the asteroids!!
 
 To find the Level 4 Challenge 2 code template, open the **Level 4** folder, the **Challenges** folder, and then the **Challenge 2** folder. You should already have the files downloaded onto your computer (see [Load the IncrediCoders Files](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files)). Open the [SpaceWarsChallenge2.py](https://github.com/CodaKids/Python1/blob/IncrediCoders/Level4/Challenges/Challenge2/SpaceWarsChallenge2.py) file in Visual Studio Code to build the program by following along with my instructions below!
 
