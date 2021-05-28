@@ -10,7 +10,7 @@ Here are some more helpful Online Articles that will explain and show more examp
 
 * [Turtle Programming in Python - GeeksforGeeks](https://www.geeksforgeeks.org/turtle-programming-python/) - This site starts with the different turtle graphic code commands and a brief description of what they are and their function. Then, it gives a few examples of shapes that are drawn using turtle graphics such as a star, hexagon, and a few others.
 
-### More About Turtle Graphics:
+### Python Turtle Graphics Examples:
 
 * [Turtle Editor](https://pythonandturtle.com/turtle) - This first example is introducing you to the basic turtle graphic code commands to draw a square. Just click **Run** to run the program. Then, edit the program to see what the code does!
 
