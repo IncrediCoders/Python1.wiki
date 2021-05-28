@@ -88,27 +88,37 @@ On Line 43, _`elif key_held_down(pygame.K_DOWN):`_, checks to see if Player 2 is
 
 On Line 44, _`MY.player2.add_velocity(MY.player2.rotation, -ship_accel, ship_max_speed)`_, since the down arrow is being pressed by Player 2, this line moves Player 2's ship backwards, since there is a "-" before the variable "ship_accel."
 
-On Line 46, _`#Updates player objects on screen`_, describes what the next line of code does, which is to update the player objects on the screen.
+On Line 45, _`#Updates player objects on screen`_, describes what the next line of code does, which is to update the player objects on the screen.
 
-On Line 47, _`update_players(delta_time)`_, is the actual code for updating the players on the screen, so that the scene displays all the players that are actually playing in the game.
+On Line 46, _`update_players(delta_time)`_, is the actual code for updating the players on the screen, so that the scene displays all the players that are actually playing in the game.
 
-On Line 49, _`#Checks if bullets have been fired and updates their behavior on screen`_, describes what the next line of code does, which is checking and updating if the bullets have been fired.
+On Line 50, _`# Updates player objects on screen`_, describes what the next line of code will do which is update the players that are needed on the screen.
 
-On Line 50, _`update_bullets(delta_time)`_, is the actually code for checking and updating if the bullets have been fired, and also the behavior of those bullets, once they have been confirmed to have been fired.
+On Line 51, _`update_players(delta_time)`_, updates the players on the screen, keep track of the different steps so that when you write this later, you can apply the steps to that update.
 
-On Line 52, _`# Check win condition`_, describes the next line of code, which is seeing which of the players won the game.
+On Line 53, _`#Checks if bullets have been fired and updates their behavior on screen`_, describes what the next line of code does, which is checking and updating if the bullets have been fired.
 
-On Line 53, _`check_win()`_, is the actual code that displays who won based on the winning conditions.
+On Line 54, _`update_bullets(delta_time)`_, is the actually code for checking and updating if the bullets have been fired, and also the behavior of those bullets, once they have been confirmed to have been fired.
 
-On Line 56, _`#states`_, describes what the next lines of code do which is creating states that will eventually end the game.
+On Line 56, _`# Updates asteroid objects on screen`_, gives you the instructions for what you will do for your challenge on the next line of code. 
 
-On Line 57, _`Manager.register(sys.modules[__name__]) #The current file`_, registers the name of the current file and stores that in the manager module.
+On Line 57, this is where you write the code for the challenge given on Line 56. Look back at Lines 51 and 54, and think about what you need to change in order to update the asteroid objects on the screen.
 
-On Line 58, _`Manager.register(GameOver)`_, this is the code that tells the program that the game is over, and to restart the program which is what Lines 60 and 61 will do.
+On Line 59, _`# Check win condition`_, describes the next line of code, which is seeing which of the players won the game.
 
-On Line 60, _`#run the game!`_, is a commented out line that describes that Line 61 will restart the game, allowing each player to play again.
+On Line 60, _`check_win()`_, is the actual code that displays who won based on the winning conditions.
 
-On Line 61, _`Manager.run(SCREEN, WINDOW, BLACK)`_, resets the game back to beginning of the program, allowing the player, or players to play again.
+On Line 63, _`#states`_, describes what the next lines of code do which is creating states that will eventually end the game.
+
+On Line 64, _`Manager.register(sys.modules[__name__]) #The current file`_, registers the name of the current file and stores that in the manager module.
+
+On Line 65, _`Manager.register(SpaceWars)`_, registers the result of the specific space wars game that was just played.
+
+On Line 66, _`Manager.register(GameOver)`_, this is the code that tells the program that the game is over, and to restart the program which is what Lines 68 and 69 will do.
+
+On Line 68, _`#run the game!`_, is a commented out line that describes that Line 61 will restart the game, allowing each player to play again.
+
+On Line 69, _`Manager.run(SCREEN, WINDOW, BLACK)`_, resets the game back to beginning of the program, allowing the player, or players to play again.
 
 You did it! You have successfully made the Space Wars game for two players!"
 
