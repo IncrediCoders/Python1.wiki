@@ -33,3 +33,33 @@ Here are some more helpful Online Articles that will explain and show more examp
 * [Among Us Character Using Python's Turtle - Python For Fun](https://pythonforfun.in/2020/10/12/among-us-character-using-pythons-turtle/) - This example is of an Among Us character, read over the code, then press the play button to see the code run and the result! Pay attention to how the code transitions between the features and the different colors. Then, you can edit the code and see how the object changes!
 
 * [Pikachu Using Python's Turtle - Python For Fun ](https://pythonforfun.in/2020/10/20/pikachu-using-pythons-turtle/) - This example is of a Pikachu drawing, read over the code, then press the play button to see the code run and the result! Pay attention to the overlapping shapes and the transitions between the colors. Then, you can edit the code and see how the object changes!
+
+# Next Steps
+
+Next, you can check out the rest of our Level 1 resources. When you're done with Level 1, you can move on to Level 2, the Class Introductions program!
+
+## More Level 1 Resources
+
+In addition to this Online Articles page, you should check out the Level 1 Help page (if you haven't yet). We also have two challenges (to learn even more), a Learning Quiz (to test what you've learned), an Unplugged Activity, and a Rewards article:
+
+* **[Level 1: Help](https://github.com/CodaKids/Python1/wiki/Level-1:-Help)** - This page will help you, in case you get stuck while programming your Turtle Map (that I showed you during our car ride).
+
+* **[Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-1:-Challenge-1):** Map an alternate route to IncrediCoders Academy. This time, you'll cross the bridge, over the lake. Be sure to stay on the road!
+
+* **[Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-1:-Challenge-2):** Use loops to go back and forth between my house and the school, five times. (Paul's father, Monty, has to keep going back because Paul keeps forgetting his school supplies.)
+
+* **[Level 1: Learning Quiz](https://github.com/CodaKids/Python1/wiki/Level-1:-Learning-Quiz)** - I wrote some questions in case you want to quiz yourself about what you learned. Or you can teach others and quiz them!
+
+* **[Level 1: Unplugged Activity](https://github.com/CodaKids/Python1/wiki/Level-1:-Unplugged-Activity)** - I wrote this page with more details than what you saw in the book. In this game, you'll have one person act as the Turtle, and one person is the Programmer!
+
+* **[Level 1: Rewards](https://github.com/CodaKids/Python1/wiki/Level-1:-Rewards)** - If you completed the Turtle Map project that we talked about in the car, then I set up this page to be your reward. You can see some illustrations of me and learn more about who I am! You'll also find the Turtle Award digital download, to show off your accomplishment!
+
+## Level 2
+
+After you're completely done with Level 1 (did you do the challenges?), then it's time to move on to Level 2! While you read through Level 2 in your book, you can check out the resources from Mrs. Scratcher, as she teaches you how to build the Class Discussion program:
+
+* [Level 2: Class Introductions: All Online Resources](https://github.com/CodaKids/Python1/wiki/Level-2:-Class-Introductions:-All-Online-Resources)
+
+I hope this page helped you learn even more about Turtle Graphics! As my name implies, I love Turtle Graphics!
+
+-- Grafika Turtle  
