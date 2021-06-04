@@ -1,4 +1,25 @@
-Level 2: Online Articles
+Here are some more helpful articles about variables, key events, and if statements!
+
+# More About Variables
+
+* [Variables in Python – Real Python](https://realpython.com/python-variables/) - This site gives you an in depth description of the different types of code that can be written using variables. It also provides examples of each way showing both the written out code and what will be printed out after the code is run.
+
+* [Python Variables - GeeksforGeeks](https://www.geeksforgeeks.org/python-variables/) - For this site, be sure to check out the "Rules for creating variables in Python" (near the top). This list is a very handy reference to remember or refer back to. It also comes with some basic examples, where you can try out some code!
+
+* [Python - Variable Types - Tutorialspoint](https://www.tutorialspoint.com/python/python_variable_types.htm) - For this site, although the language is more advanced in this article, it does a great job at thoroughly explaining every detail about Python variables. It also provides examples of code written as well as what that code returns once it is run.
+
+* [Python Variables - guru99.com](https://www.guru99.com/variables-in-python.html) - This site provides a description of the many ways that you can write variables, and also describes what it does. It also provides examples of code, pointing out the what each line does and how it interacts with the variable that was created. 
+
+* [Variables and Types - Learn Python](https://www.learnpython.org/en/Variables_and_Types) - This site gives a description about what a variable is, and the many ways in can be used in code. It also provides examples of all the different types of variables, and it allows you to change the code and see what changes when the code is run!
+
+* [Python Variables - w3schools.com](https://www.w3schools.com/python/python_variables.asp) - This site's explanation of variables is a little more advanced, as it compares Python variables to how variables are handled in other programming languages. It also includes a tutorial for you to try out some of the lessons. 
+
+# Variables Examples
+
+* [Python Variables - python-ds.com](https://www.python-ds.com/python-variables) - This site gives you both a simple example of what a variable is and how it is used, and it also gives more complicated examples of real life use for variables. For some of the examples you can change the code and see how that changes what is printed out.
+
+
+
 
 # Next Steps
 
