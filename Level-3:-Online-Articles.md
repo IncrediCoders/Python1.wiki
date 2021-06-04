@@ -2,11 +2,23 @@ Here are some helpful articles about python lists, if-else ladders, and reading 
 
 # More About Python Lists
 
-* 
+* [Python Lists - w3schools.com](https://www.w3schools.com/python/python_lists.asp)
+
+* [Data Structures - docs.python.org](https://docs.python.org/3/tutorial/datastructures.html)
+
+* [Python Lists - developers.google.com](https://developers.google.com/edu/python/lists)
+
+* [Python Lists - tutorialspoint.com](https://www.tutorialspoint.com/python/python_lists.htm)
+
+* [Python Lists - geeksforgeeks.org](https://www.geeksforgeeks.org/python-list/)
+
+
 
 # Python List Examples
 
-* 
+* [Python Lists with Examples - programiz.com](https://www.programiz.com/python-programming/list)
+
+* [Python List Examples - pythonbasics.org](https://pythonbasics.org/list/)
 
 # More About If-Else Ladders
 
