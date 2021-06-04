@@ -40,12 +40,21 @@ Here are some helpful articles about python lists, if-else ladders, and reading 
 
 # More About Reading a File
 
-* 
+* [Python File Open - w3schools.com](https://www.w3schools.com/python/python_file_open.asp)
+
+* [Read Write Files - realpython.com](https://realpython.com/read-write-files-python/)
+
+* [Reading Text Files in Python - geeksforgeeks.com](https://www.geeksforgeeks.org/reading-writing-text-files-python/)
+
+* [Read File in Python - w3schools.com](https://pythonbasics.org/read-file/)
+
+* [Python Read Text File - pythontutorial.net](https://www.pythontutorial.net/python-basics/python-read-text-file/)
 
 # Reading a File Examples
 
-* 
+* [Python File Reading Examples - porgramiz.com](https://www.programiz.com/python-programming/file-operation)
 
+* [Python Read Text File - pythonexamples.com](https://pythonexamples.org/python-read-text-file/)
 
 # Next Steps
 
