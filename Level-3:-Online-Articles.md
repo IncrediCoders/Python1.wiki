@@ -22,11 +22,21 @@ Here are some helpful articles about python lists, if-else ladders, and reading 
 
 # More About If-Else Ladders
 
-* 
+* [Python If Else - geeksforgeeks.org](https://www.geeksforgeeks.org/python-if-else/#:~:text=if%2Delif%2Delse%20ladder&text=The%20if%20statements%20are%20executed,else%20statement%20will%20be%20executed.)
+
+* [If Else Statement in Python - intellipaat.com](https://intellipaat.com/blog/tutorial/python-tutorial/python-if-else-statements/)
+
+* [Python Conditional Statements - softwaretestinghelp.com](https://www.softwaretestinghelp.com/python/python-conditional-statements/)
+
+* [Python If-Else Statements - javatpoint.com](https://www.javatpoint.com/python-if-else)
+
+* [If-Else Ladder - web1.eng.famu.fsu.edu](https://web1.eng.famu.fsu.edu/~haik/met.dir/hcpp.dir/notes.dir/cppnotes/node41.html)
 
 # If-Else Ladder Examples
 
-* 
+* [If Else Ladder Python Examples - codegrepper.com](https://www.codegrepper.com/code-examples/python/else+if+ladder+in+python)
+
+* [Python If-Else Examples - geeksforgeeks.org](https://www.geeksforgeeks.org/python-if-else/)
 
 # More About Reading a File
 
