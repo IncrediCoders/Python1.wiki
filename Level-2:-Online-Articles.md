@@ -26,9 +26,13 @@ Here are some more helpful articles about variables, key events, and if statemen
 
 * [Keyboard Input Events - coderslegacy.com](https://coderslegacy.com/python/pygame-keyboard-input-events/) - This site gives an in depth description of the different aspects of a key being pressed and the code that can be used to make that command. It also gives examples of code for each of those aspects and how it looks written out. 
 
+* [Pygame Programming - nerdparadise.com](https://nerdparadise.com/programming/pygame/part6) - This site gives a description of a few of the key event commands, as well as a brief description about what they mean. Then, at the bottom there is an example of the key events described used in a code example as well as other key events.
+
 # Key Event Examples
 
 * [Pygame.KEYDOWN Example - programcreek.com](https://www.programcreek.com/python/example/3674/pygame.KEYDOWN) - This site gives an example of specifically the pygame.KEYDOWN function, and the code commands that work for that function. However, there are other examples as well that use other key event commands.
+
+* [Pygame.KEYUP Example - programcreek.com](https://www.programcreek.com/python/example/6891/pygame.KEYUP) - This site is the same as the previous link, this one focuses on the pygame.KEYUP commmand. However, just like the last one, there are other key events that are used as examples throughout the site as well.
 
 
 
