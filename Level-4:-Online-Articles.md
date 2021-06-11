@@ -2,25 +2,25 @@ Here are some more Online Articles that will help with Elif, Key Events, and Mov
 
 # More About Elif
 
-[Python Elif - 365datascience.com](https://365datascience.com/tutorials/python-tutorials/elif-python/) - This site give an in depth description of the definition of elif as well as the different code commands for elif. It also provides coded examples using these code commands, as well as displaying the output of the program.  
+* [Python Elif - 365datascience.com](https://365datascience.com/tutorials/python-tutorials/elif-python/) - This site give an in depth description of the definition of elif as well as the different code commands for elif. It also provides coded examples using these code commands, as well as displaying the output of the program.  
 
-[Python Elif Statement - tutorialgateway.org](https://www.tutorialgateway.org/python-elif-statement/) - This page goes into detail about the syntax of the elif statement. It describes what can be put after "elif" and it describes what happens when that event is true and false. It also provides coded examples using elif statements. 
+* [Python Elif Statement - tutorialgateway.org](https://www.tutorialgateway.org/python-elif-statement/) - This page goes into detail about the syntax of the elif statement. It describes what can be put after "elif" and it describes what happens when that event is true and false. It also provides coded examples using elif statements. 
 
-[Python Elif - tutorialandexample.com](https://www.tutorialandexample.com/python-elif/) - This page gives a brief description and definition of what elif is as well as the different code commands. Then, it displays diagrams of the process of how elifs work with coded examples below each diagram using the elif code commands. 
+* [Python Elif - tutorialandexample.com](https://www.tutorialandexample.com/python-elif/) - This page gives a brief description and definition of what elif is as well as the different code commands. Then, it displays diagrams of the process of how elifs work with coded examples below each diagram using the elif code commands. 
 
-[Python Elif Example - pythonexamples.org](https://pythonexamples.org/python-elif-example/) - This page gives a brief description of what elif is, as well as the syntax used and needed to write elif statements. Then, it gives coded examples using these code commands and describes the output of each program as well as alternate outputs when the code is changed. 
+* [Python Elif Example - pythonexamples.org](https://pythonexamples.org/python-elif-example/) - This page gives a brief description of what elif is, as well as the syntax used and needed to write elif statements. Then, it gives coded examples using these code commands and describes the output of each program as well as alternate outputs when the code is changed. 
 
-[Python If-Else - tutorialspoint.com](https://www.tutorialspoint.com/python/python_if_else.htm) - This site describes what elif code commands are and how they can be used. Then, it displays diagrams of the process of the elif statements, as well as coded examples that show the diagram being used in an actual program. 
+* [Python If-Else - tutorialspoint.com](https://www.tutorialspoint.com/python/python_if_else.htm) - This site describes what elif code commands are and how they can be used. Then, it displays diagrams of the process of the elif statements, as well as coded examples that show the diagram being used in an actual program. 
 
-[Python If-Else - tutorialspoint.com](https://www.tutorialspoint.com/python/python_if_else.htm) - This site describes what elif code commands are and how they can be used. Then, it displays diagrams of the process of the elif statements, as well as coded examples that show the diagram being used in an actual program. 
+* [Python If-Else - tutorialspoint.com](https://www.tutorialspoint.com/python/python_if_else.htm) - This site describes what elif code commands are and how they can be used. Then, it displays diagrams of the process of the elif statements, as well as coded examples that show the diagram being used in an actual program. 
 
-[Python If, Elif, Else Statements - pythonforbeginners.com](https://www.pythonforbeginners.com/basics/python-if-elif-else-statement) - This page gives a definition for elif statements, as well as describing how it is used with if and else statements. Then, it gives examples of all three of these statements used together in a coded example.
+* [Python If, Elif, Else Statements - pythonforbeginners.com](https://www.pythonforbeginners.com/basics/python-if-elif-else-statement) - This page gives a definition for elif statements, as well as describing how it is used with if and else statements. Then, it gives examples of all three of these statements used together in a coded example.
 
-[If-Elif-Else Python - datatofish.com](https://datatofish.com/if-elif-else-python/) - This page gives a definition for elif statements, as well as describing the different code commands used for all three of these statements (if, else, and elif). Then, it gives coded examples of elif statements using the correct syntax and describing what the output means. 
+* [If-Elif-Else Python - datatofish.com](https://datatofish.com/if-elif-else-python/) - This page gives a definition for elif statements, as well as describing the different code commands used for all three of these statements (if, else, and elif). Then, it gives coded examples of elif statements using the correct syntax and describing what the output means. 
 
 # Elif Examples
 
-[Python Elif - w3schools.com](https://www.w3schools.com/python/gloss_python_elif.asp) - This page starts with a brief description of what an elif statement is. Then, it gives coded examples with varying amounts of lines, as well as the output of the program and a description of the different parts of the program, as well as the meaning of the output. 
+* [Python Elif - w3schools.com](https://www.w3schools.com/python/gloss_python_elif.asp) - This page starts with a brief description of what an elif statement is. Then, it gives coded examples with varying amounts of lines, as well as the output of the program and a description of the different parts of the program, as well as the meaning of the output. 
 
 # More About Key Events
 
@@ -38,12 +38,21 @@ Here are some more Online Articles that will help with Elif, Key Events, and Mov
 
 * [Pygame.KEYUP Example - programcreek.com](https://www.programcreek.com/python/example/6891/pygame.KEYUP) - This site is the same as the previous link, this one focuses on the pygame.KEYUP command. However, just like the last one, there are other key events that are used as examples throughout the site as well.
 
-
 # More About Moving/Rotating Sprites
+
+* [Rotating/Moving Sprite - stackoverflow.com](https://stackoverflow.com/questions/45889954/rotating-and-moving-a-sprite-in-pygame) - This pages answers a question about moving and rotating a sprite. The answer is a coded example using the code commands for moving and rotating a sprite. Make sure you look at the answer, and not the question, in the answer, each part is important for moving or rotating the sprite.
+
+* [Python Sprite Moving - python-forum.io](https://python-forum.io/thread-21996.html) - This site gives a specific example of the coding commands used to write out a program that moves the sprite. Above the program, there is a brief description of what the code does, or the output of it, and also which parts specifically refer to moving and rotating the sprite. 
+
+* [Rotating a Sprite - daniweb.com](https://www.daniweb.com/programming/software-development/threads/487711/rotating-a-sprite-using-pygame) - This site gives you a brief description of the code commands used to move and rotate a sprite. Then, there is a coded example of the different code commands that were described, making one large program that moves but more specifically focuses on rotating the sprite. 
+
+* [Moving Sprites in Python - csteach488.github.io](https://csteach488.github.io/assets/docs/extras/pygame/sprites/sprites-animating-images.pdf) - This page gives an in depth description on the different parts of moving and rotating sprites. It gives examples of written code examples in between definitions that describe each of the parts that were described in the previous definition. 
+
+* [Asteroids Game Python - realpython.com](https://realpython.com/asteroids-game-python/) - This sites starts with a brief description of how to move and rotate a sprite. Then, it gives an example of a coded asteroid game. Not all of the lines are about moving and rotating the sprite, but read through it and see if you can pick out the lines that do relate to moving and rotating the sprite. 
 
 # Moving/Rotating Sprites Examples
 
-
+* [Sprite Move Angle - arcade.academy](https://arcade.academy/examples/sprite_move_angle.html) - This site specifically looks at rotating your sprite on or at an angle. It gives you an example of the code commands used to rotate a sprite, as well as move that sprite around. You can run the code and see what each of the commands do for the sprite.
 
 # Next Steps
 
