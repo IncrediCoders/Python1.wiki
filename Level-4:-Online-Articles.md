@@ -6,15 +6,21 @@ Here are some more Online Articles that will help with Elif, Key Events, and Mov
 
 [Python Elif Statement - tutorialgateway.org](https://www.tutorialgateway.org/python-elif-statement/) - This page goes into detail about the syntax of the elif statement. It describes what can be put after "elif" and it describes what happens when that event is true and false. It also provides coded examples using elif statements. 
 
-[Python Elif Statement - tutorialgateway.org](https://www.tutorialgateway.org/python-elif-statement/) - 
+[Python Elif - tutorialandexample.com](https://www.tutorialandexample.com/python-elif/) - This page gives a brief description and definition of what elif is as well as the different code commands. Then, it displays diagrams of the process of how elifs work with coded examples below each diagram using the elif code commands. 
 
-[Python Elif Statement - tutorialgateway.org](https://www.tutorialgateway.org/python-elif-statement/) - 
+[Python Elif Example - pythonexamples.org](https://pythonexamples.org/python-elif-example/) - This page gives a brief description of what elif is, as well as the syntax used and needed to write elif statements. Then, it gives coded examples using these code commands and describes the output of each program as well as alternate outputs when the code is changed. 
 
-[Python Elif Statement - tutorialgateway.org](https://www.tutorialgateway.org/python-elif-statement/) - 
+[Python If-Else - tutorialspoint.com](https://www.tutorialspoint.com/python/python_if_else.htm) - This site describes what elif code commands are and how they can be used. Then, it displays diagrams of the process of the elif statements, as well as coded examples that show the diagram being used in an actual program. 
 
-[Python Elif Statement - tutorialgateway.org](https://www.tutorialgateway.org/python-elif-statement/) - 
+[Python If-Else - tutorialspoint.com](https://www.tutorialspoint.com/python/python_if_else.htm) - This site describes what elif code commands are and how they can be used. Then, it displays diagrams of the process of the elif statements, as well as coded examples that show the diagram being used in an actual program. 
+
+[Python If, Elif, Else Statements - pythonforbeginners.com](https://www.pythonforbeginners.com/basics/python-if-elif-else-statement) - This page gives a definition for elif statements, as well as describing how it is used with if and else statements. Then, it gives examples of all three of these statements used together in a coded example.
+
+[If-Elif-Else Python - datatofish.com](https://datatofish.com/if-elif-else-python/) - This page gives a definition for elif statements, as well as describing the different code commands used for all three of these statements (if, else, and elif). Then, it gives coded examples of elif statements using the correct syntax and describing what the output means. 
 
 # Elif Examples
+
+[Python Elif - w3schools.com](https://www.w3schools.com/python/gloss_python_elif.asp) - This page starts with a brief description of what an elif statement is. Then, it gives coded examples with varying amounts of lines, as well as the output of the program and a description of the different parts of the program, as well as the meaning of the output. 
 
 # More About Key Events
 
