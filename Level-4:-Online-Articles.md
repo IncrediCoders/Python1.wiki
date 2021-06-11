@@ -24,7 +24,20 @@ Here are some more Online Articles that will help with Elif, Key Events, and Mov
 
 # More About Key Events
 
-# Key Events Examples
+* [Keyboard events - pythonhosted.org](https://pythonhosted.org/pyglet/programming_guide/keyboard_events.html) - This site gives you the different commands that are considered "key events" where a key is pressed. It also goes more in depth than the challenges for this course talking about modifiers and how they interact with key events.
+
+* [Pygame.key - pygame.org](https://www.pygame.org/docs/ref/key.html) - This site gives you a list of all the different pygame.key commands that can be used in Python. Then, after the list, it describes what pygame.key means and where it can and should be used in code. Then, there are examples of some of the ways that pygame.key can be used.
+
+* [Keyboard Input Events - coderslegacy.com](https://coderslegacy.com/python/pygame-keyboard-input-events/) - This site gives an in depth description of the different aspects of a key being pressed and the code that can be used to make that command. It also gives examples of code for each of those aspects and how it looks written out. 
+
+* [Pygame Programming - nerdparadise.com](https://nerdparadise.com/programming/pygame/part6) - This site gives a description of a few of the key event commands, as well as a brief description about what they mean. Then, at the bottom there is an example of the key events described used in a code example as well as other key events.
+
+# Key Event Examples
+
+* [Pygame.KEYDOWN Example - programcreek.com](https://www.programcreek.com/python/example/3674/pygame.KEYDOWN) - This site gives an example of specifically the pygame.KEYDOWN function, and the code commands that work for that function. However, there are other examples as well that use other key event commands.
+
+* [Pygame.KEYUP Example - programcreek.com](https://www.programcreek.com/python/example/6891/pygame.KEYUP) - This site is the same as the previous link, this one focuses on the pygame.KEYUP command. However, just like the last one, there are other key events that are used as examples throughout the site as well.
+
 
 # More About Moving/Rotating Sprites
 
