@@ -2,15 +2,15 @@ Here are some helpful articles about python lists, if-else ladders, and reading 
 
 # More About Python Lists
 
-* [Python Lists - w3schools.com](https://www.w3schools.com/python/python_lists.asp)
+* [Python Lists - w3schools.com](https://www.w3schools.com/python/python_lists.asp) - This site provides a description of the different types of lists, as well as examples on how to use them. There are also some code examples that you can try yourself by clicking the "Try it Yourself" button and you can change the code and see what it does.
 
-* [Data Structures - docs.python.org](https://docs.python.org/3/tutorial/datastructures.html)
+* [Data Structures - docs.python.org](https://docs.python.org/3/tutorial/datastructures.html) - This site gives you a lengthy list of all the different code commands for lists that can be used. There are also some code examples of some of these code commands being used together, and you can read through it and see the process of the output. 
 
-* [Python Lists - developers.google.com](https://developers.google.com/edu/python/lists)
+* [Python Lists - developers.google.com](https://developers.google.com/edu/python/lists) - This site gives a simpler description of what lists are and the different code commands used for lists. It also connects lists with different types of loops which will be more in later levels. There are also some examples using the code commands that you can look at. 
 
-* [Python Lists - tutorialspoint.com](https://www.tutorialspoint.com/python/python_lists.htm)
+* [Python Lists - tutorialspoint.com](https://www.tutorialspoint.com/python/python_lists.htm) - This site give a more in depth description of what list are and the different functions it has. There are also tables of the different code commands used for lists as well as a definition under each command describing what it does. 
 
-* [Python Lists - geeksforgeeks.org](https://www.geeksforgeeks.org/python-list/)
+* [Python Lists - geeksforgeeks.org](https://www.geeksforgeeks.org/python-list/) - This site provides brief descriptions of what lists are and the different functions that it has, then for each function it gives an example. On some of the examples, it breaks down the different parts of the code commands and describes each one of them. 
 
 
 
