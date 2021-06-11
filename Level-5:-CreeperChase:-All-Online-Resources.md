@@ -17,3 +17,7 @@ You can also add in more features to your Simulator, with Challenge 1 and Challe
 **[Level 5: Unplugged Activity](https://github.com/CodaKids/Python1/wiki/Level-5:-Unplugged-Activity)** -
 
 **[Level 5: Rewards](https://github.com/CodaKids/Python1/wiki/Level-5:-Rewards)** -
+
+I hope the simulator works, and you catch that Cryptic Creeper!
+
+--- Intelli-Scents
