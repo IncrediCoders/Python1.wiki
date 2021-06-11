@@ -40,21 +40,21 @@ Here are some helpful articles about python lists, if-else ladders, and reading 
 
 # More About Reading a File
 
-* [Python File Open - w3schools.com](https://www.w3schools.com/python/python_file_open.asp)
+* [Python File Open - w3schools.com](https://www.w3schools.com/python/python_file_open.asp) - This site provides a brief definition and description of what reading a file means, then it gives examples using the code commands described. In these examples, you can edit the code and see how that changes the output of the program. 
 
-* [Read Write Files - realpython.com](https://realpython.com/read-write-files-python/)
+* [Read Write Files - realpython.com](https://realpython.com/read-write-files-python/) - This site breaks down the different parts of what a reading file is and does, and gives a brief definition. There are also examples of each of the parts, and then a final example at the end which uses all the parts and successfully reads a file.
 
-* [Reading Text Files in Python - geeksforgeeks.com](https://www.geeksforgeeks.org/reading-writing-text-files-python/)
+* [Reading Text Files in Python - geeksforgeeks.com](https://www.geeksforgeeks.org/reading-writing-text-files-python/) - This site gives a description about specifically reading a text file. It gives a brief description of what that means, then it goes into the different code commands and describe how those help read the text file.
 
-* [Read File in Python - w3schools.com](https://pythonbasics.org/read-file/)
+* [Read File in Python - w3schools.com](https://pythonbasics.org/read-file/) - This page gives a brief description of what reading a file means and the code commands used to accomplish that. Then, there are coded examples of reading a file, as well as a description of what each of the parts does to help the program read the file.
 
-* [Python Read Text File - pythontutorial.net](https://www.pythontutorial.net/python-basics/python-read-text-file/)
+* [Python Read Text File - pythontutorial.net](https://www.pythontutorial.net/python-basics/python-read-text-file/) - This site describes the different parts to reading a text file. Then, it gives some coded examples of these parts combined together to ultimately read a file. Then there is a brief summary at the end.
 
 # Reading a File Examples
 
-* [Python File Reading Examples - porgramiz.com](https://www.programiz.com/python-programming/file-operation)
+* [Python File Reading Examples - porgramiz.com](https://www.programiz.com/python-programming/file-operation) - This page gives an in depth YouTube video of what reading a file means, as well as some coded examples. There are also written out coded examples below the video with descriptions about each of the parts. 
 
-* [Python Read Text File - pythonexamples.com](https://pythonexamples.org/python-read-text-file/)
+* [Python Read Text File - pythonexamples.com](https://pythonexamples.org/python-read-text-file/) - This site gives you an in depth step by step process on how to build code commands to read a text file. Below each step is a written out coded example using the coded commands described above it. This also includes the output of the program.
 
 # Next Steps
 
