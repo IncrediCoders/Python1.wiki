@@ -1,3 +1,31 @@
+Here are some more Online Articles that will help with Elif, Key Events, and Moving/Rotating Sprites.
+
+# More About Elif
+
+[Python Elif - 365datascience.com](https://365datascience.com/tutorials/python-tutorials/elif-python/) - This site give an in depth description of the definition of elif as well as the different code commands for elif. It also provides coded examples using these code commands, as well as displaying the output of the program.  
+
+[Python Elif Statement - tutorialgateway.org](https://www.tutorialgateway.org/python-elif-statement/) - This page goes into detail about the syntax of the elif statement. It describes what can be put after "elif" and it describes what happens when that event is true and false. It also provides coded examples using elif statements. 
+
+[Python Elif Statement - tutorialgateway.org](https://www.tutorialgateway.org/python-elif-statement/) - 
+
+[Python Elif Statement - tutorialgateway.org](https://www.tutorialgateway.org/python-elif-statement/) - 
+
+[Python Elif Statement - tutorialgateway.org](https://www.tutorialgateway.org/python-elif-statement/) - 
+
+[Python Elif Statement - tutorialgateway.org](https://www.tutorialgateway.org/python-elif-statement/) - 
+
+# Elif Examples
+
+# More About Key Events
+
+# Key Events Examples
+
+# More About Moving/Rotating Sprites
+
+# Moving/Rotating Sprites Examples
+
+
+
 # Next Steps
 
 Next, you can take on the two extra challenges to add to your Space Wars program and learn more! When you're done, you can move on to Level 5, the Creeper Chase!
