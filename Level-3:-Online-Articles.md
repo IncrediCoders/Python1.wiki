@@ -16,27 +16,27 @@ Here are some helpful articles about python lists, if-else ladders, and reading 
 
 # Python List Examples
 
-* [Python Lists with Examples - programiz.com](https://www.programiz.com/python-programming/list)
+* [Python Lists with Examples - programiz.com](https://www.programiz.com/python-programming/list) - This site provides an embedded YouTube video that you can watch that will give more examples and definitions on lists and other code commands related to lists. There are also written out examples of lists below the video. 
 
-* [Python List Examples - pythonbasics.org](https://pythonbasics.org/list/)
+* [Python List Examples - pythonbasics.org](https://pythonbasics.org/list/) - This site goes through the different code commands for each of the lists. For each code command, it gives a short definition, but mainly focuses on the example, and under the example code it breaks down the code and describes what code command it is using and the output for that command. 
 
 # More About If-Else Ladders
 
-* [Python If Else - geeksforgeeks.org](https://www.geeksforgeeks.org/python-if-else/#:~:text=if%2Delif%2Delse%20ladder&text=The%20if%20statements%20are%20executed,else%20statement%20will%20be%20executed.)
+* [Python If Else - geeksforgeeks.org](https://www.geeksforgeeks.org/python-if-else/#:~:text=if%2Delif%2Delse%20ladder&text=The%20if%20statements%20are%20executed,else%20statement%20will%20be%20executed.) - This page goes in depth on the different forms of if-else ladders. It also provides diagrams of the process of how if-else ladders work describing what happens if an event does not happen.
 
-* [If Else Statement in Python - intellipaat.com](https://intellipaat.com/blog/tutorial/python-tutorial/python-if-else-statements/)
+* [If Else Statement in Python - intellipaat.com](https://intellipaat.com/blog/tutorial/python-tutorial/python-if-else-statements/) - This site provides a YouTube video at the top that you can watch for more examples of code commands for if-else ladders. Below this video, there are more descriptions and definitions, as well as more examples of if-else ladder code commands. 
 
-* [Python Conditional Statements - softwaretestinghelp.com](https://www.softwaretestinghelp.com/python/python-conditional-statements/)
+* [Python Conditional Statements - softwaretestinghelp.com](https://www.softwaretestinghelp.com/python/python-conditional-statements/) - This site goes more in depth on not just if-else ladders, but also other conditional statements. There are several YouTube videos throughout the site that provide more examples, but there are also coded examples, as well as diagrams written out on the page. 
 
-* [Python If-Else Statements - javatpoint.com](https://www.javatpoint.com/python-if-else)
+* [Python If-Else Statements - javatpoint.com](https://www.javatpoint.com/python-if-else) - This page provides a simpler description of what if-else ladders are, and also different code commands. There are also coded examples throughout the page that include the output of the program so you can really track what the different code commands did. 
 
-* [If-Else Ladder - web1.eng.famu.fsu.edu](https://web1.eng.famu.fsu.edu/~haik/met.dir/hcpp.dir/notes.dir/cppnotes/node41.html)
+* [If-Else Ladder - web1.eng.famu.fsu.edu](https://web1.eng.famu.fsu.edu/~haik/met.dir/hcpp.dir/notes.dir/cppnotes/node41.html) - This site provides a summary of the different uses for an if-else ladder, as well as a brief definition of what it is, and then there are a view examples of how to write out the code commands for if-else ladders. 
 
 # If-Else Ladder Examples
 
-* [If Else Ladder Python Examples - codegrepper.com](https://www.codegrepper.com/code-examples/python/else+if+ladder+in+python)
+* [If Else Ladder Python Examples - codegrepper.com](https://www.codegrepper.com/code-examples/python/else+if+ladder+in+python) - This page provides an example of an if-else ladder written out in code with the corresponding code commands. While it is a shorter example, it is easier to really track what the if-else ladder does. 
 
-* [Python If-Else Examples - geeksforgeeks.org](https://www.geeksforgeeks.org/python-if-else/)
+* [Python If-Else Examples - geeksforgeeks.org](https://www.geeksforgeeks.org/python-if-else/) - This page does provide a brief description and definition of if-else ladders, but it also provides more in depth diagrams about the process of if-else ladders, as well as coded examples using the code commands for if-else ladders. 
 
 # More About Reading a File
 
