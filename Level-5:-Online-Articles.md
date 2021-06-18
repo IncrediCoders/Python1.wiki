@@ -4,6 +4,8 @@ Here are some more articles that will help you with level layout, player movemen
 
 * [Discover Python and Create Levels - patternsgameprog.com](https://www.patternsgameprog.com/discover-python-and-patterns-23-create-levels) - This site gives you a description of the five steps for layering a created level. The steps that are described are the assets, creating a new level, creating layers, creating the title sets, and finally editing the level.  
 
+* [Pygame Level Generation - coderslegacy.com](https://coderslegacy.com/python/pygame-level-generation/)
+
 # Level Layout Examples
 
 * [Pygame Scrolling Background - coderslegacy.com](https://coderslegacy.com/python/pygame-scrolling-background/) - This site gives you an example of level layout in a program. This game has a scrolling background and this site will take you step by step on how to make that scrolling background. They also write out the code for each step and give a final example of all the code commands together to create that scrolling background. 
