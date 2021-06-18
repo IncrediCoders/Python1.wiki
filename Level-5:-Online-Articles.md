@@ -2,7 +2,7 @@ Here are some more articles that will help you with level layout, player movemen
 
 # More About Level Layout
 
-* [[Discover Python and Create Levels - patternsgameprog.com](https://www.patternsgameprog.com/discover-python-and-patterns-23-create-levels)] - This site gives you a description of the five steps for layering a created level. The steps that are described are the assets, creating a new level, creating layers, creating the title sets, and finally editing the level.  
+* [Discover Python and Create Levels - patternsgameprog.com](https://www.patternsgameprog.com/discover-python-and-patterns-23-create-levels)] - This site gives you a description of the five steps for layering a created level. The steps that are described are the assets, creating a new level, creating layers, creating the title sets, and finally editing the level.  
 
 # Level Layout Examples
 
