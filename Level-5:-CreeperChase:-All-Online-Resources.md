@@ -4,19 +4,19 @@ I'm so sorry that Bayo Wolf got kidnapped! I hope Paul can catch up to that Cryp
 
 You can also add in more features to your Simulator, with Challenge 1 and Challenge 2. If you complete your simulator from the book, be sure to check out the Level 5 Rewards article! But don't click on it until after you complete your assignment!
 
-**[Level 5: Help](https://github.com/CodaKids/Python1/wiki/Level-5:-Help)** -
+**[Level 5: Help](https://github.com/CodaKids/Python1/wiki/Level-5:-Help)** - This page will help you if you get stuck on any of the ideas in Level 5 as well as going a bit deeper on someone of the topics that we discussed in class.
 
-**[Level 5: Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-5:-Challenge-1)** -
+**[Level 5: Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-5:-Challenge-1)** - In this challenge, you are going to... 
 
-**[Level 5: Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-5:-Challenge-2)** -
+**[Level 5: Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-5:-Challenge-2)** - In this second challenge, you are going to...
 
-**[Level 5: Online Articles](https://github.com/CodaKids/Python1/wiki/Level-5:-Online-Articles)** -
+**[Level 5: Online Articles](https://github.com/CodaKids/Python1/wiki/Level-5:-Online-Articles)** - I provided a list of articles that will you learn more about our assignment's core concepts.
 
-**[Level 5: Learning Quiz](https://github.com/CodaKids/Python1/wiki/Level-5:-Learning-Quiz)** -
+**[Level 5: Learning Quiz](https://github.com/CodaKids/Python1/wiki/Level-5:-Learning-Quiz)** - These questions are for a quiz you can take that will tell us what you've learned from today's assignment.
 
-**[Level 5: Unplugged Activity](https://github.com/CodaKids/Python1/wiki/Level-5:-Unplugged-Activity)** -
+**[Level 5: Unplugged Activity](https://github.com/CodaKids/Python1/wiki/Level-5:-Unplugged-Activity)** - It's important to get some exercise and to think of coding from a fresh perspective. In this level's Unplugged Activity, you're going to...
 
-**[Level 5: Rewards](https://github.com/CodaKids/Python1/wiki/Level-5:-Rewards)** -
+**[Level 5: Rewards](https://github.com/CodaKids/Python1/wiki/Level-5:-Rewards)** - If you're able to complete the class assignment in our book, then we want you to access this page as a reward, in order to see all the exploratory art and backstory for how we created the Creeper Chase program! You will also receive a digital **AWARD** for completing this level!
  
 I hope the simulator works, and you catch that Cryptic Creeper!
 
