@@ -4,19 +4,19 @@ It's up to you two to help build this Boss Battle simulator. Paul is off fightin
 
 As usual, the Help article will give you more hints, in case you run into a snap when following the instructions in the book. The challenges will add more features to your simulator, and be sure to check out some of the online articles, to learn more! 
 
-**[Level 6: Help](https://github.com/CodaKids/Python1/wiki/Level-6:-Help)** -
+**[Level 6: Help](https://github.com/CodaKids/Python1/wiki/Level-6:-Help)** - This page will help you if you get stuck on any of the ideas in Level 6 as well as going a bit deeper on someone of the topics discussed in class.
 
-**[Level 6: Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-6:-Challenge-1)** -
+**[Level 6: Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-6:-Challenge-1)** - In this first challenge, you will...
 
-**[Level 6: Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-6:-Challenge-2)** -
+**[Level 6: Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-6:-Challenge-2)** - In the second challenge, you will...
 
-**[Level 6: Online Articles](https://github.com/CodaKids/Python1/wiki/Level-6:-Online-Articles)** -
+**[Level 6: Online Articles](https://github.com/CodaKids/Python1/wiki/Level-6:-Online-Articles)** - I provided a list of articles that will you learn more about our assignment's core concepts.
 
-**[Level 6: Learning Quiz](https://github.com/CodaKids/Python1/wiki/Level-6:-Learning-Quiz)** -
+**[Level 6: Learning Quiz](https://github.com/CodaKids/Python1/wiki/Level-6:-Learning-Quiz)** - These questions are for a quiz you can take that will tell us what you've learned from today's assignment.
 
-**[Level 6: Unplugged Activity](https://github.com/CodaKids/Python1/wiki/Level-6:-Unplugged-Activity)** -
+**[Level 6: Unplugged Activity](https://github.com/CodaKids/Python1/wiki/Level-6:-Unplugged-Activity)** - It's important to get some exercise and to think of coding from a fresh perspective. In this level's Unplugged Activity, you're going to...
 
-**[Level 6: Rewards](https://github.com/CodaKids/Python1/wiki/Level-6:-Rewards)** -
+**[Level 6: Rewards](https://github.com/CodaKids/Python1/wiki/Level-6:-Rewards)** - If you're able to complete the class assignment in our book, then we want you to access this page as a reward, in order to see all the exploratory art and backstory for how we created the Creeper Chase program! You will also receive a digital **AWARD** for completing this level!
 
 Thank you, Annie and Grafika, for being so brave! Go get those Virobots, and bring back Bayo in one piece!
 
