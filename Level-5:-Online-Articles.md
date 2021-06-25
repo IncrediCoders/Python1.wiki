@@ -10,7 +10,7 @@ Here are some more articles that will help you with level layout, player movemen
 
 * [Python Game Programming - Programmer Books](https://www.programmer-books.com/wp-content/uploads/2018/07/Python_Game_Programming.pdf) - This is a long document about a complete Python game. You do not have to look through all of it, however, look at the table of contents for areas you are stuck on or curious about, and this site will give a good description of that item. 
 
-# Level Layout Examples
+## Level Layout Examples
 
 * [Pygame Scrolling Background - coderslegacy.com](https://coderslegacy.com/python/pygame-scrolling-background/) - This site gives you an example of level layout in a program. This game has a scrolling background and this site will take you step by step on how to make that scrolling background. They also write out the code for each step and give a final example of all the code commands together to create that scrolling background. 
 
@@ -30,8 +30,7 @@ Here are some more articles that will help you with level layout, player movemen
 
 * [Python: Player Movement - Stack Overflow](https://stackoverflow.com/questions/19896084/python-player-movement) - This page is a question and answer forum for Python code. The question asked is about player movement and keys pressed functions, the answer provides a very thorough description of player movement, and also has a coded example. 
 
-
-# Player Movement Examples
+## Player Movement Examples
 
 * [Snake Game With Pygame - edureka.co](https://www.edureka.co/blog/snake-game-with-pygame/) - This site gives you an example of player movement in a program. Of the sections, the fourth one is going to be actually moving the snake. Take a look through this code to see the different movements that the snake is making. Then, for section seven, see what code commands change the length of the snake. 
 
@@ -53,7 +52,7 @@ Here are some more articles that will help you with level layout, player movemen
 
 * [Python Reading Data Files - AskPython](https://www.askpython.com/python/examples/read-data-files-in-python#:~:text=data%20files%201%20Testing%3A%20Text%20file%20.data%20files,3%20Using%20Pandas%20to%20read%20.%20data%20files) - This page specifically talks about reading files in Python. It gives brief descriptions of the different parts of how to read a file, as well as coded examples of each of theses steps. There is also a section about .data files and binary files.
 
-# Data Files Examples
+## Data Files Examples
 
 * [Open, Read, and Write Text Files - AdamTheAutomator](https://adamtheautomator.com/python-read-file/#:~:text=Opening%20a%20Text%20File%20with%20Python%201%20Open,in%20your%20home%20directory.%20...%20More%20items...%20) - This site gives an example of both reading, writing and opening text files. It also provides a description and coded examples of how to read, write, and open CSV files, which is another type of file that is commonly used in coding. 
 
