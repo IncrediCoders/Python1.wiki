@@ -14,9 +14,9 @@ Here are some more articles that will help you with level layout, player movemen
 
 * [Pygame Scrolling Background - coderslegacy.com](https://coderslegacy.com/python/pygame-scrolling-background/) - This site gives you an example of level layout in a program. This game has a scrolling background and this site will take you step by step on how to make that scrolling background. They also write out the code for each step and give a final example of all the code commands together to create that scrolling background. 
 
-* [Make a 2D Side-Scroller Game - Real Python](https://realpython.com/courses/pygame-primer/)
+* [Make a 2D Side-Scroller Game - Real Python](https://realpython.com/courses/pygame-primer/) - This site gives an example of a game created used the level layout steps. It is a 2D side scroller game and it provides videos of each of the steps that they did to create the game, allowing you to make or follow along with them as they make the game. 
 
-* [Build a Platform Game - Real Python](https://realpython.com/platformer-python-arcade/)
+* [Build a Platform Game - Real Python](https://realpython.com/platformer-python-arcade/) - This site provides an example of the different types of level layouts, and it gives written out coded examples to show how the description that they gave works. If there are certain parts that you are stuck on, you can click them in the table of contents, and it will lead you right to that section.
 
 # More About Player Movement
 
