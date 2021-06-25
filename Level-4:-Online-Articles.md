@@ -18,7 +18,7 @@ Here are some more Online Articles that will help with Elif, Key Events, and Mov
 
 * [If-Elif-Else Python - datatofish.com](https://datatofish.com/if-elif-else-python/) - This page gives a definition for elif statements, as well as describing the different code commands used for all three of these statements (if, else, and elif). Then, it gives coded examples of elif statements using the correct syntax and describing what the output means. 
 
-# Elif Examples
+## Elif Examples
 
 * [Python Elif - w3schools.com](https://www.w3schools.com/python/gloss_python_elif.asp) - This page starts with a brief description of what an elif statement is. Then, it gives coded examples with varying amounts of lines, as well as the output of the program and a description of the different parts of the program, as well as the meaning of the output. 
 
@@ -32,7 +32,7 @@ Here are some more Online Articles that will help with Elif, Key Events, and Mov
 
 * [Pygame Programming - nerdparadise.com](https://nerdparadise.com/programming/pygame/part6) - This site gives a description of a few of the key event commands, as well as a brief description about what they mean. Then, at the bottom there is an example of the key events described used in a code example as well as other key events.
 
-# Key Event Examples
+## Key Event Examples
 
 * [Pygame.KEYDOWN Example - programcreek.com](https://www.programcreek.com/python/example/3674/pygame.KEYDOWN) - This site gives an example of specifically the pygame.KEYDOWN function, and the code commands that work for that function. However, there are other examples as well that use other key event commands.
 
@@ -50,7 +50,7 @@ Here are some more Online Articles that will help with Elif, Key Events, and Mov
 
 * [Asteroids Game Python - realpython.com](https://realpython.com/asteroids-game-python/) - This sites starts with a brief description of how to move and rotate a sprite. Then, it gives an example of a coded asteroid game. Not all of the lines are about moving and rotating the sprite, but read through it and see if you can pick out the lines that do relate to moving and rotating the sprite. 
 
-# Moving/Rotating Sprites Examples
+## Moving/Rotating Sprites Examples
 
 * [Sprite Move Angle - arcade.academy](https://arcade.academy/examples/sprite_move_angle.html) - This site specifically looks at rotating your sprite on or at an angle. It gives you an example of the code commands used to rotate a sprite, as well as move that sprite around. You can run the code and see what each of the commands do for the sprite.
 
