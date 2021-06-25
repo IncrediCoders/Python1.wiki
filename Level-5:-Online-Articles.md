@@ -4,11 +4,11 @@ Here are some more articles that will help you with level layout, player movemen
 
 * [Discover Python and Create Levels - patternsgameprog.com](https://www.patternsgameprog.com/discover-python-and-patterns-23-create-levels) - This site gives you a description of the five steps for layering a created level. The steps that are described are the assets, creating a new level, creating layers, creating the title sets, and finally editing the level.  
 
-* [Arcade: Python Game Framework - Real Python](https://realpython.com/arcade-python-game-framework/)
+* [Arcade: Python Game Framework - Real Python](https://realpython.com/arcade-python-game-framework/) - This page gives a brief description of many types of movements, backgrounds and other information on level layout. There are also coded examples for most of these sections, that provide example code on how to create a level layout.
 
-* [Pygame Level Generation - coderslegacy.com](https://coderslegacy.com/python/pygame-level-generation/)
+* [Pygame Level Generation - coderslegacy.com](https://coderslegacy.com/python/pygame-level-generation/) - This site goes more into depth about specific aspects of level layout. There are long chunks of code throughout this site that provide examples of what level layout using the strategies that they talk about earlier look like written out.
 
-* [Python Game Programming - Programmer Books](https://www.programmer-books.com/wp-content/uploads/2018/07/Python_Game_Programming.pdf)
+* [Python Game Programming - Programmer Books](https://www.programmer-books.com/wp-content/uploads/2018/07/Python_Game_Programming.pdf) - This is a long document about a complete Python game. You do not have to look through all of it, however, look at the table of contents for areas you are stuck on or curious about, and this site will give a good description of that item. 
 
 # Level Layout Examples
 
