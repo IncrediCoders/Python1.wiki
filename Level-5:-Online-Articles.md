@@ -46,8 +46,14 @@ Here are some more articles that will help you with level layout, player movemen
 
 # More About Data Files
 
-*
+* [Reading and Writing Files in Python - Guru99](https://www.guru99.com/reading-and-writing-files-in-python.html) - This page gives an in depth description of the many functions that come with files. The main ones that it describes are creating the text file, reading it, writing it, opening it, and then finally appending it.
+
+* [Python Data File Formats - DataFlair](https://data-flair.training/blogs/python-data-file-formats/) - This site gives examples of the different types of files that Python code uses. It goes into detail about CSV, JSON, and XLS files. While all these file types do not necessarily show up in these levels, it is still interesting to see the other file types available. 
+
+* [Python Reading Data Files - AskPython](https://www.askpython.com/python/examples/read-data-files-in-python#:~:text=data%20files%201%20Testing%3A%20Text%20file%20.data%20files,3%20Using%20Pandas%20to%20read%20.%20data%20files) - This page specifically talks about reading files in Python. It gives brief descriptions of the different parts of how to read a file, as well as coded examples of each of theses steps. There is also a section about .data files and binary files.
 
 # Data Files Examples
 
-*
+* [Open, Read, and Write Text Files - AdamTheAutomator](https://adamtheautomator.com/python-read-file/#:~:text=Opening%20a%20Text%20File%20with%20Python%201%20Open,in%20your%20home%20directory.%20...%20More%20items...%20) - This site gives an example of both reading, writing and opening text files. It also provides a description and coded examples of how to read, write, and open CSV files, which is another type of file that is commonly used in coding. 
+
+* [Python Programming File Operation - Programiz](https://www.programiz.com/python-programming/file-operation - This site provides an example of file operation and data files in a YouTube video. It also provides each of the steps, as well as coded examples for both opening and closing a file. There are also other functions of files that have coded examples.
