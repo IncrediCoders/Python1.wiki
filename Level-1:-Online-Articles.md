@@ -12,7 +12,7 @@ Here are some more helpful Online Articles that will explain and show more examp
 
 * [The History of the Logo Turtle - Microsoft Tech Community](https://techcommunity.microsoft.com/t5/small-basic-blog/small-basic-the-history-of-the-logo-turtle/ba-p/337073) - This page explains where the turtle graphics concept came from. It started back in 1948.
 
-# Python Turtle Graphics Examples:
+## Python Turtle Graphics Examples:
 
 * [Turtle Editor](https://pythonandturtle.com/turtle) - This first example is introducing you to the basic turtle graphic code commands to draw a square. Just click **Run** to run the program. Then, edit the program to see what the code does!
 
