@@ -20,15 +20,16 @@ Here are some more articles that will help you with level layout, player movemen
 
 # More About Player Movement
 
-* [Moving Your Game Character Around - OpenSource.com](https://opensource.com/article/17/12/game-python-moving-player)
+* [Moving Your Game Character Around - OpenSource.com](https://opensource.com/article/17/12/game-python-moving-player) - This site goes into detail about the different movements that a sprite or character can do in a Python game. After the description, there is written out code that shows an example of the concept being described in that section. 
 
-* [Pygame RPG Tutorial: Player Movement - CodersLegacy](https://coderslegacy.com/python/pygame-rpg-player-movement/)
+* [Pygame RPG Tutorial: Player Movement - CodersLegacy](https://coderslegacy.com/python/pygame-rpg-player-movement/) - This site gives a description of how to make your character run, and also how to you events and the "if key is pressed" function. There is also a section about character warping which will not be talked about in this level, but is still interesting to look at.
 
-* [Pygame Tutorial: Basic Movement - TechWithTim](https://www.techwithtim.net/tutorials/game-development-with-python/pygame-tutorial/pygame-tutorial-movement/)
+* [Pygame Tutorial: Basic Movement - TechWithTim](https://www.techwithtim.net/tutorials/game-development-with-python/pygame-tutorial/pygame-tutorial-movement/) - This site starts with a YouTube video that describes the different basic movements of a character. Before describing character movement, it shows you how to install pygame and also open a coding window that will allow you to write your code for this program. There are also coded examples throughout this site showing what certain movements look like. 
 
 * [Python Game Programming - Programmer Books](https://www.programmer-books.com/wp-content/uploads/2018/07/Python_Game_Programming.pdf) - In Chapter 4. Steering Behaviors, this open-source book shows you how to create fluid movements for characters. This gives you the ability to navigate through the game world.
 
-* [Python: Player Movement - Stack Overflow](https://stackoverflow.com/questions/19896084/python-player-movement)
+* [Python: Player Movement - Stack Overflow](https://stackoverflow.com/questions/19896084/python-player-movement) - This page is a question and answer forum for Python code. The question asked is about player movement and keys pressed functions, the answer provides a very thorough description of player movement, and also has a coded example. 
+
 
 # Player Movement Examples
 
