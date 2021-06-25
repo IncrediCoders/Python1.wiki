@@ -14,7 +14,7 @@ Here are some more helpful articles about variables, key events, and if statemen
 
 * [Python Variables - w3schools.com](https://www.w3schools.com/python/python_variables.asp) - This site's explanation of variables is a little more advanced, as it compares Python variables to how variables are handled in other programming languages. It also includes a tutorial for you to try out some of the lessons. 
 
-# Variables Examples
+## Variables Examples
 
 * [Python Variables - python-ds.com](https://www.python-ds.com/python-variables) - This site gives you both a simple example of what a variable is and how it is used, and it also gives more complicated examples of real life use for variables. For some of the examples you can change the code and see how that changes what is printed out.
 
@@ -28,7 +28,7 @@ Here are some more helpful articles about variables, key events, and if statemen
 
 * [Pygame Programming - nerdparadise.com](https://nerdparadise.com/programming/pygame/part6) - This site gives a description of a few of the key event commands, as well as a brief description about what they mean. Then, at the bottom there is an example of the key events described used in a code example as well as other key events.
 
-# Key Event Examples
+## Key Event Examples
 
 * [Pygame.KEYDOWN Example - programcreek.com](https://www.programcreek.com/python/example/3674/pygame.KEYDOWN) - This site gives an example of specifically the pygame.KEYDOWN function, and the code commands that work for that function. However, there are other examples as well that use other key event commands.
 
@@ -46,15 +46,9 @@ Here are some more helpful articles about variables, key events, and if statemen
 
 * [Python Conditional Statements - realpython.com](https://realpython.com/python-conditional-statements/) - This site gives descriptions of all the different types of conditional statements, however it starts with just the if statement. Along with the description of an if statement, this site provides an example of code using an if statement.
 
-# If Statement Examples
+## If Statement Examples
 
 * [Python If Conditions with Examples - tutorialsteacher.com](https://www.tutorialsteacher.com/python/python-if-elif) - This site gives a little bit of a description of what if statements are, however there are mainly examples. It shows the use of the if statement in the input area, and then under that, in the output area, it shows you the result of the code commands.
-
-
-
-
-
-
 
 # Next Steps
 
