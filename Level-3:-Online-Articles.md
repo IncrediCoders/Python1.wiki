@@ -12,9 +12,7 @@ Here are some helpful articles about python lists, if-else ladders, and reading 
 
 * [Python Lists - geeksforgeeks.org](https://www.geeksforgeeks.org/python-list/) - This site provides brief descriptions of what lists are and the different functions that it has, then for each function it gives an example. On some of the examples, it breaks down the different parts of the code commands and describes each one of them. 
 
-
-
-# Python List Examples
+## Python List Examples
 
 * [Python Lists with Examples - programiz.com](https://www.programiz.com/python-programming/list) - This site provides an embedded YouTube video that you can watch that will give more examples and definitions on lists and other code commands related to lists. There are also written out examples of lists below the video. 
 
@@ -32,7 +30,7 @@ Here are some helpful articles about python lists, if-else ladders, and reading 
 
 * [If-Else Ladder - web1.eng.famu.fsu.edu](https://web1.eng.famu.fsu.edu/~haik/met.dir/hcpp.dir/notes.dir/cppnotes/node41.html) - This site provides a summary of the different uses for an if-else ladder, as well as a brief definition of what it is, and then there are a view examples of how to write out the code commands for if-else ladders. 
 
-# If-Else Ladder Examples
+## If-Else Ladder Examples
 
 * [If Else Ladder Python Examples - codegrepper.com](https://www.codegrepper.com/code-examples/python/else+if+ladder+in+python) - This page provides an example of an if-else ladder written out in code with the corresponding code commands. While it is a shorter example, it is easier to really track what the if-else ladder does. 
 
@@ -50,7 +48,7 @@ Here are some helpful articles about python lists, if-else ladders, and reading 
 
 * [Python Read Text File - pythontutorial.net](https://www.pythontutorial.net/python-basics/python-read-text-file/) - This site describes the different parts to reading a text file. Then, it gives some coded examples of these parts combined together to ultimately read a file. Then there is a brief summary at the end.
 
-# Reading a File Examples
+## Reading a File Examples
 
 * [Python File Reading Examples - porgramiz.com](https://www.programiz.com/python-programming/file-operation) - This page gives an in depth YouTube video of what reading a file means, as well as some coded examples. There are also written out coded examples below the video with descriptions about each of the parts. 
 
