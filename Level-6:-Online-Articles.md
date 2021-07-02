@@ -17,7 +17,7 @@ Here are some more articles that will help you with collisions, character attack
 
 * [Two-Dimensional Collisions - scipython.com](https://scipython.com/blog/two-dimensional-collisions/) - This site gives an example of a 
 
-* {Detecting Collisions Python - pythonprogramming.net](https://pythonprogramming.net/detecting-collisions-intermediate-python-tutorial/) - This site provides an example of.
+* [Detecting Collisions Python - pythonprogramming.net](https://pythonprogramming.net/detecting-collisions-intermediate-python-tutorial/) - This site provides an example of.
 
 # More About Character Attacks
 
