@@ -21,29 +21,27 @@ Here are some more articles that will help you with collisions, character attack
 
 # More About Character Attacks
 
-* [Moving Your Game Character Around - OpenSource.com](https://opensource.com/article/17/12/game-python-moving-player) - This site goes into detail about the different movements that a sprite or character can do in a Python game. After the description, there is written out code that shows an example of the concept being described in that section. 
+* [Prototyping a Battle System - rmgi.blog](http://rmgi.blog/prototyping-a-simple-battle-system-in-python.html) - This site goes into detail about. 
 
-* [Pygame RPG Tutorial: Player Movement - CodersLegacy](https://coderslegacy.com/python/pygame-rpg-player-movement/) - This site gives a description of how to make your character run, and also how to you events and the "if key is pressed" function. There is also a section about character warping which will not be talked about in this level, but is still interesting to look at.
+* [Python Pokemon Battle - Stack Overflow](https://stackoverflow.com/questions/11706505/python-pokemon-battle-classes-functions) - This site
 
-* [Pygame Tutorial: Basic Movement - TechWithTim](https://www.techwithtim.net/tutorials/game-development-with-python/pygame-tutorial/pygame-tutorial-movement/) - This site starts with a YouTube video that describes the different basic movements of a character. Before describing character movement, it shows you how to install pygame and also open a coding window that will allow you to write your code for this program. There are also coded examples throughout this site showing what certain movements look like. 
+* [Battle a Random Enemy - Stack Exchange](https://codereview.stackexchange.com/questions/60571/battle-a-random-enemy) - This site 
 
-* [Python Game Programming - Programmer Books](https://www.programmer-books.com/wp-content/uploads/2018/07/Python_Game_Programming.pdf) - In Chapter 4. Steering Behaviors, this open-source book shows you how to create fluid movements for characters. This gives you the ability to navigate through the game world.
-
-* [Python: Player Movement - Stack Overflow](https://stackoverflow.com/questions/19896084/python-player-movement) - This page is a question and answer forum for Python code. The question asked is about player movement and keys pressed functions, the answer provides a very thorough description of player movement, and also has a coded example. 
+* [Turn Based Battle Simulator - Stack Exchange](https://codereview.stackexchange.com/questions/94116/turn-based-battle-simulator) - This site
 
 ## Character Attack Examples
 
-* [Snake Game With Pygame - edureka.co](https://www.edureka.co/blog/snake-game-with-pygame/) - This site gives you an example of player movement in a program. Of the sections, the fourth one is going to be actually moving the snake. Take a look through this code to see the different movements that the snake is making. Then, for section seven, see what code commands change the length of the snake. 
+* [Attack Animations - coderslegacy.com](https://coderslegacy.com/python/pygame-rpg-attack-animations/) - This site gives you an example of 
 
-* [Python Pygame Tutorial - coderslegacy.com](https://coderslegacy.com/python/python-pygame-tutorial/) - This site gives you an example of player movement in a program that has a moving background. The code is using a car that is weaving through traffic on the scrolling background. Take a look at the code commands for the movement of the cars.
+* [Collision Detection Player Attacks - redhuli.io](https://redhuli.io/creating-a-game-in-pygame-collision-detection-and-player-attacks/) - This site gives you an example of 
 
-* [Python Platformer: Moving the Player Sprite - Real Python](https://realpython.com/platformer-python-arcade/#moving-the-player-sprite) - This page gives a coded example of player movement. It also displays the screen of the program, and you can see what lines of code do what on the screen. It also gives a description of how to use the "WASD" and "IJKL" keys which are common key presses for player movement. 
+* [RPG Battle System - YouTube](https://www.youtube.com/watch?v=nBtcJdKAkgM) - This video
 
-* [Move with a Sprite Animation - Python Arcade Library](https://www.techwithtim.net/tutorials/game-development-with-python/pygame-tutorial/pygame-tutorial-movement/) - This page starts with a YouTube video describing the different aspects of player movement in animation. Then, below the video, there is written out code with brief descriptions that show how the concepts in the video can be used to write a coded example of a program using player movements. 
+* [Game Characters Attack Speed - YouTube](https://www.youtube.com/watch?v=u12Fqm7lnE0) - This video
 
-* [Build an Asteroids Game - Real Python](https://realpython.com/asteroids-game-python/) - This page provides an example of a program that uses player movement. In this case, you are using an asteroid and a space ship, and controlling the space ship to go around the asteroids. This page will show you how to install pygame, open a new window, and then how to get started on making the program. 
+* [Python Battle Game - replit.com](https://replit.com/talk/share/Battle-Game-Made-With-Python/138258) - This page provides an example of a 
 
-* [Python Arcade Player Movement - ObjectRocket](https://kb.objectrocket.com/postgresql/python-arcade-player-movement-and-postgres-1132) - This site gives you a description of the different key functions and code lines that can be involved in player movement. Then, it describes what they mean and gives a coded example below it to show that meaning written out. 
+* [RPG Game in Python - balau82.wordpress.com](https://balau82.wordpress.com/2010/06/28/simplest-rpg-game-in-python/) - This site gives you a
 
 # More About Character States
 
