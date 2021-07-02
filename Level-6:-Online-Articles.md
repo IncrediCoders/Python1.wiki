@@ -1,1 +1,60 @@
-Level 6: Online Articles
+Here are some more articles that will help you with collisions, character attacks, and character states:
+# Collisions
+
+* [Collision Detection - inventwithpython.com](https://inventwithpython.com/invent4thed/chapter19.html) - This site gives you a description of   
+
+* [Collisions - cocos2d.org](http://python.cocos2d.org/doc/programming_guide/collision.html) - This page gives a brief description of
+
+* [Pygame Collision Detecting - Stack Overflow](https://stackoverflow.com/questions/29640685/how-do-i-detect-collision-in-pygame) - This site 
+
+* [Bouncing Balls Collision Detection - Stack Overflow](https://stackoverflow.com/questions/780169/how-do-i-create-collision-detections-for-my-bouncing-balls) - This site
+
+* [Melee Combat Pygame - stackexchange.com](https://gamedev.stackexchange.com/questions/183752/implementing-melee-combat-in-pygame) - This site
+
+## Collision Examples
+
+* [Collision Detection in Python - codespeedy.com](https://www.codespeedy.com/collision-detection-in-pygame-using-python/) - This site gives you an example of 
+
+* [Two-Dimensional Collisions - scipython.com](https://scipython.com/blog/two-dimensional-collisions/) - This site gives an example of a 
+
+* {Detecting Collisions Python - pythonprogramming.net](https://pythonprogramming.net/detecting-collisions-intermediate-python-tutorial/) - This site provides an example of.
+
+# More About Character Attacks
+
+* [Moving Your Game Character Around - OpenSource.com](https://opensource.com/article/17/12/game-python-moving-player) - This site goes into detail about the different movements that a sprite or character can do in a Python game. After the description, there is written out code that shows an example of the concept being described in that section. 
+
+* [Pygame RPG Tutorial: Player Movement - CodersLegacy](https://coderslegacy.com/python/pygame-rpg-player-movement/) - This site gives a description of how to make your character run, and also how to you events and the "if key is pressed" function. There is also a section about character warping which will not be talked about in this level, but is still interesting to look at.
+
+* [Pygame Tutorial: Basic Movement - TechWithTim](https://www.techwithtim.net/tutorials/game-development-with-python/pygame-tutorial/pygame-tutorial-movement/) - This site starts with a YouTube video that describes the different basic movements of a character. Before describing character movement, it shows you how to install pygame and also open a coding window that will allow you to write your code for this program. There are also coded examples throughout this site showing what certain movements look like. 
+
+* [Python Game Programming - Programmer Books](https://www.programmer-books.com/wp-content/uploads/2018/07/Python_Game_Programming.pdf) - In Chapter 4. Steering Behaviors, this open-source book shows you how to create fluid movements for characters. This gives you the ability to navigate through the game world.
+
+* [Python: Player Movement - Stack Overflow](https://stackoverflow.com/questions/19896084/python-player-movement) - This page is a question and answer forum for Python code. The question asked is about player movement and keys pressed functions, the answer provides a very thorough description of player movement, and also has a coded example. 
+
+## Character Attack Examples
+
+* [Snake Game With Pygame - edureka.co](https://www.edureka.co/blog/snake-game-with-pygame/) - This site gives you an example of player movement in a program. Of the sections, the fourth one is going to be actually moving the snake. Take a look through this code to see the different movements that the snake is making. Then, for section seven, see what code commands change the length of the snake. 
+
+* [Python Pygame Tutorial - coderslegacy.com](https://coderslegacy.com/python/python-pygame-tutorial/) - This site gives you an example of player movement in a program that has a moving background. The code is using a car that is weaving through traffic on the scrolling background. Take a look at the code commands for the movement of the cars.
+
+* [Python Platformer: Moving the Player Sprite - Real Python](https://realpython.com/platformer-python-arcade/#moving-the-player-sprite) - This page gives a coded example of player movement. It also displays the screen of the program, and you can see what lines of code do what on the screen. It also gives a description of how to use the "WASD" and "IJKL" keys which are common key presses for player movement. 
+
+* [Move with a Sprite Animation - Python Arcade Library](https://www.techwithtim.net/tutorials/game-development-with-python/pygame-tutorial/pygame-tutorial-movement/) - This page starts with a YouTube video describing the different aspects of player movement in animation. Then, below the video, there is written out code with brief descriptions that show how the concepts in the video can be used to write a coded example of a program using player movements. 
+
+* [Build an Asteroids Game - Real Python](https://realpython.com/asteroids-game-python/) - This page provides an example of a program that uses player movement. In this case, you are using an asteroid and a space ship, and controlling the space ship to go around the asteroids. This page will show you how to install pygame, open a new window, and then how to get started on making the program. 
+
+* [Python Arcade Player Movement - ObjectRocket](https://kb.objectrocket.com/postgresql/python-arcade-player-movement-and-postgres-1132) - This site gives you a description of the different key functions and code lines that can be involved in player movement. Then, it describes what they mean and gives a coded example below it to show that meaning written out. 
+
+# More About Character States
+
+* [Reading and Writing Files in Python - Guru99](https://www.guru99.com/reading-and-writing-files-in-python.html) - This page gives an in depth description of the many functions that come with files. The main ones that it describes are creating the text file, reading it, writing it, opening it, and then finally appending it.
+
+* [Python Data File Formats - DataFlair](https://data-flair.training/blogs/python-data-file-formats/) - This site gives examples of the different types of files that Python code uses. It goes into detail about CSV, JSON, and XLS files. While all these file types do not necessarily show up in these levels, it is still interesting to see the other file types available. 
+
+* [Python Reading Data Files - AskPython](https://www.askpython.com/python/examples/read-data-files-in-python#:~:text=data%20files%201%20Testing%3A%20Text%20file%20.data%20files,3%20Using%20Pandas%20to%20read%20.%20data%20files) - This page specifically talks about reading files in Python. It gives brief descriptions of the different parts of how to read a file, as well as coded examples of each of theses steps. There is also a section about .data files and binary files.
+
+## Character State Examples
+
+* [Open, Read, and Write Text Files - AdamTheAutomator](https://adamtheautomator.com/python-read-file/#:~:text=Opening%20a%20Text%20File%20with%20Python%201%20Open,in%20your%20home%20directory.%20...%20More%20items...%20) - This site gives an example of both reading, writing and opening text files. It also provides a description and coded examples of how to read, write, and open CSV files, which is another type of file that is commonly used in coding. 
+
+* [Python Programming File Operation - Programiz](https://www.programiz.com/python-programming/file-operation) - This site provides an example of file operation and data files in a YouTube video. It also provides each of the steps, as well as coded examples for both opening and closing a file. There are also other functions of files that have coded examples.
