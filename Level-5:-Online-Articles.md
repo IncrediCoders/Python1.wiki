@@ -85,7 +85,7 @@ In addition to this Online Articles page and the instructions for our Level 5 ch
 
 After you're completely done with Level 5 (did you do the challenges?), then it's time to move on to Level 6! While you read through Level 6 in your book, you can check out the resources from Paul Python, as he teaches you how to build the Boss Battle program:
 
-* [Level 5: Creeper Chase - All Online Resources](https://github.com/CodaKids/Python1/wiki/Level-5:-CreeperChase:-All-Online-Resources)
+* [Level 6: Boss Battle - All Online Resources](https://github.com/CodaKids/Python1/wiki/Level-5:-CreeperChase:-All-Online-Resources)
 
 I hope you had fun learning about the Creeper Chase!
 
