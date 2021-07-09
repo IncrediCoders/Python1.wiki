@@ -14,7 +14,7 @@ Here are some more helpful Online Articles that will explain and show more examp
 
 ## Python Turtle Graphics Examples:
 
-* [Turtle Editor](https://pythonandturtle.com/turtle) - This first example is introducing you to the basic turtle graphic code commands to draw a square. Just click **Run** to run the program. Then, edit the program to see what the code does!
+* [Turtle Editor - Python & Turtle](https://pythonandturtle.com/turtle) - This first example is introducing you to the basic turtle graphic code commands to draw a square. Just click **Run** to run the program. Then, edit the program to see what the code does!
 
 * [Square Spiral Using Python's Turtle - Python For Fun](https://pythonforfun.in/2020/10/06/square-spiral/) - This example is of a square spiral, read over the code, then press the play button to see the code run and the result! Then, you can edit the code and see how the object changes!
 
