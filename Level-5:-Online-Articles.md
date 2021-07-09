@@ -52,7 +52,7 @@ Here are some more articles that will help you with level layout, player movemen
 
 * [Python Reading Data Files - AskPython](https://www.askpython.com/python/examples/read-data-files-in-python#:~:text=data%20files%201%20Testing%3A%20Text%20file%20.data%20files,3%20Using%20Pandas%20to%20read%20.%20data%20files) - This page specifically talks about reading files in Python. It gives brief descriptions of the different parts of how to read a file, as well as coded examples of each of theses steps. There is also a section about .data files and binary files.
 
-## Data Files Examples
+## Data File Examples
 
 * [Open, Read, and Write Text Files - AdamTheAutomator](https://adamtheautomator.com/python-read-file/#:~:text=Opening%20a%20Text%20File%20with%20Python%201%20Open,in%20your%20home%20directory.%20...%20More%20items...%20) - This site gives an example of both reading, writing and opening text files. It also provides a description and coded examples of how to read, write, and open CSV files, which is another type of file that is commonly used in coding. 
 
