@@ -81,7 +81,7 @@ In addition to this Online Articles page and the instructions for our Level 4 ch
 
 After you're completely done with Level 4 (did you do the challenges?), then it's time to move on to Level 5! While you read through Level 5 in your book, you can check out the resources from Intelli-Scents, as she teaches you how to build the Creeper Chase program:
 
-* [Level 5: Creeper Chase - All Online Resources](https://github.com/CodaKids/Python1/wiki/Level-5:-CreeperChase:-All-Online-Resources)
+* [Level 5: Creeper Chase - All Online Resources](https://github.com/CodaKids/Python1/wiki/Level-5:-Creeper-Chase:-All-Online-Resources)
 
 I hope you had fun learning about space wars!
 
