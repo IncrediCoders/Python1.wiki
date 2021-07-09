@@ -22,27 +22,27 @@ Here are some more articles that will help you with collisions, character attack
 
 # More About Character Attacks
 
-* [Prototyping a Battle System - rmgi.blog](http://rmgi.blog/prototyping-a-simple-battle-system-in-python.html) - This site goes into detail about. 
+* [Prototyping a Battle System - rmgi.blog](http://rmgi.blog/prototyping-a-simple-battle-system-in-python.html) - This site goes into detail about the different steps used for prototyping and using that to write a simple battle code program in Python. There are also coded examples of each of the steps after the description of those steps. 
 
-* [Python Pokemon Battle - Stack Overflow](https://stackoverflow.com/questions/11706505/python-pokemon-battle-classes-functions) - This site
+* [Python Pokemon Battle - Stack Overflow](https://stackoverflow.com/questions/11706505/python-pokemon-battle-classes-functions) - This site is a question and answer forum, and the answer to the questions gives a coded example for several Pokemon game features. This includes losing HP in battle and detecting when a player gets to 0 HP.
 
-* [Battle a Random Enemy - Stack Exchange](https://codereview.stackexchange.com/questions/60571/battle-a-random-enemy) - This site 
+* [Battle a Random Enemy - Stack Exchange](https://codereview.stackexchange.com/questions/60571/battle-a-random-enemy) - This site provides an in-depth coded example of how to write code for a random enemy in a battle. There is also a brief description at the beginning and the end that describe what each part means. 
 
-* [Turn Based Battle Simulator - Stack Exchange](https://codereview.stackexchange.com/questions/94116/turn-based-battle-simulator) - This site
+* [Turn Based Battle Simulator - Stack Exchange](https://codereview.stackexchange.com/questions/94116/turn-based-battle-simulator) - This site gives an in-depth example of written out code for a turn based battle simulator. It gives a brief description at the beginning and the end about what each of the parts means to the program. 
 
 ## Character Attack Examples
 
-* [Attack Animations - coderslegacy.com](https://coderslegacy.com/python/pygame-rpg-attack-animations/) - This site gives you an example of 
+* [Attack Animations - coderslegacy.com](https://coderslegacy.com/python/pygame-rpg-attack-animations/) - This site gives you an example of the different types of attack animations that can be used. It provides coded out lines for both attack animations for the person on the right (Player 1) as well as the same thing for the person on the left (Player 2).
 
-* [Collision Detection Player Attacks - redhuli.io](https://redhuli.io/creating-a-game-in-pygame-collision-detection-and-player-attacks/) - This site gives you an example of 
+* [Collision Detection Player Attacks - redhuli.io](https://redhuli.io/creating-a-game-in-pygame-collision-detection-and-player-attacks/) - This site gives you an example of creating a game in Python using pygame collison detection, as well as player attacks. There are all descriptions of each of the parts at the end of the page. 
 
-* [RPG Battle System - YouTube](https://www.youtube.com/watch?v=nBtcJdKAkgM) - This video
+* [RPG Battle System - YouTube](https://www.youtube.com/watch?v=nBtcJdKAkgM) - This YouTube video gives you an in-depth coded example of an RPG battle system which will involve both collisions and character attacks. The main character attacks will be between what the video describes as "character" and what the video describes as "enemy."
 
-* [Game Characters Attack Speed - YouTube](https://www.youtube.com/watch?v=u12Fqm7lnE0) - This video
+* [Game Characters Attack Speed - YouTube](https://www.youtube.com/watch?v=u12Fqm7lnE0) - This is a shorter video that goes into detail on specifically the characters attack speed. It provides several different whiles, as well as a verbal description of the different parts of the program as it is being written out in the video.
 
-* [Python Battle Game - replit.com](https://replit.com/talk/share/Battle-Game-Made-With-Python/138258) - This page provides an example of a 
+* [Python Battle Game - replit.com](https://replit.com/talk/share/Battle-Game-Made-With-Python/138258) - This page provides an example of having a choice of who the character will play. In this program, there is an example for having the character choose who they will attack, and also a coded out example of a random opponent for the character to attack. 
 
-* [RPG Game in Python - balau82.wordpress.com](https://balau82.wordpress.com/2010/06/28/simplest-rpg-game-in-python/) - This site gives you a
+* [RPG Game in Python - balau82.wordpress.com](https://balau82.wordpress.com/2010/06/28/simplest-rpg-game-in-python/) - This site gives takes you step by step on how to build a RPG game in Python. There is a description of what is needed to download python, and then it gives the code for this RPG game that uses character attacks. 
 
 # More About Character States
 
