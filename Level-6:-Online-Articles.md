@@ -46,29 +46,27 @@ Here are some more articles that will help you with collisions, character attack
 
 # More About Character States
 
-* [Python Design Patterns - refactoring.guru](https://refactoring.guru/design-patterns/state/python/example#:~:text=State.%20in%20Python.%20State%20is%20a%20behavioral%20design,these%20classes%2C%20instead%20of%20acting%20on%20its%20own.) - This page gives 
+* [Python Design Patterns - refactoring.guru](https://refactoring.guru/design-patterns/state/python/example#:~:text=State.%20in%20Python.%20State%20is%20a%20behavioral%20design,these%20classes%2C%20instead%20of%20acting%20on%20its%20own.) - This page gives a brief description about what state is, and how it can be used in coding. Then, it provides a written out coded example of what was described. In this conceptual example, this page asks three questions, and throughout the code, each of these questions are uniquely answered and complete the design pattern. 
 
-* [State Design Patterns - refactoring.guru](https://refactoring.guru/design-patterns/state) - This site gives 
+* [State Design Patterns - refactoring.guru](https://refactoring.guru/design-patterns/state) - This site gives several categories of scenarios when using character states. It provides a description and a coded example for things like a possible problem, and the solution for that and also a real world analogy to picture this idea better. 
 
-* [State Machine Patterns - readthedocs.io](https://python-3-patterns-idioms-test.readthedocs.io/en/latest/StateMachine.html) - This page 
+* [State Machine Patterns - readthedocs.io](https://python-3-patterns-idioms-test.readthedocs.io/en/latest/StateMachine.html) - This page goes in-depth specifically about state machines. There are also written out coded examples throughout the page, but it is mainly the description. It also talks about table driven state machines. 
 
-* [Creating a State Machine - python-forum.io](https://python-forum.io/thread-336.html/) - This page
+* [Python Simple State Machine - dev.to](https://dev.to/karn/building-a-simple-state-machine-in-python) - This site describes the process of building a simple state machine in Python. The two main things that it talks about are use cases and how to use state machines, and it also provides coded examples for each of those descriptions. 
 
-* [Python Simple State Machine - dev.to](https://dev.to/karn/building-a-simple-state-machine-in-python) - This site
+* [Finite State Machine - python-course.eu](https://www.python-course.eu/finite_state_machine.php) - This page talks about the finite state machine. It goes into detail about what it means, as well as how it works. It also provides a simple example of use cases and state machines in a diagram going through all the possible scenarios.  
 
-* [Finite State Machine - python-course.eu](https://www.python-course.eu/finite_state_machine.php) - This page 
+* [Python State Machine - pypi.org](https://pypi.org/project/python-statemachine/) - This page provides brief descriptions of several different parts to build and to use state machines. After each description, there is a written out coded example that shows what each part means, and how it would look in actual program. 
 
-* [Python State Machine - pypi.org](https://pypi.org/project/python-statemachine/) - This site
-
-* [Python State Machine Design - Stack Overflow](https://stackoverflow.com/questions/2101961/python-state-machine-design) - This page
+* [Python State Machine Design - Stack Overflow](https://stackoverflow.com/questions/2101961/python-state-machine-design) - This page is a question and answer forum, and the question being asked is how to design a state machine in Python. The answer giving is a written out coded example that describes step by step how to design the state machine. 
 
 ## Character State Examples
 
-* [Python State Machine Example - readthedocs.io](https://python-statemachine.readthedocs.io/en/latest/readme.html) - This site gives an example of 
+* [Python State Machine Example - readthedocs.io](https://python-statemachine.readthedocs.io/en/latest/readme.html) - This site goes step by step through the process of how to write and create a state machine in Python. There are brief descriptions and titles for the section, followed by a written out coded example of what that step looks like.  
 
-* [Writing Code Using State Machines - zeolearn.com](https://www.zeolearn.com/magazine/writing-maintainable-code-using-sate-machines-in-python) - This site provides an example of 
+* [Writing Code Using State Machines - zeolearn.com](https://www.zeolearn.com/magazine/writing-maintainable-code-using-sate-machines-in-python) - This site provides an example of using state machine to write maintainable code. It gives several examples of programs that need the state machines, and it provides a brief description of how the state machine is being used.
 
-* [Python State Machine Documentation - readthedocs.org](https://readthedocs.org/projects/python-statemachine/downloads/pdf/stable/) - This site provides an example of 
+* [Python State Machine Documentation - readthedocs.org](https://readthedocs.org/projects/python-statemachine/downloads/pdf/stable/) - This site provides an very in-depth description of all the different parts to state machines. There are 27 pages, so look at the table of contents and find a few sections of places you are stuck on.
 
 
 # Next Steps
