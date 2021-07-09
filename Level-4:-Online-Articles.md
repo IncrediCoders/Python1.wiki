@@ -1,6 +1,6 @@
 Here are some more Online Articles that will help with Elif, Key Events, and Moving/Rotating Sprites.
 
-# More About Elif
+# More About Elif Statements
 
 * [Python Elif - 365datascience.com](https://365datascience.com/tutorials/python-tutorials/elif-python/) - This site give an in depth description of the definition of elif as well as the different code commands for elif. It also provides coded examples using these code commands, as well as displaying the output of the program.  
 
