@@ -48,7 +48,7 @@ Here are some helpful articles about python lists, if-else ladders, and reading 
 
 * [Python Read Text File - pythontutorial.net](https://www.pythontutorial.net/python-basics/python-read-text-file/) - This site describes the different parts to reading a text file. Then, it gives some coded examples of these parts combined together to ultimately read a file. Then there is a brief summary at the end.
 
-## Reading a File Examples
+## File Reading Examples
 
 * [Python File Reading Examples - porgramiz.com](https://www.programiz.com/python-programming/file-operation) - This page gives an in depth YouTube video of what reading a file means, as well as some coded examples. There are also written out coded examples below the video with descriptions about each of the parts. 
 
