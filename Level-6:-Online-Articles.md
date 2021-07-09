@@ -1,6 +1,6 @@
 Here are some more articles that will help you with collisions, character attacks, and character states:
 
-# Collisions
+# More About Collisions
 
 * [Collision Detection - inventwithpython.com](https://inventwithpython.com/invent4thed/chapter19.html) - This site gives you a description of what collision detection is and the different function that can be used. It also provides a coded example that is written out and it shows an example of the description they just gave.    
 
