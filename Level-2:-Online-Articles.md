@@ -18,7 +18,7 @@ Here are some more helpful articles about variables, key events, and if statemen
 
 * [Python Variables - python-ds.com](https://www.python-ds.com/python-variables) - This site gives you both a simple example of what a variable is and how it is used, and it also gives more complicated examples of real life use for variables. For some of the examples you can change the code and see how that changes what is printed out.
 
-# Key Events
+# More About Key Events
 
 * [Keyboard events - pythonhosted.org](https://pythonhosted.org/pyglet/programming_guide/keyboard_events.html) - This site gives you the different commands that are considered "key events" where a key is pressed. It also goes more in depth than the challenges for this course talking about modifiers and how they interact with key events.
 
@@ -34,7 +34,7 @@ Here are some more helpful articles about variables, key events, and if statemen
 
 * [Pygame.KEYUP Example - programcreek.com](https://www.programcreek.com/python/example/6891/pygame.KEYUP) - This site is the same as the previous link, this one focuses on the pygame.KEYUP command. However, just like the last one, there are other key events that are used as examples throughout the site as well.
 
-# If Statements
+# More About If Statements
 
 * [Python Conditions and If Statements - w3schools.com](https://www.w3schools.com/python/python_conditions.asp) - This site first gives a description of what an if statement is and how it can be used. Then, it gives a few examples of code commands using if statements with the printed out result below it to see what each if statement did.
 
