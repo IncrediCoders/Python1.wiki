@@ -1,23 +1,24 @@
 Here are some more articles that will help you with collisions, character attacks, and character states:
+
 # Collisions
 
-* [Collision Detection - inventwithpython.com](https://inventwithpython.com/invent4thed/chapter19.html) - This site gives you a description of   
+* [Collision Detection - inventwithpython.com](https://inventwithpython.com/invent4thed/chapter19.html) - This site gives you a description of what collision detection is and the different function that can be used. It also provides a coded example that is written out and it shows an example of the description they just gave.    
 
-* [Collisions - cocos2d.org](http://python.cocos2d.org/doc/programming_guide/collision.html) - This page gives a brief description of
+* [Collisions - cocos2d.org](http://python.cocos2d.org/doc/programming_guide/collision.html) - This page gives a description of six categories that relate to collisions, you can click on the different categories and it will scroll down to a description of that category, as well as a written out coded example of that category.
 
-* [Pygame Collision Detecting - Stack Overflow](https://stackoverflow.com/questions/29640685/how-do-i-detect-collision-in-pygame) - This site 
+* [Pygame Collision Detecting - Stack Overflow](https://stackoverflow.com/questions/29640685/how-do-i-detect-collision-in-pygame) - This site answers questions, and this one asks "How do I detect collision in pygame?" The answer given is a written out coded example, as well as a description about the different parts that have to do with collisions. 
 
-* [Bouncing Balls Collision Detection - Stack Overflow](https://stackoverflow.com/questions/780169/how-do-i-create-collision-detections-for-my-bouncing-balls) - This site
+* [Bouncing Balls Collision Detection - Stack Overflow](https://stackoverflow.com/questions/780169/how-do-i-create-collision-detections-for-my-bouncing-balls) - This site is the same as the last, however this questions is more specific to an actual example of where collisions in real life could be written out in code. In this case, the question being asked is how to write code for the collision of bouncing balls. The answer provided is a written out coded example with a description of each of the parts and highlighting the most important parts. 
 
-* [Melee Combat Pygame - stackexchange.com](https://gamedev.stackexchange.com/questions/183752/implementing-melee-combat-in-pygame) - This site
+* [Melee Combat Pygame - stackexchange.com](https://gamedev.stackexchange.com/questions/183752/implementing-melee-combat-in-pygame) - This site is another question and answer forum, and the question asked is about another type of collision which is melee combat. The answer given provides the code for creating a projectile and also how it interacts with other objects. 
 
 ## Collision Examples
 
-* [Collision Detection in Python - codespeedy.com](https://www.codespeedy.com/collision-detection-in-pygame-using-python/) - This site gives you an example of 
+* [Collision Detection in Python - codespeedy.com](https://www.codespeedy.com/collision-detection-in-pygame-using-python/) - This site gives you an example of collision detection specifically in python. There are written out coded examples, as well as windows of the result of code run that displays objects colliding in different ways. 
 
-* [Two-Dimensional Collisions - scipython.com](https://scipython.com/blog/two-dimensional-collisions/) - This site gives an example of a 
+* [Two-Dimensional Collisions - scipython.com](https://scipython.com/blog/two-dimensional-collisions/) - This site gives an example of two-dimensional collisions. Most of the examples are moving pictures that show objects interacting with each other. There is also a brief description of how the collision works and what the code looks like to create that collision. 
 
-* [Detecting Collisions Python - pythonprogramming.net](https://pythonprogramming.net/detecting-collisions-intermediate-python-tutorial/) - This site provides an example of.
+* [Detecting Collisions Python - pythonprogramming.net](https://pythonprogramming.net/detecting-collisions-intermediate-python-tutorial/) - This site starts by giving a video example of detecting collision in Python. Then, there are several written out coded examples that go into detail about the specific parts of collision in Python. 
 
 # More About Character Attacks
 
