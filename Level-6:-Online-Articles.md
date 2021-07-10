@@ -12,6 +12,8 @@ Here are some more articles that will help you with collisions, character attack
 
 * [Melee Combat Pygame - stackexchange.com](https://gamedev.stackexchange.com/questions/183752/implementing-melee-combat-in-pygame) - This site is another question and answer forum, and the question asked is about another type of collision which is melee combat. The answer given provides the code for creating a projectile and also how it interacts with other objects. 
 
+## Collision Videos
+
 ## Collision Examples
 
 * [Collision Detection in Python - codespeedy.com](https://www.codespeedy.com/collision-detection-in-pygame-using-python/) - This site gives you an example of collision detection specifically in python. There are written out coded examples, as well as windows of the result of code run that displays objects colliding in different ways. 
@@ -24,11 +26,13 @@ Here are some more articles that will help you with collisions, character attack
 
 * [Prototyping a Battle System - rmgi.blog](http://rmgi.blog/prototyping-a-simple-battle-system-in-python.html) - This site goes into detail about the different steps used for prototyping and using that to write a simple battle code program in Python. There are also coded examples of each of the steps after the description of those steps. 
 
-* [Python Pokemon Battle - Stack Overflow](https://stackoverflow.com/questions/11706505/python-pokemon-battle-classes-functions) - This site is a question and answer forum, and the answer to the questions gives a coded example for several Pokemon game features. This includes losing HP in battle and detecting when a player gets to 0 HP.
+* [Python Pokémon Battle - Stack Overflow](https://stackoverflow.com/questions/11706505/python-pokemon-battle-classes-functions) - This site is a question and answer forum, and the answer to the questions gives a coded example for several Pokemon game features. This includes losing HP in battle and detecting when a player gets to 0 HP.
 
 * [Battle a Random Enemy - Stack Exchange](https://codereview.stackexchange.com/questions/60571/battle-a-random-enemy) - This site provides an in-depth coded example of how to write code for a random enemy in a battle. There is also a brief description at the beginning and the end that describe what each part means. 
 
 * [Turn Based Battle Simulator - Stack Exchange](https://codereview.stackexchange.com/questions/94116/turn-based-battle-simulator) - This site gives an in-depth example of written out code for a turn based battle simulator. It gives a brief description at the beginning and the end about what each of the parts means to the program. 
+
+## Character Attack Videos
 
 ## Character Attack Examples
 
@@ -60,6 +64,8 @@ Here are some more articles that will help you with collisions, character attack
 
 * [Python State Machine Design - Stack Overflow](https://stackoverflow.com/questions/2101961/python-state-machine-design) - This page is a question and answer forum, and the question being asked is how to design a state machine in Python. The answer giving is a written out coded example that describes step by step how to design the state machine. 
 
+## Character State Videos
+
 ## Character State Examples
 
 * [Python State Machine Example - readthedocs.io](https://python-statemachine.readthedocs.io/en/latest/readme.html) - This site goes step by step through the process of how to write and create a state machine in Python. There are brief descriptions and titles for the section, followed by a written out coded example of what that step looks like.  
@@ -67,7 +73,6 @@ Here are some more articles that will help you with collisions, character attack
 * [Writing Code Using State Machines - zeolearn.com](https://www.zeolearn.com/magazine/writing-maintainable-code-using-sate-machines-in-python) - This site provides an example of using state machine to write maintainable code. It gives several examples of programs that need the state machines, and it provides a brief description of how the state machine is being used.
 
 * [Python State Machine Documentation - readthedocs.org](https://readthedocs.org/projects/python-statemachine/downloads/pdf/stable/) - This site provides an very in-depth description of all the different parts to state machines. There are 27 pages, so look at the table of contents and find a few sections of places you are stuck on.
-
 
 # Next Steps
 
