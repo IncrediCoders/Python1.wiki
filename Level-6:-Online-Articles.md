@@ -34,15 +34,15 @@ Here are some more articles that will help you with collisions, character attack
 
 ## Character Attack Videos
 
+* [RPG Battle System - Valthalin Reuchin](https://www.youtube.com/watch?v=nBtcJdKAkgM) - This YouTube video gives you an in-depth coded example of an RPG battle system which will involve both collisions and character attacks. The main character attacks will be between what the video describes as "character" and what the video describes as "enemy."
+
+* [Game Characters Attack Speed - Reanne Galero](https://www.youtube.com/watch?v=u12Fqm7lnE0) - This is a shorter video that goes into detail on specifically the characters attack speed. It provides several different whiles, as well as a verbal description of the different parts of the program as it is being written out in the video.
+
 ## Character Attack Examples
 
 * [Attack Animations - coderslegacy.com](https://coderslegacy.com/python/pygame-rpg-attack-animations/) - This site gives you an example of the different types of attack animations that can be used. It provides coded out lines for both attack animations for the person on the right (Player 1) as well as the same thing for the person on the left (Player 2).
 
 * [Collision Detection Player Attacks - redhuli.io](https://redhuli.io/creating-a-game-in-pygame-collision-detection-and-player-attacks/) - This site gives you an example of creating a game in Python using pygame collison detection, as well as player attacks. There are all descriptions of each of the parts at the end of the page. 
-
-* [RPG Battle System - YouTube](https://www.youtube.com/watch?v=nBtcJdKAkgM) - This YouTube video gives you an in-depth coded example of an RPG battle system which will involve both collisions and character attacks. The main character attacks will be between what the video describes as "character" and what the video describes as "enemy."
-
-* [Game Characters Attack Speed - YouTube](https://www.youtube.com/watch?v=u12Fqm7lnE0) - This is a shorter video that goes into detail on specifically the characters attack speed. It provides several different whiles, as well as a verbal description of the different parts of the program as it is being written out in the video.
 
 * [Python Battle Game - replit.com](https://replit.com/talk/share/Battle-Game-Made-With-Python/138258) - This page provides an example of having a choice of who the character will play. In this program, there is an example for having the character choose who they will attack, and also a coded out example of a random opponent for the character to attack. 
 
