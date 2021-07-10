@@ -56,7 +56,7 @@ Here are some helpful articles about python lists, if-else ladders, and reading 
 
 # Next Steps
 
-Next, you can take on the two extra challenges to add to your Turtle Map program and learn more! When you're done, you can move on to Level 4, the Class Introductions program!
+Next, you can take on the two extra challenges to add a score to your game and to add a visual feedback effect! When you're done, you can move on to Level 4, the Class Introductions program!
 
 ## Take the Challenges!
 
