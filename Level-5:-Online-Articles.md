@@ -10,6 +10,8 @@ Here are some more articles that will help you with level layout, player movemen
 
 * [Python Game Programming - Programmer Books](https://www.programmer-books.com/wp-content/uploads/2018/07/Python_Game_Programming.pdf) - This is a long document about a complete Python game. You do not have to look through all of it, however, look at the table of contents for areas you are stuck on or curious about, and this site will give a good description of that item. 
 
+## Level Layout Videos
+
 ## Level Layout Examples
 
 * [Pygame Scrolling Background - coderslegacy.com](https://coderslegacy.com/python/pygame-scrolling-background/) - This site gives you an example of level layout in a program. This game has a scrolling background and this site will take you step by step on how to make that scrolling background. They also write out the code for each step and give a final example of all the code commands together to create that scrolling background. 
@@ -24,11 +26,13 @@ Here are some more articles that will help you with level layout, player movemen
 
 * [Pygame RPG Tutorial: Player Movement - CodersLegacy](https://coderslegacy.com/python/pygame-rpg-player-movement/) - This site gives a description of how to make your character run, and also how to you events and the "if key is pressed" function. There is also a section about character warping which will not be talked about in this level, but is still interesting to look at.
 
-* [Pygame Tutorial: Basic Movement - TechWithTim](https://www.techwithtim.net/tutorials/game-development-with-python/pygame-tutorial/pygame-tutorial-movement/) - This site starts with a YouTube video that describes the different basic movements of a character. Before describing character movement, it shows you how to install pygame and also open a coding window that will allow you to write your code for this program. There are also coded examples throughout this site showing what certain movements look like. 
-
 * [Python Game Programming - Programmer Books](https://www.programmer-books.com/wp-content/uploads/2018/07/Python_Game_Programming.pdf) - In Chapter 4. Steering Behaviors, this open-source book shows you how to create fluid movements for characters. This gives you the ability to navigate through the game world.
 
 * [Python: Player Movement - Stack Overflow](https://stackoverflow.com/questions/19896084/python-player-movement) - This page is a question and answer forum for Python code. The question asked is about player movement and keys pressed functions, the answer provides a very thorough description of player movement, and also has a coded example. 
+
+## Player Movement Videos
+
+* [Pygame Tutorial: Basic Movement - TechWithTim](https://www.techwithtim.net/tutorials/game-development-with-python/pygame-tutorial/pygame-tutorial-movement/) - This site starts with a YouTube video that describes the different basic movements of a character. Before describing character movement, it shows you how to install Pygame and also open a coding window that will allow you to write your code for this program. There are also coded examples throughout this site showing what certain movements look like. 
 
 ## Player Movement Examples
 
@@ -51,6 +55,8 @@ Here are some more articles that will help you with level layout, player movemen
 * [Python Data File Formats - DataFlair](https://data-flair.training/blogs/python-data-file-formats/) - This site gives examples of the different types of files that Python code uses. It goes into detail about CSV, JSON, and XLS files. While all these file types do not necessarily show up in these levels, it is still interesting to see the other file types available. 
 
 * [Python Reading Data Files - AskPython](https://www.askpython.com/python/examples/read-data-files-in-python#:~:text=data%20files%201%20Testing%3A%20Text%20file%20.data%20files,3%20Using%20Pandas%20to%20read%20.%20data%20files) - This page specifically talks about reading files in Python. It gives brief descriptions of the different parts of how to read a file, as well as coded examples of each of theses steps. There is also a section about .data files and binary files.
+
+## Data File Videos
 
 ## Data File Examples
 
