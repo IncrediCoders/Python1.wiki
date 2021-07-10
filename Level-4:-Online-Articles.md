@@ -18,6 +18,8 @@ Here are some more Online Articles that will help with Elif, Key Events, and Mov
 
 * [If-Elif-Else Python - datatofish.com](https://datatofish.com/if-elif-else-python/) - This page gives a definition for elif statements, as well as describing the different code commands used for all three of these statements (if, else, and elif). Then, it gives coded examples of elif statements using the correct syntax and describing what the output means. 
 
+## Elif Videos
+
 ## Elif Examples
 
 * [Python Elif - w3schools.com](https://www.w3schools.com/python/gloss_python_elif.asp) - This page starts with a brief description of what an elif statement is. Then, it gives coded examples with varying amounts of lines, as well as the output of the program and a description of the different parts of the program, as well as the meaning of the output. 
@@ -31,6 +33,8 @@ Here are some more Online Articles that will help with Elif, Key Events, and Mov
 * [Keyboard Input Events - coderslegacy.com](https://coderslegacy.com/python/pygame-keyboard-input-events/) - This site gives an in depth description of the different aspects of a key being pressed and the code that can be used to make that command. It also gives examples of code for each of those aspects and how it looks written out. 
 
 * [Pygame Programming - nerdparadise.com](https://nerdparadise.com/programming/pygame/part6) - This site gives a description of a few of the key event commands, as well as a brief description about what they mean. Then, at the bottom there is an example of the key events described used in a code example as well as other key events.
+
+## Key Event Videos
 
 ## Key Event Examples
 
@@ -49,6 +53,8 @@ Here are some more Online Articles that will help with Elif, Key Events, and Mov
 * [Moving Sprites in Python - csteach488.github.io](https://csteach488.github.io/assets/docs/extras/pygame/sprites/sprites-animating-images.pdf) - This page gives an in depth description on the different parts of moving and rotating sprites. It gives examples of written code examples in between definitions that describe each of the parts that were described in the previous definition. 
 
 * [Asteroids Game Python - realpython.com](https://realpython.com/asteroids-game-python/) - This sites starts with a brief description of how to move and rotate a sprite. Then, it gives an example of a coded asteroid game. Not all of the lines are about moving and rotating the sprite, but read through it and see if you can pick out the lines that do relate to moving and rotating the sprite. 
+
+#Moving/Rotating Sprites Videos
 
 ## Moving/Rotating Sprites Examples
 
