@@ -14,6 +14,8 @@ Here are some more helpful articles about variables, key events, and if statemen
 
 * [Variables and Types - Learn Python](https://www.learnpython.org/en/Variables_and_Types) - This site gives a description about what a variable is, and the many ways in can be used in code. It also provides examples of all the different types of variables, and it allows you to change the code and see what changes when the code is run!
 
+## Variable Videos
+
 ## Variable Examples
 
 * [Python Variables - python-ds.com](https://www.python-ds.com/python-variables) - This site gives you both a simple example of what a variable is and how it is used, and it also gives more complicated examples of real life use for variables. For some of the examples you can change the code and see how that changes what is printed out.
