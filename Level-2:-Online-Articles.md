@@ -6,7 +6,7 @@ Here are some more helpful articles about variables, key events, and if statemen
 
 * [Python Variables - GeeksforGeeks](https://www.geeksforgeeks.org/python-variables/) - For this site, be sure to check out the "Rules for creating variables in Python" (near the top). This list is a very handy reference to remember or refer back to. It also comes with some basic examples, where you can try out some code!
 
-* [Python - Variable Types - Tutorialspoint](https://www.tutorialspoint.com/python/python_variable_types.htm) - For this site, although the language is more advanced in this article, it does a great job at thoroughly explaining every detail about Python variables. It also provides examples of code written as well as what that code returns once it is run.
+* [Python: Variable Types - Tutorialspoint](https://www.tutorialspoint.com/python/python_variable_types.htm) - For this site, although the language is more advanced in this article, it does a great job at thoroughly explaining every detail about Python variables. It also provides examples of code written as well as what that code returns once it is run.
 
 * [Python Variables - guru99.com](https://www.guru99.com/variables-in-python.html) - This site provides a description of the many ways that you can write variables, and also describes what it does. It also provides examples of code, pointing out the what each line does and how it interacts with the variable that was created. 
 
