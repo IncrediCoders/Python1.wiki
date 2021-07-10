@@ -1,14 +1,20 @@
 This page will give you helpful resources with more information on creating classes, random functions, and state machines!
 
-# Creating Classes
+# More About Creating Classes
 
-## Creating Classes Examples
+## Class Creation Videos
 
-# Random Functions
+## Class Creation Examples
 
-## Random Functions Examples
+# More About Random Functions
 
-# State Machines
+## Random Function Videos
+
+## Random Function Examples
+
+# More About State Machines
+
+## State Machine Videos
 
 ## State Machine Examples
 
