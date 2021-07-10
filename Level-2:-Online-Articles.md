@@ -32,6 +32,8 @@ Here are some more helpful articles about variables, key events, and if statemen
 
 * [Pygame Programming - nerdparadise.com](https://nerdparadise.com/programming/pygame/part6) - This site gives a description of a few of the key event commands, as well as a brief description about what they mean. Then, at the bottom there is an example of the key events described used in a code example as well as other key events.
 
+## Key Event Videos
+
 ## Key Event Examples
 
 * [Pygame.KEYDOWN Example - programcreek.com](https://www.programcreek.com/python/example/3674/pygame.KEYDOWN) - This site gives an example of specifically the pygame.KEYDOWN function, and the code commands that work for that function. However, there are other examples as well that use other key event commands.
@@ -49,6 +51,8 @@ Here are some more helpful articles about variables, key events, and if statemen
 * [Python If Statement - beginnersbook.com](https://beginnersbook.com/2018/01/python-if-statement-example/) - This site gives a description of what an if statement is, as well as a diagram of how an if statement works, once again using the Boolean commands. Then, it gives you some short examples of how to use if statements. 
 
 * [Python Conditional Statements - realpython.com](https://realpython.com/python-conditional-statements/) - This site gives descriptions of all the different types of conditional statements, however it starts with just the if statement. Along with the description of an if statement, this site provides an example of code using an if statement.
+
+## If Statement Videos
 
 ## If Statement Examples
 
