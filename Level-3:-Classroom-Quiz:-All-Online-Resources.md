@@ -18,7 +18,7 @@ Here are all our Level 3 online resources:
  
 * **[Level 3: Unplugged Activity](https://github.com/CodaKids/Python1/wiki/Level-3:-Unplugged-Activity)** - It's important to get some exercise and to think of coding from a fresh perspective. In today's Unplugged Activity, you're going to get a bunch of people together and practice using if else statements!
 
-* **[Level 3: Rewards](https://github.com/CodaKids/Python1/wiki/Level-3:-Rewards)** - If you're able to complete the class assignment in our book, then we want you to access this page as a reward, in order to see all the exploratory art and backstory for how we created the Classroom Quiz program! You will also receive a digital bow award for completing this level!
+* **[Level 3: Rewards](https://github.com/CodaKids/Python1/wiki/Level-3:-Rewards)** - If you're able to complete the class assignment in our book, then we want you to access this page as a reward, in order to see all the exploratory art and backstory for how we created the Classroom Quiz program! You will also receive a digital Bow Award for completing this level!
  
 
 
