@@ -1,6 +1,6 @@
 Here are some more helpful Online Articles that will explain and show more examples of Turtle Graphics!
 
-# More About Turtle Graphics:
+# More About Turtle Graphics
 
 * [Turtle graphics — Python documentation](https://docs.python.org/3/library/turtle.html) - This site gives a more in depth summary of what turtle graphics are. After the summary, there is a lay out of all the different functions that turtle graphics can do. These categories include Turtle Motion, Pen Control, and Turtle State and a few others with coding commands below them.
 
@@ -12,7 +12,9 @@ Here are some more helpful Online Articles that will explain and show more examp
 
 * [The History of the Logo Turtle - Microsoft Tech Community](https://techcommunity.microsoft.com/t5/small-basic-blog/small-basic-the-history-of-the-logo-turtle/ba-p/337073) - This page explains where the turtle graphics concept came from. It started back in 1948.
 
-## Python Turtle Graphics Examples:
+## Turtle Graphics Videos
+
+## Turtle Graphics Examples
 
 * [Turtle Editor - Python & Turtle](https://pythonandturtle.com/turtle) - This first example is introducing you to the basic turtle graphic code commands to draw a square. Just click **Run** to run the program. Then, edit the program to see what the code does!
 
