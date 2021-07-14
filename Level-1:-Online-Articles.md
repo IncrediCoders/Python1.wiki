@@ -18,7 +18,7 @@ Here are some more helpful Online Articles that will explain and show more examp
 
 * [Python Turtle Graphics #1: Introduction - Tech with Tim ](https://www.youtube.com/watch?v=p7CiFhiTdvY) - This video provides an in-depth description of an example in Python of turtle graphics. This creator uses turtle graphics for unique graphics and it is a good video to watch for both beginner and intermediate level programmers. 
 
-* [Python Turtle Graphics #2: Shapes and Fills - Tech with Tim](https://www.youtube.com/watch?v=KmziL1djFkQ - This video is by the same creator as in the last link, however this time he talks about using turtle graphics for shapes and fills. This example, like the last one, is a good example for both beginner and intermediate level programmers. 
+* [Python Turtle Graphics #2: Shapes and Fills - Tech with Tim](https://www.youtube.com/watch?v=KmziL1djFkQ) - This video is by the same creator as in the last link, however this time he talks about using turtle graphics for shapes and fills. This example, like the last one, is a good example for both beginner and intermediate level programmers. 
 
 * [Python Turtle Graphics: Colors and Lines - Leon Marsden](https://www.youtube.com/watch?v=Y_t038MLvGo) - This video gives a coded example of using turtle graphics to make colors and lines. This creator goes step-by-step and takes time to explain what each step does to the overall program and how it uses turtle graphics. 
 
