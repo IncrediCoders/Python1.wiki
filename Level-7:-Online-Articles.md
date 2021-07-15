@@ -50,11 +50,31 @@ This page will give you helpful resources with more information on creating clas
 
 * [Random Functions in Python - geeksforgeek.org](https://www.geeksforgeeks.org/random-random-function-in-python/) - This site gives a brief description on what the random functions are in Python. Then, it provides several coded examples of the different random functions with descriptions of each part and how they use random functions. 
 
+# More About State Machines
+
+* [State Machine - readthedocs.io](https://python-3-patterns-idioms-test.readthedocs.io/en/latest/StateMachine.html) - 
+
+* [Building a Simple State Machine in Python - dev.to](https://dev.to/karn/building-a-simple-state-machine-in-python) - 
+
+* [Writing Maintainable Code Using State Machines - zeolearn.com](https://www.zeolearn.com/magazine/writing-maintainable-code-using-sate-machines-in-python) -  
+
+* [Finite State Machine - wikipedia.org](https://en.wikipedia.org/wiki/Finite-state_machine) - 
+
+* [Python State Machine Design - stackoverflow.com](https://stackoverflow.com/questions/2101961/python-state-machine-design) - 
+
+## State Machine Videos
+
+* [Finite State Machines - Trevor Payne](https://www.youtube.com/watch?v=E45v2dD3IQU) - 
+
+* [Using Finite State Machines for Pattern Matching - Valhalla Data Systems](https://www.youtube.com/watch?v=UBBArdx2Vn0) -
+
+* [Python Finite State Machines Using Enums - AtiBytes](https://www.youtube.com/watch?v=YfcdfjG4yGE) - 
+
 ## State Machine Examples
 
-* [Python Classes and Objects - w3schools.com](https://www.w3schools.com/python/python_classes.asp) - This site gives a brief description on what a class is in Python. Then, it gives a description with coded examples about how to create a class, create an object, and also how to use the "init" function, and what it means in Python. 
+* [Python State Machine Examples - readthedocs.io](https://python-statemachine.readthedocs.io/en/latest/readme.html) - 
 
-* [Python Classes and Objects - w3schools.com](https://www.w3schools.com/python/python_classes.asp) - This site gives a brief description on what a class is in Python. Then, it gives a description with coded examples about how to create a class, create an object, and also how to use the "init" function, and what it means in Python. 
+* [Simple State Machine - readthedocs.io](https://pysm.readthedocs.io/en/latest/examples.html) - 
 
 # Next Steps
 
