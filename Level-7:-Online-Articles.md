@@ -52,52 +52,51 @@ This page will give you helpful resources with more information on creating clas
 
 # More About State Machines
 
-* [State Machine - readthedocs.io](https://python-3-patterns-idioms-test.readthedocs.io/en/latest/StateMachine.html) - 
+* [State Machine - readthedocs.io](https://python-3-patterns-idioms-test.readthedocs.io/en/latest/StateMachine.html) - This page gives an in depth description of state machines and how they work in Python. It also provides a couple of written out coded examples that use state machines, and it describes each line's meaning.
 
-* [Building a Simple State Machine in Python - dev.to](https://dev.to/karn/building-a-simple-state-machine-in-python) - 
+* [Building a Simple State Machine in Python - dev.to](https://dev.to/karn/building-a-simple-state-machine-in-python) - This page goes into the many different parts of a state machine. It talks about state machines, how to use a state machine, and use cases and provides coded examples for each of these sections. 
 
-* [Writing Maintainable Code Using State Machines - zeolearn.com](https://www.zeolearn.com/magazine/writing-maintainable-code-using-sate-machines-in-python) -  
+* [Writing Maintainable Code Using State Machines - zeolearn.com](https://www.zeolearn.com/magazine/writing-maintainable-code-using-sate-machines-in-python) - This page provides solutions for writing stable backend systems. For each solution, there is a written out coded example that uses the solution and it describes what it means and how it creates that stable backend system. This page also describes pytransitions which is something you do not need to know for this level, but is still interesting to look at. 
 
-* [Finite State Machine - wikipedia.org](https://en.wikipedia.org/wiki/Finite-state_machine) - 
+* [Finite State Machine - wikipedia.org](https://en.wikipedia.org/wiki/Finite-state_machine) - This page goes in depth into finite state machines. There are many different types of state machines, finite being one of them. There are also several other links embedded in the page for key words that will take you to another page specifically about that key word. 
 
-* [Python State Machine Design - stackoverflow.com](https://stackoverflow.com/questions/2101961/python-state-machine-design) - 
+* [Python State Machine Design - stackoverflow.com](https://stackoverflow.com/questions/2101961/python-state-machine-design) - This is a question and answer forum, and the question asked was about building a stable Python state machine. The answer given is an in depth description of a coded example of a solution to the question. 
 
 ## State Machine Videos
 
-* [Finite State Machines - Trevor Payne](https://www.youtube.com/watch?v=E45v2dD3IQU) - 
+* [Finite State Machines - Trevor Payne](https://www.youtube.com/watch?v=E45v2dD3IQU) - This video talks about what a Finite-State Machine (FSM) is, how to plan one out, and how to create two different ones and the reason they are used. There are several coded examples that are shown in this video that help explain these things. 
 
-* [Using Finite State Machines for Pattern Matching - Valhalla Data Systems](https://www.youtube.com/watch?v=UBBArdx2Vn0) -
+* [Using Finite State Machines for Pattern Matching - Valhalla Data Systems](https://www.youtube.com/watch?v=UBBArdx2Vn0) - This video explains the concept of Finite State Machines in detail, and also provided a written out coded example of one. As it goes through each line of code, it describes the relation and connection to the Finite State Machine. 
 
-* [Python Finite State Machines Using Enums - AtiBytes](https://www.youtube.com/watch?v=YfcdfjG4yGE) - 
+* [Python Finite State Machines Using Enums - AtiBytes](https://www.youtube.com/watch?v=YfcdfjG4yGE) - This video shows the step-by-step process on how to build a Finite State Machine in Python. It walks you through the code for this program, describing each part and its connection to the overall program creating the Finite State Machine. 
 
 ## State Machine Examples
 
-* [Python State Machine Examples - readthedocs.io](https://python-statemachine.readthedocs.io/en/latest/readme.html) - 
+* [Python State Machine Examples - readthedocs.io](https://python-statemachine.readthedocs.io/en/latest/readme.html) - This page provides several lines of code that show examples of the different parts of a state machine in Python. There are also brief descriptions in between chunks of code to show how the lines relate to the state machines. 
 
-* [Simple State Machine - readthedocs.io](https://pysm.readthedocs.io/en/latest/examples.html) - 
+* [Simple State Machine - readthedocs.io](https://pysm.readthedocs.io/en/latest/examples.html) - This page is similar to the last one, except this one focuses on simple state machines. There are several lines of code with descriptions of these chunks of code in between describing their connection to the overall simple state machine. 
 
 # Next Steps
 
-Next, you can take on the two extra challenges to chase the Creeper and learn more! When you're done, you can move on to Level 6, the Boss Battle!
-
+Next, you can take on the two extra challenges to build the IncrediCards and learn more! 
 ## Take the Challenges!
 
-1. **[Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-6:-Challenge-1):** In this challenge, you are going to...
+1. **[Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-7:-Challenge-1):** In this challenge, you are going to...
 
-2. **[Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-6:-Challenge-2):** In this second challenge, you are going to...
+2. **[Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-7:-Challenge-2):** In this second challenge, you are going to...
 
 
-## More Level 5 Resources
+## More Level 7 Resources
 
 In addition to this Online Articles page and the instructions for our Level 6 challenges, we also have a Help Page, a Learning Quiz, an Unplugged Activity, and a Rewards article:
 
-* **[Level 6: Help](https://github.com/CodaKids/Python1/wiki/Level-6:-Help)** - This page helps you complete the instructions in the book, in case you get stuck.
+* **[Level 7: Help](https://github.com/CodaKids/Python1/wiki/Level-7:-Help)** - This page helps you complete the instructions in the book, in case you get stuck.
 
-* **[Level 6: Learning Quiz](https://github.com/CodaKids/Python1/wiki/Level-6:-Learning-Quiz)** - I wrote some questions in case you want to quiz yourself about what you learned. Or you can teach others and quiz them!
+* **[Level 7: Learning Quiz](https://github.com/CodaKids/Python1/wiki/Level-7:-Learning-Quiz)** - I wrote some questions in case you want to quiz yourself about what you learned. Or you can teach others and quiz them!
 
-* **[Level 6: Unplugged Activity](https://github.com/CodaKids/Python1/wiki/Level-6:-Unplugged-Activity)** - I wrote this page with more details than what you saw in the book. In this game,
+* **[Level 7: Unplugged Activity](https://github.com/CodaKids/Python1/wiki/Level-7:-Unplugged-Activity)** - I wrote this page with more details than what you saw in the book. In this game,
 
-* **[Level 6: Rewards](https://github.com/CodaKids/Python1/wiki/Level-6:-Rewards)** - If you completed the Boss Battle program that we talked about, then I set up this page to act as a reward. You can see some illustrations of me and learn more about who I am! You'll also find the **WHAT** Award digital download, to show off your accomplishment!
+* **[Level 7: Rewards](https://github.com/CodaKids/Python1/wiki/Level-7:-Rewards)** - If you completed the IncrediCards program that we talked about, then I set up this page to act as a reward. You can see some illustrations of me and learn more about who I am! You'll also find the **WHAT** Award digital download, to show off your accomplishment!
 
 ## Level 7
 
