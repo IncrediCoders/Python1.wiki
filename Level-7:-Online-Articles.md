@@ -2,9 +2,27 @@ This page will give you helpful resources with more information on creating clas
 
 # More About Creating Classes
 
+* [Understanding How Python Class Works - bitdegree.org](https://www.bitdegree.org/learn/python-class) - This site gives a brief definition of what a class in Python is and how it works. Then, it describes each of the steps to create a class in Python and also provides coded examples for each of these steps. 
+
+* [Python Classes and Objects - geeksforgeeks.com](https://www.geeksforgeeks.org/python-classes-and-objects/) - This page provides an in-depth description of what a class is providing coded examples within the definition. Then, it goes into the different parts of classes, and how to build a class, also providing coded examples in each of these steps. 
+
+* [Python Objects and Classes - programiz.com](https://www.programiz.com/python-programming/class) - This site gives a description on the core functionality of objects and classes in Python. It gives both a definition of a class and creating class, as well as, how to create an object in Python with coded examples in each section. 
+
+* [Python Classes - docs.python.org](https://docs.python.org/3/tutorial/classes.html) - This site gives a more in depth summary of classes and the different parts of classes in Python. It goes into detail about names and objects as well as scopes and namespaces, and gives a definition of them, and explains how they are used in Python. 
+
 ## Class Creation Videos
 
+* [Python Classes and Objects - Socratica](https://www.youtube.com/watch?v=apACNr7DC_s) - This video goes into detail about classes in Python and teaches about the essentials of programming with classes in three main ways which are how to initialize them, write methods, and store fields, while providing coded examples for each of them. 
+
+* [Object Oriented Programming Tutorial - Keith Galli](https://www.youtube.com/watch?v=tmY6FEF8f1o) - This video talks about the basics of object oriented programming, defining a class in Python, class methods and finally inheritance and subclasses, also providing examples for each of these things and describing what those examples mean. 
+
+* [Python Classes - edureka!](https://www.youtube.com/watch?v=98YeQpmQeH8) - This video will help you understand Python Classes and Objects with examples. It will also explain the concept of Abstract Classes and Inheritance in Python. The examples it provides are written out coded examples, and it explains what each part of it means. 
+
 ## Class Creation Examples
+
+* [Write a Class in Python - wikihow.com](https://www.wikihow.com/Write-a-Class-in-Python) - This site starts with a brief description of what a class is in Python. Then, it goes into a step-by-step process with a description and coded examples for each of the different steps needed to create a class in Python and what they mean. 
+
+* [Python Classes and Objects - w3schools.com](https://www.w3schools.com/python/python_classes.asp) - This site gives a brief description on what a class is in Python. Then, it gives a description with coded examples about how to create a class, create an object, and also how to use the "init" function, and what it means in Python. 
 
 # More About Random Functions
 
