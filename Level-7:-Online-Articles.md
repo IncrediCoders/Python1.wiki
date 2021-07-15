@@ -26,15 +26,35 @@ This page will give you helpful resources with more information on creating clas
 
 # More About Random Functions
 
+* [Python Random Module - tutorialsteacher.com](https://www.tutorialsteacher.com/python/random-module) - This site gives a brief description on the different ways that you can use the random function in Python. It provides coded examples for generating random floats and integers, and also how to randomly shuffle numbers. 
+
+* [Python Random Functions - tecadmin.net](https://tecadmin.net/what-are-the-python-random-functions/) - This site is a question and answer page, and the question posed is "What are the random functions in Python?" Then, the answer provides a list of the different functions, and then below it coded examples of each of those functions being used. 
+
+* [Random Module - w3schools.com](https://www.w3schools.com/python/module_random.asp) - This site provides all of the different random module functions as a list in a table with a brief description of each of these functions beside it. If you click on the function, it will take you to a page to learn more about that specific function. 
+
+* [Random Number Functions in Python - tutorialspoint.com](https://www.tutorialspoint.com/random-number-functions-in-python#:~:text=Random%20Number%20Functions%20in%20Python%20%20%20,randrange%20%28%20%5Bstart%2C%5D%20stop%202%20more%20rows%20) - This site gives a brief description of the different random functions, listing them and then providing definitions. Then, you can click the arrow next to each function and it will take you to a page with more details on that function. 
+
+* [Generate Pseudo-Random Numbers - docs.python.org](https://docs.python.org/3/library/random.html) - This site gives an in-depth description of the different random functions in Python. It also describes the functions used for the Random class, and also links on some of the words that give more detail on what they mean and how they relate to a random function. 
+
 ## Random Function Videos
+
+* [Python Random Function for Beginners - Arsenio Scott](https://www.youtube.com/watch?v=EmoauTQy_eE) - This video gives a basic description of how to use the random function in Python. It also provides several written out coded examples that show each of the different functions that are used for random classes.
+
+* [How To Build a Random Number Generator In Python - Wild Rice](https://www.youtube.com/watch?v=hntHCFDsJCk) - This video provides a basic example on how to build a random number generator in Python. It describes each of the steps and how they use the random function or support a random function, and in the end it creates a random number generator program. 
+
+* [Python Random Number Generator - Socratica](https://www.youtube.com/watch?v=zWL3z7NMqAs) - This video gives a more complex example on how to create a random number generator. It describes the different parts of the program, and how they use the random functions, and in the end it creates a random number generator program. 
 
 ## Random Function Examples
 
-# More About State Machines
+* [Random Numbers in Python - geeksforgeek.org](https://www.geeksforgeeks.org/random-numbers-in-python/) - This site gives a brief description of the random number operations. Then, it provides several in-depth coded examples of each of the different random functions and it describes the different parts of each example. 
 
-## State Machine Videos
+* [Random Functions in Python - geeksforgeek.org](https://www.geeksforgeeks.org/random-random-function-in-python/) - This site gives a brief description on what the random functions are in Python. Then, it provides several coded examples of the different random functions with descriptions of each part and how they use random functions. 
 
 ## State Machine Examples
+
+* [Python Classes and Objects - w3schools.com](https://www.w3schools.com/python/python_classes.asp) - This site gives a brief description on what a class is in Python. Then, it gives a description with coded examples about how to create a class, create an object, and also how to use the "init" function, and what it means in Python. 
+
+* [Python Classes and Objects - w3schools.com](https://www.w3schools.com/python/python_classes.asp) - This site gives a brief description on what a class is in Python. Then, it gives a description with coded examples about how to create a class, create an object, and also how to use the "init" function, and what it means in Python. 
 
 # Next Steps
 
