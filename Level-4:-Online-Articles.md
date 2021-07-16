@@ -54,7 +54,7 @@ Here are some more Online Articles that will help with Elif, Key Events, and Mov
 
 * [Asteroids Game Python - realpython.com](https://realpython.com/asteroids-game-python/) - This sites starts with a brief description of how to move and rotate a sprite. Then, it gives an example of a coded asteroid game. Not all of the lines are about moving and rotating the sprite, but read through it and see if you can pick out the lines that do relate to moving and rotating the sprite. 
 
-#Moving/Rotating Sprites Videos
+## Moving/Rotating Sprites Videos
 
 ## Moving/Rotating Sprites Examples
 
