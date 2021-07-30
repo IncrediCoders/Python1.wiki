@@ -14,6 +14,16 @@ Here are some helpful articles about python lists, if-else ladders, and reading 
 
 ## Python List Videos
 
+* [Introduction To Lists In Python - CS Dojo](https://www.youtube.com/watch?v=tw7ror9x32s) -
+
+* [Python Lists - Socratica](https://www.youtube.com/watch?v=ohCDWZgNIU0) -
+
+* [List in Python - Telusko](https://www.youtube.com/watch?v=Eaz5e6M8tL4) -
+
+* [How to Use Lists in Python - Programming with Mosh](https://www.youtube.com/watch?v=9OeznAkyQz4) -
+
+* [Python Tutorial: Lists, Tuples, and Sets - Corey Schafer](https://www.youtube.com/watch?v=W8KRzm-HUcc) -
+
 ## Python List Examples
 
 * [Python Lists with Examples - programiz.com](https://www.programiz.com/python-programming/list) - This site provides an embedded YouTube video that you can watch that will give more examples and definitions on lists and other code commands related to lists. There are also written out examples of lists below the video. 
@@ -34,6 +44,16 @@ Here are some helpful articles about python lists, if-else ladders, and reading 
 
 ## If-Else Ladder Videos
 
+* [Python 3 Tutorial: If Else - sentdex](https://www.youtube.com/watch?v=qf0sfRZ0hHc) -
+
+* [Python 3: If Elif Else - sentdex](https://www.youtube.com/watch?v=42MBMSOZgD4) -
+
+* [If Elif Else Statements in Python - Telusko](https://www.youtube.com/watch?v=PqFKRqpHrjw&t=110s) -
+
+* [Python: Nested if statements - Amulya's Academy](https://www.youtube.com/watch?v=FxgdXXjn6B4) -
+
+* [Python Tutorial: Ladder if else - Electrofun](https://www.youtube.com/watch?v=iioHuhMIRR4) -
+
 ## If-Else Ladder Examples
 
 * [If Else Ladder Python Examples - codegrepper.com](https://www.codegrepper.com/code-examples/python/else+if+ladder+in+python) - This page provides an example of an if-else ladder written out in code with the corresponding code commands. While it is a shorter example, it is easier to really track what the if-else ladder does. 
@@ -53,6 +73,18 @@ Here are some helpful articles about python lists, if-else ladders, and reading 
 * [Python Read Text File - pythontutorial.net](https://www.pythontutorial.net/python-basics/python-read-text-file/) - This site describes the different parts to reading a text file. Then, it gives some coded examples of these parts combined together to ultimately read a file. Then there is a brief summary at the end.
 
 ## File Reading Videos
+
+* [Python File Objects: Reading and Writing to Files - Corey Schafer](https://www.youtube.com/watch?v=Uh2ebFW8OYM) -
+
+* [Text Files in Python - Socratica](https://www.youtube.com/watch?v=4mX0uPQFLDU) -
+
+* [Python Tutorial: File handling - Telusko](https://www.youtube.com/watch?v=aequTxAvQq4) -
+
+* [Python Tutorial: Reading/Writing Files - codebasics](https://www.youtube.com/watch?v=YgI94IRXySk) -
+
+* [Python Tutorial: How to Read a Text File - Tech with Tim](https://www.youtube.com/watch?v=0EgSo7hsRWM) -
+
+* [Reading Files in Python - Mike Dane](https://www.youtube.com/watch?v=jC7CPoSDNzE) -
 
 ## File Reading Examples
 
