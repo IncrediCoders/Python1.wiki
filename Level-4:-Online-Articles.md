@@ -58,7 +58,7 @@ Here are some more Online Articles that will help with Elif, Key Events, and Mov
 
 ## Moving/Rotating Sprites Examples
 
-* [Sprite Move Angle - arcade.academy](https://arcade.academy/examples/sprite_move_angle.html) - This site specifically looks at rotating your sprite on or at an angle. It gives you an example of the code commands used to rotate a sprite, as well as move that sprite around. You can run the code and see what each of the commands do for the sprite.
+* [Sprite Move Angle - arcade.academy](https://api.arcade.academy/en/latest/examples/sprite_move_angle.html) - This site specifically looks at rotating your sprite on or at an angle. It gives you an example of the code commands used to rotate a sprite, as well as move that sprite around. You can run the code and see what each of the commands do for the sprite.
 
 # Next Steps
 
