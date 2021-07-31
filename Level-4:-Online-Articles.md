@@ -12,8 +12,6 @@ Here are some more Online Articles that will help with Elif, Key Events, and Mov
 
 * [Python If-Else - tutorialspoint.com](https://www.tutorialspoint.com/python/python_if_else.htm) - This site describes what elif code commands are and how they can be used. Then, it displays diagrams of the process of the elif statements, as well as coded examples that show the diagram being used in an actual program. 
 
-* [Python If-Else - tutorialspoint.com](https://www.tutorialspoint.com/python/python_if_else.htm) - This site describes what elif code commands are and how they can be used. Then, it displays diagrams of the process of the elif statements, as well as coded examples that show the diagram being used in an actual program. 
-
 * [Python If, Elif, Else Statements - pythonforbeginners.com](https://www.pythonforbeginners.com/basics/python-if-elif-else-statement) - This page gives a definition for elif statements, as well as describing how it is used with if and else statements. Then, it gives examples of all three of these statements used together in a coded example.
 
 * [If-Elif-Else Python - datatofish.com](https://datatofish.com/if-elif-else-python/) - This page gives a definition for elif statements, as well as describing the different code commands used for all three of these statements (if, else, and elif). Then, it gives coded examples of elif statements using the correct syntax and describing what the output means. 
@@ -23,6 +21,8 @@ Here are some more Online Articles that will help with Elif, Key Events, and Mov
 ## Elif Examples
 
 * [Python Elif - w3schools.com](https://www.w3schools.com/python/gloss_python_elif.asp) - This page starts with a brief description of what an elif statement is. Then, it gives coded examples with varying amounts of lines, as well as the output of the program and a description of the different parts of the program, as well as the meaning of the output. 
+
+* [Python If-Else - tutorialspoint.com](https://www.tutorialspoint.com/python/python_if_else.htm) - This site describes what elif code commands are and how they can be used. Then, it displays diagrams of the process of the elif statements, as well as multiple coded examples that show the diagram being used in an actual program. 
 
 # More About Key Events
 
