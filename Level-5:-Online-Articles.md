@@ -12,7 +12,7 @@ Here are some more articles that will help you with level layout, player movemen
 
 ## Level Layout Videos
 
-* [Make a 2D Side-Scroller Game - Real Python](https://realpython.com/courses/pygame-primer/) - This site gives an example of a game created used the level layout steps. It is a 2D side scroller game and it provides videos of each of the steps that they did to create the game, allowing you to make or follow along with them as they make the game. 
+* [Make a 2D Side-Scroller Game - Real Python](https://realpython.com/courses/pygame-primer/) - This video series shows you an example of a game created used the level layout steps. It is a 2D side scroller game and it provides videos of each of the steps that they did to create the game, allowing you to make or follow along with them as they make the game. 
 
 ## Level Layout Examples
 
