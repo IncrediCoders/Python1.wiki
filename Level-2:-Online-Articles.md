@@ -16,13 +16,13 @@ Here are some more helpful articles about variables, key events, and if statemen
 
 ## Variable Videos
 
-* [Python Tutorial: What Are Variables? - CS Dojo](https://www.youtube.com/watch?v=Z1Yd7upQsXY) -
+* [Python Tutorial: What Are Variables? - CS Dojo](https://www.youtube.com/watch?v=Z1Yd7upQsXY) - This video talks about how to use the print function to print out the values held in variables. It also provided an example of using variables and printing them out, and the step-by-step process on how to do that in Python. 
 
-* [Python 3 Tutorial: Variables - sentdx](https://www.youtube.com/watch?v=vKqVnr0BEJQ) -
+* [Python 3 Tutorial: Variables - sentdx](https://www.youtube.com/watch?v=vKqVnr0BEJQ) - In this video, he describes that variables act as placeholders for data. They can aid in short hand, as well as with logic, as variables can change, hence their name. He then provides examples of using variables in Python and that process. 
 
-* [Python Variables - Programming with Mosh](https://www.youtube.com/watch?v=cQT33yu9pY8) -
+* [Python Variables - Programming with Mosh](https://www.youtube.com/watch?v=cQT33yu9pY8) - This video talks about what variables are and how to use them in Python. He gives a step-by-step example of the different functions of a variable like assigning a value to it, as well as printing that value and variable out as a part of the output. 
 
-* [Variables in Python - Telusko](https://www.youtube.com/watch?v=TqPzwenhMj0) -
+* [Variables in Python - Telusko](https://www.youtube.com/watch?v=TqPzwenhMj0) - In this video, he described what a variable is, as well as how to use them in Python. Then, he described an example talking about adding a string value to a variable, and also finding the length of that string when it is within the variable. 
 
 ## Variable Examples
 
@@ -42,11 +42,11 @@ Here are some more helpful articles about variables, key events, and if statemen
 
 ## Key Event Videos
 
-* [Python Turtle Graphics: Key Presses & Events - Tech with Tim](https://www.youtube.com/watch?v=hPnZqWSRNZI) -
+* [Python Turtle Graphics: Key Presses & Events - Tech with Tim](https://www.youtube.com/watch?v=hPnZqWSRNZI) - In this video he continues his tutorial on the turtle module in python. The turtle graphics module has built in functionality to listen to events and detect key presses. This allows the ability to move the turtle object via user input and create some interesting shapes.
 
-* [Python GUI keyboard events - Bro Code](https://www.youtube.com/watch?v=Afq9NYuwk2k) -
+* [Python GUI keyboard events - Bro Code](https://www.youtube.com/watch?v=Afq9NYuwk2k) - This video goes more in-depth describing the keyboard events and presses using GUI. He provides a step-by-step example of this process, and how it works specifically in Python. He also described some of the things that will not work while using GUI.
 
-* [Keyboard Event Binding with Python Tkinter - Codemy.com](https://www.youtube.com/watch?v=GLnNPjL1U2g) -
+* [Keyboard Event Binding with Python Tkinter - Codemy.com](https://www.youtube.com/watch?v=GLnNPjL1U2g) - In this video, he describes how to do and write keyboard events using binding with Python in Tkinter. Binding allows us to grab keyboard and mouse events...so mouse clicks (left or right mouse clicks), keyboard presses (Say, if you pressed the q key on your keyboard) and much more.
 
 ## Key Event Examples
 
@@ -70,19 +70,20 @@ Here are some more helpful articles about variables, key events, and if statemen
 
 * [Python Conditional Statements - realpython.com](https://realpython.com/python-conditional-statements/) - This site gives descriptions of all the different types of conditional statements, however it starts with just the if statement. Along with the description of an if statement, this site provides an example of code using an if statement.
 
-* [Python's if statement explained - kodify.net](https://kodify.net/python/if-else/if-statement/) -
+* [Python's if statement explained - kodify.net](https://kodify.net/python/if-else/if-statement/) - This page gives a description of what if statements are and how they are used in Python. Then, it provides written out coded examples of programs using if statements, with a description of each section that uses if statements. 
 
 ## If Statement Videos
 
-* [How to Use If Else Statements in Python - CS Dojo](https://www.youtube.com/watch?v=AWek49wXGzI) -
+* [How to Use If Else Statements in Python - CS Dojo](https://www.youtube.com/watch?v=AWek49wXGzI) - In this video, he describes how to use if statements and if else statements in Python. He also provides coded examples that he goes through and writes out himself that show how to use these statements in a Python program. 
 
-* [Python 3 Tutorial: If Statement - sentdex](https://www.youtube.com/watch?v=4u2ClNCtcgY) -
+* [Python 3 Tutorial: If Statement - sentdex](https://www.youtube.com/watch?v=4u2ClNCtcgY) - In this video, he describes that the if statement is one of the most basic forms of logic that can be introduced into your program. The idea of the if statement is to assess whether something is the case, and, if it is, then to perform the following block of code within the statement.
 
-* [Python: If Elif Else Statements - Programming with Mosh](https://www.youtube.com/watch?v=Zp5MuPOtsSY) -
+* [Python: If Elif Else Statements - Programming with Mosh](https://www.youtube.com/watch?v=Zp5MuPOtsSY) - In this video, he gives an in-depth description on what if-else statements are and how they work in Python. Then, he also provides an example of a program that uses these statements and what each of the parts mean. 
 
-* [If Elif Else Statement in Python - Telusko](https://www.youtube.com/watch?v=PqFKRqpHrjw) -
+* [If Elif Else Statement in Python - Telusko](https://www.youtube.com/watch?v=PqFKRqpHrjw) - This video gives a brief description of the different types of statements used in Python such as If, Elif, and If-Else, and also gave examples of each of these in a Python program. He describes each line and command and how they use these statements. 
 
-* [Python If Statements - Amigoscode](https://www.youtube.com/watch?v=wKQRmXR3jhc) -
+* [Python If Statements - Amigoscode](https://www.youtube.com/watch?v=wKQRmXR3jhc) - In this video you will learn how to work with Python if statements
+and the different command for it. He provides different examples of these statements being used in Python programs, and describes what they mean and what the output will be. 
 
 ## If Statement Examples
 
