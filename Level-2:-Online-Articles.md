@@ -89,7 +89,7 @@ and the different command for it. He provides different examples of these statem
 
 * [Python If Conditions with Examples - tutorialsteacher.com](https://www.tutorialsteacher.com/python/python-if-elif) - This site gives a little bit of a description of what if statements are, however there are mainly examples. It shows the use of the if statement in the input area, and then under that, in the output area, it shows you the result of the code commands.
 
-* [Python: if-statement – thispointer.com](https://thispointer.com/python-if-statement/) -
+* [Python: if-statement – thispointer.com](https://thispointer.com/python-if-statement/) - This site gives a little bit of a description of what if statements are, however there are mainly examples. It shows the use of the if statement in the input area, and then under that, in the output area, it shows you the result of the code commands.
 
 # Next Steps
 
