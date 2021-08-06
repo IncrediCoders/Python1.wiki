@@ -14,15 +14,15 @@ Here are some helpful articles about python lists, if-else ladders, and reading 
 
 ## Python List Videos
 
-* [Introduction To Lists In Python - CS Dojo](https://www.youtube.com/watch?v=tw7ror9x32s) -
+* [Introduction To Lists In Python - CS Dojo](https://www.youtube.com/watch?v=tw7ror9x32s) - This video describes what a list is and how it is used in Python. It also describes how lists compare and contrast to arrays. Then, he gives a coded examples of lists used in a Python program and what the different commands mean. 
 
-* [Python Lists - Socratica](https://www.youtube.com/watch?v=ohCDWZgNIU0) -
+* [Python Lists - Socratica](https://www.youtube.com/watch?v=ohCDWZgNIU0) - In this video, she shows you how to create lists, access elements by index, slice lists, join two lists (concatenation). Also, she talks about sets, dictionaries and tuples in separate videos. Then, she provides coded examples describing each of these terms. 
 
-* [List in Python - Telusko](https://www.youtube.com/watch?v=Eaz5e6M8tL4) -
+* [List in Python - Telusko](https://www.youtube.com/watch?v=Eaz5e6M8tL4) - In this video, he describes what a list is, and how to use it in Python. He also describes string lists and also print values within list. He also provides examples of how to use lists in Python programs and what each of the different commands mean. 
 
-* [How to Use Lists in Python - Programming with Mosh](https://www.youtube.com/watch?v=9OeznAkyQz4) -
+* [How to Use Lists in Python - Programming with Mosh](https://www.youtube.com/watch?v=9OeznAkyQz4) - In this video, he describes lists, sets, tuples, and dictionaries. Then, he provides coded examples of each of these functions and what each of the commands mean. He also describes outputs possible for each of these functions. 
 
-* [Python Tutorial: Lists, Tuples, and Sets - Corey Schafer](https://www.youtube.com/watch?v=W8KRzm-HUcc) -
+* [Python Tutorial: Lists, Tuples, and Sets - Corey Schafer](https://www.youtube.com/watch?v=W8KRzm-HUcc) - In this video, he describes Lists, Tuples, and Sets in Python. He also describes that Lists and Tuples allow us to work with sequential data, and Sets allow us to work with unordered unique values. Then, he provides coded examples of these functions in Python. 
 
 ## Python List Examples
 
@@ -44,15 +44,15 @@ Here are some helpful articles about python lists, if-else ladders, and reading 
 
 ## If-Else Ladder Videos
 
-* [Python 3 Tutorial: If Else - sentdex](https://www.youtube.com/watch?v=qf0sfRZ0hHc) -
+* [Python 3 Tutorial: If Else - sentdex](https://www.youtube.com/watch?v=qf0sfRZ0hHc) - In this video, he describes what if statements are, as well as if-else statements. He also provides detailed coded examples in Python programs of these different statements, and describes what each of the commands mean and the output. 
 
-* [Python 3: If Elif Else - sentdex](https://www.youtube.com/watch?v=42MBMSOZgD4) -
+* [Python 3: If Elif Else - sentdex](https://www.youtube.com/watch?v=42MBMSOZgD4) - In this video, he describes what if and elif statements are, as well as if-else and elif statements. He also provides detailed coded examples in Python programs of these different statements, and describes what each of the commands mean and the output. 
 
-* [If Elif Else Statements in Python - Telusko](https://www.youtube.com/watch?v=PqFKRqpHrjw&t=110s) -
+* [If Elif Else Statements in Python - Telusko](https://www.youtube.com/watch?v=PqFKRqpHrjw&t=110s) - In this video, he gives a definition for If, Elif, and Else statements and how they are used in Python. Then, he gives coded examples of each of these different statements and describes what each command means. 
 
-* [Python: Nested if statements - Amulya's Academy](https://www.youtube.com/watch?v=FxgdXXjn6B4) -
+* [Python: Nested if statements - Amulya's Academy](https://www.youtube.com/watch?v=FxgdXXjn6B4) - In this video, she describes what nested if statements are. She also describes what normal if and if-else statements are to compare to the nested if statements. Then, she provides examples of the nested if statements. 
 
-* [Python Tutorial: Ladder if else - Electrofun](https://www.youtube.com/watch?v=iioHuhMIRR4) -
+* [Python Tutorial: Ladder if else - Electrofun](https://www.youtube.com/watch?v=iioHuhMIRR4) - In this video, he explains how to make Python programs more interactive allowing them to make their own decision depending upon the condition and execute the set of statements to perform a particular task. Then, he provides coded examples of if-else ladders. 
 
 ## If-Else Ladder Examples
 
@@ -74,17 +74,18 @@ Here are some helpful articles about python lists, if-else ladders, and reading 
 
 ## File Reading Videos
 
-* [Python File Objects: Reading and Writing to Files - Corey Schafer](https://www.youtube.com/watch?v=Uh2ebFW8OYM) -
+* [Python File Objects: Reading and Writing to Files - Corey Schafer](https://www.youtube.com/watch?v=Uh2ebFW8OYM) - In this video, he describes how to read and write to files. He describes how to contact with file objects while using Python, and learning how to read and write from them and providing coded examples for them. 
 
-* [Text Files in Python - Socratica](https://www.youtube.com/watch?v=4mX0uPQFLDU) -
+* [Text Files in Python - Socratica](https://www.youtube.com/watch?v=4mX0uPQFLDU) - In this video, she gives a brief description on what text files are and how to use them in Python. She also shows how to read and write text files, and show you several ways to accomplish each task while provided coded examples for each function.
 
-* [Python Tutorial: File handling - Telusko](https://www.youtube.com/watch?v=aequTxAvQq4) -
+* [Python Tutorial: File handling - Telusko](https://www.youtube.com/watch?v=aequTxAvQq4) - In this video he describes what files are, and how to use them, and also how to use variables and how they compare with storing items in files. He also provided examples of how to use text files in a Python program. 
 
-* [Python Tutorial: Reading/Writing Files - codebasics](https://www.youtube.com/watch?v=YgI94IRXySk) -
+* [Python Tutorial: Reading/Writing Files - codebasics](https://www.youtube.com/watch?v=YgI94IRXySk) - In this video, he describes and clarifies about reading/ writing files, how to work with a file, how to open, create and close a file, use of “functions”, “modules” and “flags”. He also provides examples in a Python program. 
 
-* [Python Tutorial: How to Read a Text File - Tech with Tim](https://www.youtube.com/watch?v=0EgSo7hsRWM) -
 
-* [Reading Files in Python - Mike Dane](https://www.youtube.com/watch?v=jC7CPoSDNzE) -
+* [Python Tutorial: How to Read a Text File - Tech with Tim](https://www.youtube.com/watch?v=0EgSo7hsRWM) - In this video, he describes how to read from a text file using python. He then walks through a step-by-step example of how to do these functions in a Python program, and describes what the different function do. 
+
+* [Reading Files in Python - Mike Dane](https://www.youtube.com/watch?v=jC7CPoSDNzE) - This video gives a brief description on how to read files, and also how to store things inside text files. Then, he provides written out coded examples of files and reading those files in a Python program and describes what each command means. 
 
 ## File Reading Examples
 
