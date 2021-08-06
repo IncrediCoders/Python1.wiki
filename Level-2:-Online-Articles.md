@@ -58,9 +58,9 @@ Here are some more helpful articles about variables, key events, and if statemen
 
 * [Python Conditions and If Statements - w3schools.com](https://www.w3schools.com/python/python_conditions.asp) - This site first gives a description of what an if statement is and how it can be used. Then, it gives a few examples of code commands using if statements with the printed out result below it to see what each if statement did.
 
-* [Python If Else With Examples - pythonguides.com](https://pythonguides.com/python-if-else/#:~:text=Python%20if%20statement.%20In%20python%2C%20if%20statement%20is,and%20runs%20the%20code%20if%20it%20is%20true.) -
+* [Python If Else With Examples - pythonguides.com](https://pythonguides.com/python-if-else/#:~:text=Python%20if%20statement.%20In%20python%2C%20if%20statement%20is,and%20runs%20the%20code%20if%20it%20is%20true.) - This page talks about the Python if statement, if-else statement, elif statement, and also the nested if statment. It also provides examples of each of these statements in a Python program. 
 
-* [How to Use the Python if Statement - makeuseof.com](https://www.makeuseof.com/python-if-statement/) -
+* [How to Use the Python if Statement - makeuseof.com](https://www.makeuseof.com/python-if-statement/) - This page provides an in-depth descriptions of the different kind of if statements that can be used in Python programs. It also provides examples of these statements in Python programs and describes each section. 
 
 * [If Statements - anh.cs.luc.edu](http://anh.cs.luc.edu/handsonPythonTutorial/ifstatements.html) - This site gives a description of the different ways that you can use and set up an if statement. For each of these ways that this site describes, it gives a short example of the different types of code where an if statement can be used. 
 
