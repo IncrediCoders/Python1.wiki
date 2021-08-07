@@ -2,7 +2,7 @@ I'm going to cover more details about the Turtle Graphics Unplugged Activity tha
 
 # Unplugged Activity: Turtle Graphics
 
-This Unplugged Activity helps reinforce the lessons we learned about Turtle Graphics. 
+This Unplugged Activity helps reinforce the lessons we learned about Turtle Graphics. You'll review the coding instructions that you give to the turtle, to turn and move forward.
 
 ## Requirements
 
