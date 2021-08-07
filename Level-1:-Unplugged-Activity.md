@@ -22,4 +22,6 @@ Lastly, try and switch roles and go through the same steps!
 
 ## For A Larger Group
 
-If you have a lot of people, break into sets of two people. Have them all play at the same time and compete to see which teams can get to their object first. Tell each set where their destination is (like a piece of furniture). If there are many groups of two playing at the same time, you should make the starting point and ending points different for some, so they don't all end up bumping into each other too often. However, you need to make sure the distances are very similar (from the starting point to the ending point, for each pair), so that it's fair!
+If you have a lot of people, break into sets of two people. Have them all play at the same time and compete to see which teams can get to their object first. Tell each set where their destination is (like a piece of furniture). 
+
+If there are many groups of two playing at the same time, you should make the starting point and ending points different for some, so they don't all end up bumping into each other too often. However, you need to make sure the distances are very similar (from the starting point to the ending point, for each pair), so that it's fair!
