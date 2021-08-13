@@ -12,7 +12,13 @@ Here are some more articles that will help you with level layout, player movemen
 
 ## Level Layout Videos
 
-* [Make a 2D Side-Scroller Game - Real Python](https://realpython.com/courses/pygame-primer/) - This video series shows you an example of a game created used the level layout steps. It is a 2D side scroller game and it provides videos of each of the steps that they did to create the game, allowing you to make or follow along with them as they make the game. 
+* [Make a 2D Side-Scroller Game - Real Python](https://realpython.com/courses/pygame-primer/) - This video series shows you an example of a game created used the level layout steps. It is a 2D side scroller game and it provides videos of each of the steps that they did to create the game, allowing you to make or follow along with them as they make the game.
+
+* [Adding a Background Image - buildwithpython](https://www.youtube.com/watch?v=dGwmmBBMlKs) - 
+
+* [Scrolling with Python - TokyoEdtech](https://www.youtube.com/watch?v=Mibd0ytnPN8) - 
+
+* [Flappy Bird Beginner Tutorial - CodingWithRUss](https://www.youtube.com/watch?v=GiUGVOqqCKg) -
 
 ## Level Layout Examples
 
@@ -33,6 +39,10 @@ Here are some more articles that will help you with level layout, player movemen
 ## Player Movement Videos
 
 * [Pygame Tutorial: Basic Movement - TechWithTim](https://www.techwithtim.net/tutorials/game-development-with-python/pygame-tutorial/pygame-tutorial-movement/) - This site starts with a YouTube video that describes the different basic movements of a character. Before describing character movement, it shows you how to install Pygame and also open a coding window that will allow you to write your code for this program. There are also coded examples throughout this site showing what certain movements look like. 
+
+* [Animations with Sprites - ClearCode](https://www.youtube.com/watch?v=MYaxPa_eZS0) - 
+
+* [Character Animations and Sprites - TechWithTim](https://www.youtube.com/watch?v=UdsNBIzsmlI) - 
 
 ## Player Movement Examples
 
@@ -57,6 +67,16 @@ Here are some more articles that will help you with level layout, player movemen
 * [Python Reading Data Files - AskPython](https://www.askpython.com/python/examples/read-data-files-in-python#:~:text=data%20files%201%20Testing%3A%20Text%20file%20.data%20files,3%20Using%20Pandas%20to%20read%20.%20data%20files) - This page specifically talks about reading files in Python. It gives brief descriptions of the different parts of how to read a file, as well as coded examples of each of theses steps. There is also a section about .data files and binary files.
 
 ## Data File Videos
+
+* [Reading/Writing Files - codebasics](https://www.youtube.com/watch?v=YgI94IRXySk&t=32s) - 
+
+* [Python Reading Files - Mike Dane](https://www.youtube.com/watch?v=jC7CPoSDNzE&t=33s) - 
+
+* [Text Files in Python - Socratica](https://www.youtube.com/watch?v=4mX0uPQFLDU&t=56s) - 
+
+* [Reading and Writing to Files - Corey Schafer](https://www.youtube.com/watch?v=Uh2ebFW8OYM) -
+
+* [File Handling - Telusko](https://www.youtube.com/watch?v=aequTxAvQq4&t=54s) - 
 
 ## Data File Examples
 
