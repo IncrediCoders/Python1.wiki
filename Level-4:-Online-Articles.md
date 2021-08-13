@@ -18,6 +18,12 @@ Here are some more Online Articles that will help with Elif, Key Events, and Mov
 
 ## Elif Videos
 
+* [Python 3: If Elif Else - sentdex](https://www.youtube.com/watch?v=42MBMSOZgD4) - In this video, he describes what if and elif statements are, as well as if-else and elif statements. He also provides detailed coded examples in Python programs of these different statements, and describes what each of the commands mean and the output. 
+
+* [If Elif Else Statements in Python - Telusko](https://www.youtube.com/watch?v=PqFKRqpHrjw&t=110s) - In this video, he gives a definition for If, Elif, and Else statements and how they are used in Python. Then, he gives coded examples of each of these different statements and describes what each command means. 
+
+* [If/Elif/Else Tutorial - TechWithTim](https://www.youtube.com/watch?v=vA4r_MPRNsg) - In this video, he describes how to  use the if, elif and else keywords in python make decisions. He then provides written out coded examples of each of these three statements, describing what each of the steps mean in the overall program.
+
 ## Elif Examples
 
 * [Python Elif - w3schools.com](https://www.w3schools.com/python/gloss_python_elif.asp) - This page starts with a brief description of what an elif statement is. Then, it gives coded examples with varying amounts of lines, as well as the output of the program and a description of the different parts of the program, as well as the meaning of the output. 
@@ -35,6 +41,14 @@ Here are some more Online Articles that will help with Elif, Key Events, and Mov
 * [Pygame Programming - nerdparadise.com](https://nerdparadise.com/programming/pygame/part6) - This site gives a description of a few of the key event commands, as well as a brief description about what they mean. Then, at the bottom there is an example of the key events described used in a code example as well as other key events.
 
 ## Key Event Videos
+
+* [Keyboard Event Binding - Codemy.com](https://www.youtube.com/watch?v=GLnNPjL1U2g&t=120s) - In this video, he explains that binding allows us to grab keyboard and mouse events. Then, he shows how to do keyboard event binding using written out coded examples that he takes step by step and explains what each part means. 
+
+* [Python GUI Keyboard Events - BroCode](https://www.youtube.com/watch?v=Afq9NYuwk2k&t=35s) - In this video, he gives a basic tutorial for Python key bind events using tkinter and also GUI. He then provides examples using tkinter of keyboard events, and describes what each of the steps of the process does to the overall program. 
+
+* [Python Keyboard Press and Events - TechWithTim](https://www.youtube.com/watch?v=hPnZqWSRNZI&t=47s) - In this video, he uses turtle graphics to make statements for keyboard presses. He then describes that the turtle graphics module has built in functionality to listen to events and detect key presses and he shows examples of this in a Python program.
+
+* [Python Detect Keypresses - CoderGautam](https://www.youtube.com/watch?v=InBr_Kh4a5Y&t=34s) - This video describes an easier way to detect key presses in Python. He also describes how to use the "keyboard" module, and provides examples of these different concepts in an actual written coded example using Python code. 
 
 ## Key Event Examples
 
@@ -56,9 +70,19 @@ Here are some more Online Articles that will help with Elif, Key Events, and Mov
 
 ## Moving/Rotating Sprites Videos
 
+* [Move a Sprite - GiovanniPythno](https://www.youtube.com/watch?v=1v-YoAH8ZnY) - IN this video, he provides several examples on how to move your sprite in Python. He describes both the directions and the angle commands that can be used, and provides written out coded examples of several of these commands and show what they do to the sprite.   
+
+* [Rotating Sprites - ClearCode](https://www.youtube.com/watch?v=eGsMMpAglIg) - In this video, he mainly describes how to rotate and object or image in pygame. He then takes an image of Pikachu and uses both pygame.transform.rotate and pygame.transform.rotozoom to rotate it around its own center using those pygame functions.
+
+* [Rotating Player Sprite - KidCanCode](https://www.youtube.com/watch?v=5M_-cJP5rk8) - In this video, he shows how to implement rotation for the player sprite, and also handle how this affects our wall collision code. He then shows coded examples of these concepts, showing step by step what certain commands do to the overall program. 
+
+* [Centering Images and Clean Rotation - DaFluffyPotato](https://www.youtube.com/watch?v=_TU6BEyBieE) - In this video, he explains that centering is how you get clean rotations in pygame with the weird image resizing pygame does when you rotate an image. He says that in general, centering is useful for a bunch of stuff.
+
 ## Moving/Rotating Sprites Examples
 
 * [Sprite Move Angle - arcade.academy](https://api.arcade.academy/en/latest/examples/sprite_move_angle.html) - This site specifically looks at rotating your sprite on or at an angle. It gives you an example of the code commands used to rotate a sprite, as well as move that sprite around. You can run the code and see what each of the commands do for the sprite.
+
+* [Sprite Collect Rotating- api.aracade.academy](https://api.arcade.academy/en/latest/examples/sprite_collect_rotating.html) - This site give shows a full program on how to move and rotate sprites. There is the written out code of the program at the bottom, and the top graphic displays what the code does to the program. 
 
 # Next Steps
 
