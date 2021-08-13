@@ -14,6 +14,16 @@ Here are some more articles that will help you with collisions, character attack
 
 ## Collision Videos
 
+* [Collisions Between Static and Moving Objects - ClearCode](https://www.youtube.com/watch?v=1_H7InPMjaY) - 
+
+* [Collisions in Pygame - CodeBucket](https://www.youtube.com/watch?v=6LF4k-uc75c) -
+
+* [Python Collision Detection - TokyoEdtech](https://www.youtube.com/watch?v=bFURdsszto0) - 
+
+* [Collision Detection - Kathie Quick](https://www.youtube.com/watch?v=_flFVAtmkoQ) - 
+
+* [Collision and Hit Boxes - TechWithTim](https://www.youtube.com/watch?v=1aGuhUFwvXA) - 
+
 ## Collision Examples
 
 * [Collision Detection in Python - codespeedy.com](https://www.codespeedy.com/collision-detection-in-pygame-using-python/) - This site gives you an example of collision detection specifically in python. There are written out coded examples, as well as windows of the result of code run that displays objects colliding in different ways. 
@@ -65,6 +75,10 @@ Here are some more articles that will help you with collisions, character attack
 * [Python State Machine Design - Stack Overflow](https://stackoverflow.com/questions/2101961/python-state-machine-design) - This page is a question and answer forum, and the question being asked is how to design a state machine in Python. The answer giving is a written out coded example that describes step by step how to design the state machine. 
 
 ## Character State Videos
+
+* [Pygame State Machine - incompetent_ian](https://www.youtube.com/watch?v=PZTqfag3T7M) -
+
+* [Splash Screen and Game Over Coding - TokyoEdtech](https://www.youtube.com/watch?v=Wk37sCX5xTY) -
 
 ## Character State Examples
 
