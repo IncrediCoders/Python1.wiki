@@ -14,11 +14,11 @@ Here are some more articles that will help you with level layout, player movemen
 
 * [Make a 2D Side-Scroller Game - Real Python](https://realpython.com/courses/pygame-primer/) - This video series shows you an example of a game created used the level layout steps. It is a 2D side scroller game and it provides videos of each of the steps that they did to create the game, allowing you to make or follow along with them as they make the game.
 
-* [Adding a Background Image - buildwithpython](https://www.youtube.com/watch?v=dGwmmBBMlKs) - 
+* [Adding a Background Image - buildwithpython](https://www.youtube.com/watch?v=dGwmmBBMlKs) - In this video, the creator describes what a background image is, and how to upload one to a Python program. Then, he uses and existing game that he created through pygame and inserts a background image into that program. 
 
-* [Scrolling with Python - TokyoEdtech](https://www.youtube.com/watch?v=Mibd0ytnPN8) - 
+* [Scrolling with Python - TokyoEdtech](https://www.youtube.com/watch?v=Mibd0ytnPN8) - In this video, the creator describes what a scrolling background is and how to use it in Python. Then, he writes out a written coded examples and incorporates the scrolling background into that program and describing the steps that change what the scrolling background does.
 
-* [Flappy Bird Beginner Tutorial - CodingWithRUss](https://www.youtube.com/watch?v=GiUGVOqqCKg) -
+* [Flappy Bird Beginner Tutorial - CodingWithRUss](https://www.youtube.com/watch?v=GiUGVOqqCKg) - In this video, he creates a Flappy Bird game using code and then he goes step by step on how to incorporate each command to make this program. He puts an emphasis on the background and how to get the background to follow the bird as it travels across the screen. 
 
 ## Level Layout Examples
 
@@ -40,9 +40,9 @@ Here are some more articles that will help you with level layout, player movemen
 
 * [Pygame Tutorial: Basic Movement - TechWithTim](https://www.techwithtim.net/tutorials/game-development-with-python/pygame-tutorial/pygame-tutorial-movement/) - This site starts with a YouTube video that describes the different basic movements of a character. Before describing character movement, it shows you how to install Pygame and also open a coding window that will allow you to write your code for this program. There are also coded examples throughout this site showing what certain movements look like. 
 
-* [Animations with Sprites - ClearCode](https://www.youtube.com/watch?v=MYaxPa_eZS0) - 
+* [Animations with Sprites - ClearCode](https://www.youtube.com/watch?v=MYaxPa_eZS0) - In this video, he describes how to use sprites to create an animation on a button press and also how to control the speed of the animation, all happening in the Python module Pygame. He goes step by step describing each command and animation.
 
-* [Character Animations and Sprites - TechWithTim](https://www.youtube.com/watch?v=UdsNBIzsmlI) - 
+* [Character Animations and Sprites - TechWithTim](https://www.youtube.com/watch?v=UdsNBIzsmlI) - In this video, he describes how to use sprites and images in pygame and how to import images into aprogram and how to use them to animate a character while walking, running and jumping using the module pygame.
 
 ## Player Movement Examples
 
@@ -68,15 +68,15 @@ Here are some more articles that will help you with level layout, player movemen
 
 ## Data File Videos
 
-* [Reading/Writing Files - codebasics](https://www.youtube.com/watch?v=YgI94IRXySk&t=32s) - 
+* [Reading/Writing Files - codebasics](https://www.youtube.com/watch?v=YgI94IRXySk&t=32s) - In this video, he uses Python programming to clarify about reading and writing files, and how to work with a file, how to open, create and close a file, use of “functions”, “modules” and “flags” and shows an example of each of these concepts.
 
-* [Python Reading Files - Mike Dane](https://www.youtube.com/watch?v=jC7CPoSDNzE&t=33s) - 
+* [Python Reading Files - Mike Dane](https://www.youtube.com/watch?v=jC7CPoSDNzE&t=33s) - In this video, he describes how to read files in Python. He then creates a written out coded example in a Python program and shows each of the different steps of reading a file, as well as the file types that can be incorporated into the reading file command. 
 
-* [Text Files in Python - Socratica](https://www.youtube.com/watch?v=4mX0uPQFLDU&t=56s) - 
+* [Text Files in Python - Socratica](https://www.youtube.com/watch?v=4mX0uPQFLDU&t=56s) - In this video, she describes how to read and write text files in Python. She first describes what a text file is, and how to incorporate it into the Python program, then she creates a written out coded example that includes reading and writing files. 
 
-* [Reading and Writing to Files - Corey Schafer](https://www.youtube.com/watch?v=Uh2ebFW8OYM) -
+* [Reading and Writing to Files - Corey Schafer](https://www.youtube.com/watch?v=Uh2ebFW8OYM) - In this video, he describes how to read and write to files. You will likely come into contact with file objects at some point while using Python, so knowing how to read and write from them is extremely important.
 
-* [File Handling - Telusko](https://www.youtube.com/watch?v=aequTxAvQq4&t=54s) - 
+* [File Handling - Telusko](https://www.youtube.com/watch?v=aequTxAvQq4&t=54s) - In this video, he describes how to do file handling in Python which incorporates all of the elements of files like reading and writing in Python. He then provides a written out coded example showing each of these concepts and how they are used. 
 
 ## Data File Examples
 
