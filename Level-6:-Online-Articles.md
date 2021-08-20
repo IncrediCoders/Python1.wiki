@@ -14,15 +14,15 @@ Here are some more articles that will help you with collisions, character attack
 
 ## Collision Videos
 
-* [Collisions Between Static and Moving Objects - ClearCode](https://www.youtube.com/watch?v=1_H7InPMjaY) - 
+* [Collisions Between Static and Moving Objects - ClearCode](https://www.youtube.com/watch?v=1_H7InPMjaY) - In this video, he describes how to calculate collisions between static and moving objects by using rectangles and colliderect and collide point in python and pygame using a written out coded example program in Python.
 
-* [Collisions in Pygame - CodeBucket](https://www.youtube.com/watch?v=6LF4k-uc75c) -
+* [Collisions in Pygame - CodeBucket](https://www.youtube.com/watch?v=6LF4k-uc75c) - In this video, he describes how collision work in Python using pygame and the different commands used. Then, he provides a written out coded example of how to use these commands in a program and what they mean for the overall program. 
 
-* [Python Collision Detection - TokyoEdtech](https://www.youtube.com/watch?v=bFURdsszto0) - 
+* [Python Collision Detection - TokyoEdtech](https://www.youtube.com/watch?v=bFURdsszto0) - In this video, he describes the basic concepts behind collision detection, four different types of collision detection, and how to code three of them using written out coded examples that he created and describing what each command means.
 
-* [Collision Detection - Kathie Quick](https://www.youtube.com/watch?v=_flFVAtmkoQ) - 
+* [Collision Detection - Kathie Quick](https://www.youtube.com/watch?v=_flFVAtmkoQ) - In this video, she describes how to add a second image to the canvas and learn about boundary boxes to detect collision between the two images. The collision has to do with the alien, and the different commands that change the collision with the aliens. 
 
-* [Collision and Hit Boxes - TechWithTim](https://www.youtube.com/watch?v=1aGuhUFwvXA) - 
+* [Collision and Hit Boxes - TechWithTim](https://www.youtube.com/watch?v=1aGuhUFwvXA) - In this video, he describes how to check if two objects are colliding and testing if the projectile shot from the character enters the hit box of our enemy and he does all of this in python 3 using the module pygame. 
 
 ## Collision Examples
 
@@ -76,9 +76,9 @@ Here are some more articles that will help you with collisions, character attack
 
 ## Character State Videos
 
-* [Pygame State Machine - incompetent_ian](https://www.youtube.com/watch?v=PZTqfag3T7M) -
+* [Pygame State Machine - incompetent_ian](https://www.youtube.com/watch?v=PZTqfag3T7M) - In this video, he describes how to set up a basic state machine using pygame, and also the game development framework for Python using written out coded examples in a program and describing what each of the state machine commands does to the overall program.
 
-* [Splash Screen and Game Over Coding - TokyoEdtech](https://www.youtube.com/watch?v=Wk37sCX5xTY) -
+* [Splash Screen and Game Over Coding - TokyoEdtech](https://www.youtube.com/watch?v=Wk37sCX5xTY) - In this video, he describes how to create a splash screen and a end screen for a program and he writes out a coded example using Python to shows the step-by-step process for writing out of these concepts and what they mean.
 
 ## Character State Examples
 
