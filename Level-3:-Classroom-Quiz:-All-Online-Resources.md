@@ -14,7 +14,7 @@ Here are all our Level 3 online resources:
 
 * **[Level 3: Online Articles](https://github.com/CodaKids/Python1/wiki/Level-3:-Online-Articles)** - I provided a list of articles that will you learn more about our assignment's core concepts.
 
-* **[Level 3: Learning Quiz](https://github.com/CodaKids/Python1/wiki/Level-3:-Learning-Quiz)** - These questions are for a quiz you can take that will tell us what you've learned from today's assignment.
+* **[Level 3: Learning Quiz](https://github.com/CodaKids/Python1/wiki/Level-3:-Learning-Quiz)** - These questions are for a quiz you can take that will tell us what you've learned from today's assignment. You'll find the answers to the quiz in the Level 3 Solutions folder.
  
 * **[Level 3: Unplugged Activity](https://github.com/CodaKids/Python1/wiki/Level-3:-Unplugged-Activity)** - It's important to get some exercise and to think of coding from a fresh perspective. In today's Unplugged Activity, you're going to get a bunch of people together and practice using if else statements!
 
