@@ -1,5 +1,7 @@
 I prepared some questions to check what you learned!
 
+# Level 2 Quiz Questions
+
 1. What are variables and what are 2 examples of variables?
 
 2. What do the variables `current_character` and `current_text` represent in the challenge program?
