@@ -157,7 +157,7 @@ On Line 50, _`#This line stops the window from closing once we make it to the en
 
 On Line 51, you write the code that accomplishes this goal. As a result, you would write, _`turtle.done()`_.
 
-If you are running into issues, make sure that Lines 24-47 are all tabbed!
+If you are running into issues, make sure that Lines 24-47 are all tabbed (indented to the right)!
 
 Congratulations! You have made it to the house and back five times!
 
