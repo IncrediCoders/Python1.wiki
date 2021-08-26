@@ -1,4 +1,16 @@
-Here are some more Online Articles that will help with Elif, Key Events, and Moving/Rotating Sprites.
+Here are some more Online Articles that will help with Elif, Key Events, and Moving/Rotating Sprites. You can skip down to these sections on the page:
+
+* [More About Elif Statements](https://github.com/CodaKids/Python1/wiki/Level-4:-Online-Articles#more-about-elif-statements)
+  * [Elif Videos](https://github.com/CodaKids/Python1/wiki/Level-4:-Online-Articles#elif-videos)
+  * [Elif Examples](https://github.com/CodaKids/Python1/wiki/Level-4:-Online-Articles#elif-examples)
+
+* [More About Key Events](https://github.com/CodaKids/Python1/wiki/Level-4:-Online-Articles#more-about-key-events)
+  * [Key Events Videos](https://github.com/CodaKids/Python1/wiki/Level-4:-Online-Articles#key-event-videos)
+  * [Key Events Examples](https://github.com/CodaKids/Python1/wiki/Level-4:-Online-Articles#key-event-examples)
+
+* [More About Moving/Rotating Sprites](https://github.com/CodaKids/Python1/wiki/Level-4:-Online-Articles#more-about-movingrotating-sprites)
+  * [Moving/Rotating Sprites Videos](https://github.com/CodaKids/Python1/wiki/Level-4:-Online-Articles#movingrotating-sprites-videos)
+  * [Moving/Rotating Sprites Examples](https://github.com/CodaKids/Python1/wiki/Level-4:-Online-Articles#movingrotating-sprites-examples)
 
 # More About Elif Statements
 
