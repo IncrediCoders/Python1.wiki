@@ -1,4 +1,16 @@
-This page will give you helpful resources with more information on creating classes, random functions, and state machines!
+This page will give you helpful resources with more information on creating classes, random functions, and state machines! You can skip down to these sections on the page:
+
+* [More About Creating Classes](https://github.com/CodaKids/Python1/wiki/Level-7:-Online-Articles#more-about-creating-classes)
+  * [Creating Classes Videos](https://github.com/CodaKids/Python1/wiki/Level-7:-Online-Articles#class-creation-videos)
+  * [Creating Classes Examples](https://github.com/CodaKids/Python1/wiki/Level-7:-Online-Articles#class-creation-examples)
+
+* [More About Random Functions](https://github.com/CodaKids/Python1/wiki/Level-7:-Online-Articles#more-about-random-functions)
+  * [Random Functions Videos](https://github.com/CodaKids/Python1/wiki/Level-7:-Online-Articles#random-function-videos)
+  * [Random Functions Examples](https://github.com/CodaKids/Python1/wiki/Level-7:-Online-Articles#random-function-examples)
+
+* [More About State Machines](https://github.com/CodaKids/Python1/wiki/Level-7:-Online-Articles#more-about-state-machines)
+  * [State Machines Videos](https://github.com/CodaKids/Python1/wiki/Level-7:-Online-Articles#state-machine-videos)
+  * [State Machines Examples](https://github.com/CodaKids/Python1/wiki/Level-7:-Online-Articles#state-machine-examples)
 
 # More About Creating Classes
 
