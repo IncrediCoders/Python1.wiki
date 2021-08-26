@@ -9,7 +9,7 @@ Here are some more helpful articles about variables, key events, and if statemen
   * [Key Events Examples](https://github.com/CodaKids/Python1/wiki/Level-2:-Online-Articles#key-event-examples)
 
 * [More About If Statements](https://github.com/CodaKids/Python1/wiki/Level-2:-Online-Articles#more-about-if-statements)
-  * [If StatementVideos](https://github.com/CodaKids/Python1/wiki/Level-2:-Online-Articles#if-statement-videos)
+  * [If Statement Videos](https://github.com/CodaKids/Python1/wiki/Level-2:-Online-Articles#if-statement-videos)
   * [If Statement Examples](https://github.com/CodaKids/Python1/wiki/Level-2:-Online-Articles#if-statement-examples)
 
 # More About Variables
