@@ -1,4 +1,16 @@
-Here are some helpful articles about python lists, if-else ladders, and reading a file!
+Here are some helpful articles about python lists, if-else ladders, and reading a file! You can skip down to these sections on the page:
+
+* [More About Python Lists](https://github.com/CodaKids/Python1/wiki/Level-3:-Online-Articles#more-about-python-lists)
+  * [Python List Videos](https://github.com/CodaKids/Python1/wiki/Level-3:-Online-Articles#python-list-videos)
+  * [Python List Examples](https://github.com/CodaKids/Python1/wiki/Level-3:-Online-Articles#python-list-examples)
+
+* [More About If-Else Ladders](https://github.com/CodaKids/Python1/wiki/Level-3:-Online-Articles#more-about-if-else-ladders)
+  * [If-Else Ladder Videos](https://github.com/CodaKids/Python1/wiki/Level-3:-Online-Articles#if-else-ladder-videos)
+  * [If-Else Ladder Examples](https://github.com/CodaKids/Python1/wiki/Level-3:-Online-Articles#if-else-ladder-examples)
+
+* [More About Reading a File](https://github.com/CodaKids/Python1/wiki/Level-3:-Online-Articles#more-about-reading-a-file)
+  * [Reading a File Videos](https://github.com/CodaKids/Python1/wiki/Level-3:-Online-Articles#file-reading-videos)
+  * [Reading a File Examples](https://github.com/CodaKids/Python1/wiki/Level-3:-Online-Articles#file-reading-examples)
 
 # More About Python Lists
 
