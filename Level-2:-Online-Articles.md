@@ -1,4 +1,8 @@
-Here are some more helpful articles about variables, key events, and if statements!
+Here are some more helpful articles about variables, key events, and if statements! You can skip down to these sections on this page:
+
+* [More About Variables](https://github.com/CodaKids/Python1/wiki/Level-1:-Online-Articles#more-about-turtle-graphics)
+  * [Variables Videos](https://github.com/CodaKids/Python1/wiki/Level-1:-Online-Articles#turtle-graphics-videos)
+  * [Variables Examples](https://github.com/CodaKids/Python1/wiki/Level-1:-Online-Articles#turtle-graphics-examples)
 
 # More About Variables
 
