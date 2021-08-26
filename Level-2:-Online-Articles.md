@@ -1,8 +1,16 @@
 Here are some more helpful articles about variables, key events, and if statements! You can skip down to these sections on this page:
 
-* [More About Variables](https://github.com/CodaKids/Python1/wiki/Level-1:-Online-Articles#more-about-turtle-graphics)
-  * [Variables Videos](https://github.com/CodaKids/Python1/wiki/Level-1:-Online-Articles#turtle-graphics-videos)
-  * [Variables Examples](https://github.com/CodaKids/Python1/wiki/Level-1:-Online-Articles#turtle-graphics-examples)
+* [More About Variables](https://github.com/CodaKids/Python1/wiki/Level-2:-Online-Articles#more-about-variables)
+  * [Variables Videos](https://github.com/CodaKids/Python1/wiki/Level-2:-Online-Articles#variable-videos)
+  * [Variables Examples](https://github.com/CodaKids/Python1/wiki/Level-2:-Online-Articles#variable-examples)
+
+* [More About Key Events](https://github.com/CodaKids/Python1/wiki/Level-2:-Online-Articles#more-about-key-events)
+  * [Key Events Videos](https://github.com/CodaKids/Python1/wiki/Level-2:-Online-Articles#key-event-videos)
+  * [Key Events Examples](https://github.com/CodaKids/Python1/wiki/Level-2:-Online-Articles#key-event-examples)
+
+* [More About If Statements](https://github.com/CodaKids/Python1/wiki/Level-2:-Online-Articles#more-about-if-statements)
+  * [If StatementVideos](https://github.com/CodaKids/Python1/wiki/Level-2:-Online-Articles#if-statement-videos)
+  * [If Statement Examples](https://github.com/CodaKids/Python1/wiki/Level-2:-Online-Articles#if-statement-examples)
 
 # More About Variables
 
