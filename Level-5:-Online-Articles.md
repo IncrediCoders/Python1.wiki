@@ -1,4 +1,16 @@
-Here are some more articles that will help you with level layout, player movement, and data files:
+Here are some more articles that will help you with level layout, player movement, and data files. You can skip down to these sections on the page:
+
+* [More About Level Layout](https://github.com/CodaKids/Python1/wiki/Level-5:-Online-Articles#more-about-level-layout)
+  * [Level Layout Videos](https://github.com/CodaKids/Python1/wiki/Level-5:-Online-Articles#level-layout-videos)
+  * [Level Layout Examples](https://github.com/CodaKids/Python1/wiki/Level-5:-Online-Articles#level-layout-examples)
+
+* [More About Player Movement](https://github.com/CodaKids/Python1/wiki/Level-5:-Online-Articles#more-about-player-movement)
+  * [Player Movement Videos](https://github.com/CodaKids/Python1/wiki/Level-5:-Online-Articles#player-movement-videos)
+  * [Player Movement Examples](https://github.com/CodaKids/Python1/wiki/Level-5:-Online-Articles#player-movement-examples)
+
+* [More About Data Files](https://github.com/CodaKids/Python1/wiki/Level-5:-Online-Articles#more-about-data-files)
+  * [Data Files Videos](https://github.com/CodaKids/Python1/wiki/Level-5:-Online-Articles#data-file-videos)
+  * [Data Files Examples](https://github.com/CodaKids/Python1/wiki/Level-5:-Online-Articles#data-file-examples)
 
 # More About Level Layout
 
