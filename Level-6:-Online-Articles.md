@@ -1,4 +1,16 @@
-Here are some more articles that will help you with collisions, character attacks, and character states:
+Here are some more articles that will help you with collisions, character attacks, and character states. You can skip down to these sections on the page:
+
+* [More About Collisions](https://github.com/CodaKids/Python1/wiki/Level-6:-Online-Articles#more-about-collisions)
+  * [Collision Videos](https://github.com/CodaKids/Python1/wiki/Level-6:-Online-Articles#collision-videos)
+  * [Collison Examples](https://github.com/CodaKids/Python1/wiki/Level-6:-Online-Articles#collision-examples)
+
+* [More About Character Attacks](https://github.com/CodaKids/Python1/wiki/Level-6:-Online-Articles#more-about-character-attacks)
+  * [Character Attack Videos](https://github.com/CodaKids/Python1/wiki/Level-6:-Online-Articles#character-attack-videos)
+  * [Character Attack Examples](https://github.com/CodaKids/Python1/wiki/Level-6:-Online-Articles#character-attack-examples)
+
+* [More About Character States](https://github.com/CodaKids/Python1/wiki/Level-6:-Online-Articles#more-about-character-states)
+  * [Character States Videos](https://github.com/CodaKids/Python1/wiki/Level-6:-Online-Articles#character-state-videos)
+  * [Character States Examples](https://github.com/CodaKids/Python1/wiki/Level-6:-Online-Articles#character-state-examples)
 
 # More About Collisions
 
