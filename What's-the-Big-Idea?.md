@@ -1,3 +1,5 @@
+NOTE: This is a work in progress. We'll update this page with a different/modified perspective.
+
 **What's the Big Idea? Why do we do what we do?**
 
 There are so many reasons! First, there's always been a Gold Rush! By "Gold Rush," we mean an industry that drives the economy, so you can gain wealth in that industry. First, Gold was, well, Gold. Then they called Cotton the White Gold. And Oil was called Black Gold. Manufacturing was key in the Industrial Age (not to mention Steel and Railroads). Later, the Automotive industry thrived, and Electronics was #1 in the 1980s. Well, now we live in the Information Age, where Technology is the new Gold Rush!
