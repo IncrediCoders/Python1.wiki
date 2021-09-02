@@ -1,4 +1,4 @@
-NOTE: This is a work in progress. We'll update this page with a different/modified perspective. Something more about reasons to follow the book... less about money.
+NOTE: This is a work in progress. We'll update this page with a different/modified perspective. Something more about reasons to use the book... less about money.
 
 **What's the Big Idea? Why do we do what we do?**
 
