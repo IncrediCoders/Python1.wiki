@@ -38,7 +38,7 @@ Next, you can take on the two extra challenges to add to your Class Introduction
 
 * **[Level 2: Rewards](https://github.com/CodaKids/Python1/wiki/Level-2:-Rewards)** - If you completed the Class Introductions project that we talked about, then I set up this page to act as a reward. You can see some illustrations of me and learn more about who I am! You'll also find the Apple Award digital download, to show off your accomplishment!
 
-* **[Level 2: Class Introductions: All Online Resources][https://github.com/CodaKids/Python1/wiki/Level-2:-Class-Introductions:-All-Online-Resources] - Return back to the main Level 2 page, with all our online resources!
+* **[Level 2: Class Introductions: All Online Resources](https://github.com/CodaKids/Python1/wiki/Level-2:-Class-Introductions:-All-Online-Resources)** - Return back to the main Level 2 page, with all our online resources!
 
 ## Level 3
 
