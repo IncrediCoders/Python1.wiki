@@ -1,24 +1,24 @@
 I prepared some questions to check what you learned!
 
-1.
+1. In the line, _`from init import *`_ what does the asterisk mean?
 
-2.
+2. What does the line, _`def update(delta_time)`_ do and what does it mean for the rest of the program?
 
-3.
+3. What is an event and what is an example of an event?
 
-4.
+4. What two keys on the keyboard in this program make the two ships fire?
 
-5.
+5. What is an "Elif" statement?
 
-6.
+6. What code would you write in this program to make Player 1's ship move AND rotate?
 
-7.
+7. What does the code line, _`if key_held_down()`_ do and what is an example of something you can put in the parentheses?
 
-8.
+8. What code would you write in this program to make Player 1's ship increase in or add velocity?
 
-9.
+9. What is the definition of state in a program?
 
-10.
+10. What is an example of state that you used in this program?
 
 # Next Steps
 
