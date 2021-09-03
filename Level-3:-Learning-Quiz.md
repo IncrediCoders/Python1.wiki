@@ -1,24 +1,24 @@
 I prepared some questions to check what you learned!
 
-1.
+1. What information goes into the TRIVIA list?
 
-2.
+2. What is a list and what is another name for a list?
 
-3.
+3. What is a while loop and how often will it do its function?
 
-4.
+4. What is a parameter and how is it used in the program?
 
-5.
+5. What will this line of code check for: _`if answer_2_rect.collidepoint(mouse_position)`_?
 
-6.
+6. In this program, what line of code do you have to write in order to check if you got the correct answer?
 
-7.
+7. What does _`if event.type == pygame.QUIT`_ check for and why is it important to include this line?
 
-8.
+8. What does the method _`event.get()`_ do?
 
-9.
+9. What symbol key on the keyboard do you type at the end of an if statement?
 
-10.
+10. After you write an if statement, where do you have to position the next line so it is considered inside the if statement?
 
 # Next Steps
 
