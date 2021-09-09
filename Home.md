@@ -4,7 +4,11 @@ Welcome to the Online Resources for our book, "IncrediCoders: Python Adventures:
 
 I'm Grafika Turtle, and I'll be your guide through this online content! If you're wondering why we made the book, and why IncrediCoders Academy exists, see [What's the Big Idea?](https://github.com/CodaKids/Python1/wiki/What's-the-Big-Idea%3F) - Why we do what we do.
 
-First, you should make sure you have completed these two steps:
+If you're using the Replit online editor, follow these quick steps to get started:
+
+* [Set up the Replit online editor](https://github.com/CodaKids/Python1/wiki/Set-up-the-Replit-online-editor) 
+
+If you're using Visual Studio Code, you should make sure you have completed these two steps:
 
 1. [Install Visual Studio Code, Python, and Pygame](https://github.com/CodaKids/Python1/wiki/IncrediCoders:-Install-Visual-Studio-Code,-Python,-and-Pygame).
 2. [Load the IncrediCoders files into Visual Studio Code](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files).
