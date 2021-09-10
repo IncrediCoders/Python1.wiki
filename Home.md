@@ -4,6 +4,10 @@ Welcome to the Online Resources for our book, "IncrediCoders: Python Adventures:
 
 I'm Grafika Turtle, and I'll be your guide through this online content! If you're wondering why we made the book, and why IncrediCoders Academy exists, see [What's the Big Idea?](https://github.com/CodaKids/Python1/wiki/What's-the-Big-Idea%3F) - Why we do what we do.
 
+## Setup
+
+We're going to show you how to set up Replit (the online editor) and Microsoft Visual Studio Code (the desktop application). You only need to use one of them. Both are free. Replit is easier to set up, but Visual Studio Code (VSC) is a full development environment, like professionals use (so you should use VSC to progress to the next step in your learning journey). If you're new to text-based coding, we recommend you start with Replit.
+
 If you're using the Replit online editor, follow these quick steps to get started:
 
 * [Set up the Replit online editor](https://github.com/CodaKids/Python1/wiki/Set-up-the-Replit-online-editor) 
@@ -13,9 +17,15 @@ If you're using Visual Studio Code, you should make sure you have completed thes
 1. [Install Visual Studio Code, Python, and Pygame](https://github.com/CodaKids/Python1/wiki/IncrediCoders:-Install-Visual-Studio-Code,-Python,-and-Pygame).
 2. [Load the IncrediCoders files into Visual Studio Code](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files).
 
-We also have some additional resources for you to check out:
+Here are some additional Visual Studio Code resources for you to check out:
+
 * [Tips and tricks for using Visual Studio Code](https://github.com/CodaKids/Python1/wiki/Tips-and-Tricks-for-Visual-Studio-Code).
+
+**Try out the games** before you build them:
+
 * [Try the IncrediCoders Games](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games).
+
+## Get Started
 
 Select your chapter to get started. Because we love videogames (and we're making videogames), in the IncrediCoders book, we call chapters _Levels_ instead!
 
