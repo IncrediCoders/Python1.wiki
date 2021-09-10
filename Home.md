@@ -8,11 +8,11 @@ I'm Grafika Turtle, and I'll be your guide through this online content! If you'r
 
 We're going to show you how to set up **Replit** (the online editor) and **Microsoft Visual Studio Code** (the desktop application). You only need to use one of them. Both are free. Replit is easier to set up, but Visual Studio Code (VSC) is a full development environment, like what professionals use (so you should use VSC to progress to the next step in your learning journey). If you're new to text-based coding, we recommend you start with Replit.
 
-If you're using the Replit online editor, follow these quick steps to get started:
+If you plan to use the Replit online editor, follow these quick steps to get started:
 
 * [Set up the Replit online editor](https://github.com/CodaKids/Python1/wiki/Set-up-the-Replit-online-editor) 
 
-If you're using Visual Studio Code, you should make sure you have completed these two steps:
+If you plan to use Visual Studio Code, you should make sure you have completed these two steps:
 
 1. [Install Visual Studio Code, Python, and Pygame](https://github.com/CodaKids/Python1/wiki/IncrediCoders:-Install-Visual-Studio-Code,-Python,-and-Pygame).
 2. [Load the IncrediCoders files into Visual Studio Code](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files).
