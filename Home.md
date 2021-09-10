@@ -19,7 +19,8 @@ If you're using Visual Studio Code, you should make sure you have completed thes
 
 Here are some additional Visual Studio Code resources for you to check out:
 
-* [Tips and tricks for using Visual Studio Code](https://github.com/CodaKids/Python1/wiki/Tips-and-Tricks-for-Visual-Studio-Code).
+* [Tips and tricks for using Visual Studio Code](https://github.com/CodaKids/Python1/wiki/Tips-and-Tricks-for-Visual-Studio-Code)
+* [Updating Your Software](https://github.com/CodaKids/Python1/wiki/Updating-Your-Software)
 
 **Try out the games** before you build them:
 
