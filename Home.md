@@ -6,7 +6,7 @@ I'm Grafika Turtle, and I'll be your guide through this online content! If you'r
 
 ## Setup
 
-We're going to show you how to set up **Replit** (the online editor) and **Microsoft Visual Studio Code** (the desktop application). You only need to use one of them. Both are free. Replit is easier to set up, but Visual Studio Code (VSC) is a full development environment, like professionals use (so you should use VSC to progress to the next step in your learning journey). If you're new to text-based coding, we recommend you start with Replit.
+We're going to show you how to set up **Replit** (the online editor) and **Microsoft Visual Studio Code** (the desktop application). You only need to use one of them. Both are free. Replit is easier to set up, but Visual Studio Code (VSC) is a full development environment, like what professionals use (so you should use VSC to progress to the next step in your learning journey). If you're new to text-based coding, we recommend you start with Replit.
 
 If you're using the Replit online editor, follow these quick steps to get started:
 
