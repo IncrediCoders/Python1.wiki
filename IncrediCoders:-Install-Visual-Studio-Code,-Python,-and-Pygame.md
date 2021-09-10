@@ -1,6 +1,8 @@
 ## **Getting Started**
 
-Before we get started, make sure you have permission from a parent (or teacher/trusted adult) to download applications on your computer, or better yet, **ask the adult go through these instructions with you**. On this page, we have three steps: 
+Before we get started, make sure you have permission from a parent (or teacher/trusted adult) to download applications on your computer, or better yet, **ask the adult go through these instructions with you**. 
+
+On this page, we have three steps: 
 1. [Install Visual Studio Code](https://github.com/CodaKids/Python1/wiki/IncrediCoders:-Install-Visual-Studio-Code,-Python,-and-Pygame#1-install-visual-studio-code). 
 1. [Install Python (and the Python Extensions)](https://github.com/CodaKids/Python1/wiki/IncrediCoders:-Install-Visual-Studio-Code,-Python,-and-Pygame#2-install-python-and-python-extension-in-vsc). 
 1. [Install Pygame](https://github.com/CodaKids/Python1/wiki/IncrediCoders:-Install-Visual-Studio-Code,-Python,-and-Pygame#3-install-pygame). 
