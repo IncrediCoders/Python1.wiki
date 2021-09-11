@@ -18,7 +18,17 @@ Example: "There once was a [point to Variable 1] who lived in a [point to Variab
 
 These story templates are ideas of Mad Lib stories to tell. You can use these ones, combine them a little, or create your own story!
 
+You can do this different ways, but for this template, we have five different Variables.
+
 ### Story 1
+
+TODO: Tell the first part of the story. To switch between using 5 variables.
+
+There once was a [point to Variable 1] who lived in a [point to Variable 2]. One day, the [point to Variable 1] went to see a [Variable 3]. 
+
+[Now, tell the Variables new words to remember.]
+
+TODO: Tell the second part of the story.
 
 ### Story 2
 
@@ -28,3 +38,7 @@ These story templates are ideas of Mad Lib stories to tell. You can use these on
 
 Here are ideas for some words that you can assign to your Variables (words that you can tell to the Variables). Feel free to use different words instead.
 
+* Nunchuck
+* Narwhal
+* Ninja
+* 
