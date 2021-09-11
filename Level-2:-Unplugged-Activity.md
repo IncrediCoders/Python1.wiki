@@ -14,4 +14,17 @@ Then tell a story, pointing to each Variable to say the noun, as you tell the st
 
 Example: "There once was a [point to Variable 1] who lived in a [point to Variable 2]..."
 
- 
+## Story Templates
+
+These story templates are ideas of Mad Lib stories to tell. You can use these ones, combine them a little, or create your own story!
+
+### Story 1
+
+### Story 2
+
+### Story 3
+
+## Potential Variable Words
+
+Here are ideas for some words that you can assign to your Variables (words that you can tell to the Variables). Feel free to use different words instead.
+
