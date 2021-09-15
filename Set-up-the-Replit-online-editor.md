@@ -2,4 +2,8 @@ To create an account, go to [Replit.com](https://replit.com) and click the sign-
 
 Once logged into your account, click the Home option in the left-hand sidebar. Scroll down until you see the GitHub repos title and click the Connect GitHub button. This will take you to a Install & Authorize page where you agree to their terms.
 
-Once connected to GitHub, click on the 'My repls' option in the left-hand sidebar. On this new page click the New Repl button. A pop-up will appear with an Import from GitHub button in the top right hand corner. Click this and paste https://github.com/CodaKids/Python1 into the URL section, then click Import from GitHub.
+Once connected to GitHub, click on the 'My repls' option in the left-hand sidebar. On this new page click the New Repl button. A pop-up will appear with an Import from GitHub button in the top right hand corner. Click this and paste `https://github.com/CodaKids/Python1` into the URL section, then click Import from GitHub.
+
+To run a level's file, go to the .replit file and replace the file path in the quotes with the path to the file you want to run. For example if you wanted to run Level 1 run you would write: `run = "python3 Level1/TurtleMap.py"`
+
+Then click the Run button at the top of the page. The program will start and game visuals will appear on the right-hand side of the code.
