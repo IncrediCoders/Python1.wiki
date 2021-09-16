@@ -1,11 +1,21 @@
-To create an account, go to [Replit.com](https://replit.com) and click the sign-up button. It will ask you for your email and a unique username and password for the site.
+# Set up your Replit and GitHub accounts
 
-Once logged into your account, click the Home option in the left-hand sidebar. Be sure to create your own GitHub account before starting the next step.
+To create a Replit account, go to [Replit.com](https://replit.com) and click the sign-up button. It will ask you for your email and a unique username and password for the site.
 
-Scroll down until you see the GitHub repos title and click the Connect GitHub button. This will take you to a Install & Authorize page where you agree to their terms.
+Once logged into your account, click the **Home** option in the left-hand sidebar. Be sure to create your own GitHub account before starting the next step.
 
-Once connected to GitHub, click on the 'My repls' option in the left-hand sidebar. On this new page click the New Repl button. A pop-up will appear with an Import from GitHub button in the top right hand corner. Click this and paste `https://github.com/CodaKids/Python1` into the URL section, then click Import from GitHub.
+Scroll down until you see the GitHub repos title and click the **Connect GitHub** button. This will take you to the Install & Authorize page, where you agree to their terms.
 
-To run a level's file, go to the .replit file and replace the file path in the quotes with the path to the file you want to run. For example if you wanted to run Level 1 run you would write: `run = "python3 Level1/TurtleMap.py"`
+Once you're connected to GitHub, click on the **'My repls'** option in the left-hand sidebar. On this new page click the **New Repl** button. A pop-up will appear with an **Import from GitHub** button in the top right hand corner. Click this and paste `https://github.com/CodaKids/Python1` into the URL section, and then click **Import from GitHub**.
 
-Then click the Run button at the top of the page. The program will start and game visuals will appear on the right-hand side of the code.
+# Run a level file
+
+To run a level's file, go to the .replit file and replace the file path in the quotes with the path to the file you want to run. For example, if you wanted to run Level 1 you would write: `run = "python3 Level1/TurtleMap.py"`
+
+**NOTE**: You need to use this "run" command because we have multiple files in our folder. This helps Replit know which file to run.
+
+Then click the Run button at the top of the page. The program will start. The game visuals will appear on the right-hand side of the code.
+
+# Navigate the folders
+
+Replit makes it very easy to move between folders. You'll find the GitHub repo's folder structure on the left pane of the Replit interface.
