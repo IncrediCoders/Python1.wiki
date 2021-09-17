@@ -60,10 +60,24 @@ Here are ideas for some words that you can assign to your Variables (words that 
 * Water
 * Computer
 * Mouse 
-* Blanket 
-* Blanket 
-* Blanket 
-* Blanket 
+* House
+* Hair
+* Monkey
+* Hamburger
+* Hospital
+* Ice
+* Insect
+* Pillow
+* Piano
+* Pencil
+* Rainbow
+* Iron
+* Branch
+* Island
+* River
+* Rocket
+* Room
+* Cave
 
 # Next Steps
 
