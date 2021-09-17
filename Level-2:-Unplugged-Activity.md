@@ -38,6 +38,8 @@ Now, think of 5 new words and you can follow along with the third story!
 
 ### Story 3
 
+One day, [Variable 1] wanted to learn how to [Variable 2]. However, [Variable 1] realized that there were three important steps in order to learn how to [Variable 2]. The first of these steps was getting a [Variable 3] this would start [Variable 1] on their journey. Then, [Variable 1] would have to acquire [Variable 4] in the next step. This is the most crucial of the three items. Finally, for the third step, [Variable 1] had to get a [Variable 5] and then [Variable 1] would be able to successfully learn how to [Variable 2].
+
 ## Potential Variable Words
 
 Here are ideas for some words that you can assign to your Variables (words that you can tell to the Variables). Feel free to use different words instead.
