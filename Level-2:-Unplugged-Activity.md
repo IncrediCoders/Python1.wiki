@@ -8,11 +8,15 @@ This Unplugged Activity helps reinforce the lessons we learned about Variables.
 
 Pick someone to be the Developer, and have everyone else be a Variable. Assign each person a name, such as Variable 1, Variable 2, and so on. 
 
-Have the Developer assign a noun to each Variable by telling the Variable a word to remember. 
+Have the Developer assign a noun to each Variable by telling the Variable a word to remember. For example, the Developer says, "Variable 1, I assign you the word, 'Narwhal.'"
 
-Then tell a story, pointing to each Variable to say the noun, as you tell the story. After each Variable speaks the noun, the Developer gives the Variable a new noun to remember. The Variable forgets the previous word and remembers the new one. 
+Then tell a story, pointing to each Variable to say the noun, as you tell the story. 
 
-Example: "There once was a [point to Variable 1] who lived in a [point to Variable 2]..."
+For example, the Developer says, "There once was a [point to Variable 1] who lived in a [point to Variable 2]..."
+
+After each Variable speaks the noun, the Developer gives the Variable a new noun to remember. For example, the Developer says, "Variable 1, I assign you the new word, 'Hamburger.'"
+
+The Variable forgets the previous word and remembers the new one. Play through at least one story. If there's time, assign someone else to be the Developer and start over.
 
 ## Story Templates
 
@@ -22,13 +26,9 @@ You can do this different ways, but for this template, we have five different Va
 
 ### Story 1
 
-TODO: Tell the first part of the story. To switch between using 5 variables.
-
 There once was a [point to Variable 1] who lived in a [point to Variable 2]. One day, the [point to Variable 1] went to see a [Variable 3]. When [Variable 1] saw [Variable 3] they grabbed a(n) [Variable 4]. With [Variable 4], [Variable 1] got closer to [Variable 3]. As [Variable 1] got closer, they saw [Variable 5] right next to [Variable 3]. Then, [Variable 1] quickly walked back to [Variable 2] with [Variable 4].
 
-Now, think of 5 new words and you can follow along with the second story!
-
-TODO: Tell the second part of the story.
+Now, think of 5 new words and you can follow along with the second story! See a list of ideas for words to use, down below.
 
 ### Story 2
 
@@ -79,6 +79,7 @@ Here are ideas for some words that you can assign to your Variables (words that 
 * River
 * Rocket
 * Room
+* Taco
 * Cave
 
 # Next Steps
@@ -90,7 +91,6 @@ Next, you can take on the two extra challenges to add to your Class Introduction
 1. **[Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-2:-Challenge-1):** Add the introduction for RAM and ROM and one for Amphib Ian, totaling 14 introductions!
 
 2. **[Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-2:-Challenge-2):** Instead of using an if/else ladder, you will put the text and images into a python list (it is a list of variables).
-
 
 ## More Level 2 Resources
 
