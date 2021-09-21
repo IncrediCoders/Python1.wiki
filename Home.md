@@ -26,7 +26,9 @@ Here are some additional Visual Studio Code resources for you to check out:
 * [Tips and tricks for using Visual Studio Code](https://github.com/CodaKids/Python1/wiki/Tips-and-Tricks-for-Visual-Studio-Code)
 * [Updating Your Software](https://github.com/CodaKids/Python1/wiki/Updating-Your-Software)
 
-**Try out the games** before you build them:
+**Try Out the Games**
+
+Try out the games before you build them:
 
 * [Try the IncrediCoders Games](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games).
 
