@@ -16,6 +16,8 @@ To run a level's file, go to the .replit file and replace the file path in the q
 
 Then click the Run button at the top of the page. The program will start. The game visuals will appear on the right-hand side of the code.
 
+![replit repo page](https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Installation/Downloading_Files/replit.jpg)
+
 # Navigate the folders
 
 Replit makes it very easy to move between folders. You'll find the GitHub repo's folder structure on the left pane of the Replit interface.
