@@ -1,24 +1,24 @@
 I prepared some questions to check what you learned!
 
-1.
+1. What does the term collision mean?
 
-2.
+2. What code do you write to make sure that Paul does not run through the right of the screen?
 
-3.
+3. What code do you write to make sure that Paul does not run through the top of the screen? 
 
-4.
+4. What code do you write to make sure that Paul does not run through the bottom of the screen? 
 
-5.
+5. What does the code _`handle-pillar_collision()`_ do for the program?
 
-6.
+6. What happens to Paul if _`MY.player.collides_with(MY.boss)`_ is true?
 
-7.
+7. What does the code command _`player_pain_anim()`_ do?
 
-8.
+8. What code command subtracts one health from Paul in this program?
 
-9.
+9. What is a hitbox?
 
-10.
+10. How do you set the ".active" attribute to False, so that you have to pause before you can hit the Creeper again? 
 
 # Next Steps
 
