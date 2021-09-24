@@ -1,24 +1,24 @@
 I prepared some questions to check what you learned!
 
-1.
+1. How many total parameters are in the "Card" function?
 
-2.
+2. In the "Card" function, what is the name for the second parameter and what is an example of that type?
 
-3.
+3. What does _`.append`_ do to the "Deck" function?
 
-4.
+4. What is _`GameScreen()`_ and what is something that works inside of the parentheses?
 
-5.
+5. What is the definition of a class?
 
-6.
+6. What is the argument "self" used for?
 
-7.
+7. What does the _`start()`_ method do?
 
-8.
+8. What is the code command for checking if player 1 clicked on a different "On Deck" card?
 
-9.
+9. What will change from the last question for checking the same thing, but this time for player 2?
 
-10.
+10. What is the "self.flipping" if statement?
 
 # Next Steps
 
