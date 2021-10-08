@@ -1,3 +1,24 @@
+I'm going to cover more details about the Classroom Quiz Unplugged Activity that I showed you in the book.
+
+# Unplugged Activity: Classroom Quiz
+
+## Requirements
+
+Group of people and a coin, any coin works as long as there is a clear "heads" and "tails."
+
+## Instructions
+
+In this activity, you first want to make sure that you have a coin ready to be flipped.
+
+Next, have each person in the group select their favorite character. This can be any character such as one from the book, a favorite super hero or cartoon. Once everyone has decided on their favorite character, have everyone also choose a favorite animal like a lion or a zebra.
+
+Then, once everyone in the group has a favorite character and favorite animal selected, you flip a coin. Each person will get an individual turn, and if it lands on heads for their turn, they should act like the favorite character that they chose. If the coin lands on tails, the person should act like the favorite animal that they chose.
+
+Make sure that everyone gets a chance to act out both their favorite character, and their favorite animal. Once you act out one, switch it with something else. For example, if the coin landed on tails, and you acted out a lion, switch to a different animal so that way you can act that animal out if you were to get tails again. 
+
+The goal of this activity is to practice if else statements, so you can have a person take multiple turns, because if else statements do not always end after one go through. For example, you could have someone go until they get tails if they get multiple heads in a row or vice versa. 
+
+
 # Next Steps
 
 Next, you can take on the two extra challenges to add to your Turtle Map program and learn more! When you're done, you can move on to Level 4, the Class Introductions program!
