@@ -1,3 +1,16 @@
+I'm going to cover more details about the Classroom Quiz Unplugged Activity that I showed you in the book.
+
+# Unplugged Activity: Classroom Quiz
+
+This Unplugged Activity helps reinforce the lessons we learned in the Space Wars section. You'll get a chance to review and practice key events and how they work with spaceships.
+
+## Requirements
+
+Group of 4 people, feel free to dress as an asteroid if their are more people, or for the 4 people feel free to build spaceships to be inside of.
+
+## Instructions
+
+
 # Next Steps
 
 Next, you can take on the two extra challenges to add to your Space Wars program and learn more! When you're done, you can move on to Level 5, the Creeper Chase!
