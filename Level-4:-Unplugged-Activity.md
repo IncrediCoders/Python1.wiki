@@ -10,6 +10,7 @@ Group of 4 people, feel free to dress as an asteroid if their are more people, o
 
 ## Instructions
 
+You need at least four people. Two people will be the Players and two people will be the ships. Assign one person to be Player 1, one person to be Nocturn (the ship controlled by Player 1), one person to be Player 2, and one person to be Monarch (the ship controlled by Player 2). Player 1 and Player 2 make sounds to move the ships around and attack the other ship. One hit will destroy the other ship. Each time one ship wins, the ships reset back to their starting point, and that team gets one point. The first team to five points will win. 
 
 # Next Steps
 
