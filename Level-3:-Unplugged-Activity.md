@@ -2,6 +2,8 @@ I'm going to cover more details about the Classroom Quiz Unplugged Activity that
 
 # Unplugged Activity: Classroom Quiz
 
+This Unplugged Activity helps reinforce the lessons we learned in the Classroom Quiz section. You'll get a chance to review and practice if else statements and how they work.
+
 ## Requirements
 
 Group of people and a coin, any coin works as long as there is a clear "heads" and "tails."
