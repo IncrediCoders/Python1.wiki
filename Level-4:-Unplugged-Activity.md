@@ -1,8 +1,8 @@
 I'm going to cover more details about the Classroom Quiz Unplugged Activity that I showed you in the book.
 
-# Unplugged Activity: Classroom Quiz
+# Unplugged Activity: SpaceWars
 
-This Unplugged Activity helps reinforce the lessons we learned in the Space Wars section. You'll get a chance to review and practice key events and how they work with spaceships.
+This Unplugged Activity helps reinforce the lessons we learned in the SpaceWars section. You'll get a chance to review and practice key events and how they work with spaceships.
 
 ## Requirements
 
@@ -14,13 +14,13 @@ You need at least four people. Two people will be the Players and two people wil
 
 # Next Steps
 
-Next, you can take on the two extra challenges to add to your Space Wars program and learn more! When you're done, you can move on to Level 5, the Creeper Chase!
+Next, you can take on the two extra challenges to add to your SpaceWars program and learn more! When you're done, you can move on to Level 5, the Creeper Chase!
 
 ## Take the Challenges!
 
 1. **[Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-4:-Challenge-1):** In this challenge, you are going to write more code on the SpaceWars.py file!
 
-2. **[Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-4:-Challenge-2):** In this challenge, you are going to write code that will allow two players to play the Space Wars game together!
+2. **[Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-4:-Challenge-2):** In this challenge, you are going to write code that will allow two players to play the SpaceWars game together!
 
 
 ## More Level 4 Resources
@@ -29,11 +29,11 @@ In addition to this page and the instructions for our Level 4 challenges, we als
 
 * **[Level 4: Help](https://github.com/CodaKids/Python1/wiki/Level-4:-Help)** - This page helps you complete the instructions in the book, in case you get stuck.
 
-* **[Level 4: Online Articles](https://github.com/CodaKids/Python1/wiki/Level-4:-Online-Articles)** - I made you a list of different web pages I found, which will help you learn more about creating the Space Wars program. 
+* **[Level 4: Online Articles](https://github.com/CodaKids/Python1/wiki/Level-4:-Online-Articles)** - I made you a list of different web pages I found, which will help you learn more about creating the SpaceWars program. 
 
 * **[Level 4: Learning Quiz](https://github.com/CodaKids/Python1/wiki/Level-4:-Learning-Quiz)** - I wrote some questions in case you want to quiz yourself about what you learned. Or you can teach others and quiz them!
 
-* **[Level 4: Rewards](https://github.com/CodaKids/Python1/wiki/Level-4:-Rewards)** - If you completed the Space Wars project that we talked about, then I set up this page to act as a reward. You can see some illustrations of me and learn more about who I am! You'll also find the **WHAT **Award digital download, to show off your accomplishment!
+* **[Level 4: Rewards](https://github.com/CodaKids/Python1/wiki/Level-4:-Rewards)** - If you completed the SpaceWars project that we talked about, then I set up this page to act as a reward. You can see some illustrations of me and learn more about who I am! You'll also find the **WHAT **Award digital download, to show off your accomplishment!
 
 ## Level 5
 
@@ -41,6 +41,6 @@ After you're completely done with Level 4 (did you do the challenges?), then it'
 
 * [Level 5: Creeper Chase - All Online Resources](https://github.com/CodaKids/Python1/wiki/Level-5:-Creeper-Chase:-All-Online-Resources)
 
-I hope you had fun learning about space wars!
+I hope you had fun learning about SpaceWars!
 
 -- Side Winder
