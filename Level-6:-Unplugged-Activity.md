@@ -1,8 +1,8 @@
 I'm going to cover more details about the Boss Battle Unplugged Activity that I showed you in the book.
 
-# Unplugged Activity: Classroom Quiz
+# Unplugged Activity: Boss Battle Collision
 
-This Unplugged Activity helps reinforce the lessons we learned in the Boss Battle section. This activity reminds us that the program has to see when a character bumps into a wall or another character, and then it responds accordingly (like not letting Paul walk through walls).
+This Unplugged Activity helps reinforce the lessons about collision detection, which we learned in the Level 6: Boss Battle. This activity reminds us that the program has to see when a character bumps into a wall or another character, and then it responds accordingly (like not letting Paul walk through walls).
 
 ## Requirements
 
