@@ -10,7 +10,7 @@ Here are all our Level 4 online resources:
 
 * **[Level 4: Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-4:-Challenge-1)** - In this challenge, you are going to add sound when you fire the projectiles!
 
-* **[Level 4: Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-4:-Challenge-2)** - In this challenge, you are going to write code that will allow two players to play the Space Wars game together!
+* **[Level 4: Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-4:-Challenge-2)** - In this challenge, you are going to write code that will add asteroids to the game!
 
 * **[Level 4: Online Articles](https://github.com/CodaKids/Python1/wiki/Level-4:-Online-Articles)** - I provided a list of articles that will you learn more about our assignment's core concepts.
 
