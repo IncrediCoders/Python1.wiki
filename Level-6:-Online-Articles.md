@@ -111,7 +111,7 @@ Next, you can take on the two extra challenges to chase the Creeper and learn mo
 2. **[Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-6:-Challenge-2):** In this second challenge, you are going to...
 
 
-## More Level 5 Resources
+## More Level 6 Resources
 
 In addition to this Online Articles page and the instructions for our Level 6 challenges, we also have a Help Page, a Learning Quiz, an Unplugged Activity, and a Rewards article:
 
