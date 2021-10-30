@@ -33,7 +33,7 @@ Let's start with some definitions so that you know what all the words mean, that
 
 My instructions get a little trickier as we go through Level 6 in the book. Eventually, I ask you to write your own code. This section gives you some hints on how to write your code!
 
-# 4. Next Steps
+# Next Steps
 
 Next, you can take on the two extra challenges to chase the Creeper and learn more! When you're done, you can move on to Level 6, the Boss Battle!
 
