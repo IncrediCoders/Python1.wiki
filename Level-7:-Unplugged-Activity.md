@@ -18,6 +18,11 @@ In the basic version, you each get only one type of attack, the TechType Attack.
 
 In the intermediate version, you pick your TechType, without showing anyone. Write down one of the five TechTypes on a piece of paper, without anyone seeing. Your choices are: 
 
+| Column 1       | Column 2     | Column 3     |
+| :------------- | :----------: | -----------: |
+|  Cell Contents | More Stuff   | And Again    |
+| You Can Also   | Put Pipes In | Like this \| |
+
 | Types: | Weakness: | Resistance: |
 | Python | Java | Bash |
 | Small Basic | Bash | Scratch |
