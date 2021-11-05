@@ -18,11 +18,10 @@ In the basic version, you each get only one type of attack, the TechType Attack.
 
 In the intermediate version, you pick your TechType, without showing anyone. Write down one of the five TechTypes on a piece of paper, without anyone seeing. Your choices are: 
 
-* Python 
-* Java 
-* Scratch 
-* Small Basic 
-* Bash
+| Types: | Weakness: | Resistance: |
+| Python | Java | Bash |
+| Small Basic | Bash | Scratch |
+
 
 Then show the others your TechType. The TechTypes all have weaknesses and resistances, to one other TechType. Here they are: 
 
