@@ -1,4 +1,14 @@
-Congratulations! You have finished Level 1!
+> IMPORTANT: Make sure you complete Level 1 before you read this page!
+
+Hi, this is Grafika here! I'm going to give you your rewards for completing Level 1. 
+
+First, don't cheat! If you haven't finished Level 1 yet, go back and do that! That means that you got all the way through Level 1 in the book. If you get stuck, go get help on the [Level 1 Help](https://github.com/CodaKids/Python1/wiki/Level-1:-Help#5-the-final-code) page.
+
+Did you go back to finish Level 1? So everyone still reading this has actually finished Level 1?
+
+Well then...
+
+Congratulations! You have completed **Level 1 - Turtle Map**!
 
 Your rewards are:
 
