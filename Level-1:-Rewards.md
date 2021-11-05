@@ -1,4 +1,4 @@
-> IMPORTANT: Make sure you complete Level 1 before you read this page!
+> **IMPORTANT**: Make sure you complete Level 1 before you read this page!
 
 Hi, this is Grafika here! I'm going to give you your rewards for completing Level 1. 
 
