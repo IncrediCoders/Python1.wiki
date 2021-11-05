@@ -40,7 +40,9 @@ For example, if a Python TechType attacks a Java TechType, then you do 2 damage 
 
 In addition to the TechType Attack (with weaknesses and resistance), you now have a second option for attacking your opponents… the Coded Attack!  
 
-When you pick your TechType, you also pick your Coded Special Attack. You have four options: 
+When you pick your TechType, you also pick your Coded Special Attack. Write down your Coded Special Attack, on your piece of paper, when you write down your TechType. 
+
+For your Coded Special Attack, you have four options: 
 
 * Extra Hit - If you get heads, you do two damage to your opponent instead of one. 
 
