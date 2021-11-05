@@ -20,12 +20,9 @@ In the intermediate version, you pick your TechType, without showing anyone. Wri
 
 | Types:       | Weakness:     | Resistance:     |
 | :------------- | :----------: | -----------: |
-|  Cell Contents | More Stuff   | And Again    |
-| You Can Also   | Put Pipes In | Like this \| |
+|  Python  | Java    | Bash     |
+| Small Basic   | Bash | Scratch |
 
-| Types: | Weakness: | Resistance: |
-| Python | Java | Bash |
-| Small Basic | Bash | Scratch |
 
 
 Then show the others your TechType. The TechTypes all have weaknesses and resistances, to one other TechType. Here they are: 
