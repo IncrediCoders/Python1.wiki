@@ -26,22 +26,59 @@ In the intermediate version, you pick your TechType, without showing anyone. Wri
 
 Then show the others your TechType. The TechTypes all have weaknesses and resistances, to one other TechType. Here they are: 
 
-**Types:**                    **Weakness:**                    **Resistance: **
+**Types:**                                       
 
-* Python                        * Java                           * Bash 
+* Python                                                   
 
-* Small Basic                   * Bash                           * Scratch 
+* Small Basic                                             
 
-* Scratch                       * Small Basic                    * Java
+* Scratch                                          
 
-* Java                          * Scratch                        * Python 
+* Java                                                  
 
-* Bash                          * Python                         * Small Basic
+* Bash                                                  
 
+**Weakness:** 
+
+* Java
+
+* Bash  
+
+* Small Basic
+
+* Scratch
+
+* Python 
+
+**Resistance:**
+
+* Bash
+
+* Scratch 
+
+* Java
+
+* Python
+
+* Small Basic
    
 For example, if a Python TechType attacks a Java TechType, then you do 2 damage instead of 3. If Python attacks Bash, then you do 4 damage instead of 3. But if a Python attacks another Python, Scratch, or Small Basic, then you do the 3 damage. 
 
 ### Advanced Version
+
+In addition to the TechType Attack (with weaknesses and resistance), you now have a second option for attacking your opponents… the Coded Attack!  
+
+When you pick your TechType, you also pick your Coded Special Attack. You have four options: 
+
+* Extra Hit - If you get heads, you do two damage to your opponent instead of one. 
+
+* Extra Turn - If you get heads, you get to attack again! Pick any opponent to attack, and you get to pick the TeckType Attack or Coded Attack. 
+
+* Gain Health - If you get heads, you get one of your Health Points back! 
+
+* Opponent Flips Tails - If you get heads, your opponent (that you already picked) will automatically get tails on their turn! 
+
+For the Coded Attack, you automatically do one damage to your opponent (so you always do damage). In addition, you flip the coin to see if you get to do the Special Attack. 
 
 # Next Steps
 
