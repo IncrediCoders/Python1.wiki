@@ -6,13 +6,47 @@ This Unplugged Activity helps
 
 ## Requirements
 
-
+You'll need a coin, and each person will need to have ten objects, like pens, pencils, erasers, toothpicks, or straws. Those objects will be called Health Points.
 
 ## Instructions
+
+### Basic Version
+
+In the basic version, you each get only one type of attack, the TechType Attack. Each player targets any other player and flips a coin. If it's heads, then you do three points of damage to the other player, and you take away three of the Health Points (the objects) from that player. If it's tails, then you don't do any damage. You take turns, going clockwise around the room, until only one person is left. 
+
+### Intermediate Version
+
+In the intermediate version, you pick your TechType, without showing anyone. Write down one of the five TechTypes on a piece of paper, without anyone seeing. Your choices are: 
+
+* Python 
+* Java 
+* Scratch 
+* Small Basic 
+* Bash
+
+Then show the others your TechType. The TechTypes all have weaknesses and resistances, to one other TechType. Here they are: 
+
+**Types:**                    **Weakness:**                    **Resistance: **
+
+* Python                        * Java                           * Bash 
+
+* Small Basic                   * Bash                           * Scratch 
+
+* Scratch                       * Small Basic                    * Java
+
+* Java                          * Scratch                        * Python 
+
+* Bash                          * Python                         * Small Basic
+
+   
+For example, if a Python TechType attacks a Java TechType, then you do 2 damage instead of 3. If Python attacks Bash, then you do 4 damage instead of 3. But if a Python attacks another Python, Scratch, or Small Basic, then you do the 3 damage. 
+
+### Advanced Version
 
 # Next Steps
 
 Next, you can take on the two extra challenges to build the IncrediCards and learn more! 
+
 ## Take the Challenges!
 
 1. **[Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-7:-Challenge-1):** In this challenge, you are going to...
