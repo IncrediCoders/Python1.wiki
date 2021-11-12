@@ -25,9 +25,41 @@ Here are the downloads to run the Level 6 program - Boss Battle:
  
 # 2. Glossary of Terms
 
+# 2. Glossary of Terms
+
 Let's start with some definitions so that you know what all the words mean, that I've been telling you during class:
 
+1. **from init import**: This code imports the **init.py** file, which sets up the game and includes game features and functions that you'll use throughout this game.
 
+2. **def update**: The format of this line of code will usually have a parentheses after it looking like _`def update()`_. This function updates whatever is inside of the parentheses. For example, on Line 5, you will find _`def update(delta_time)`_, which updates the delta time.
+
+3. **Collision**: The process where your game checks whether an object has collided with another object. In this case, we check if Paul Python has collided with the walls. 
+
+4. **MY.wall_height**: This code command gives you the current height of the wall, but it also accounts for the width of the wall so that Paul does not go through the wall.
+
+5. **MY.player.location**: This is the code command that represents the current location of Paul Python in the window space of the program, but also relative to other objects. 
+
+6. **handle-pillar_collision()**: This function calls the _`init.py`_ function that prevents Paul from going through pillars.
+
+7. **player_pain_anim()**: This is a command that switches the art animation of Paul. He goes from the original art animation that Paul starts with to his pain animation when he collides with the boss. 
+
+8. **MY.player_health -= 1**: This code commands happens after Paul collides with the boss and the result is subtracting one from Paul's health. 
+ 
+9. **MY.player_hitbox.active = False**: This is a code command that also happens after Paul collides with the boss, and this gives Paul time to recover and get away from the boss.
+
+10. **Hitbox**: The invisible box-like area in front of a character that shows the range they can attack. In our case, this is the range in front of Paul Python, where he can hit the Creeper with a melee attack. 
+
+11. **pygame.math.Vector2()**: This method lets us declare where the hitbox begins and ends specifically for Paul, but this can also apply to the boss and the collision area of his hitbox with Paul's hitbox area. 
+
+12. **MY.player_hitbox.location**: This identifies the space in front of Paul, when he attacks. Attacks only succeed if the target is in the hitbox. 
+
+13. **pygame.math.Vector2()**: This method comes from Pygame's math library. Vector2 is a method that determines where the hitbox space is. Vector2 means it's a two-dimensional vector, because this is a 2-dimensional or flat game. 
+
+14. **MY.player.location.x-20**: This is the first parameter in the parentheses. It tells us that we're looking to the left of Paul (because - 20 makes it negative on the X axis).
+
+15. **MY.player.location.y**: This is another parameter that focuses on the y-axis movement of the character. However, there is no need in this program to look up and down so we will not be using this function. 
+
+16. **MY.boss_health**: This is the variable that keeps track of the health of the boss that the character is fighting as opposed to _`MY.player_health`_.
 
 # 3. Hints on Writing Code
 
