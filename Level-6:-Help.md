@@ -63,6 +63,69 @@ Let's start with some definitions so that you know what all the words mean, that
 
 My instructions get a little trickier as we go through Level 6 in the book. Eventually, I ask you to write your own code. This section gives you some hints on how to write your code!
 
+* Player collides with walls: 
+
+* Lines 7-8 are explained: 
+
+* Machine generated alternative text:
+
+This stops you from leaving the left side of the screen. 
+
+Lines 9-10 are uncommented: 
+
+Machine generated alternative text:
+
+This stops you from leaving the right side of the screen. 
+
+Lines 11-12 are copied: 
+
+
+This stops you from leaving the top of the screen. 
+
+Lines 13-14 are directed: 
+
+
+This stops you from leaving the bottom of the screen. 
+
+Copy the Timer on line 16 
+
+Setting up player/Paul's hit box (that he takes with him): 
+
+Lines 18-19 are explained 
+
+
+Puts the hitbox above Paul when facing up 
+
+Lines 20-21 are uncommented 
+
+
+Puts the hitbox below Paul when facing down 
+
+Lines 22-23 are copied 
+
+
+Puts the hitbox to Paul's left when facing left 
+
+Note it is x - 20 (negative) 
+
+Lines 24-25 are directed 
+
+
+Puts the hitbox to Paul's right when facing right 
+
+To the right is same but positive (+ 20) 
+
+Lines 32-43 are Paul attacking - Isabella to figure out what each line does (and if we need it) 
+
+Lines 45-47 reduce boss' health when you attack him. 
+
+
+Note: Might update this code. Might need to remove some instances of "My.player_hitbox" 
+
+Lines 52-62 are Creeper attacking - Isabella to figure out what each line does (and if we need it) 
+
+Lines 62-74 - Calling the functions and states in the Init.py file. We can probably just mention this in passing. 
+
 # 4. Final Code
 
 # Next Steps
