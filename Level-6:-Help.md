@@ -22,8 +22,6 @@ Here are the downloads to run the Level 6 program - Boss Battle:
 
 * [Boss Battle for Windows](https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21118&authkey=AE3dq4Op2DCBxWs)
 * [Boss Battle for Mac](https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21116&authkey=AHzWO8xlVkFwqgA)
- 
-# 2. Glossary of Terms
 
 # 2. Glossary of Terms
 
