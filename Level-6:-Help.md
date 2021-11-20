@@ -109,13 +109,27 @@ Lines 24-25 are directed
 
 * To the right is same but positive (+ 20) 
 
-Lines 32-43 are Paul attacking
+Lines 32-35
 
-Lines 45-47 reduce boss' health when you attack him. 
+Lines 36-40
 
-Lines 52-62 are Creeper attacking
+Lines 41-44
 
-Lines 62-74 - Calling the functions and states in the Init.py file.
+Lines 45-48
+
+Lines 49-52
+
+Lines 53-55
+
+Lines 56-60
+
+Lines 61-64
+
+Lines 65-68
+
+Lines 69-71
+
+Lines 72-74
 
 # 4. Final Code
 
