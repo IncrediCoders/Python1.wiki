@@ -65,71 +65,51 @@ My instructions get a little trickier as we go through Level 6 in the book. Even
 
 Player collides with walls: 
 
-Lines 7-8 are explained: 
+On Lines 7-8 we make sure that Paul doesn't collide with the wall on the left side of the screen. We use _`MY.wall_height`_, to include the width of the wall (so that Paul doesn't go through the wall).  
 
-* Machine generated alternative text:
+On Lines 9-10 you want to remove the hashtags, and these lines will make sure that Paul doesn't walk through the wall on the right side of the screen: 
 
-* This stops you from leaving the left side of the screen. 
+On Line 11 in your BossBattle.py file, find the comment, #TODO: Uncomment Lines 12-13 to make sure that Paul doesn't walk through the wall on the top of the screen.  
 
-Lines 9-10 are uncommented: 
+On Line 14, you'll find the comment, #TODO: Copy the code here to make sure that Paul doesn't walk through the wall on the bottom of the screen.  
 
-* Machine generated alternative text:
+On Line 18, _`handle-pillar_collision()`_ calls a function from the init.py file. It makes sure Paul can't walk through the pillars. 
 
-* This stops you from leaving the right side of the screen. 
+On Line 20, with the comment, #TODO: Copy the code here for Paul to lose health if he collides with the Creeper. You're going to write four lines of code under that one.
 
-Lines 11-12 are copied: 
+On Line 22, make sure the code is indented, to the right of the if statement. Then type in _`player_pain_anim()`_ on that line. It's the function that switches Paul's art to show his pain animation, when he collides with the Creeper. 
 
-* This stops you from leaving the top of the screen. 
+On Line 23 (with the same indentation), type _`MY.player_health -= 1`_ to subtract one of Paul's health points when the two collide. 
 
-Lines 13-14 are directed: 
+On  Line 24 type _`MY.player_hitbox.active = False`_ to give Paul some time to recover before he is able to attack again. 
 
-* This stops you from leaving the bottom of the screen. 
+On Line 33, it shows the comment, _`#TODO: Copy the code here, to add the hit box to the left of Paul`_.  
 
-* Copy the Timer on line 16 
+On Line 34, type out _`elif MY.player_dir == LEFT:`_This will run if Paul faces to the left. 
 
-* Setting up player/Paul's hit box (that he takes with him): 
+On Line 35, make sure you are indented to the right, and then type _`MY.player_hitbox.location = pygame.math.Vector2`_( on that line. Just like Line 31, you're breaking up the code statement into two lines. 
 
-Lines 18-19 are explained 
+On Line 36, make sure you're indented to the right of Line 35, and then type the rest of the code statement _`MY.player.location.x - 20, MY.player.location.y`_) on the new line. 
 
-* Puts the hitbox above Paul when facing up 
+On Line 37 it contains the comment, _`#TODO: Write the code here, to add the hit box to the right of Paul`_.  
 
-Lines 20-21 are uncommented
+On Lines 38-40, you're going to write the code that sets the hitbox to the right of Paul, when he faces to the right: 
 
-* Puts the hitbox below Paul when facing down 
+On Line 42, find the comment, _`#TODO: Copy the code here, to reduce Creeper's health when he gets attacked`_. Under that, you're going to write three lines of code. This first line of code checks if Paul's hitbox is active and if the Creeper is in the hitbox. 
 
-Lines 22-23 are copied 
+On Line 44, this line of code will reduce the Creeper's health by one point, when Paul hits him.  
 
-* Puts the hitbox to Paul's left when facing left 
+On Line 45 this is the last line under the if statement. Type the code that makes Paul's hitbox inactive
 
-* Note it is x - 20 (negative) 
+On Line 47, the _`player_attack_update()`_ function makes the hitbox active and starts Paul's attack animation. 
 
-Lines 24-25 are directed 
+On Line 49, the _`update_assets(delta_time)`_function updates the assets to make sure all the animations are running.  
 
-* Puts the hitbox to Paul's right when facing right 
+On Line 51, the _`check_win()`_ function checks if you've defeated the Creeper or lost all your health. 
 
-* To the right is same but positive (+ 20) 
+On Line 53, the _`check_events()`_ function checks to see if you closed the game or if you pressed Click here to play again, to restart the game. 
 
-Lines 32-35
-
-Lines 36-40
-
-Lines 41-44
-
-Lines 45-48
-
-Lines 49-52
-
-Lines 53-55
-
-Lines 56-60
-
-Lines 61-64
-
-Lines 65-68
-
-Lines 69-71
-
-Lines 72-74
+On Lines 56-58, the three statements manage the game states (the different parts of the game): playing the game (Line 56), animating the "Game Over" or "You Win" overlay (Line 57), and the Play Again screen (Line 58). Line 61 runs the game. 
 
 # 4. Final Code
 
