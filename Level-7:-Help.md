@@ -18,25 +18,32 @@ Here are the different sections on this page to help you out with your Class Int
 
 Let's start with some definitions so that you know what all the words mean, that I've been telling you during class:
 
-1.
-2.
-3.
-4.
-5.
-6.
-7.
-8.
-9.
-10.
-11.
-12.
-13.
-14.
-15.
-16.
-17.
-18.
-19.
+1. **from init import**: This code imports the **init.py** file, which sets up the game and includes game features and functions that you'll use throughout this game.
+
+2. **def update**: The format of this line of code will usually have a parentheses after it looking like _`def update()`_. This function updates whatever is inside of the parentheses. For example, on Line 5, you will find _`def update(delta_time)`_, which updates the delta time.
+
+3. **Card()**: This is the function that loads in the Incredicard for each of the objects and the variables for these cards will be assigned to this function. 
+
+4. **java parameter**: This is the parameter that is the card's weakness TechType, meaning that if a Java card attacks Annie's card, then she loses one health. 
+
+5. **bash parameter**: This is the parameter that is the card's resistance TechType which means that if a Bash card attacks Annie, then she loses one less point of health.
+
+6. **annie_conda_img**: This is the parameter that represents the card's image which the card that will end up appearing on the screen for the current variable/character. 
+
+7. **.append**: This is the function that adds something to the beginning of a list. For example, _`DICE.append(annie_conda)`_ adds what is in the variable _`annie_conda`_ into the _`DICE`_ list.
+
+8. **random.shuffle(DECK)**: This is a function and code command that shuffles the cards that are in the deck. In the code, this means that all the variables (cards) in the list _`DECK`_ are arranged in a random order. 
+ 
+9. **GameScreen(GameState)**: The game screen is one of a few different game states which are kind of like modes or screens that the player switches between.
+
+10. **Class**: You can organize your program in sections so that you do not have to repeat the code, and you can then call the class when you need (in Python it's an object). In others words a class is a template that creates a new object and might include methods and variables. 
+
+11. **self**: This is an argument that we use to set what you see on the screen, for example, _`self.tech_attack_button`_. 
+
+12. **update()**: This function updates all aspect of the game, including player information and gameplay.
+
+13. **if self.attacking**: This code command sets who is attacking and defending during the current turn. 
+
 
 # 3. Hints on Writing Code
 
