@@ -50,20 +50,20 @@ Below are the key definitions for terms that we covered in Level 1. The definiti
     #Creates our screen
     ```
 
-21. **Run the Code** When I say to run the code, I mean to press F5 (like I mentioned on item #17 above). This runs the code.
-22. **Important Methods**:
-    * **turtle.right**: Moves the turtle to the right.
-    * **turtle.left**: Moves the turtle to the left.
-    * **turtle.forward**: Moves the turtle forward.
-    * **turtle.penup**: Picks up the turtle from the map. You cannot draw with the turtle, when the pen is up.
-    * **turtle.pendown**: Sets the turtle back down on the map, allowing you to draw with it again.
-    * **setx**: The location of the turtle on the x-axis.
-    * **sety**: The location of the turtle on the y-axis.
-23. **Positive Number**: This is any number that is greater than 0. Your turtle faces right by default. When talking about direction, giving your turtle a positive amount of steps means the turtle will move to the right.
-24. **Negative Number**: This is any number that is less than 0. When talking about direction, giving your turtle a negative amount of steps means the turtle will move to the left.
-25. **Forward**: This is a method for the turtle character that tells it to move a certain amount of steps upwards on the y-axis.
-26. **Left**: This is a method for the turtle character that tells it to move a certain amount of steps to the left on the x-axis.
-27. **Right**: This is a method for the turtle character that tells it to move a certain amount of steps to the right on the x-axis.
+19. **Run the Code** When I say to run the code, I mean to press F5 (like I mentioned on item #17 above). This runs the code.
+20. **Important Methods**:
+    * **`turtle.right()`**: Moves the turtle to the right.
+    * **`turtle.left()`**: Moves the turtle to the left.
+    * **`turtle.forward()`**: Moves the turtle forward.
+    * **`turtle.penup()`**: Picks up the turtle from the map. You cannot draw with the turtle, when the pen is up.
+    * **`turtle.pendown()`**: Sets the turtle back down on the map, allowing you to draw with it again.
+    * **`setx()`**: The location of the turtle on the x-axis.
+    * **`sety()`**: The location of the turtle on the y-axis.
+21. **Positive Number**: This is any number that is greater than 0. Your turtle faces right by default. When talking about direction, giving your turtle a positive amount of steps means the turtle will move to the right.
+22. **Negative Number**: This is any number that is less than 0. When talking about direction, giving your turtle a negative amount of steps means the turtle will move to the left.
+23. **Forward**: This is a method for the turtle character that tells it to move a certain amount of steps upwards on the y-axis.
+24. **Left**: This is a method for the turtle character that tells it to move a certain amount of steps to the left on the x-axis.
+25. **Right**: This is a method for the turtle character that tells it to move a certain amount of steps to the right on the x-axis.
 
 # 4. Hints on Writing Code
 
