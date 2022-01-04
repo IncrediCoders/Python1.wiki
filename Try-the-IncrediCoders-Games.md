@@ -4,16 +4,15 @@ You can try out the IncrediCoders games and programs (Levels 1-7), in order to s
 
 Follow these steps to download the programs and try them out:
 
-1. Download the zip files to your computer. (The links are below.)
-2. Unzip the file, and you will see the folder with the level name (such as "Level1_Win_TurtleMap_Solution" for the Windows version of the Level 1 program, "Turtle Map").
-3. Open the folder, and scroll down to the bottom. There is an executable file among all the other setup files (such as "TurtleMap_Solution" for Mac and "TurtleMap_Solution.exe" for Windows).
-4. Open the EXE file to run/play the game.
+1. Download the applications to your computer. (The links are below.)
+2. You will see an application with the level name (such as "Level1_Win_TurtleMap_Solution" for the Windows version of the Level 1 program, "Turtle Map").
+3. Open the application to run/play the game.
 > **NOTE:** For Mac, you may see a warning like
 > "TurtleMap_Solution cannot be opened because it is from an unidentified developer."
 > 1. In your MacOS **System Preferences** window, open **Security & Privacy**, and make sure you're in the **General** tab. At the bottom of the screen, under **Allow apps downloaded from:**, select **Anywhere**. If you don't see this option, proceed to step 2.
 > 2. If there is no such choice in your current MacOS version, you can open the Mac Terminal and change the setting with this command:
 > `sudo spctl --master-disable`
-> * Click Enter. Then you can open the EXE file directly. If you want to change back to the master switch, use this command: `sudo spctl --master-enable`
+> * Click Enter. Then you can open the application directly. If you want to change back to the master switch, use this command: `sudo spctl --master-enable`
 > * Note that if you run the `master-disable` command (Step 2 above), then you will enable/add the **Allow apps downloaded from Anywhere** option to your settings.
 
 # Download the IncrediCoders Games and Programs
