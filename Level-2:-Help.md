@@ -80,18 +80,18 @@ After Line 56, your goal is to write code to add instructions for other students
 * Syntax Turtle - assign key w
 
 
-For each student you have to write a piece of code similar to the code you already pasted for Grafika Turtle. Let's call this piece "if condition piece".
-Each if condition piece has three lines including an if condition to check the value of the key down, and two other lines to assigns appropriate values to *`current_character`* and *`current_text`* variables.
+For each student you have to write a piece of code similar to the code you already pasted in for Grafika Turtle. Let's call this piece of code the "if block".
+Each if block has three lines: an if condition to check the value of the key that's pressed down, and two other lines to assign appropriate values to the *`current_character`* and *`current_text`* variables.
 
-Take care to indent lines. Indentation of lines for the second and third line of each if condition piece is important.
+Make sure you indent the lines. It's very important to indent all lines under the if condition, inside an if block.
 
 # 4. The Final Code
 
-I included a solution file for Level 2: Class Introductions. This file has all the code filled in, so if you run into any issues with your code (for example, if it doesn't compile/run, or if something isn't working correctly in your program), then you can take a look at the final code file to see what you did differently:
+I included a solution file for Level 2: Class Introductions. This file has all the code filled in. Make sure you try everything on your own first! Then, if you're stuck, you can take a look at the final code file to see what you did differently:
 
 * [Class Introductions Solution file](https://github.com/CodaKids/Python1/blob/IncrediCoders/Solutions/Level2/ClassIntroductions_Solution.py)
  
-> **IMPORTANT:** Please don't cheat yourself! Finish the game first!
+> **IMPORTANT:** Please don't cheat yourself! Finish making the game first!
 
 # Next Steps
 
