@@ -6,7 +6,7 @@ Here are the different sections on this page to help you out with your Classroom
 
 1. **[Play the Game](https://github.com/CodaKids/Python1/wiki/Level-3:-Help#1-play-the-game)** - Run the complete Classroom Quiz game, to see what the final version looks like (after you go through the instructions).
 2. **[Glossary of Terms](https://github.com/CodaKids/Python1/wiki/Level-3:-Help#2-glossary-of-terms)** - This list goes through the my instructions I sent you, and it explains every term and idea in depth, one topic at a time, as I bring it up in the book!
-3. **[Hints on Writing Code](https://github.com/CodaKids/Python1/wiki/Level-3:-Help#3-hints-on-writing-code)** - Eventually, in the book, I ask you to write your own code. Still stuck? Well, here are some hints on how to write the code!
+3. **[Advice on Writing the Code](https://github.com/CodaKids/Python1/wiki/Level-3:-Help#3-advice-on-writing-the-code)** - Eventually, in the book, I ask you to write your own code. Still stuck? Well, here are some hints on how to write the code!
 4. **[Final Code](https://github.com/CodaKids/Python1/wiki/Level-3:-Help#4-the-final-code)** - After you're done, it might not work the way you expected, or it might not work the same as our version (see [Play the Game](https://github.com/CodaKids/Python1/wiki/Level-3:-Help#1-play-the-game)). Check out my code to see what you missed! IMPORTANT: Please don't cheat yourself! Finish the game first!
 
 # 1. Play the Game
@@ -50,7 +50,7 @@ else:
 17. **Function and its parameter(s)**: A function can be computing or executing one or more jobs. The parameter(s) can be a variable, number, or string that is passed into the function. 
 18. **display_codala(correct_a, "correct_text")**: In the function we already wrote in the init.py file, display_codala() is to display an image of Mrs. Codala and the text of letting the player know whether the answer is correct or not, which is determined by the parameters when we call the function. In this line of code, correct_a is the variable of image CorrectAnswerA, and "correct_text" is the string of if condition that will display correct text of “That is correct”. We call the function here with the parameters to let the player know that the answer choice is correct.
 
-# 3. Hints on Writing Code
+# 3. Advice on Writing the Code
 
 This section provides some hints on how to write your code!
 
