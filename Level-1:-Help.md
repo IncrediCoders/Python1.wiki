@@ -2,7 +2,7 @@ Hello! This page will help you, in case you get stuck while programming your Tur
 1. **[Opening Your Files in Visual Studio](https://github.com/CodaKids/Python1/wiki/Level-1:-Help#1-opening-your-files-in-visual-studio)** - Learn how to open Turtle Map in Visual Studio Code.
 2. **[Play the Game](https://github.com/CodaKids/Python1/wiki/Level-1:-Help#2-play-the-game)** - Run the complete Turtle Map program, to see what the final version looks like (after you go through the instructions).
 3. **[Glossary of Terms](https://github.com/CodaKids/Python1/wiki/Level-1:-Help#3-glossary-of-terms)** - This list goes through the my instructions I sent you, and it explains every term and idea in depth, one topic at a time, as I bring it up in the book!
-4. **[Hints on Writing Code](https://github.com/CodaKids/Python1/wiki/Level-1:-Help#4-hints-on-writing-code)** - Eventually, in the book, I ask you to write your own code. Still stuck? Well, here are some hints on how to write the code!
+4. **[Advice on Writing the Code](https://github.com/CodaKids/Python1/wiki/Level-1:-Help#4-advice-on-writing-the-code)** - Eventually, in the book, I ask you to write your own code. Still stuck? Well, here are some hints on how to write the code!
 5. **[Final Code](https://github.com/CodaKids/Python1/wiki/Level-1:-Help#5-the-final-code)** - After you're done, it might not work the way you expected, or it might not work the same as our version (see [Play the Game](https://github.com/CodaKids/Python1/wiki/Level-1:-Help#play-the-game)). Check out my code to see what you missed! IMPORTANT: Please don't cheat yourself! Finish the game first!
 
 # 1. Opening Your Files in Visual Studio
@@ -65,7 +65,7 @@ Below are the key definitions for terms that we covered in Level 1. The definiti
 24. **Left**: This is a method for the turtle character that tells it to move a certain amount of steps to the left on the x-axis.
 25. **Right**: This is a method for the turtle character that tells it to move a certain amount of steps to the right on the x-axis.
 
-# 4. Hints on Writing Code
+# 4. Advice on Writing the Code
 
 My instructions got a little trickier as we went through Level 1 in the book. Eventually, I asked you to write your own code. This section gives you some hints on how to write your code!
 
