@@ -38,20 +38,17 @@ Let's start with some definitions so that you know what all the words mean, that
 3. **While Loop**: You can use a _`while`_ statement to create a loop. The _`while`_ loop statement has two parts. The first part is the word _`while`_, and the second part is a condition. The section of code that is inside the _`while`_ loop runs repeatedly, as long as this condition is true. In order to exit the loop, you need to make this condition false. For example, in the game, the _`while running:`_ statement repeats the code inside of it, as long as `running` is true. When you set `running = false` (like if you close the program window), then you make the condition false, and you break the loop. (Python leaves the loop and goes on to execute any other lines in the code file.)
 3. **Functions**: This is a block of code that does something. A function usually performs one or more specific action(s), for example if a variable's value is equal to 1, then a function for displaying its value would display the number 1. One example is the _`display()`_ function.
 3. **Event**: In programming when writing code, an _event_ has a specific meaning. An event is an action that your code should react to. In our game, any action done by the player is an event, such as clicking on an image, or pressing a key on the keyboard.
-3. **Important variables**:
-   * **`event.type`**: The keyboard event type, like _`pygame.QUIT`_ (Line 40) and _`pygame.KEYDOWN`_ (Line 42). This tracks whether you're quitting the game (by pressing the ESC key or by clicking the Close button in the window) or whether you're pressing a key on the keyboard, to select a classmate.
-   * **`event.key`**: You use the keyboard event to select the classmate you want to talk. We first use this variable on Line 43. For example, if you press 1 on the keyboard, you select Annie Conda's introduction, and the 1 key gets captured into this variable.
+3. **`event.type`**: The keyboard event type, like _`pygame.QUIT`_ (Line 40) and _`pygame.KEYDOWN`_ (Line 42). This tracks whether you're quitting the game (by pressing the ESC key or by clicking the Close button in the window) or whether you're pressing a key on the keyboard, to select a classmate.
+3. **`event.key`**: You use the keyboard event to select the classmate you want to talk. We first use this variable on Line 43. For example, if you press 1 on the keyboard, you select Annie Conda's introduction, and the 1 key gets captured into this variable.
 27. **If Ladder**: This is a sequence of *`if`* statements. Each statement has a condition, and if the condition is qualified to true, the part of the code that is indented under that if condition runs. For example *`
 if event.key == pygame.K_3:`* is an if condition or if statement. When you write some of these if statements sequentially in your code, it is called **If Ladder**.
 4. **TODO Comment**: Line 46 is our first TODO comment, for this file. A TODO comment shows you where to write the code. In this case, the instructions are to remove the hashtag at the front of the next three lines of code (Lines 47-49). You will uncomment these lines so that they run.
-4. **Select the different classmates**:
-   * **`event.key==pygame.K_1`**: Choose Annie Conda by using the #1 key.
-   * **`event.key==pygame.K_2`**: Choose Bayo Wolf by using the #2 key.
-   * **`event.key==pygame.K_3`**: Choose Grafika Turtle by using the #3 key.
-13. **`current_character`**: This is a variable name, and it will return whatever character it has stored in its first position or value.
-14. **`current_text`**: This is a variable name, and it will return whatever text it has stored in its first position or value.
-
-26. **`pygame.quit()`**: *`quit()`* is a pre defined function in the pygame package. When you say *`quit()`* it means that you are calling *`quit`* function. This piece of code, *`pygame.quit()`*, closes the program and you will quit the game by running this line of code.
+4. **`event.key==pygame.K_1`**: Choose Annie Conda by using the #1 key.
+4. **`event.key==pygame.K_2`**: Choose Bayo Wolf by using the #2 key.
+4. **`event.key==pygame.K_3`**: Choose Grafika Turtle by using the #3 key.
+4. **`current_character`**: This is a variable name, and it will return whatever character it has stored in its first position or value.
+4. **`current_text`**: This is a variable name, and it will return whatever text it has stored in its first position or value.
+4. **`pygame.quit()`**: *`quit()`* is a pre defined function in the pygame package. When you say *`quit()`* it means that you are calling *`quit`* function. This piece of code, *`pygame.quit()`*, closes the program and you will quit the game by running this line of code.
 
 # 3. Hints on Writing Code
 
