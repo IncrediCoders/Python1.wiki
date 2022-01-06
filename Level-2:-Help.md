@@ -50,7 +50,7 @@ if event.key == pygame.K_3:`* is an if condition or if statement. When you write
 4. **`current_text`**: This is a variable name, and it will return whatever text it has stored in its first position or value.
 4. **`pygame.quit()`**: *`quit()`* is a pre defined function in the pygame package. When you say *`quit()`* it means that you are calling *`quit`* function. This piece of code, *`pygame.quit()`*, closes the program and you will quit the game by running this line of code.
 
-# 3. Hints on Writing Code
+# 3. Advice on Writing the Code
 
 My instructions get a little trickier as we go through Level 2 in the book. Eventually, I ask you to write your own code. This section gives you some hints on how to write your code!
 
