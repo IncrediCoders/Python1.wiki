@@ -58,6 +58,63 @@ Let's start with some definitions so that you know what all the words mean, that
 
 My instructions get a little trickier as we go through Level 7 in the book. Eventually, I ask you to write your own code. This section gives you some hints on how to write your code!
 
+On Line 1, similar to the other challenges, this will import the code from the "init.py" file
+
+On Lines 3-23, all the cards for all of the characters are created with their name, attack strengths and weaknesses, and an image of them. All the characters included are:
+
+1. Annie Conda
+2. Bayo Wolf
+3. Captain Javo
+4. Cryptic Creeper
+5. Emily Airheart
+6. Grafika Turtle
+7. Intelli-Scents
+8. Java Lynn
+9. Jitter Bug
+10. Justin Timbersnake
+11. Mrs. Scratcher
+12. Paul Python
+13. Queen Cobra
+14. Ram and Rom
+15. Sidewinder
+16. Syntax Turtle
+17. Viralmuto
+18. Virobotica
+19. Virobots
+20. Woodchuck Norris
+
+On Line 25, a new list _`DECK[]`_ is created
+
+On Lines 27-47, each variable or card that was made on Lines 3-23 are put into the list _`DECK[]`_ that was just created on Line 25
+
+On Line 49, the deck is randomly shuffled with the cards using the "shuffle" function
+
+On Lines 51-64, this sets up all the features to the "self" function, and sets up the display and other stuff around it before actually starting the game which will happen in the next section
+
+On Lines 66-85, this section is the start of the game, once all of the cards are labeled and in the deck list. First, update the card display data for both players (Hint: look at lines 585-624 in the init.py file), then, update the on deck data for both players (Hint: look at lines 626-677 in the init.py file) this is the coding that you do on your own.
+
+On Lines 87-92, this uses the "on deck" function and the self.attacking command that will get the current event or card for both player one and for player two
+
+On Lines 94-97, this is the function for the button or the coin, labeling its sides, and what each of the sides means if the coin flips to that side and returning true or false accordingly
+
+On Lines 99-112, the functions included in this section are mainly updates, where the health bar, on deck, and message are all updated, then, the flipping coin function is called resulting in either _`self.flipping`_ or _`self.attacking`_
+
+On Lines 114-120, this is the function for attacking a card with a card, and this if statement displays the message of what attack is being done
+
+On Lines 122-152, this is the commands and functions of what happens when the players picks a card or uses a card. This function specifically checks for a "heads" from the next function which is the coin flip and displays the message of the result. Then, assigns the appropriate health deductions and then goes to the next turn
+
+On Lines 154-156, this is the function that returns the result of the coin flip, either heads or tails based on the number that was randomly generated
+
+On Lines 158-167, this is the function that will switch who the active player is, or whose turn it is in the game, and return true or false accordingly
+
+On Lines 169-177, there is a check to see if the game has ended. It checks the status of both players, and if one player surviving then the game is ended
+
+On Lines 179-196, it starts with the functions that draw a card from the deck. Then, it goes through each of the possible options with the card that is chosen. This is specifically using the "draw" and the "surface" functions
+
+On Lines 198-206, the state or the display of the game is stored, this includes the title, names, and coin flip and also there is a second argument for the "choose hands" parameter that is true
+
+On Line 208, the game ends and the final screen is a display of the stats and other information that happened during the game
+
 
 # 4. Final Code
 
