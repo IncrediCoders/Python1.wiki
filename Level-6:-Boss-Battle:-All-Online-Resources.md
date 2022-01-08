@@ -4,7 +4,7 @@ Hi. Queen Cobra here.
 
 It's up to you two to help build this Boss Battle simulator. Paul is off fighting some Virobots, and he's going to need the simulator done in order to understand how he can defeat the Cryptic Creeper. And I'm not sure where SideWinder has slithered off to. 
 
-As usual, the Help article will give you more hints, in case you run into a snap when following the instructions in the book. The challenges will add more features to your simulator, and be sure to check out some of the online articles, to learn more! 
+As usual, the Help article will give you more hints, in case you get stuck, when you're following the instructions in the book. The challenges will add more features to your simulator, and be sure to check out some of the online articles, to learn more! 
 
 Here are all our Level 6 online resources:
 
