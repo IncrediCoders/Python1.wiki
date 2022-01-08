@@ -115,8 +115,7 @@ On Lines 198-206, the state or the display of the game is stored, this includes 
 
 On Line 208, the game ends and the final screen is a display of the stats and other information that happened during the game
 
-
-# 4. Final Code
+# 4. The Final Code
 
 # Next Steps
 
