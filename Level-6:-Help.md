@@ -113,6 +113,12 @@ On Lines 56-58, the three statements manage the game states (the different parts
 
 # 4. The Final Code
 
+I included a solution file for Level 6: Boss Battle. This file has all the code filled in, so if you run into any issues with your code (for example, if it doesn't compile/run, or if something isn't working correctly in your program), then you can take a look at the final code file to see what you did differently:
+
+* [Boss Battle Solution file](https://github.com/CodaKids/Python1/blob/IncrediCoders/Solutions/Level6/BossBattle.py)
+ 
+> **IMPORTANT:** Please don't cheat yourself! Finish the game first!
+
 # Next Steps
 
 Next, you can take on the two extra challenges to chase the Creeper and learn more! When you're done, you can move on to Level 6, the Boss Battle!
