@@ -1,5 +1,7 @@
 Graphica, Annie, SideWinder, and Paul,
 
+This is your friendly class assistant, Intelli-Scents.
+
 I'm so sorry that Bayo Wolf got kidnapped! I hope Paul can catch up to that Cryptic Creeper! Graphica, Annie, and SideWinder, these files will help you create that "Creeper Chase" simulator, to help Paul catch the Creeper! Start with the Help article, if you run into any problems in building your simulator. 
 
 You can also add in more features to your Simulator, with Challenge 1 and Challenge 2. If you complete your simulator from the book, be sure to check out the Level 5 Rewards article! But don't click on it until after you complete your assignment!
