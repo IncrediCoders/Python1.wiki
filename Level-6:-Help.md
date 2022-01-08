@@ -111,7 +111,7 @@ On Line 53, the _`check_events()`_ function checks to see if you closed the game
 
 On Lines 56-58, the three statements manage the game states (the different parts of the game): playing the game (Line 56), animating the "Game Over" or "You Win" overlay (Line 57), and the Play Again screen (Line 58). Line 61 runs the game. 
 
-# 4. Final Code
+# 4. The Final Code
 
 # Next Steps
 
