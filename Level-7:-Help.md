@@ -1,6 +1,6 @@
-Hello, class! This page is to help you, in case you get stuck with the instructions that I gave you during class. My class notes are in the book, so please refer to that first.
+Hello, Posse team! It's us, Grafika and Syntax, to help you explain how to make a card game! This page is to help you, in case you get stuck with the instructions that I gave you in the courtyard. First, make sure you read all the texts that I sent you, which are compiled in Level 7 of the book! (You know, the Python Adventures book that chronicles our first week of school and our adventures with Cryptic Creeper? That's the book!)
 
-You'll want to make sure that your Level 7 files are loaded in Visual Studio Code. If you have any problems, please read the instructions at [Load the IncrediCoders Files](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files).
+First, you'll want to make sure that your Level 7 files are loaded in Replit or in Visual Studio Code. If you have any problems, please read the instructions at [Set up the Replit online editor](https://github.com/CodaKids/Python1/wiki/Set-up-the-Replit-online-editor) or at [Load the IncrediCoders Files](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files).
 
 Here are the different sections on this page to help you out with your Class Introductions:
 
@@ -25,7 +25,7 @@ Here are the downloads to run the Level 7 program - IncrediCards:
 
 # 2. Glossary of Terms
 
-Let's start with some definitions so that you know what all the words mean, that I've been telling you during class:
+Let's start with some definitions so that you know what all the words mean. These map to those text messages I sent you, which you'll find in Level 7 of the book:
 
 1. **from init import**: This code imports the **init.py** file, which sets up the game and includes game features and functions that you'll use throughout this game.
 
@@ -142,7 +142,7 @@ After you're completely done with Level 6 (did you do the challenges?), then it'
 
 * [Level 7: IncrediCards - All Online Resources](https://github.com/CodaKids/Python1/wiki/Level-7:-IncrediCards:-All-Online-Resources)
 
-I hope you had fun learning about the Creeper Chase!
+Syntax and I love to make card games like IncrediCards! hope you had fun learning about it too!
 
---Queen Cobra
+--Grafika and Syntax Turtle
 
