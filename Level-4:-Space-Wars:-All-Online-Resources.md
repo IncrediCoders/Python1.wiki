@@ -1,6 +1,8 @@
-Paul,
+Hey, Paul,
 
-Hi! This is SideWinder. I'm so excited to make this space wars game with you! Like I mentioned, I've already initialized the file, so there are just a few things to add to get this running! So I'm happy to help you out and show you how to continue building out the code.
+This is SideWinder. You're very lucky to get me as your teacher for this SpaceWars game. I'm pretty much the best at SpaceWars ever! (Don't listen to what Bayo Wolf says!) 
+
+Like I mentioned, I've already initialized the file, so there are just a few things to add to get this running! So, I'm going to help you and show you how to continue building out the code.
 
 Our class assignment from Mr. Mutt is to add code to the already initialized SpaceWars.py file, then, after you do that he wants you to write out code that will allow the game to be played by 2 players!
 
