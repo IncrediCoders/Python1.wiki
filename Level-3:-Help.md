@@ -32,29 +32,29 @@ Here are the downloads to run the Level 3 program – Classroom Quiz:
 6. **`TRIVIA[0]`**: This is how we get the first value from the `TRIVIA` list. 0 is an index, and the index of every list starts from number 0.
 7. **`wrong_choice_1`**: This is the variable for the first wrong answer choice of the current question.
 8. **`wrong_choice_2`**: This is the variable for the second wrong answer choice of the current question.
-9. **`question = TRIVIA[0]`**: This is the variable of the current question, which is copied from the first value of the TRIVIA list.
-10. **`answer = TRIVIA[1]`**: This is the variable of the correct answer, which is copied from the second value of the TRIVIA list.
-11. **wrong_choice_1 = TRIVIA[2]**: The variable of the first wrong answer is copied from the third value of the TRIVIA list.
-12. **wrong_choice_2 = TRIVIA[3]**: The variable of the second wrong answer is copied from the forth value of the TRIVIA list.
-13. **If-Else**: In If-Else statements of Python conditions, the If statement contains the block of statements that will be executed under the If expression. The Else statement contains the other block of statements that will be executed under the Else expression. The syntax is like this:
+9. **`question = TRIVIA[0]`**: This is an assignment that copies the first value from the `TRIVIA` list to the variable for the current question.
+10. **`answer = TRIVIA[1]`**: This is an assignment that copies the second value from the `TRIVIA` list to the variable for the correct answer.
+11. **`wrong_choice_1 = TRIVIA[2]`**: The variable for the first wrong answer is copied from the third value of the `TRIVIA` list.
+12. **`wrong_choice_2 = TRIVIA[3]`**: The variable for the second wrong answer is copied from the fourth value of the `TRIVIA` list.
+13. **if-else**: In if-else statements of Python conditions, the if statement contains the block of statements that will be executed under the if expression. The else statement contains the other block of statements that will be executed under the else expression. The syntax is like this:
 ```python
 if expression:
-   statement(s)
+   statements
 else:
-   statement(s)
+   statements
 ```
 
-14. **mouse.get_pos()**: This is a pre-defined function in the mouse module of pygame package, which is to get the mouse cursor position. 
-15. **collidepoint()**: This is also a pre-defined function in pygame package, which is to test if a point is inside a rectangle.
-16. **if answer_1_rect.collidepoint(mouse_position)**: This is the If expression to check whether the mouse position is inside the rectangle of the text of our first answer choice (when the player clicks the answer).
+14. **`mouse.get_pos()`**: This is a pre-defined function in the mouse module of the `pygame` package, which we use to get the mouse cursor position. 
+15. **`collidepoint()`**: This is another pre-defined function in the `pygame` package, which we use to test if a point is inside a rectangle.
+16. **`if answer_1_rect.collidepoint(mouse_position)`**: This is the if expression that checks whether the mouse position is inside the rectangle of the text of our first answer choice (when the player clicks the answer).
 17. **Function and its parameter(s)**: A function can be computing or executing one or more jobs. The parameter(s) can be a variable, number, or string that is passed into the function. 
-18. **display_codala(correct_a, "correct_text")**: In the function we already wrote in the init.py file, display_codala() is to display an image of Mrs. Codala and the text of letting the player know whether the answer is correct or not, which is determined by the parameters when we call the function. In this line of code, correct_a is the variable of image CorrectAnswerA, and "correct_text" is the string of if condition that will display correct text of “That is correct”. We call the function here with the parameters to let the player know that the answer choice is correct.
+18. **`display_codala(correct_a, "correct_text")`**: In the function we already wrote in the `init.py` file, `display_codala()` is a function that displays an image of Mrs. Codala and the text letting the player know whether the answer is correct or not, which is determined by the parameters when we call the function. In this line of code, `correct_a` is the variable for image `CorrectAnswerA`, and "correct_text" is the string for the if condition that will display the text “That is correct”. Here, we call the function with these parameters to let the player know that the answer choice is correct.
 
 # 3. Advice on Writing the Code
 
 This section provides some hints on how to write your code!
 
-After Line 35, in your [template file](https://github.com/CodaKids/Python1/blob/IncrediCoders/Level3/ClassroomQuiz.py), you are asked to uncomment these two lines below, to make the "else" statement for checking if it is an incorrect answer.
+After Line 35, in your [template file](https://github.com/CodaKids/Python1/blob/IncrediCoders/Level3/ClassroomQuiz.py), you are asked to uncomment these two lines below, to make the "else" statement for checking when it is an incorrect answer.
 
 ```python
 else: 
@@ -62,9 +62,9 @@ else:
 ```
 This "if-else" statement from Line 32 to 37 is for the first answer choice, after Line 39, there are two "TODO"s for you to copy the first statement for the second and third answer choices. Don't forget to change the answer number to the according one for the variable names.
 
-* answer_1_rect - Answer Choice 1
-* answer_2_rect - Answer Choice 2
-* answer_3_rect - Answer Choice 3
+* `answer_1_rect` - Answer Choice 1
+* `answer_2_rect` - Answer Choice 2
+* `answer_3_rect` - Answer Choice 3
 
 # 4. The Final Code
 
@@ -77,7 +77,7 @@ I included a solution file for Level 3: Classroom Quiz. This file has all the co
 
 # Next Steps
 
-Next, you can take on the two extra challenges to add to your Turtle Map program and learn more! When you're done, you can move on to Level 4, the Class Introductions program!
+Next, you can take on the two extra challenges to add to your Classroom Quiz program and learn more! When you're done, you can move on to Level 4, the Space Wars program!
 
 ## Take the Challenges!
 
@@ -89,11 +89,11 @@ Next, you can take on the two extra challenges to add to your Turtle Map program
 
 In addition to this Help page and the instructions for our Level 3 challenges, we also have Online Articles, a Learning Quiz, an Unplugged Activity, and a Rewards article:
 
-* **[Level 3: Online Articles](https://github.com/CodaKids/Python1/wiki/Level-3:-Online-Articles)** - I made you a list of different web pages I found, which will help you learn more about creating Class Introudctions. 
+* **[Level 3: Online Articles](https://github.com/CodaKids/Python1/wiki/Level-3:-Online-Articles)** - I made you a list of different web pages I found, which will help you learn more about creating a Classroom Quiz. 
 
 * **[Level 3: Learning Quiz](https://github.com/CodaKids/Python1/wiki/Level-3:-Learning-Quiz)** - I wrote some questions in case you want to quiz yourself about what you learned. Or you can teach others and quiz them!
 
-* **[Level 3: Unplugged Activity](https://github.com/CodaKids/Python1/wiki/Level-3:-Unplugged-Activity)** - I wrote this page with more details than what you saw in the book. In this game, you'll have one person act as the developer, and one person act as the variable where the developer choose a noun for the variable to say in the story that they tell!
+* **[Level 3: Unplugged Activity](https://github.com/CodaKids/Python1/wiki/Level-3:-Unplugged-Activity)** - I wrote this page with more details than what you saw in the book. In this game, you'll have one person act as the developer, and one person act as the variable where the developer chooses a noun for the variable to say in the story that they tell!
 
 * **[Level 3: Rewards](https://github.com/CodaKids/Python1/wiki/Level-3:-Rewards)** - If you completed the Class Introductions project that we talked about, then I set up this page to act as a reward. You can see some illustrations of me and learn more about who I am! You'll also find the Apple Award digital download, to show off your accomplishment!
 
