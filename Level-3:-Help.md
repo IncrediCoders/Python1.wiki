@@ -5,15 +5,15 @@ You'll want to make sure that your Level 3 files are loaded in Visual Studio Cod
 Here are the different sections on this page to help you out with your Classroom Quiz game:
 
 1. **[Play the Game](https://github.com/CodaKids/Python1/wiki/Level-3:-Help#1-play-the-game)** - Run the complete Classroom Quiz game, to see what the final version looks like (after you go through the instructions).
-2. **[Glossary of Terms](https://github.com/CodaKids/Python1/wiki/Level-3:-Help#2-glossary-of-terms)** - This list goes through the my instructions I sent you, and it explains every term and idea in depth, one topic at a time, as I bring it up in the book!
+2. **[Glossary of Terms](https://github.com/CodaKids/Python1/wiki/Level-3:-Help#2-glossary-of-terms)** - This list goes through the instructions I sent you, and it explains every term and idea in depth, one topic at a time, as I bring it up in the book!
 3. **[Advice on Writing the Code](https://github.com/CodaKids/Python1/wiki/Level-3:-Help#3-advice-on-writing-the-code)** - Eventually, in the book, I ask you to write your own code. Still stuck? Well, here are some hints on how to write the code!
 4. **[The Final Code](https://github.com/CodaKids/Python1/wiki/Level-3:-Help#4-the-final-code)** - After you're done, it might not work the way you expected, or it might not work the same as our version (see [Play the Game](https://github.com/CodaKids/Python1/wiki/Level-3:-Help#1-play-the-game)). Check out my code to see what you missed! IMPORTANT: Please don't cheat yourself! Finish the game first!
 
 # 1. Play the Game
 
-In this game, we will create a quiz for our class (called Classroom Quiz) to examine how well you know about your classmates (the characters). The quiz includes an intro page, question page and an end page. In the question page, we will put the question and its three answer choices there for the player to choose from. All the questions are about the information of the characters and there is only one correct answer for each question.
+In this game, we will create a quiz for our class (called Classroom Quiz) to examine how well you know your classmates (the characters). The quiz includes an intro page, question page, and an end page. In the question page, we will show the question and its three answer choices for the player to choose from. All the questions are about information on the characters and there is only one correct answer for each question.
 
-You can run the program to see what the finished program looks like, before you build it (or while you're building it). You can see the full instructions on how to download and run the program at [Try the IncrediCoders Games](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games). 
+You can run the program to see what the finished game looks like before you build it (or while you're building it). You can see the full instructions on how to download and run the program at [Try the IncrediCoders Games](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games). 
 
 Here are the downloads to run the Level 3 program – Classroom Quiz:
 * [[Classroom Quiz for Windows | https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21119&authkey=AA6jLS6mFjPD6jY]]
@@ -22,18 +22,18 @@ Here are the downloads to run the Level 3 program – Classroom Quiz:
 
 # 2. Glossary of Terms
 
-1. **ClassroomQuiz.py**: This is the file that you'll use as your template. You should have downloaded the file and loaded it into Visual Studio Code. Here is the file on GitHub: [ClassroomQuiz.py](https://github.com/CodaKids/Python1/blob/IncrediCoders/Level3/ClassroomQuiz.py)
+1. **`ClassroomQuiz.py`**: This is the file that you'll use as your template. You should have downloaded the file and loaded it into Visual Studio Code. Here is the file on GitHub: [ClassroomQuiz.py](https://github.com/CodaKids/Python1/blob/IncrediCoders/Level3/ClassroomQuiz.py)
 
-1. **init.py**: This is the file that contains the settings of the layout and format for the game, and other functions for more operations to be used in ClassroomQuiz.py. 
+1. **`init.py`**: This is the file that contains the settings of the layout and format for the game, and other functions for more operations to be used in `ClassroomQuiz.py`. 
  
-3. **Trivia.txt**: This is the file that contains multiple sets of the question and its three answer choices. Every four lines have the question, the correct answer and two wrong answers.
-4. **List**: This is a Python data structure that stores a collection of values, like numbers, words or variables. For example, TRIVIA list below is storing the text (strings).
-5. **TRIVIA list**: This is the list we create for storing the questions and answers from Trivia.txt line by line.
-6. **TRIVIA[0]**: This is how we get the first value from the TRIVIA list. 0 is an index, and the index of a list is started from number 0.
-7. **wrong_choice_1**: This is the variable of the first wrong answer choice of the current question.
-8. **wrong_choice_2**: This is the variable of the second wrong answer choice of the current question.
-9. **question = TRIVIA[0]**: This is the variable of the current question, which is copied from the first value of the TRIVIA list.
-10. **answer = TRIVIA[1]**: This is the variable of the correct answer, which is copied from the second value of the TRIVIA list.
+3. **`Trivia.txt`**: This is the file that contains multiple sets of questions and their three answer choices. Every four lines contain a question, its correct answer and two wrong answers.
+4. **List**: This is a Python data structure that stores a collection of values, like numbers, words or variables. For example, `TRIVIA` list below is storing the text (strings).
+5. **`TRIVIA` list**: This is the list we create for storing the questions and answers from `Trivia.txt` line by line.
+6. **`TRIVIA[0]`**: This is how we get the first value from the `TRIVIA` list. 0 is an index, and the index of every list starts from number 0.
+7. **`wrong_choice_1`**: This is the variable for the first wrong answer choice of the current question.
+8. **`wrong_choice_2`**: This is the variable for the second wrong answer choice of the current question.
+9. **`question = TRIVIA[0]`**: This is the variable of the current question, which is copied from the first value of the TRIVIA list.
+10. **`answer = TRIVIA[1]`**: This is the variable of the correct answer, which is copied from the second value of the TRIVIA list.
 11. **wrong_choice_1 = TRIVIA[2]**: The variable of the first wrong answer is copied from the third value of the TRIVIA list.
 12. **wrong_choice_2 = TRIVIA[3]**: The variable of the second wrong answer is copied from the forth value of the TRIVIA list.
 13. **If-Else**: In If-Else statements of Python conditions, the If statement contains the block of statements that will be executed under the If expression. The Else statement contains the other block of statements that will be executed under the Else expression. The syntax is like this:
