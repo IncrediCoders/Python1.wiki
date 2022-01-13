@@ -23,44 +23,41 @@ Here are the downloads to run the Level 3 program – Classroom Quiz:
 # 2. Glossary of Terms
 
 1. **`ClassroomQuiz.py`**: This is the file that you'll use as your template. You should have downloaded the file and loaded it into Visual Studio Code. Here is the file on GitHub: [ClassroomQuiz.py](https://github.com/CodaKids/Python1/blob/IncrediCoders/Level3/ClassroomQuiz.py)
-
 1. **`init.py`**: This is the file that contains the settings of the layout and format for the game, and other functions for more operations to be used in `ClassroomQuiz.py`. 
- 
-3. **`Trivia.txt`**: This is the file that contains multiple sets of questions and their three answer choices. Every four lines contain a question, its correct answer and two wrong answers.
-4. **List**: This is a Python data structure that stores a collection of values, like numbers, words or variables. For example, `TRIVIA` list below is storing the text (strings).
-5. **`TRIVIA` list**: This is the list we create for storing the questions and answers from `Trivia.txt` line by line.
-6. **`TRIVIA[0]`**: This is how we get the first value from the `TRIVIA` list. 0 is an index, and the index of every list starts from number 0.
+3. **`Trivia.txt`**: This is the file that contains multiple sets of questions and their three answer choices. Every four lines contain a question, its correct answer, and two wrong answers.
+4. **List**: This is a Python data structure that stores a collection of values, like numbers, words or variables. For example, the `TRIVIA` list below is storing the text (strings).
+5. **`TRIVIA` list**: This is the list we create for storing the questions and answers from the `Trivia.txt` file, line by line.
+6. **`TRIVIA[0]`**: This is how we get the first value from the `TRIVIA` list. `0` is an index, and the index of every list starts from number 0.
 7. **`wrong_choice_1`**: This is the variable for the first wrong answer choice of the current question.
 8. **`wrong_choice_2`**: This is the variable for the second wrong answer choice of the current question.
 9. **`question = TRIVIA[0]`**: This is an assignment that copies the first value from the `TRIVIA` list to the variable for the current question.
 10. **`answer = TRIVIA[1]`**: This is an assignment that copies the second value from the `TRIVIA` list to the variable for the correct answer.
 11. **`wrong_choice_1 = TRIVIA[2]`**: The variable for the first wrong answer is copied from the third value of the `TRIVIA` list.
 12. **`wrong_choice_2 = TRIVIA[3]`**: The variable for the second wrong answer is copied from the fourth value of the `TRIVIA` list.
-13. **if-else**: In if-else statements of Python conditions, the if statement contains the block of statements that will be executed under the if expression. The else statement contains the other block of statements that will be executed under the else expression. The syntax is like this:
+13. **if-else**: In if-else statements of Python conditions, the `if` statement contains the block of statements that will be executed under the `if` expression, when the expression is true. The `else` statement contains the other block of statements that will be executed under the `else` expression, when the expression is not true. The syntax is like this:
 ```python
 if expression:
    statements
 else:
    statements
 ```
-
 14. **`mouse.get_pos()`**: This is a pre-defined function in the mouse module of the `pygame` package, which we use to get the mouse cursor position. 
 15. **`collidepoint()`**: This is another pre-defined function in the `pygame` package, which we use to test if a point is inside a rectangle.
-16. **`if answer_1_rect.collidepoint(mouse_position)`**: This is the if expression that checks whether the mouse position is inside the rectangle of the text of our first answer choice (when the player clicks the answer).
+16. **`if answer_1_rect.collidepoint(mouse_position)`**: This is the `if` expression that checks whether the mouse position is inside the rectangle of the text of our first answer choice (when the player clicks the answer).
 17. **Function and its parameter(s)**: A function can be computing or executing one or more jobs. The parameter(s) can be a variable, number, or string that is passed into the function. 
-18. **`display_codala(correct_a, "correct_text")`**: In the function we already wrote in the `init.py` file, `display_codala()` is a function that displays an image of Mrs. Codala and the text letting the player know whether the answer is correct or not, which is determined by the parameters when we call the function. In this line of code, `correct_a` is the variable for image `CorrectAnswerA`, and "correct_text" is the string for the if condition that will display the text “That is correct”. Here, we call the function with these parameters to let the player know that the answer choice is correct.
+18. **`display_codala(correct_a, "correct_text")`**: `display_codala()` is a function that displays an image of Mrs. Codala and the text letting the player know whether the answer is correct or not, which is determined by the parameters when we call the function. In this line of code, `correct_a` is the variable for the image `CorrectAnswerA`, and "correct_text" is the string for the `if` condition that will display the text, “That is correct”. Here, we call the function with these parameters to let the player know that the answer choice is correct. (We already wrote this function in the `init.py` file.) 
 
 # 3. Advice on Writing the Code
 
 This section provides some hints on how to write your code!
 
-After Line 35, in your [template file](https://github.com/CodaKids/Python1/blob/IncrediCoders/Level3/ClassroomQuiz.py), you are asked to uncomment these two lines below, to make the "else" statement for checking when it is an incorrect answer.
+After Line 35, in your [template file](https://github.com/CodaKids/Python1/blob/IncrediCoders/Level3/ClassroomQuiz.py), you are asked to uncomment these two lines below, to make the `else` statement for checking when it is an incorrect answer.
 
 ```python
 else: 
     display_codala(incorrect_a, "incorrect_text") 
 ```
-This "if-else" statement from Line 32 to 37 is for the first answer choice, after Line 39, there are two "TODO"s for you to copy the first statement for the second and third answer choices. Don't forget to change the answer number to the according one for the variable names.
+This if-else statement from Line 32 to 37 is for the first answer choice. After Line 39, there are two "TODO"s for you to copy the first statement for the second and third answer choices. Don't forget to change the answer number to the according one for the variable names.
 
 * `answer_1_rect` - Answer Choice 1
 * `answer_2_rect` - Answer Choice 2
@@ -77,7 +74,7 @@ I included a solution file for Level 3: Classroom Quiz. This file has all the co
 
 # Next Steps
 
-Next, you can take on the two extra challenges to add to your Classroom Quiz program and learn more! When you're done, you can move on to Level 4, the Space Wars program!
+Next, you can take on the two extra challenges to add to your Classroom Quiz program and learn more! When you're done, you can move on to Level 4, the Space Wars game!
 
 ## Take the Challenges!
 
