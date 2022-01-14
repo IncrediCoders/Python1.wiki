@@ -1,3 +1,15 @@
+I'm going to cover more details about the Creeper Chase Unplugged Activity that I showed you in the book.
+
+# Unplugged Activity: Creeper Chase
+
+This Unplugged Activity helps reinforce the lessons we learned in the Creeper Chase section. You'll get a chance to review and practice key events and how they interact with the creeper.
+
+## Requirements
+
+
+
+## Instructions
+
 # Next Steps
 
 Next, you can take on the two extra challenges to chase the Creeper and learn more! When you're done, you can move on to Level 6, the Boss Battle!
