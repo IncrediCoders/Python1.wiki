@@ -2,7 +2,7 @@ I'm going to cover more details about the IncrediCards Unplugged Activity that I
 
 # Unplugged Activity: IncrediCards
 
-This Unplugged Activity helps 
+This Unplugged Activity helps you learn the logic that the IncrediCards game uses.
 
 ## Requirements
 
@@ -12,7 +12,19 @@ You'll need a coin, and each person will need to have ten objects, like pens, pe
 
 ### Basic Version
 
-In the basic version, you each get only one type of attack, the TechType Attack. Each player targets any other player and flips a coin. If it's heads, then you do three points of damage to the other player, and you take away three of the Health Points (the objects) from that player. If it's tails, then you don't do any damage. You take turns, going clockwise around the room, until only one person is left. 
+In the basic version, you each get only one type of attack, the TechType Attack. Each player targets any other player and flips a coin. If it's heads, then you do three points of damage to the other player, and you take away three of the Health Points (the objects) from that player. If it's tails, then you don't do any damage. You take turns, going clockwise around the room, until only one person is left. You can have any number of players playing this game.
+
+Here are the steps to take to play the basic version of this game:
+
+1. Roll the dice to see who goes first. The highest number goes first.
+
+2. The first player starts and targets any other player to attack.
+
+3. The first player rolls the dice, to see if the attack was successful.
+
+4. If the attack was successful, the player that was attacked will lose three Health Points. Remove three objects from that player.
+
+5. The second player now gets a turn to attack someone. (Repeat this process clockwise, for each player.)
 
 ### Intermediate Version
 
