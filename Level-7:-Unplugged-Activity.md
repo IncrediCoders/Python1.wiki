@@ -36,7 +36,7 @@ In the intermediate version, you pick your TechType, without showing anyone. Wri
 * Small Basic
 * Bash
 
-Then show the others your TechType. The TechTypes all have weaknesses and resistances, to one other TechType. Here they are: 
+Then show the others your TechType (after everyone picked one). The TechTypes all have weaknesses and resistances, to one other TechType. Because you picked your TechTypes without showing anyone, you don't know who has the advantage until you see what everybody picked. Here are the weaknesses and strengths (resistance) of each TechType: 
 
 | Types:       | Weakness:     | Resistance:     |
 | :------------- | :----------: | -----------: |
@@ -46,7 +46,11 @@ Then show the others your TechType. The TechTypes all have weaknesses and resist
 | Java | Scratch | Python |
 | Bash | Python | Small Basic |
    
-For example, if a Python TechType attacks a Java TechType, then you do 2 damage instead of 3. If Python attacks Bash, then you do 4 damage instead of 3. But if a Python attacks another Python, Scratch, or Small Basic, then you do the 3 damage. 
+For example, if a Python TechType attacks a Java TechType, then you do 4 damage instead of 3 (because Java is weak to a Python attack). 
+
+If Python attacks Bash, then you do 2 damage instead of 3 (because Bash is resistant to the Python attack). 
+
+But if a Python attacks another Python, Scratch, or Small Basic, then you do the 3 damage. 
 
 ### Advanced Version
 
