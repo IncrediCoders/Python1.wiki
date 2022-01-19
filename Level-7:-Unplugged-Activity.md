@@ -6,7 +6,7 @@ This Unplugged Activity helps you learn the logic that the IncrediCards game use
 
 ## Requirements
 
-You'll need a coin, and each person will need to have ten objects, like pens, pencils, erasers, toothpicks, or straws. Those objects will be called Health Points.
+You'll need a dice, a coin, and each person will need to have ten objects, like pens, pencils, erasers, toothpicks, or straws. Those objects will be called Health Points.
 
 ## Instructions
 
@@ -58,21 +58,21 @@ In addition to the TechType Attack (with weaknesses and resistance), you now hav
 
 When you pick your TechType, you also pick your Coded Special Attack. Write down your Coded Special Attack, on your piece of paper, when you write down your TechType. 
 
+If you pick the Coded Special Attack (instead of the TechType Attack), then you will always do one damage (you can't randomly miss). Instead of flipping the coin to see if you hit your target or not, you will flip the coin to see if you get to use your special ability.
+
 For your Coded Special Attack, you have four options: 
 
 * Extra Hit - If you get heads, you do two damage to your opponent instead of one. 
 
-* Extra Turn - If you get heads, you get to attack again! Pick any opponent to attack, and you get to pick the TeckType Attack or Coded Attack. 
+* Extra Turn - If you get heads, you get to attack again! (You can only use this once per turn.) Pick any opponent to attack, and you get to pick the TechType Attack or Coded Attack. 
 
 * Gain Health - If you get heads, you get one of your Health Points back! 
 
-* Opponent Flips Tails - If you get heads, your opponent (that you already picked) will automatically get tails on their turn! 
-
-For the Coded Attack, you automatically do one damage to your opponent (so you always do damage). In addition, you flip the coin to see if you get to do the Special Attack. 
+* Opponent Flips Tails - If you get heads, your opponent (that you already picked) will automatically get tails on their next turn! 
 
 # Next Steps
 
-Next, you can take on the two extra challenges to build the IncrediCards and learn more! 
+Next, you can take on the two extra challenges to add more features to the IncrediCards game and to learn more about programming in Python! 
 
 ## Take the Challenges!
 
