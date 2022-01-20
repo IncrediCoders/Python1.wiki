@@ -1,4 +1,4 @@
-Hello, class! This page is to help you, in case you get stuck with the instructions that I gave you during class. My class notes are in the book, so please refer to that first.
+Alright, Paul. You better be paying attention (and not wasting my time). I wrote this page to help you, in case you get stuck with the instructions that I gave you during Mr. Mutt's class. My text messages I sent you are in the book, so make sure you read that first.
 
 You'll want to make sure that your Level 4 files are loaded in Visual Studio Code. If you have any problems, please read the instructions at [Load the IncrediCoders Files](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files).
 
