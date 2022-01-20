@@ -18,7 +18,7 @@ Here are all our Level 4 online resources:
 
 * **[Level 4: Learning Quiz](https://github.com/CodaKids/Python1/wiki/Level-4:-Learning-Quiz)** - These questions are for a quiz you can take that will tell us what you've learned from today's assignment. You'll find the answers to the quiz in the Level 4 Solutions folder.
 
-* **[Level 4: Unplugged Activity](https://github.com/CodaKids/Python1/wiki/Level-4:-Unplugged-Activity)** - It's important to get some exercise and to think of coding from a fresh perspective. In this level's Unplugged Activity, you're going to...
+* **[Level 4: Unplugged Activity](https://github.com/CodaKids/Python1/wiki/Level-4:-Unplugged-Activity)** - It's important to get some exercise and to think of coding from a fresh perspective. In this level's Unplugged Activity, you're going to recreate the SpaceWars game in person! You'll get a chance to review and practice _key events_ and how they work with spaceships.
 
 * **[Level 4: Rewards](https://github.com/CodaKids/Python1/wiki/Level-4:-Rewards)** - If you're able to complete the class assignment in our book, then we want you to access this page as a reward, in order to see all the exploratory art and backstory for how we created the Space Wars program! You will also receive a digital Goth Award for completing this level!
  
