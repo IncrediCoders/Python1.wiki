@@ -56,7 +56,7 @@ Let's start with some definitions so that you know what all the words that I've 
 
 6. **Rotation**: This is the act of turning an object. In this level you are "rotating" a ship which means that you are turning it on its axis, not moving it in any direction, just turning it in one direction or the other.
 
-6. **`ship_rotate`**: This is a variable that represents turning the ship the number of degrees it is set to.
+6. **`ship_rotate`**: This is a variable that represents the number of degrees the ship should turn.
 
 7. **Velocity**: This is the speed of something, in this level the speed of the ship. The higher the velocity of something is, the faster it goes, no matter what direction it is traveling in.
 
@@ -64,9 +64,9 @@ Let's start with some definitions so that you know what all the words that I've 
 
 8. **Register**: This is similar to the state, in that "registering" stores the data that the state collects for later use.
 
-9. **Modules**: This is a set of standardized parts or independent units that can be used to construct a more complex structure think of it like building a house, it is the tools and equipment that you need to build a house, you just need to assemble it yourself using those tools.
+9. **Modules**: This is a set of standardized parts or independent units that can be used to construct a more complex structure. Think of it as the collection of tools and equipment that you need to build a house. You just need to assemble it yourself using those tools.
 
-10. **`Manager.run()`**: This is a function that allows you to run the code and test the code as you are building it so that you make sure it works along the way.
+10. **`Manager.run()`**: This is the function that actually runs the game on your computer after all the code logic has been completed.
 
 # 3. Advice on Writing the Code
 This section provides you hints on how to write your own code!
