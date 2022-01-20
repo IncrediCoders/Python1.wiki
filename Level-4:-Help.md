@@ -9,6 +9,8 @@ Here are the different sections on this page to help you out with your Class Int
 1. **[Advice on Writing the Code](https://github.com/CodaKids/Python1/wiki/Level-4:-Help#3-advice-on-writing-the-code)** - Eventually, in the book, I ask you to write your own code. Still stuck? Well, here are some hints on how to write the code!
 1. **[The Final Code](https://github.com/CodaKids/Python1/wiki/Level-4:-Help#4-the-final-code)** - After you're done, it might not work the way you expected, or it might not work the same as our version (see [Play the Game](https://github.com/CodaKids/Python1/wiki/Level-4:-Help#1-play-the-game)). Check out my code to see what you missed! IMPORTANT: Please don't cheat yourself! Finish the game first!
 
+If you have any questions about the information on this page, or if any of the information or instructions seems wrong, then please let us know by creating a [GitHub Issue](https://github.com/CodaKids/Python1/wiki/Create-a-GitHub-Issue).
+
 # 1. Play the Game
 
 In this game we will create...
@@ -22,29 +24,25 @@ Here are the downloads to run the Level 4 program - Space Wars:
  
 # 2. Glossary of Terms
 
-Let's start with some definitions so that you know what all the words that I've been telling you during class mean:
+Let's start with some definitions so that you understand all the words that I've been telling you during class:
 
-1. **`from init import *`**: This code imports everything in the `init.py` file, which sets up the game and includes game features and functions that you'll use throughout this game.
+1. **`from init import *`**: This code imports everything in the **init.py** file, which sets up the game and includes game features and functions that you'll use throughout this game.
 
-1. **`def update(delta_time)`**: This function contains the code we want to run every time the game needs to be updated. It's where all the fun game logic happens! The function takes one parameter, `delta_time`, which represents the change in time since the last update.
+1. **`def update(delta_time)`**: This function contains the code we want to run every time the game needs to be updated. It's where all the fun game logic happens! The function takes one parameter, `delta_time`, which represents the change in time since the last update. This helps us keep the animations in their proper places and helps keep the framerate running smoothly.
 
 1. **`for` loop**: A `for` loop is something that runs the same block of code a specific number of times, using the elements of a list in order.  In this program, you will see _`for event in pygame.event.get():`_, which means the code block below it will run again each time for every element in the list from `pygame.event.get()`. When the list is completed, the program will run the next line of code that is outside of the `for` loop block.
 
-1. **Event**: When the player interacts with the computer, like pressing a key on the keyboard or clicking a mouse. For example, pressing the down arrow on the keyboard would send an event to your game, where your code decides what happens now that a player has pressed that key. In this case, the ship moves down. Similarly, when the player clicks the mouse, a mouse click event is sent to the game to determine what to do. 
+1. **Event**: An event is a player interaction with the computer, like pressing a key on the keyboard or clicking a mouse. For example, pressing the down arrow on the keyboard would send an event to your game, where your code decides what happens now that a player has pressed that key. In this case, the ship moves down. Similarly, when the player clicks the mouse, a mouse click event is sent to the game to determine what to do. 
 
 1. **`pygame.event.get()`**: This function returns a list of all the events that have been sent to the game.
 
-1. **`if event.type == pygame.QUIT`**: This `if` expression checks to see if the player has closed the window screen of the program, i.e quit the game.
+1. **`if event.type == pygame.QUIT`**: This `if` expression checks to see if the player has closed the window screen of the program (for example, the player quit the game).
 
 1. **`stop()`**: This function stops the game and exits the program entirely.
  
-2. **`elif`**: This keyword comes from the combination of two other keywords: `else` and `if`, which you have seen before in previous levels. `elif` is used when you have more than one condition to check at the same time. You would start with an `if` statement, and then every subsequent block that is similar to an `if` condition you would instead write `elif`. At the end of these conditions you would still put an `else` statement for the very last code block.
+2. **`elif`**: This keyword comes from the combination of two other keywords: `else` and `if`, which you have seen before in previous levels. `elif` is used when you have more than one condition to check at the same time. You would start with an `if` statement, and then in every subsequent block that is similar to an `if` condition, you would instead write `elif`. At the end of these conditions, you would still put an `else` statement for the very last code block.
 
-3. **Mouse Down**: This is a command that can be checked and it is something that the user will do. "Mouse down" is true when the user clicks their mouse button implying that they have selected one of the options in the program.
-
-4. **Mouse Up**: This is a command that can be checked and it is something that the user will do. "Mouse up" is true when the user releases the mouse and it is no longer being pressed which implies a final selection of the option that they chose when the user's mouse was down.
-
-5. **`key_down()`**: This is similar to "mouse up" and "mouse down" except for keys (letter keys, number keys, special character keys, etc...). This is also something that can be checked but once it is pressed, the selection is automatically made, so there is no option or need for "key up."
+5. **`key_down()`**: This function tells us whether a key is pressed. The key can be a letter key, number key, or special character key. (Since we only care about when the keys are first pressed down, we don't need a "key up" function.)
 
 5. **`K_SPACE`**: This is a variable that represents the space (SPACE) key (K) and in this program will most often be inside of the parentheses for this line of code - _`key_held_down()`_.
 
@@ -152,14 +150,14 @@ In addition to this Help page and the instructions for our Level 4 challenges, w
 
 * **[Level 4: Unplugged Activity](https://github.com/CodaKids/Python1/wiki/Level-4:-Unplugged-Activity)** - I wrote this page with more details than what you saw in the book. In this game,
 
-* **[Level 4: Rewards](https://github.com/CodaKids/Python1/wiki/Level-4:-Rewards)** - If you completed the Space Wars project, I set up this page to act as a reward. You can see some illustrations of me and learn more about who I am! You'll also find the **Goth Award** digital download, to show off your accomplishment!
+* **[Level 4: Rewards](https://github.com/CodaKids/Python1/wiki/Level-4:-Rewards)** - If you completed the Space Wars project, then you're welcome to check out this page as a reward. You can see some illustrations of me and learn more about who I am! You'll also find the **Goth Award** digital download, to show off your accomplishment!
 
 ## Level 5
 
-After you're completely done with Level 4 (did you do the challenges?), then it's time to move on to Level 5! While you read through Level 5 in your book, you can check out the resources from Intelli-Scents, as they teach you how to build the Creeper Chase program:
+After you're completely done with Level 4 (did you do the challenges?), then it's time to move on to Level 5! While you read through Level 5 in your book, you can check out the resources from Intelli-Scents, as she teaches you how to build the Creeper Chase program:
 
 * [Level 5: Creeper Chase - All Online Resources](https://github.com/CodaKids/Python1/wiki/Level-5:-Creeper-Chase:-All-Online-Resources)
 
 I hope you had fun learning about space wars!
 
--- Side Winder
+-- SideWinder
