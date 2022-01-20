@@ -1,4 +1,4 @@
-I'm going to cover more details about the Classroom Quiz Unplugged Activity that I showed you in the book.
+I'm going to cover more details about the Space Wars Unplugged Activity that I showed you in the book.
 
 # Unplugged Activity: SpaceWars
 
