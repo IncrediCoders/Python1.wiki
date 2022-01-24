@@ -27,11 +27,11 @@ Here are the downloads to run the Level 6 program - Boss Battle:
 
 Let's start with some definitions so that you know what all the words mean, that I've been telling you during class:
 
-1. **`from init import`**: This code imports the **init.py** file, which sets up the game and includes game features and functions that you'll use throughout this game.
+1. **`from init import`**: On Line 2, we import the **init.py** file, which sets up the game and includes the features and functions that you'll use throughout this game.
 
-2. **def update**: The format of this line of code will usually have a parentheses after it looking like _`def update()`_. This function updates whatever is inside of the parentheses. For example, on Line 5, you will find _`def update(delta_time)`_, which updates the delta time.
+2. **`def update()`**: The format of this line of code will usually have parentheses after it, so that it looks like _`def update()`_. This function uses whatever is inside of the parentheses, to keep the timing of the game. For example, on Line 4, _`def update(delta_time)`_ uses the _`delta_time`_ parameter to sync and update the placement of all the sprites on the screen.
 
-3. **Collision**: The process where your game checks whether an object has collided with another object. In this case, we check if Paul Python has collided with the walls. 
+3. **Collision**: The process where your game checks whether an object runs into another object. Starting on Line 6, we check if Paul has run into the walls.
 
 4. **MY.wall_height**: This code command gives you the current height of the wall, but it also accounts for the width of the wall so that Paul does not go through the wall.
 
