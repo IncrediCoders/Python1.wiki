@@ -27,7 +27,7 @@ Here are the downloads to run the Level 6 program - Boss Battle:
 
 Let's start with some definitions so that you know what all the words mean, that I've been telling you during class:
 
-1. **from init import**: This code imports the **init.py** file, which sets up the game and includes game features and functions that you'll use throughout this game.
+1. **'from init import'**: This code imports the **init.py** file, which sets up the game and includes game features and functions that you'll use throughout this game.
 
 2. **def update**: The format of this line of code will usually have a parentheses after it looking like _`def update()`_. This function updates whatever is inside of the parentheses. For example, on Line 5, you will find _`def update(delta_time)`_, which updates the delta time.
 
