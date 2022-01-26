@@ -1,45 +1,51 @@
-Hello, Posse team! It's us, Grafika and Syntax, to help you explain how to make a card game! This page is to help you, in case you get stuck with the instructions that I gave you in the courtyard. First, make sure you read all the texts that I sent you, which are compiled in Level 7 of the book! (You know, the Python Adventures book that chronicles our first week of school and our adventures with Cryptic Creeper? That's the book!)
+Hello, Posse team! It's us, Grafika and Syntax, to help you make a card game! This page is to help you, in case you get stuck with the instructions that I gave you in the courtyard. First, make sure you read all the texts that I sent you, which are compiled in Level 7 of the book! (You know, the Python Adventures book that chronicles our first week of school and our adventures with Cryptic Creeper? That's the book!)
 
-First, you'll want to make sure that your Level 7 files are loaded in Replit or in Visual Studio Code. If you have any problems, please read the instructions at [Set up the Replit online editor](https://github.com/CodaKids/Python1/wiki/Set-up-the-Replit-online-editor) or at [Load the IncrediCoders Files](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files).
+Next, you'll want to make sure that your Level 7 files are loaded in Replit or in Visual Studio Code. If you have any problems, please read the instructions at [Set up the Replit online editor](https://github.com/CodaKids/Python1/wiki/Set-up-the-Replit-online-editor) or, for Visual Studio Code, see [Load the IncrediCoders Files](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files).
 
-Here are the different sections on this page to help you out with your Class Introductions:
+Here are the different sections on this page to help you out with your IncrediCards game:
 
-1. **[Play the Game](https://github.com/CodaKids/Python1/wiki/Level-7:-Help#1-play-the-game)** - To see how the final version of the boss battle program looks like (after you go through the instructions), run the [Boss Battle](https://github.com/CodaKids/Python1/blob/master/Level6/BossBattle.py) program.
+1. **[Play the Game](https://github.com/CodaKids/Python1/wiki/Level-7:-Help#1-play-the-game)** - See the final version of the IncrediCards game (what it looks like after you go through the instructions).
 
-1. **[Glossary of Terms](https://github.com/CodaKids/Python1/wiki/Level-7:-Help#2-glossary-of-terms)** - This list goes through the my instructions I sent you, and it explains every term and idea in depth, one topic at a time, as I bring it up in the book!
+1. **[Glossary of Terms](https://github.com/CodaKids/Python1/wiki/Level-7:-Help#2-glossary-of-terms)** - This list goes through the instructions we sent you, and it explains every term and idea in depth, one topic at a time, as we bring it up in the book!
 
-1. **[Advice on Writing the Code](https://github.com/CodaKids/Python1/wiki/Level-7:-Help#3-advice-on-writing-the-code)** - Eventually, in the book, I ask you to write your own code. Still stuck? Well, here are some hints on how to write the code!
+1. **[Advice on Writing the Code](https://github.com/CodaKids/Python1/wiki/Level-7:-Help#3-advice-on-writing-the-code)** - Eventually, in the book, we ask you to write your own code. If you get stuck, these hints will help you out!
 
-1. **[The Final Code](https://github.com/CodaKids/Python1/wiki/Level-7:-Help#4-the-final-code)** - After you're done, it might not work the way you expected, or it might not work the same as our version (see Play the Game). Check out my code to see what you missed! IMPORTANT: Please don't cheat yourself! Finish the game first!
+1. **[The Final Code](https://github.com/CodaKids/Python1/wiki/Level-7:-Help#4-the-final-code)** - After you're done, it might not work the way you expected, or it might not work the same as our version (see Play the Game). Check out our final code to see what you missed! IMPORTANT: Please don't cheat yourself! Finish the game first!
 
 # 1. Play the Game
 
-In this game it's up to you two to help build this IncrediCards game.
+You're going to build this IncrediCards game (if you haven't already).
 
-You can run the program to see what the finished program looks like, before you build it (or while you're building it). You can see the full instructions on how to download and run the program at [Try the IncrediCoders Games](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games).
+But first you can run the program to see what the finished program looks like, before you build it (or while you're building it). You can see the full instructions on how to download and run the program at [Try the IncrediCoders Games](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games).
 
-Here are the downloads to run the Level 7 program - IncrediCards:
+Here are the downloads to run the Level 7 game - IncrediCards:
 
 * [IncrediCards for Windows](https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21118&authkey=AE3dq4Op2DCBxWs)
 * [IncrediCards for Mac](https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21116&authkey=AHzWO8xlVkFwqgA)
 
 # 2. Glossary of Terms
 
-Let's start with some definitions so that you know what all the words mean. These map to those text messages I sent you, which you'll find in Level 7 of the book:
+Let's start with some definitions so that you know what all the words mean. These map to those text messages that we sent you, which you'll find in Level 7 of the book:
 
-1. **from init import**: This code imports the **init.py** file, which sets up the game and includes game features and functions that you'll use throughout this game.
+1. **`from init import`**: This code imports the **init.py** file, which sets up the game and includes the features and functions that you'll use throughout this game.
 
-2. **def update**: The format of this line of code will usually have a parentheses after it looking like _`def update()`_. This function updates whatever is inside of the parentheses. For example, on Line 5, you will find _`def update(delta_time)`_, which updates the delta time.
+2. **`Card()`**: This is the function that loads in the card for each of the objects. The variables for these cards will be assigned to this function. 
 
-3. **Card()**: This is the function that loads in the Incredicard for each of the objects and the variables for these cards will be assigned to this function. 
+2. **`'Annie Conda'`**: The first parameter in the _`Card()`_ function, is the name of that card. On Line 4, _`'Annie Conda'`_ is the argument that we pass into the function. We use the name 'Annie Conda' in the game, when we describe who's turn it is.
 
-4. **java parameter**: This is the parameter that is the card's weakness TechType, meaning that if a Java card attacks Annie's card, then she loses one health. 
+3. **'python'**: The second parameter is the card's TechType. On Line 4, we assign _`'python'`_ as Annie Conda's TechType.
 
-5. **bash parameter**: This is the parameter that is the card's resistance TechType which means that if a Bash card attacks Annie, then she loses one less point of health.
+4. **'java'**: The third parameter is the card's weakness TechType. On Line 4, we assign _`'java'`_ as Annie Conda's weakness. (It's the weakness of all cards that are of the Python TechType.) For example, if a Java card attacks Annie's card, then she loses one additional health (a total of four health, instead of three). 
 
-6. **annie_conda_img**: This is the parameter that represents the card's image which the card that will end up appearing on the screen for the current variable/character. 
+5. **'bash'**: The fourth parameter is the card's resistance TechType. On Line 4, we assign _`'bash'`_ as Annie's resistance. For example, if a Bash card attacks Annie, then she loses one less point of health (she loses two health instead of three).
 
-7. **.append**: This is the function that adds something to the beginning of a list. For example, _`DICE.append(annie_conda)`_ adds what is in the variable _`annie_conda`_ into the _`DICE`_ list.
+6. **`annie_conda_img`**: The fifth parameter represents the card's image. It's the card that appears on the screen for the current variable/character.
+
+6. **`icon_python`**: The sixth (and final) parameter is the card's icon. The icon shows the card's TechType. For Annie Conda, it's the Python icon.
+
+7. **`DECK = []`**: As I (Grafika) mentioned, this code (on Line 26) creates the _`DECK`_ list. Other programming languages call it an array. You're going to be adding each card's variable to another spot in the list. Then we can shuffle the order of the cards.
+
+7. **`.append`**: This is the function that adds something to a list. For example, on Line 29, _`DECK.append(annie_conda)`_ adds what is in the variable _`annie_conda`_ into the _`DECK`_ list. We use this to deal out the cards to the players.
 
 8. **random.shuffle(DECK)**: This is a function and code command that shuffles the cards that are in the deck. In the code, this means that all the variables (cards) in the list _`DECK`_ are arranged in a random order. 
  
