@@ -52,11 +52,11 @@ Let's start with some definitions so that you understand all the words that I've
 
 5. **`key_held_down()`**: This function tells us whether a key is being held down. Just like `key_down()`, the key can be a letter key, number key, or special character key, but the difference is we are checking if the key is being pressed down for a longer period of time.
 
-6. **Rotation**: This is the act of turning an object. In this level you are "rotating" a ship which means that you are turning it on its axis, not moving it in any direction, but just turning it in one direction or the other.
+6. **Rotation**: This is the act of turning an object. In this level you are "rotating" a ship, which means that you are turning it on its axis. You're not moving it forward or backward, but you're just turning it toward one direction or the other (clockwise or counterclockwise).
 
 6. **`ship_rotate`**: This is a number variable that represents the rate at which the ship should rotate (how fast it turns).
 
-7. **Velocity**: This is the speed of something, in this level, the speed of the ship. The higher the velocity of something is, the faster it goes, no matter what direction it is traveling in.
+7. **Velocity**: This is the speed of something. In this level, it's the speed of the ship. The higher the velocity of something is, the faster it goes, no matter what direction it is traveling in.
 
 8. **State**: Everything that the computer knows about the variables and objects in your game, at a specific point in time.
 
