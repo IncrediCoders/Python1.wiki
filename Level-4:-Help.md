@@ -44,23 +44,23 @@ Let's start with some definitions so that you understand all the words that I've
 
 5. **`key_down()`**: This function tells us whether a key is pressed. The key can be a letter key, number key, or special character key. (Since we only care about when the keys are first pressed down, we don't need a "key up" function.)
 
-5. **`K_SPACE`**: This is a variable that represents the space (SPACE) key (K) and in this program will most often be inside of the parentheses for this line of code - _`key_held_down()`_.
+5. **`K_SPACE`**: This is a variable that represents the space (SPACE) key (K) on the keyboard.
 
-5. **`fire_bullet()`**: This is a call to run the code that fires the bullet, in the parentheses for this program, you will be putting in a "1" or a "2" representing firing Player 1's bullet or Player 2's bullet.
+5. **`fire_bullet(1)`**: This function runs the code that fires a bullet for a ship. The number argument (in the parentheses) represents which player you want to fire a bullet, 1 for Player 1  or 2 for Player 2.
 
-5. **`K_RETURN`**: This is a variable that represents the return (RETURN) key (K) and in this program will most often be inside of the parentheses for this line of code - _`key_held_down()`_.
+5. **`K_RETURN`**: This is a variable that represents the return (RETURN) key (K) on the keyboard.
 
-5. **`key_held_down()`**: This is a command that checks to see if the key variable inside of the parentheses has been pressed, if it has, then it will run the indented code below it. 
+5. **`key_held_down()`**: This function tells us whether a key is being held down. Just like `key_down()`, the key can be a letter key, number key, or special character key, but the difference is we are checking if the key is being pressed down for a longer period of time.
 
-6. **Rotation**: This is the act of turning an object. In this level you are "rotating" a ship which means that you are turning it on its axis, not moving it in any direction, just turning it in one direction or the other.
+6. **Rotation**: This is the act of turning an object. In this level you are "rotating" a ship which means that you are turning it on its axis, not moving it in any direction, but just turning it in one direction or the other.
 
-6. **`ship_rotate`**: This is a variable that represents the number of degrees the ship should turn.
+6. **`ship_rotate`**: This is a number variable that represents the rate at which the ship should rotate (how fast it turns).
 
-7. **Velocity**: This is the speed of something, in this level the speed of the ship. The higher the velocity of something is, the faster it goes, no matter what direction it is traveling in.
+7. **Velocity**: This is the speed of something, in this level, the speed of the ship. The higher the velocity of something is, the faster it goes, no matter what direction it is traveling in.
 
 8. **State**: Everything that the computer knows about the variables and objects in your game, at a specific point in time.
 
-8. **Register**: This is similar to the state, in that "registering" stores the data that the state collects for later use.
+8. **Register**: This is the act of informing the computer about a state. "Registering" stores collected data in a state for later use.
 
 9. **Modules**: This is a set of standardized parts or independent units that can be used to construct a more complex structure. Think of it as the collection of tools and equipment that you need to build a house. You just need to assemble it yourself using those tools.
 
