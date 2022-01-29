@@ -1,14 +1,33 @@
 I'm going to cover more details about the Creeper Chase Unplugged Activity that I showed you in the book.
 
-# Unplugged Activity: Creeper Chase
+# Unplugged Activity: Velocity - Walk, jump, stand still
 
 This Unplugged Activity helps reinforce the lessons we learned in the Creeper Chase section. You'll get a chance to review and practice key events and how they interact with the creeper.
 
+This unplugged activity teaches the game's logic used, because it has to think about:
+1. How many steps Paul Python takes. Likewise, the students will count their steps.
+2. Whether Paul is walking, running, or jumping, and where the velocity (speed in a given direction) takes the character. In this case, it's how far the velocity moves the students toward the end line.
+
 ## Requirements
 
+- Any number of people can play, depending on the size of the room or space.
+- You need some dice for each person (or shared dice)
+- You need a large space, like a gym, outdoor area, or large room. It needs to be wide enough for students to stand next to each other, and long enough for them to travel across to the other side of the area.
 
 
 ## Instructions
+
+Put some random obstacles around the room (things that are knee height or a little shorter). The students will need to go around or over the obstacles.
+
+Line everybody up in a row (you'll need a lot of room if it's a lot of people). Have each person roll the dice. Depending on what they roll, depends on how they can move. If they are walking or running, they'll need to go around the objects, but if they roll a 6, they can jump over it.
+
+Roll the dice…
+- 1 or 2 you can't move.
+- 3 or 4 you can walk for 5 steps.
+- 5 you can run for 5 steps.
+- 6 you can walk for 5 steps and jump. (You can jump at any point during those 5 steps.)
+
+The first person to the other side of the room/area is the winner!
 
 # Next Steps
 
