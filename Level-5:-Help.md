@@ -26,9 +26,9 @@ Next, you can take on the two extra challenges to chase the Creeper and learn mo
 
 ## Take the Challenges!
 
-1. **[Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-5:-Challenge-1):** In this challenge, you are going to write code that will help Paul Python chase the Creeper.
+1. **[Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-5:-Challenge-1):** In this challenge, you are going to write code that will add a time limit for 45 seconds for each stage of the game.
 
-2. **[Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-5:-Challenge-2):** In this challenge, you are going to add more code to the simulator where Paul Python is chasing the Creeper.
+2. **[Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-5:-Challenge-2):** In this challenge, you are going to add batteries to the game. Paul collects the batteries to regain his health.
 
 
 ## More Level 5 Resources
