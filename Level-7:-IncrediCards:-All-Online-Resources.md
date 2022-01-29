@@ -8,9 +8,9 @@ Here are all our Level 7 online resources:
 
 * **[Level 7: Help](https://github.com/CodaKids/Python1/wiki/Level-7:-Help)** - This page will help you if you get stuck on any of the ideas in Level 5 as well as going a bit deeper on someone of the topics that we discussed in class.
 
-* **[Level 7: Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-7:-Challenge-1)** - In this first challenge, you are going too...
+* **[Level 7: Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-7:-Challenge-1)** - In this first challenge, you are going to add two more cards to each player's deck, so that you can switch between five cards (instead of three cards).
 
-* **[Level 7: Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-7:-Challenge-2)** - In this second challenge, you are going to...
+* **[Level 7: Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-7:-Challenge-2)** - In this second challenge, you are going to add a second attack option, the Coded Attack (which has special abilities, like to get an extra turn).
 
 * **[Level 7: Online Articles](https://github.com/CodaKids/Python1/wiki/Level-7:-Online-Articles)** - I provided a list of articles that will you learn more about our assignment's core concepts.
 
