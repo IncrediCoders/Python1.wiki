@@ -29,35 +29,37 @@ Let's start with some definitions so that you know what all the words mean, that
 
 1. **`from init import`**: On Line 2, we import the **init.py** file, which sets up the game and includes the features and functions that you'll use throughout this game.
 
-2. **`def update()`**: The format of this line of code will usually have parentheses after it, so that it looks like _`def update()`_. This function uses whatever is inside of the parentheses, to keep the timing of the game. For example, on Line 4, _`def update(delta_time)`_ uses the _`delta_time`_ parameter to sync and update the placement of all the sprites on the screen.
+2. **`def update()`**: The format of this function will usually have parentheses after it, so that it looks like _`def update()`_. For example, on Line 4, _`def update(delta_time)`_ uses the _`delta_time`_ parameter to sync and update the placement of all the sprites on the screen.
 
 3. **Collision**: The process where your game checks whether an object runs into another object. Starting on Line 6, we check if Paul has run into the walls.
 
-4. **MY.wall_height**: This code command gives you the current height of the wall, but it also accounts for the width of the wall so that Paul does not go through the wall.
+4. **`MY.player.location`**: On Line 6, this is the variable that represents the current location of Paul Python. 
 
-5. **MY.player.location**: This is the code command that represents the current location of Paul Python in the window space of the program, but also relative to other objects. 
+5. **`MY.wall_height`**: Also on Line 6, this code command gives you the current height and width of the wall, so that Paul does not go through it.
 
-6. **handle-pillar_collision()**: This function calls the _`init.py`_ function that prevents Paul from going through pillars.
+6. **`handle-pillar_collision()`**: On Line 18, this function calls the _`init.py`_ file's function, which prevents Paul from going through pillars.
 
-7. **player_pain_anim()**: This is a command that switches the art animation of Paul. He goes from the original art animation that Paul starts with to his pain animation when he collides with the boss. 
+6. **`My.player.collides_with_boss()`**: On Line 21, this function checks if Paul runs into the Creeper.
 
-8. **MY.player_health -= 1**: This code commands happens after Paul collides with the boss and the result is subtracting one from Paul's health. 
+7. **`player_pain_anim()`**: On Line 22, this function switches the art animation of Paul, to show that he's in pain when he collides with the boss.
+
+8. **`MY.player_health -= 1`**: On Line 23, this variable is changed to remove one of Paul's health.
  
-9. **MY.player_hitbox.active = False**: This is a code command that also happens after Paul collides with the boss, and this gives Paul time to recover and get away from the boss.
+9. **`MY.player_hitbox.active = False`**: On Line 24, this is set to `False` when Paul collides with the boss, to give him time to recover and get away from the boss.
 
-10. **Hitbox**: The invisible box-like area in front of a character that shows the range they can attack. In our case, this is the range in front of Paul Python, where he can hit the Creeper with a melee attack. 
+10. **Hitbox**: The invisible box in front of a character that shows the range they can attack. In our case, this is the range in front of Paul Python, where he can hit the Creeper with a melee attack. 
 
-11. **pygame.math.Vector2()**: This method lets us declare where the hitbox begins and ends specifically for Paul, but this can also apply to the boss and the collision area of his hitbox with Paul's hitbox area. 
+11. **`MY.player_hitbox.location`**: On Line 28, this identifies the space in front of Paul, when he attacks. Attacks only succeed if the target is in the hitbox.
 
-12. **MY.player_hitbox.location**: This identifies the space in front of Paul, when he attacks. Attacks only succeed if the target is in the hitbox. 
+12. **`pygame.math.Vector2()`**: On Line 28, this function lets us declare where the hitbox begins and ends for Paul. _`Vector2`_ is a method that comes from Pygame's _`math`_ library.
 
-13. **pygame.math.Vector2()**: This method comes from Pygame's math library. Vector2 is a method that determines where the hitbox space is. Vector2 means it's a two-dimensional vector, because this is a 2-dimensional or flat game. 
+14. **`MY.player.location.x - 20`**: On Line 37, this is the first parameter in the parentheses. It tells us that we're looking to the left of Paul (because - 20 is negative on the X axis).
 
-14. **MY.player.location.x-20**: This is the first parameter in the parentheses. It tells us that we're looking to the left of Paul (because - 20 makes it negative on the X axis).
+15. **`MY.player.location.y`**: On Line 37, this variable makes sure the hitbox starts on the right spot on the y axis.
 
-15. **MY.player.location.y**: This is another parameter that focuses on the y-axis movement of the character. However, there is no need in this program to look up and down so we will not be using this function. 
+15. **`MY.player_dir == RIGHT`**: Line 39 checks if Paul is facing to the right. If he is, then Lines 40-41 place the hitbox in front of Paul. 
 
-16. **MY.boss_health**: This is the variable that keeps track of the health of the boss that the character is fighting as opposed to _`MY.player_health`_.
+16. **`MY.boss_health`**: This variable keeps track of how much health the Creeper has left.
 
 # 3. Advice on Writing the Code
 
@@ -65,17 +67,19 @@ My instructions get a little trickier as we go through Level 6 in the book. Even
 
 Player collides with walls: 
 
-On Lines 7-8 we make sure that Paul doesn't collide with the wall on the left side of the screen. We use _`MY.wall_height`_, to include the width of the wall (so that Paul doesn't go through the wall).  
+On Lines 6-7, we make sure that Paul doesn't collide with the wall on the left side of the screen. We use _`MY.wall_height`_, to include the width of the wall (so that Paul doesn't go through the wall).  
 
-On Lines 9-10 you want to remove the hashtags, and these lines will make sure that Paul doesn't walk through the wall on the right side of the screen: 
+On Lines 9-10 you will need to remove the hashtags. This code will make sure that Paul doesn't walk through the wall on the right side of the screen: 
 
-On Line 11 in your BossBattle.py file, find the comment, #TODO: Uncomment Lines 12-13 to make sure that Paul doesn't walk through the wall on the top of the screen.  
+On Line 11 in your **BossBattle.py** file, find the comment, _`#TODO: Uncomment Lines 12-13 to make sure that Paul doesn't walk through the wall on the top of the screen`_.  Make sure you remove the hash tags on Lines 12-13.
 
-On Line 14, you'll find the comment, #TODO: Copy the code here to make sure that Paul doesn't walk through the wall on the bottom of the screen.  
+On Line 14, you'll find the comment, _`#TODO: Copy the code here to make sure that Paul doesn't walk through the wall on the bottom of the screen`_.
 
-On Line 18, _`handle-pillar_collision()`_ calls a function from the init.py file. It makes sure Paul can't walk through the pillars. 
+Lines 15-16 are a little similar to Lines 9-10. You use the _`y`_ axis (like you did on Lines 12-13) instead of the _`x`_ axis. Instead of _`WINDOW_WIDTH - My.wall_height`_, you set the variable to _`WINDOW_LENGTH - (MY.wall-height + 15)`_because we're looking at the location of the _`y`_ axis.
 
-On Line 20, with the comment, #TODO: Copy the code here for Paul to lose health if he collides with the Creeper. You're going to write four lines of code under that one.
+Line 20 has the comment, _`#TODO: Copy the code here for Paul to lose health if he collides with the Creeper`_. You're going to write four lines of code under that one.
+
+Starting on Line 21, this _`if`_ block checks if Paul collides with the boss. You'll start with the _`if`_ statement and then add in the function, _`MY.player.collides_with_boss()`_. Make sure you end the line with a colon.
 
 On Line 22, make sure the code is indented, to the right of the if statement. Then type in _`player_pain_anim()`_ on that line. It's the function that switches Paul's art to show his pain animation, when he collides with the Creeper. 
 
