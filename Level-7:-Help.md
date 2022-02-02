@@ -31,13 +31,13 @@ Let's start with some definitions so that you know what all the words mean. Thes
 
 2. **`Card()`**: This is the function that loads in the card for each of the objects. The variables for these cards will be assigned to this function. 
 
-2. **`'Annie Conda'`**: The first parameter in the _`Card()`_ function, is the name of that card. On Line 4, _`'Annie Conda'`_ is the argument that we pass into the function. We use the name 'Annie Conda' in the game, when we describe who's turn it is.
+2. **`Annie Conda`**: The first parameter in the _`Card()`_ function, is the name of that card. On Line 4, _`Annie Conda`_ is the argument that we pass into the function. We use the name 'Annie Conda' in the game, when we describe who's turn it is.
 
-3. **'python'**: The second parameter is the card's TechType. On Line 4, we assign _`'python'`_ as Annie Conda's TechType.
+3. **`python`**: The second parameter is the card's TechType. On Line 4, we assign _`'python'`_ as Annie Conda's TechType.
 
 4. **'java'**: The third parameter is the card's weakness TechType. On Line 4, we assign _`'java'`_ as Annie Conda's weakness. (It's the weakness of all cards that are of the Python TechType.) For example, if a Java card attacks Annie's card, then she loses one additional health (a total of four health, instead of three). 
 
-5. **'bash'**: The fourth parameter is the card's resistance TechType. On Line 4, we assign _`'bash'`_ as Annie's resistance. For example, if a Bash card attacks Annie, then she loses one less point of health (she loses two health instead of three).
+5. **`bash`**: The fourth parameter is the card's resistance TechType. On Line 4, we assign _`bash`_ as Annie's resistance. For example, if a Bash card attacks Annie, then she loses one less point of health (she loses two health instead of three).
 
 6. **`annie_conda_img`**: The fifth parameter represents the card's image. It's the card that appears on the screen for the current variable/character.
 
@@ -45,20 +45,137 @@ Let's start with some definitions so that you know what all the words mean. Thes
 
 7. **`DECK = []`**: As I (Grafika) mentioned, this code (on Line 26) creates the _`DECK`_ list. Other programming languages call it an array. You're going to be adding each card's variable to another spot in the list. Then we can shuffle the order of the cards.
 
-7. **`.append`**: This is the function that adds something to a list. For example, on Line 29, _`DECK.append(annie_conda)`_ adds what is in the variable _`annie_conda`_ into the _`DECK`_ list. We use this to deal out the cards to the players.
+7. **`.append()`**: This is the function (or method) that adds something to a list. For example, on Line 29, _`DECK.append(annie_conda)`_ adds what is in the variable _`annie_conda`_ into the _`DECK`_ list. We use this to deal out the cards to the players.
 
-8. **random.shuffle(DECK)**: This is a function and code command that shuffles the cards that are in the deck. In the code, this means that all the variables (cards) in the list _`DECK`_ are arranged in a random order. 
+8. **`random.shuffle(DECK)`**: This is a function that shuffles the cards that are in the deck. This means that all the variables (the cards) that are in the _`DECK`_ list are arranged in a random order.
  
-9. **GameScreen(GameState)**: The game screen is one of a few different game states which are kind of like modes or screens that the player switches between.
+9. **`PlayScreen(GameState)`**: On Line 52, the game's play screen is one of a few different game states that are like modes or screens that the player can move between. Other game states are the welcome screen and the game over screen.
 
-10. **Class**: You can organize your program in sections so that you do not have to repeat the code, and you can then call the class when you need (in Python it's an object). In others words a class is a template that creates a new object and might include methods and variables. 
+10. **`class`**: You can organize your program in sections so that you do not have to repeat the code. You can then call the class when you need to. (In Python, the class is called an _object_.) In other words, a class is a template that creates a new object and might include methods and variables. 
 
-11. **self**: This is an argument that we use to set what you see on the screen, for example, _`self.tech_attack_button`_. 
+11. **`self`**: This is a parameter that we use to set what you see on the screen. For example, Line 55 adds the _`self`_ variable to initialize (to set up) the play screen.
+
+11. **`self.next_state`**: On Line 57, we set _`"Victory"`_ to the _`self.next_state`_ variable. When you finish the play screen state, it moves to the victory screen, where the player can choose to start over or close the window.
+
+11. **`self.tech_attack_button`**: On Line 59, we set this variable to draw the TechType Attack button onto the screen.
+
+11. **`self.instructions_box`**: On Line 60, we set this variable to draw the instructions box onto the screen. The instructions box is in the middle, in between the cards. This box displays the instructions and the descriptions of what happens in the game.
+
+11. **`self.coin`**: On Line 62, we set this variable to draw the coin on the screen. When the player clicks the TechType Attack button, the coin spins to see whether it lands on heads or tails.
+
+11. **`self.turn_counter`**: On Line 63, we set the variable to number _`1`_ for the first turn, in order to begin counting the number of turns.
+
+11. **`self.flipping`**: On Line 64, we set this variable to _`False`_, because we don't want the coin to spin (or flip) yet.
+
+11. **`self.attacking`**: On Line 65, we set this variable to _`False`_, because one of the players hasn't started yet (hasn't yet attacked).
+
+11. **`self.side_up`**: On Line 66, we set the variable to _`None`_, because we haven't spun the coin yet. Note that the game starts with the coin facing heads side up.
+
+11. **`start()`**: On Line 68, this function draws all the other elements on the screen.
+
+11. **`self.players`**: Lines 69-71 set up the self.players, self.player1, and self.player2 variables, so that we can use them later in the game.
+
+11. **`self.attacker`**: On Line 73, we set the active player to be the attacker. This is based on the coin toss that the players see, before they pick their cards. 
+
+11. **`self.defender`**: Likewise, on Line 74, the defender is the player who is going to be attacked for that turn.
+
+11. **`self.player1_card_display`**: On Lines 76-77, we display the cards that the players picked. Although we randomly assigned three cards to each player, the player gets to pick which card to start with.
+
+11. **`self.player1_healthbar`**: On Lines 79-80, we display the players' healthbars.
+
+11. self.player1_ondeck
+
+11. self.dialog_box
+
+11. get_event()
+
+11. button_action()
 
 12. **update()**: This function updates all aspect of the game, including player information and gameplay.
 
 13. **if self.attacking**: This code command sets who is attacking and defending during the current turn. 
 
+14. self.side_up
+
+15. damage
+
+16. message
+
+17. turn_msg
+
+18. self.dialog_box.set_message(message)
+
+19. self.player1.refresh_hand()
+
+20. self.attacking = FALSE
+
+21. self.turn_counter
+
+22. self.switch_active_player()
+
+23. winner
+
+24. self.done
+
+25. flip_coin()
+
+26. side
+
+27. switch_active_player()
+
+28. self.player1.active_turn
+
+29. self.attacker
+
+30. self.defender
+
+31. else:
+
+32. self.attacker.active_turn
+
+33. check_game_end()
+
+34. exiting = False
+
+35. exiting = self.player2
+
+36. elif
+
+37. return exiting
+
+38. draw()
+
+39. super().draw(surface)
+
+40. self.turn_counter
+
+41. self.instructions_box.draw(surface)
+
+42. self.player1_card_display.draw(surface)
+
+43. self.player1_healthbar.draw(surface)
+
+44. self.player1_ondeck.draw(surface)
+
+45. self.coin.draw(surface)
+
+46. self.tech_attack_button.draw(surface)
+
+47. states = {}
+
+48. "Title" : TitleScreen()
+
+49. "GetNames": GetNameScreen()
+
+50. "CoinFlip": CoinFlipScreen()
+
+51. "ChooseHand" : ChooseHandScreen(DECK)
+
+52. "Game" : PlayScreen()
+
+53. "Victory" : VictoryScreen()
+
+54. game = GameRunner(SCREEN, states, "Title")
 
 # 3. Advice on Writing the Code
 
