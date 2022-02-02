@@ -248,7 +248,7 @@ I included a solution file for Level 7: IncrediCards. This file has all the code
 
 # Next Steps
 
-Next, you can take on the two extra challenges to build the IncrediCards and learn more! 
+Next, you can take on the two extra challenges to build more features for the IncrediCards game, and to learn more! 
 
 ## Take the Challenges!
 
