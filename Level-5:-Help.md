@@ -22,6 +22,47 @@ Here are the downloads to run the Level 5 program - Creeper Chase:
  
 # 2. Glossary of Terms
 
+Let's start with some definitions so that you understand all the words that I've been telling you during class:
+
+1. **`from init import *`**: This code imports everything in the **init.py** file, which sets up the game and includes game features and functions that you'll use throughout this game.
+
+2. **`def update(delta_time)`**: This function contains the code we want to run every time the game needs to be updated. It's where all the fun game logic happens! The function takes one parameter, `delta_time`, which represents the change in time since the last update. This helps us keep the animations in their proper places and helps keep the framerate running smoothly.
+
+3. **`for` loop**: A `for` loop is something that runs the same block of code a specific number of times, using the elements of a list in order.  In this program, you will see _`for event in pygame.event.get():`_, which means the code block below it will run again each time for every element in the list from `pygame.event.get()`. When the list is completed, the program will run the next line of code that is outside of the `for` loop block.
+
+4. **Function**: A group of code that you can call from another section of your code. You can pass variables, which are parameters, into your function.
+
+5. **`pygame.event.get()`**: This function returns a list of all the events that have been sent to the game.
+
+6. **`if event.type == pygame.QUIT`**: This `if` expression checks to see if the player has closed the window screen of the program (for example, the player quit the game).
+
+7. **`stop()`**: This function stops the game and exits the program entirely.
+ 
+8. **`elif`**: This keyword comes from the combination of two other keywords: `else` and `if`, which you have seen before in previous levels. `elif` is used when you have more than one condition to check at the same time. You would start with an `if` statement, and then in every subsequent block that is similar to an `if` condition, you would instead write `elif`. At the end of these conditions, you would still put an `else` statement for the very last code block.
+
+9. **`key_held_down(pygame.K_LEFT)`**: This function checks if the key for moving the character to the left is held down.
+
+10. **`PLAYER_ACCEL`**: This is the player acceleration argument.
+
+11. **`else`**: This function in this level is the block that controls the speed of the character's movement on the ground.
+
+12. **`MY.player_health`**: This is the player's health and can be subtracted from or added to depending on certain actions.
+
+13. **`key_held_down()`**: This function tells us whether a key is being held down. Just like `key_down()`, the key can be a letter key, number key, or special character key, but the difference is we are checking if the key is being pressed down for a longer period of time.
+
+14. **MY.grounded **: This is false when Paul isn't touching a wall or the floor and true if he is touching the floor.
+
+15. **`MY.paul_pain_right`**: his line of code displays Paul in his pain animation, facing to the right. (It gets reset to his normal pose right after this.) 
+
+16. **Velocity**: This is the speed of something. In this level, it's the speed of the ship. The higher the velocity of something is, the faster it goes, no matter what direction it is traveling in.
+
+17. **State**: Everything that the computer knows about the variables and objects in your game, at a specific point in time.
+
+18. **Register**: This is the act of informing the computer about a state. "Registering" stores collected data in a state for later use.
+
+19. **Modules**: This is a set of standardized parts or independent units that can be used to construct a more complex structure. Think of it as the collection of tools and equipment that you need to build a house. You just need to assemble it yourself using those tools.
+
+20. **`Manager.run()`**: This is the function that actually runs the game on your computer after all the code logic has been completed.
 
 # 3. Advice on Writing the Code
 
