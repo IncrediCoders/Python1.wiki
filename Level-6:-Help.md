@@ -77,40 +77,69 @@ On Line 14, you'll find the comment, **_`#TODO: Copy the code here to make sure 
 
 Lines 15-16 are a little similar to Lines 9-10. You use the **_`y`_** axis (like you did on Lines 12-13) instead of the **_`x`_** axis (which is what you used on Lines 9-10). Instead of _`WINDOW_WIDTH - My.wall_height`_, set the variable to **_`WINDOW_LENGTH - (MY.wall-height + 15)`_** because we're looking at the location of the **_`y`_** axis.
 
-Here's the code that you need to type in, on Lines 15-16:
+Here's the code that you need to type in, on Line 15 (make sure you include the colon at the end of the line):
 
-    **_`if MY.player.location.y > WINDOW_LENGTH - (MY.wall_height + 15):`_**
-        **_`MY.player.location.y = WINDOW_LENGTH - (MY.wall_height + 15)`_**
+**_`if MY.player.location.y > WINDOW_LENGTH - (MY.wall_height + 15):`_**
 
-Make sure you include the colon at the end of Line 15, and make sure you indent to the right at the beginning of Line 16.
+Next, type in Line 16. Make sure you indent to the right, at the beginning of the line:
 
-Line 20 has the comment, _`#TODO: Copy the code here for Paul to lose health if he collides with the Creeper`_. You're going to write four lines of code under that one.
+**_`MY.player.location.y = WINDOW_LENGTH - (MY.wall_height + 15)`_**
 
-Starting on Line 21, this _`if`_ block checks if Paul collides with the boss. You'll start with the _`if`_ statement and then add in the function, _`MY.player.collides_with_boss()`_. Make sure you end the line with a colon.
+Line 20 has the comment, **_`#TODO: Copy the code here for Paul to lose health if he collides with the Creeper`_**. You're going to write four lines of code under that one.
+
+Starting on Line 21, this **_`if`_** block checks if Paul collides with the boss. You'll start with the **_`if`_** statement and then add in the function, **_`MY.player.collides_with_boss()`_**. Make sure you end the line with a colon.
 
 On Line 22, make sure the code is indented, to the right of the **_`if`_** statement. Then type in **_`player_pain_anim()`_** on that line. It's the function that switches Paul's art to show his pain animation, when he collides with the Creeper. 
 
 On Line 23 (with the same indentation), type **_`MY.player_health -= 1`_** to subtract one of Paul's health points when the two collide. 
 
-On  Line 24 type _`MY.player_hitbox.active = False`_ to give Paul some time to recover before he is able to attack again. 
+On Line 24, type **_`MY.player_hitbox.active = False`_** to give Paul some time to recover before he is able to attack again. 
 
-On Line 33, it shows the comment, _`#TODO: Copy the code here, to add the hit box to the left of Paul`_.  
+On Lines 27-29, you uncommented more of the code. You're going to write more code on Lines 31-33.
 
-On Line 34, type out _`elif MY.player_dir == LEFT:`_This will run if Paul faces to the left. 
+Line 34 shows the comment, **_`#TODO: Copy the code here, to add the hit box to the left of Paul`_**.  
 
-On Line 35, make sure you are indented to the right, and then type _`MY.player_hitbox.location = pygame.math.Vector2`_( on that line. Just like Line 31, you're breaking up the code statement into two lines. 
+On Line 35, type out **_`elif MY.player_dir == LEFT:`_** This will run if Paul faces to the left. 
 
-On Line 36, make sure you're indented to the right of Line 35, and then type the rest of the code statement _`MY.player.location.x - 20, MY.player.location.y`_) on the new line. 
+On Line 36, make sure you're indented to the right, and then type **_`MY.player_hitbox.location = pygame.math.Vector2(`_** on that line. Just like on Line 32, you're breaking up the code statement into two lines. This is to make it easier to read in the book and also to make sure the lines of code aren't too long (so that you don't have to scroll to the right to see all the code).
 
-On Line 37 it contains the comment, _`#TODO: Write the code here, to add the hit box to the right of Paul`_.  
+On Line 37, make sure you're indented to the right of Line 36, and then type the rest of the code statement **_`MY.player.location.x - 20, MY.player.location.y`_**) on the new line. 
 
-On Lines 38-40, you're going to write the code that sets the hitbox to the right of Paul, when he faces to the right: 
+Lines 36-37 make sure that the hitbox is in front of Paul, when he faces to the left.
 
-On Line 42, find the comment, _`#TODO: Copy the code here, to reduce Creeper's health when he gets attacked`_. Under that, you're going to write three lines of code. This first line of code checks if Paul's hitbox is active and if the Creeper is in the hitbox. 
+Line 38 contains the comment, **_`#TODO: Write the code here, to add the hit box to the right of Paul`_**.  
 
-On Line 44, this line of code will reduce the Creeper's health by one point, when Paul hits him.  
+On Lines 39-41, you're going to write the code that sets the hitbox to the right of Paul, when he faces to the right. 
 
-On Line 45 this is the last line under the if statement. Type the code that makes Paul's hitbox inactive
+On Line 39, start your **_`elif`_** block out with this statement:
+
+**_`elif MY.player_dir == RIGHT:`_**
+
+The **_`elif`_** statement checks for an additional condition in your if/elif ladder. We call it a _ladder_ because it kind of looks like a ladder of code, where it shows a repeating pattern of how the code is indented and formatted. In this case, on Line 39, it's checking if Paul is facing to the right.
+
+On Line 40, indent to the right, and then type in this code:
+
+**_`MY.player_hitbox.location = pygame.math.Vector2(`_**
+
+Just like on Line 36, you're only including part of the full line of code. The rest of the statement will be on the line below it. 
+
+Go ahead and type in the rest of the code on Line 41:
+
+**_`MY.player.location.x + 20, MY.player.location.y)`_**
+
+On Line 43, find the comment, **_`#TODO: Copy the code here, to reduce Creeper's health when he gets attacked`_**. Under that, you're going to write three lines of code. 
+
+On Line 44, this first line of code checks if Paul's hitbox is active and if the Creeper is in the hitbox. In other words, Paul's attack has hit the Creeper! Type in this code:
+
+**_`if MY.player_hitbox.active and MY.boss.collides_with_hitbox():`_**
+
+On Line 45, this next line of code will reduce the Creeper's health by one point, when Paul hits him. In the book (or the text messages that are recorded in the book), I mentioned how this line of code is very similar to Line 23. This time, you use the variable **_`MY.boss_health`_**:
+
+**_`MY.boss_health -= 1`_**
+
+As you might expect, this code removes **_`1`_** from the **_`MY.boss_health`_** variable and then saves the new total back into the variable.
+
+On Line 46 this is the last line under the **_`if`_** statement. Type the code that makes Paul's hitbox inactive
 
 On Line 47, the _`player_attack_update()`_ function makes the hitbox active and starts Paul's attack animation. 
 
