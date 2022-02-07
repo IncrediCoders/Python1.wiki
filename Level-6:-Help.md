@@ -83,7 +83,7 @@ Starting on Line 21, this _`if`_ block checks if Paul collides with the boss. Yo
 
 On Line 22, make sure the code is indented, to the right of the **_`if`_** statement. Then type in **_`player_pain_anim()`_** on that line. It's the function that switches Paul's art to show his pain animation, when he collides with the Creeper. 
 
-On Line 23 (with the same indentation), type _`MY.player_health -= 1`_ to subtract one of Paul's health points when the two collide. 
+On Line 23 (with the same indentation), type **`MY.player_health -= 1`** to subtract one of Paul's health points when the two collide. 
 
 On  Line 24 type _`MY.player_hitbox.active = False`_ to give Paul some time to recover before he is able to attack again. 
 
