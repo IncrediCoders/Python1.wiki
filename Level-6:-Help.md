@@ -67,15 +67,22 @@ My instructions get a little trickier as we go through Level 6 in the book. Even
 
 Player collides with walls: 
 
-On Lines 6-7, we make sure that Paul doesn't collide with the wall on the left side of the screen. We use _`MY.wall_height`_, to include the width of the wall (so that Paul doesn't go through the wall).  
+On Lines 6-7, we make sure that Paul doesn't collide with the wall on the left side of the screen. We use **_`MY.wall_height`_**, to include the width of the wall (so that Paul doesn't go through the wall).  
 
-On Lines 9-10 you will need to remove the hashtags. This code will make sure that Paul doesn't walk through the wall on the right side of the screen: 
+On Lines 9-10, you will need to remove the hashtags. This code will make sure that Paul doesn't walk through the wall on the right side of the screen.
 
-On Line 11 in your **BossBattle.py** file, find the comment, _`#TODO: Uncomment Lines 12-13 to make sure that Paul doesn't walk through the wall on the top of the screen`_.  Make sure you remove the hash tags on Lines 12-13.
+On Line 11 in your **BossBattle.py** file, find the comment, **_`#TODO: Uncomment Lines 12-13 to make sure that Paul doesn't walk through the wall on the top of the screen`_**.  Make sure you remove the hash tags on Lines 12-13.
 
-On Line 14, you'll find the comment, _`#TODO: Copy the code here to make sure that Paul doesn't walk through the wall on the bottom of the screen`_.
+On Line 14, you'll find the comment, **_`#TODO: Copy the code here to make sure that Paul doesn't walk through the wall on the bottom of the screen`_**. You're going to write in the two missing lines of code, on Lines 15-16.
 
-Lines 15-16 are a little similar to Lines 9-10. You use the _`y`_ axis (like you did on Lines 12-13) instead of the _`x`_ axis. Instead of _`WINDOW_WIDTH - My.wall_height`_, you set the variable to _`WINDOW_LENGTH - (MY.wall-height + 15)`_because we're looking at the location of the _`y`_ axis.
+Lines 15-16 are a little similar to Lines 9-10. You use the **_`y`_** axis (like you did on Lines 12-13) instead of the **_`x`_** axis (which is what you used on Lines 9-10). Instead of _`WINDOW_WIDTH - My.wall_height`_, set the variable to **_`WINDOW_LENGTH - (MY.wall-height + 15)`_** because we're looking at the location of the **_`y`_** axis.
+
+Here's the code that you need to type in, on Lines 15-16:
+
+    **_`if MY.player.location.y > WINDOW_LENGTH - (MY.wall_height + 15):`_**
+        **_`MY.player.location.y = WINDOW_LENGTH - (MY.wall_height + 15)`_**
+
+Make sure you include the colon at the end of Line 15, and make sure you indent to the right at the beginning of Line 16.
 
 Line 20 has the comment, _`#TODO: Copy the code here for Paul to lose health if he collides with the Creeper`_. You're going to write four lines of code under that one.
 
@@ -83,7 +90,7 @@ Starting on Line 21, this _`if`_ block checks if Paul collides with the boss. Yo
 
 On Line 22, make sure the code is indented, to the right of the **_`if`_** statement. Then type in **_`player_pain_anim()`_** on that line. It's the function that switches Paul's art to show his pain animation, when he collides with the Creeper. 
 
-On Line 23 (with the same indentation), type **`MY.player_health -= 1`** to subtract one of Paul's health points when the two collide. 
+On Line 23 (with the same indentation), type **_`MY.player_health -= 1`_** to subtract one of Paul's health points when the two collide. 
 
 On  Line 24 type _`MY.player_hitbox.active = False`_ to give Paul some time to recover before he is able to attack again. 
 
