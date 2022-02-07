@@ -81,7 +81,7 @@ Line 20 has the comment, _`#TODO: Copy the code here for Paul to lose health if 
 
 Starting on Line 21, this _`if`_ block checks if Paul collides with the boss. You'll start with the _`if`_ statement and then add in the function, _`MY.player.collides_with_boss()`_. Make sure you end the line with a colon.
 
-On Line 22, make sure the code is indented, to the right of the if statement. Then type in _`player_pain_anim()`_ on that line. It's the function that switches Paul's art to show his pain animation, when he collides with the Creeper. 
+On Line 22, make sure the code is indented, to the right of the **_`if`_** statement. Then type in **_`player_pain_anim()`_** on that line. It's the function that switches Paul's art to show his pain animation, when he collides with the Creeper. 
 
 On Line 23 (with the same indentation), type _`MY.player_health -= 1`_ to subtract one of Paul's health points when the two collide. 
 
