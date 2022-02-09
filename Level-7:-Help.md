@@ -73,7 +73,7 @@ Let's start with some definitions so that you know what all the words mean. Thes
 
 11. **`start()`**: On Line 68, this function draws all the other elements on the screen.
 
-11. **`self.players`**: Lines 69-71 set up the self.players, self.player1, and self.player2 variables, so that we can use them later in the game.
+11. **`self.players`**: Lines 69-71 set up the self.players, self.player1, and self.player2 variables, so that we can use them later in the game. Based on the text messages we sent you, you should have removed the hash tags from the beginning of Lines 69-85.
 
 11. **`self.attacker`**: On Line 73, we set the active player to be the attacker. This is based on the coin toss that the players see, before they pick their cards. 
 
@@ -83,25 +83,27 @@ Let's start with some definitions so that you know what all the words mean. Thes
 
 11. **`self.player1_healthbar`**: On Lines 79-80, we display the players' healthbars.
 
-11. self.player1_ondeck
+11. **`self.player1_ondeck`**: On Lines 82-83, we display the players' On Deck panels, which show all their cards, except for the two cards being played (one by each player).
 
-11. self.dialog_box
+11. **`self.dialog_box`**: This is the variable on Line 85. This line of code displays the dialog box in the middle of the screen, between the two players' cards. This is the box where the players will see the instructions and information about the game they're playing.
 
-11. get_event()
+11. **get_event()**: We use this function on Line 87, to check if the currently active player clicks the TechType Attack button or any of the On Deck cards. Because you have to write in Lines 90 and 93-94, we'll explain those lines in the next section (with advice on how to write the code).
 
-11. button_action()
+11. **`button_action()`**: This next function flips the coin when the active player clicks the TechType Attack button. Because you need to write in Lines 98-100, we cover that in the next section.
 
-12. **update()**: This function updates all aspect of the game, including player information and gameplay.
+12. **`update()`**: This function updates all aspects of the game, including the player information the healthbars, decks, and the cards. You fill in Lines 104-117.
 
-13. **if self.attacking**: This code command sets who is attacking and defending during the current turn. 
+13. **`if self.attacking`**: This code command sets who is attacking and defending during the current turn. You write in Lines 121-122.
 
-14. self.side_up
+13. **`message`**: The **_`message`_** variable is used on Lines 125-127. These lines of code add each turn's messages to the dialog box.
 
-15. damage
+14. **`self.side_up`**: On Line 129, we check if the coin landed with heads facing up (Paul's face is on the coin). 
 
-16. message
+15. **`damage`**: On Lines 130-136, we deal the amount of damage to the defending player's card. We check the different possibilities, if the defender is resistant (Line 132), weak to the attacking player's TechType (Line 134), or neutral to the attacking player's TechType (Line 136). This last one (neutral) means that the defender receives the normal amount of damage (3 points), because the defender isn't weak or resistant to the attacking card's TechType.
 
-17. turn_msg
+16. **`turn_msg`** This variable can be found on Lines 132, 134, and 136. (We also use it to display the final message on Line 137.) This collects the information to display about the current round of attack. It then adds that text into the **_`message`_** variable (on Line 137), in order to add it to the rest of the text in the dialog box. 
+
+16. **`message`**: Just like earlier, we use the **_`message`_** variable (on Line 137) to update the dialog box with the information about what just happened. For example, it tells you who attacked and how much damage was received. The information about the new round gets added at the end.
 
 18. self.dialog_box.set_message(message)
 
