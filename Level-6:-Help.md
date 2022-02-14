@@ -139,17 +139,29 @@ On Line 45, this next line of code will reduce the Creeper's health by one point
 
 As you might expect, this code removes **_`1`_** from the **_`MY.boss_health`_** variable and then saves the new total back into the variable.
 
-On Line 46 this is the last line under the **_`if`_** statement. Type the code that makes Paul's hitbox inactive
+On Line 46 this is the last line under the **_`if`_** statement. Type the code that makes Paul's hitbox inactive. In the book, we broke down each part of this statement. Putting it together, you lead the line of code with the full variable that represents Paul's hitbox:
 
-On Line 47, the _`player_attack_update()`_ function makes the hitbox active and starts Paul's attack animation. 
+**_`MY.player_hitbox.active`_**
 
-On Line 49, the _`update_assets(delta_time)`_function updates the assets to make sure all the animations are running.  
+The attribute **_`.active`_** shows you that the hitbox is turned on.
 
-On Line 51, the _`check_win()`_ function checks if you've defeated the Creeper or lost all your health. 
+After the variable, add a space, the **_`=`_** equals sign, and type in **_`False`_** at the end of the line. The player will pause before being able to hit the Creeper again.
 
-On Line 53, the _`check_events()`_ function checks to see if you closed the game or if you pressed Click here to play again, to restart the game. 
+On Line 48, the **_`player_attack_update()`_** function makes the hitbox active and starts Paul's attack animation. 
 
-On Lines 56-58, the three statements manage the game states (the different parts of the game): playing the game (Line 56), animating the "Game Over" or "You Win" overlay (Line 57), and the Play Again screen (Line 58). Line 61 runs the game. 
+On Line 50, the **_`update_assets(delta_time)`_** function updates the assets to make sure all the animations are running.  
+
+On Line 52, the **_`check_win()`_** function checks if you've defeated the Creeper or lost all your health. 
+
+On Line 54, the _`check_events()`_ function checks to see if you closed the game or if you pressed **Click here to play again**, to restart the game. 
+
+On Lines 57-59, the three statements manage the game states (the different parts of the game): playing the game (Line 57), animating the "Game Over" or "You Win" overlay (Line 58), and the Play Again screen (Line 59). 
+
+* **_`Manager.register(sys.modules[__name__])`_** - On Line 57, sys.modules is the current file. It registers all the code that we've written.
+* **_`Manager.register(sys.modules[__name__])`_** - On Line 58, (explain more)
+* **_`Manager.register(PlayAgain)`_** - On Line 59, (explain more)
+
+Line 62 runs the game. The code is **_`Manager.run(SCREEN, WINDOW, BLACK, "MAIN")`_**. (Explain this line more)
 
 # 4. The Final Code
 
