@@ -2,21 +2,21 @@ Hello, class! This page is to help you, in case you get stuck with the instructi
 
 You'll want to make sure that your Level 6 files are loaded in Visual Studio Code. If you have any problems, please read the instructions at [Load the IncrediCoders Files](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files).
 
-Here are the different sections on this page to help you out with your Class Introductions:
+Here are the different sections on this page to help you out with your Boss Battle:
 
-1. **[Play the Game](https://github.com/CodaKids/Python1/wiki/Level-6:-Help#1-play-the-game)** - To see how the final version of the boss battle program looks like (after you go through the instructions), run the [Boss Battle](https://github.com/CodaKids/Python1/blob/master/Level6/BossBattle.py) program.
+1. **[Play the Game](https://github.com/CodaKids/Python1/wiki/Level-6:-Help#1-play-the-game)** - To see how the final version of the Boss Battle program looks (after you go through the instructions), run the [Boss Battle](https://github.com/CodaKids/Python1/blob/master/Level6/BossBattle.py) program.
 
-1. **[Glossary of Terms](https://github.com/CodaKids/Python1/wiki/Level-6:-Help#2-glossary-of-terms)** - This list goes through the my instructions I sent you, and it explains every term and idea in depth, one topic at a time, as I bring it up in the book!
+1. **[Glossary of Terms](https://github.com/CodaKids/Python1/wiki/Level-6:-Help#2-glossary-of-terms)** - This list goes through the instructions I sent you, and it explains every term and idea in depth, one topic at a time, as I bring it up in the book!
 
 1. **[Advice on Writing the Code](https://github.com/CodaKids/Python1/wiki/Level-6:-Help#3-advice-on-writing-the-code)** - Eventually, in the book, I ask you to write your own code. Still stuck? Well, here are some hints on how to write the code!
 
-1. **[The Final Code](https://github.com/CodaKids/Python1/wiki/Level-6:-Help#4-the-final-code)** - After you're done, it might not work the way you expected, or it might not work the same as our version (see Play the Game). Check out my code to see what you missed! IMPORTANT: Please don't cheat yourself! Finish the game first!
+1. **[The Final Code](https://github.com/CodaKids/Python1/wiki/Level-6:-Help#4-the-final-code)** - After you're done, it might not work the way you expected, or it might not work the same as our version (see Play the Game below). Check out my code to see what you missed! IMPORTANT: Please don't cheat yourself! Finish the game first!
 
 # 1. Play the Game
 
-In this game it's up to you two to help build this Boss Battle simulator. Paul is off fighting some Virobots, and he's going to need the simulator done in order to understand how he can defeat the Cryptic Creeper. And I'm not sure where SideWinder has slithered off to.
+In this game it's up to you two to help build a Boss Battle simulator. Paul is off fighting some Virobots, and he's going to need the simulator done to learn how he can defeat the Cryptic Creeper. And I'm not sure where SideWinder has slithered off to...
 
-You can run the program to see what the finished program looks like, before you build it (or while you're building it). You can see the full instructions on how to download and run the program at [Try the IncrediCoders Games](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games).
+You can run the program to see what the finished simulator looks like before you build it (or while you're building it). You can see the full instructions on how to download and run the program at [Try the IncrediCoders Games](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games).
 
 Here are the downloads to run the Level 6 program - Boss Battle:
 
@@ -25,31 +25,31 @@ Here are the downloads to run the Level 6 program - Boss Battle:
 
 # 2. Glossary of Terms
 
-Let's start with some definitions so that you know what all the words mean, that I've been telling you during class:
+Let's start with some definitions so that you understand all the words that I've been telling you during class:
 
-1. **`from init import`**: On Line 2, we import the **init.py** file, which sets up the game and includes the features and functions that you'll use throughout this game.
+1. **`from init import *`**: *Line 2*. This line imports the **init.py** file, which sets up the game and includes the features and functions that you'll use throughout this game.
 
-2. **`def update()`**: The format of this function will usually have parentheses after it, so that it looks like _`def update()`_. For example, on Line 4, _`def update(delta_time)`_ uses the _`delta_time`_ parameter to sync and update the placement of all the sprites on the screen.
+2. **`def update(delta_time)`**: *Line 4*. This function contains the code we want to run every time the simulator needs to be updated. It's where all the actual battle logic happens! The function takes one parameter, `delta_time`, which represents the change in time since the last update. This helps us keep the animations in their proper places and helps keep the framerate running smoothly.
 
-3. **Collision**: The process where your game checks whether an object runs into another object. Starting on Line 6, we check if Paul has run into the walls.
+3. **Collision**: This is when an object touches another object. Collision detection (checking if collisions happened) is very important in building any simulator or game. Starting on Line 6, we use several `if` blocks to check if Paul collided with (run into) each of the walls.
 
-4. **`MY.player.location`**: On Line 6, this is the variable that represents the current location of Paul Python. 
+4. **`MY.player.location`**: *Line 6*. This is the variable holding the current location of Paul Python. 
 
-5. **`MY.wall_height`**: Also on Line 6, this code command gives you the current height and width of the wall, so that Paul does not go through it.
+5. **`MY.wall_height`**: *Line 6*. This is the variable holding the current height and width of the wall. We use these as boundaries so that Paul does not walk through walls (he's not a ghost!).
 
-6. **`handle-pillar_collision()`**: On Line 18, this function calls the _`init.py`_ file's function, which prevents Paul from going through pillars.
+6. **`handle_pillar_collision()`**: *Line 18*. This function handles player collision detection with all the pillars in the simulator, so it checks if Paul is running into a pillar and stops him from walking through it.
 
-6. **`My.player.collides_with_boss()`**: On Line 21, this function checks if Paul runs into the Creeper.
+6. **`My.player.collides_with_boss()`**: *Line 21*. This function checks if Paul runs into the boss (the evil Cryptic Creeper).
 
-7. **`player_pain_anim()`**: On Line 22, this function switches the art animation of Paul, to show that he's in pain when he collides with the boss.
+7. **`player_pain_anim()`**: *Line 22*. This function changes the current animation of Paul to show him in pain. We use this when he collides with the boss.
 
-8. **`MY.player_health -= 1`**: On Line 23, this variable is changed to remove one of Paul's health.
+8. **`MY.player_health -= 1`**: *Line 22*. This line decrements the variable for Paul's health by one.
  
-9. **`MY.player_hitbox.active = False`**: On Line 24, this is set to `False` when Paul collides with the boss, to give him time to recover and get away from the boss.
+9. **`MY.player_hitbox.active = False`**: *Line 22*. This line makes Paul's hitbox inactive by setting the variable to `False`. We do this when Paul collides with the boss so he is not able to attack while taking damage.
 
 10. **Hitbox**: The invisible box in front of a character that shows the range they can attack. In our case, this is the range in front of Paul Python, where he can hit the Creeper with a melee attack. 
 
-11. **`MY.player_hitbox.location`**: On Line 28, this identifies the space in front of Paul, when he attacks. Attacks only succeed if the target is in the hitbox.
+11. **`MY.player_hitbox.location`**: *Line 28*. This variable identifies the space in front of Paul, when he attacks. Attacks only succeed if the target is in his hitbox.
 
 12. **`pygame.math.Vector2()`**: On Line 28, this function lets us declare where the hitbox begins and ends for Paul. _`Vector2`_ is a method that comes from Pygame's _`math`_ library.
 
