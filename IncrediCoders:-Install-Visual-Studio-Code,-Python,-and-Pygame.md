@@ -121,4 +121,6 @@ Next, you're going to download all the code files and images that you're going t
 
 [Click here](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files) to load the IncrediCoders files into Visual Studio Code.
 
+If you have any questions, ideas, or issues with this level, then please let us know by [creating a GitHub Issue](https://github.com/CodaKids/Python1/wiki/Create-a-GitHub-Issue).
+
 Otherwise, head to the [main resources page for this book](https://github.com/CodaKids/Python1/wiki).
