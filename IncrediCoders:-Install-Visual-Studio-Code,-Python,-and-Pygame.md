@@ -1,4 +1,4 @@
-## **Getting Started**
+## Getting Started
 
 Before we get started, make sure you have permission from a parent (or teacher/trusted adult) to download applications on your computer, or better yet, **ask the adult go through these instructions with you**. 
 
@@ -11,7 +11,7 @@ We also have the [Other Info](https://github.com/CodaKids/Python1/wiki/IncrediCo
 
 If you already have Visual Studio Code, Python, and/or Pygame installed, these steps might help you update your software to the current version. But if you're experiencing any issues (including complications due to previous software versions), see [Updating Your Software](https://github.com/CodaKids/Python1/wiki/Updating-Your-Software).
 
-## **1. Install Visual Studio Code**
+## 1. Install Visual Studio Code
 
 The first program you will download is Visual Studio Code (VSC). VSC is a code editor that runs on your computer. It's free and **works on Windows, Mac, and Linux operating systems**. VSC is where you’ll be writing and running your code, as you go through each level.
 1. [Click here to download VSC](https://code.visualstudio.com/download). Choose a version, based on your operating system.
