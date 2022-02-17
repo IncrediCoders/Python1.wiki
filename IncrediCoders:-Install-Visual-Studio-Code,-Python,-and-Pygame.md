@@ -113,10 +113,12 @@ Here is more information about setup topics:
 * **PyInstaller:** This allows you to run an executable of the Python programs and games you're making with IncrediCoders. This way, you see what they look like, before you build them! PyInstaller requires you to download a large folder (and large file size), but it's still the best solution we've found for this. However, we're always looking for more ideas. You can download and run the complete programs and games. The links are available on each Level's Help page (such as [Level 1: Help](https://github.com/CodaKids/Python1/wiki/Level-1:-Help)).
 
 
-## **Next Step**
+## **Next Steps**
 
 If you are experiencing setup issues, it might be due to existing software on your computer. See [Updating Your Software](https://github.com/CodaKids/Python1/wiki/Updating-Your-Software).
 
 Next, you're going to download all the code files and images that you're going to use to create your programs and games! It's all free and available on GitHub. 
 
 [Click here](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files) to load the IncrediCoders files into Visual Studio Code.
+
+Otherwise, head to the [main resources page for this book](https://github.com/CodaKids/Python1/wiki).
