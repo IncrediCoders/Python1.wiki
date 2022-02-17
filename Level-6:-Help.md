@@ -25,17 +25,17 @@ Here are the downloads to run the Level 6 program - Boss Battle:
 
 # 2. Glossary of Terms
 
-Let's start with some definitions so that you understand all the words that I've been telling you during class:
+Let's start with some definitions so that you understand all the coding terms that I've been telling you during class:
 
 1. **`from init import *`**: *Line 2*. This line imports the **init.py** file, which sets up the game and includes the features and functions that you'll use throughout this game.
 
 2. **`def update(delta_time)`**: *Line 4*. This function contains the code we want to run every time the simulator needs to be updated. It's where all the actual battle logic happens! The function takes one parameter, `delta_time`, which represents the change in time since the last update. This helps us keep the animations in their proper places and helps keep the framerate running smoothly.
 
-3. **Collision**: This is when an object touches another object. Collision detection (checking if collisions happened) is very important in building any simulator or game. Starting on Line 6, we use several `if` blocks to check if Paul collided with (run into) each of the walls.
+3. **Collision**: This is when an object touches another object. Collision detection (checking if collisions happened) is very important in building any simulator or game. Starting on Line 6, we use several `if` blocks to check if Paul collided with (ran into) each of the walls.
 
-4. **`MY.player.location`**: *Line 6*. This is the variable holding the current location of Paul Python. 
+4. **`MY.player.location`**: *Line 6*. This is the variable that holds the current location of Paul Python. 
 
-5. **`MY.wall_height`**: *Line 6*. This is the variable holding the current height and width of the wall. We use these as boundaries so that Paul does not walk through walls (he's not a ghost!).
+5. **`MY.wall_height`**: *Line 6*. This is the variable that holds the current height and width of the wall. We use these as boundaries so that Paul does not walk through walls (he's not a ghost!).
 
 6. **`handle_pillar_collision()`**: *Line 18*. This function handles player collision detection with all the pillars in the simulator, so it checks if Paul is running into a pillar and stops him from walking through it.
 
@@ -44,10 +44,10 @@ Let's start with some definitions so that you understand all the words that I've
 7. **`player_pain_anim()`**: *Line 22*. This function changes the current animation of Paul to show him in pain. We use this when he collides with the boss.
 
 8. **`MY.player_health -= 1`**: *Line 22*. This line decrements the variable for Paul's health by one.
- 
-9. **`MY.player_hitbox.active = False`**: *Line 22*. This line makes Paul's hitbox inactive by setting the variable to `False`. We do this when Paul collides with the boss so he is not able to attack while taking damage.
 
-10. **Hitbox**: The invisible box in front of a character that shows the range they can attack. In our case, this is the range in front of Paul Python, where he can hit the Creeper with a melee attack. 
+9. **Hitbox**: The invisible box in front of a character that shows the range they can attack. In our case, this is the range in front of Paul Python, where he can hit the Creeper with a melee attack.
+ 
+10. **`MY.player_hitbox.active = False`**: *Line 22*. This line makes Paul's hitbox inactive by setting the variable to `False`. We do this when Paul collides with the boss so he is not able to attack while taking damage.
 
 11. **`MY.player_hitbox.location`**: *Line 28*. This variable identifies the space in front of Paul, when he attacks. Attacks only succeed if the target is in his hitbox.
 
