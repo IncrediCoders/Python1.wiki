@@ -21,6 +21,8 @@ Here are all our Level 5 online resources:
 * **[Level 5: Unplugged Activity](https://github.com/CodaKids/Python1/wiki/Level-5:-Unplugged-Activity)** - It's important to get some exercise and to think of coding from a fresh perspective. In this level's Unplugged Activity, you're going to...
 
 * **[Level 5: Rewards](https://github.com/CodaKids/Python1/wiki/Level-5:-Rewards)** - If you're able to complete the class assignment in our book, then we want you to access this page as a reward, in order to see all the exploratory art and backstory for how we created the Creeper Chase program! You will also receive a digital **AWARD** for completing this level!
+
+If you have any questions, ideas, or issues with this level, then please let us know by [creating a GitHub Issue](https://github.com/CodaKids/Python1/wiki/Create-a-GitHub-Issue).
  
 I hope the simulator works, and you catch that Cryptic Creeper!
 
