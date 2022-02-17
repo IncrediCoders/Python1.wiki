@@ -54,7 +54,7 @@ Let's start with some definitions so that you understand all the words that I've
 
 15. **`MY.paul_pain_right`**: his line of code displays Paul in his pain animation, facing to the right. (It gets reset to his normal pose right after this.) 
 
-16. **Velocity**: This is the speed of something. In this level, it's the speed of the ship. The higher the velocity of something is, the faster it goes, no matter what direction it is traveling in.
+16. **Velocity**: This is the speed that something is moving. In this level, it's the speed that Paul is moving. When the velocity gets lower, Paul slows down.
 
 17. **State**: Everything that the computer knows about the variables and objects in your game, at a specific point in time.
 
