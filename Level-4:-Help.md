@@ -2,9 +2,9 @@ Alright, Paul. You better be paying attention (and not wasting my time). I wrote
 
 You'll want to make sure that your Level 4 files are loaded in Visual Studio Code. If you have any problems, please read the instructions at [Load the IncrediCoders Files](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files).
 
-Here are the different sections on this page to help you out with your Class Introductions:
+Here are the different sections on this page to help you out with your Space Wars game:
 
-1. **[Play the Game](https://github.com/CodaKids/Python1/wiki/Level-4:-Help#1-play-the-game)** - To see what the final version of the space wars program looks like (after you go through the instructions), run the [Space Wars](https://github.com/CodaKids/Python1/blob/master/Level4/SpaceWars.py) program.
+1. **[Play the Game](https://github.com/CodaKids/Python1/wiki/Level-4:-Help#1-play-the-game)** - To see what the final version of the Space Wars program looks like (after you go through the instructions), run the [Space Wars](https://github.com/CodaKids/Python1/blob/master/Level4/SpaceWars.py) program.
 1. **[Glossary of Terms](https://github.com/CodaKids/Python1/wiki/Level-4:-Help#2-glossary-of-terms)** - This list goes through the instructions I sent you, and it explains every term and idea in depth, one topic at a time, as I bring it up in the book!
 1. **[Advice on Writing the Code](https://github.com/CodaKids/Python1/wiki/Level-4:-Help#3-advice-on-writing-the-code)** - Eventually, in the book, I ask you to write your own code. Still stuck? Well, here are some hints on how to write the code!
 1. **[The Final Code](https://github.com/CodaKids/Python1/wiki/Level-4:-Help#4-the-final-code)** - After you're done, it might not work the way you expected, or it might not work the same as our version (see [Play the Game](https://github.com/CodaKids/Python1/wiki/Level-4:-Help#1-play-the-game)). Check out my code to see what you missed! IMPORTANT: Please don't cheat yourself! Finish the game first!
