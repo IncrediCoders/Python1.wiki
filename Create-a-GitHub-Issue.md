@@ -9,3 +9,7 @@ We've also directly linked the templates below for each type of issue so you can
 * [Change Requests](https://github.com/CodaKids/Python1/issues/new?assignees=&labels=&template=CHANGE_REQUEST.yml&title=%5BChange%5D%3A+) (call out inaccurate or incorrect statements, code, instructions)
 * [Suggestions and Ideas](https://github.com/CodaKids/Python1/issues/new?assignees=&labels=&template=IDEA.yml&title=%5BIDEA%5D%3A+) (bring up ideas to improve the book, the online resources, or any part of the process)
 * [Questions](https://github.com/CodaKids/Python1/issues/new?assignees=&labels=&template=QUESTION.yml&title=%5BQuestion%5D%3A+) (ask general questions)
+
+## **Next Steps**
+
+You can go back to the main page, [IncrediCoders: Python Adventures - All Online Resources](https://github.com/CodaKids/Python1/wiki).
