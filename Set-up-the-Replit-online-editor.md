@@ -1,4 +1,4 @@
-## **Set up your Replit and GitHub accounts**
+## Set up your Replit and GitHub accounts
 
 To create a Replit account, go to [Replit.com](https://replit.com) and click the sign-up button. It will ask you for your email and a unique username and password for the site.
 
@@ -18,6 +18,12 @@ Then click the Run button at the top of the page. The program will start. The ga
 
 ![replit repo page](https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Installation/Downloading_Files/replit.jpg)
 
-# Navigate the folders
+## Navigate the folders
 
 Replit makes it very easy to move between folders. You'll find the GitHub repo's folder structure on the left pane of the Replit interface.
+
+## Next Steps
+
+If you have any questions, ideas, or issues with this level, then please let us know by [creating a GitHub Issue](https://github.com/CodaKids/Python1/wiki/Create-a-GitHub-Issue).
+
+Otherwise, when you're done setting up, head over to our [Level 1 Online Resources](https://github.com/CodaKids/Python1/wiki/Level-1:-Turtle-Map:-All-Online-Resources).
