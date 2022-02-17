@@ -45,8 +45,11 @@ Make sure you have the latest version of Pygame, to avoid various compatibility 
 3. From there, you can follow the directions back on our installation page ([Install Visual Studio, Python, and Pygame](https://github.com/CodaKids/Python1/wiki/IncrediCoders:-Install-Visual-Studio,-Python,-and-Pygame#3-install-pygame)), to download the newest version of Pygame. 
 
 ## **Next Steps**
+
 If you are still setting up, head back to the [Install Visual Studio, Python, and Pygame page](https://github.com/CodaKids/Python1/wiki/IncrediCoders:-Install-Visual-Studio,-Python,-and-Pygame), to continue setting up your software. 
 
 If you are all done with setup, next you'll download all the code files and images that you're going to use to create your programs and games! It's all free and available on GitHub. 
 
 [Click here](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files) to learn how to download and open the IncrediCoders files into Visual Studio Code.
+
+Otherwise, head to the [main resources page for this book](https://github.com/CodaKids/Python1/wiki).
