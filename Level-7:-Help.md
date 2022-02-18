@@ -73,7 +73,7 @@ Let's start with some definitions so that you know what all the words mean. Thes
 
 11. **`start()`**: On Line 68, this function draws all the other elements on the screen.
 
-11. **`self.players`**: Lines 69-71 set up the self.players, self.player1, and self.player2 variables, so that we can use them later in the game. Based on the text messages we sent you, you should have removed the hash tags from the beginning of Lines 69-85.
+11. **`self.players`**: Lines 69-71 set up the self.players, **_`self.player1`_**, and **_`self.player2`_** variables, so that we can use them later in the game. Based on the text messages we sent you, you should have removed the hash tags from the beginning of Lines 69-85.
 
 11. **`self.attacker`**: On Line 73, we set the active player to be the attacker. This is based on the coin toss that the players see, before they pick their cards. 
 
@@ -89,11 +89,11 @@ Let's start with some definitions so that you know what all the words mean. Thes
 
 11. **get_event()**: We use this function on Line 87, to check if the currently active player clicks the TechType Attack button or any of the On Deck cards. Because you have to write in Lines 90 and 93-94, we'll explain those lines in the next section (with advice on how to write the code).
 
-11. **`button_action()`**: This next function flips the coin when the active player clicks the TechType Attack button. Because you need to write in Lines 98-100, we cover that in the next section.
+11. **`button_action()`**: On Line 96, this next function flips the coin when the active player clicks the TechType Attack button. Because you need to write in Lines 98-100, we cover that in the next section.
 
-12. **`update()`**: This function updates all aspects of the game, including the player information the healthbars, decks, and the cards. You fill in Lines 104-117.
+12. **`update()`**: On Line 102, this function updates all aspects of the game, including the player information the healthbars, decks, and the cards. You fill in Lines 104-117.
 
-13. **`if self.attacking`**: This code command sets who is attacking and defending during the current turn. You write in Lines 121-122.
+13. **`if self.attacking`**: On Line 119, this code command sets who is attacking and defending during the current turn. You write in Lines 121-122.
 
 13. **`message`**: The **_`message`_** variable is used on Lines 125-127. These lines of code add each turn's messages to the dialog box.
 
@@ -101,27 +101,35 @@ Let's start with some definitions so that you know what all the words mean. Thes
 
 15. **`damage`**: On Lines 130-136, we deal the amount of damage to the defending player's card. We check the different possibilities, if the defender is resistant (Line 132), weak to the attacking player's TechType (Line 134), or neutral to the attacking player's TechType (Line 136). This last one (neutral) means that the defender receives the normal amount of damage (3 points), because the defender isn't weak or resistant to the attacking card's TechType.
 
-16. **`turn_msg`** This variable can be found on Lines 132, 134, and 136. (We also use it to display the final message on Line 137.) This collects the information to display about the current round of attack. It then adds that text into the **_`message`_** variable (on Line 137), in order to add it to the rest of the text in the dialog box. 
+16. **`turn_msg`**: This variable can be found on Lines 132, 134, and 136. (We also use it to display the final message on Line 137.) This collects the information to display about the current round of attack. It then adds that text into the **_`message`_** variable (on Line 137), in order to add it to the rest of the text in the dialog box. 
 
 16. **`message`**: Just like earlier, we use the **_`message`_** variable (on Line 137) to update the dialog box with the information about what just happened. For example, it tells you who attacked and how much damage was received. The information about the new round gets added at the end.
 
-18. self.dialog_box.set_message(message)
+17. **`add_to_message(message, turn_msg)`**: Also on Line 137, we use the **_`add_to_message()`_** function to grab the message for the turn we're on (in the **_`turn_msg`_** variable), and we also take the existing message (that's stored in the **_`message`_** variable). The **_`add_to_message()`_** function combines both of those into one string (one long line of text), and then we assign it back to the message variable (on the left of the **_`=`_** operator). That way we update the message variable to show that message in the dialog box (like we mentioned above).
 
-19. self.player1.refresh_hand()
+18. **`self.dialog_box.set_message(message)`**: On Line 143, this function shows the results (using the newly updated **_`message`_** variable) in the dialog box. 
 
-20. self.attacking = FALSE
+19. **`self.player1.refresh_hand()`**: On Line 146, this function shows the results (using **_`refresh_hand()`_** to update the players' cards). Each player has a hand of cards, which is the group of cards that they are given at the beginning of the game. Line 147 refreshed Player 2's cards.
 
-21. self.turn_counter
+20. **`self.attacking = FALSE`**: On Line 149, we set **_`self.attacking`_** to **_`FALSE`_**, in order to end that round of the attack. This ends the current player's turn, in order to give the other player a turn to attack.
 
-22. self.switch_active_player()
+21. **`self.turn_counter`**: On Line 150, this variable tracks the total number of turns we've had (and which turn we're on). We then use the **_`+=`_** operator to add the number on the right (which is **_`1`_**) to this variable (the total number of turns).
 
-23. winner
+22. **`self.switch_active_player()`**: On Line 153, this method switches the players so that the other player is now active and gets a turn to attack.
 
-24. self.done
+23. **`winner`**: On Line 155, we set the **_`winner`_** variable with the **_`self.check_game_end()`_** function. This function checks if there's a winner yet (if one of the players ran out of cards). This line assigns the winner information into the **_`winner`_** variable (who the winner is).
 
-25. flip_coin()
+23. **`if winner:`**: If there is a winner (from Line 155), then Line 156 runs the content of this **_`if`_** block (Lines 157-158).
 
-26. side
+23. **`winner.set_as_winner()`**: On Line 157, this function sets up the winner information for the victory screen.
+
+24. **`self.done`**: On Line 158, we set this variable to **_`True`_** to identify that the game is over!
+
+25. **`flip_coin()`**: On Line 160, this function determines which side is up! Because we define the function here, in our **IncrediCards.py** file (and not in our **init.py** file), we can see the code that runs when we call this function (Lines 161-162).
+
+26. **`side`**: On Line 161, we start with the **_`side`_** variable. We're going to use the **_`=`_** operator to assign whether the coin lands on heads or tails.
+
+26. **`random.random()`**: Also on Line 161, we use this random number generator to pick a number between 0.1 and 1.0.
 
 27. switch_active_player()
 
