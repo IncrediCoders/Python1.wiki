@@ -1,24 +1,24 @@
 I prepared some questions to check what you learned!
 
-1.
+1. What does the _`update()`_ function do on Line 4?
 
-2.
+2. What is a function?
 
-3.
+3. What does the statement _`if key_held_down(pygame.K_LEFT):`_ check for?
 
-4.
+4. On Line 15, the speed and animation for Paul is set, what is this variable called?
 
-5.
+5. What does the function _`PLAYER_ACCEL`_ mean?
 
-6.
+6. What does this function: _`if MY.player.velocity.x > 0:`_ on Line 41 check for?
 
-7.
+7. What does the statement _`MY.player_health -= 1`_ do to Paul's health?
 
-8.
+8. What does the function _`if MY.player_health == 0:`_ check for?
 
-9.
+9. What does the statement _`MY.player.location = MY.player_start_position`_ do to the position of the sprite?
 
-10.
+10. What is the statement _`MY.grounded`_ set to when Paul is not touching the wall or the floor?
 
 # Next Steps
 
