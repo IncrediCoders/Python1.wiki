@@ -153,15 +153,17 @@ On Line 50, the **_`update_assets(delta_time)`_** function updates the assets to
 
 On Line 52, the **_`check_win()`_** function checks if you've defeated the Creeper or lost all your health. 
 
-On Line 54, the _`check_events()`_ function checks to see if you closed the game or if you pressed **Click here to play again**, to restart the game. 
+On Line 54, the **_`check_events()`_** function checks for different pygame events, including whether the Creeper is attacking Paul and if the player closed the window.
 
 On Lines 57-59, the three statements manage the game states (the different parts of the game): playing the game (Line 57), animating the "Game Over" or "You Win" overlay (Line 58), and the Play Again screen (Line 59). 
 
-* **_`Manager.register(sys.modules[__name__])`_** - On Line 57, sys.modules is the current file. It registers all the code that we've written.
-* **_`Manager.register(sys.modules[__name__])`_** - On Line 58, (explain more)
-* **_`Manager.register(PlayAgain)`_** - On Line 59, (explain more)
+* **_`Manager.register(sys.modules[__name__])`_** - On Line 57, **_`sys.modules`_** is the current file. It registers all the code that we've written.
+* **_`Manager.register(GameOver)`_** - On Line 58, this opens the Game Over screen, where it says that you lost. You can choose to play the game again or quit.
+* **_`Manager.register(PlayAgain)`_** - On Line 59, this opens the Play Again screen, where it says that you won. You can choose to play the game again or quit.
 
-Line 62 runs the game. The code is **_`Manager.run(SCREEN, WINDOW, BLACK, "MAIN")`_**. (Explain this line more)
+Line 62 runs the game. The code is **_`Manager.run(SCREEN, WINDOW, BLACK, "MAIN")`_**. The **_`SCREEN`_** parameter designates that all the images and text go into the screen. The **_`WINDOW`_** parameter determines the window size. **_`BLACK`_** sets the background color. And then **_`"MAIN"`_** starts the game at the beginning.
+
+Later, when you tackle the Challenges, you'll change the last parameter ("Main"), when you add in the new features, like new abilities and sounds.
 
 # 4. The Final Code
 
