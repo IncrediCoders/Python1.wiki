@@ -7,6 +7,7 @@ Follow these steps to download the programs and try them out:
 1. Download the applications to your computer. (The links are below.)
 2. You will see an application with the level name (such as "Level1_Win_TurtleMap_Solution" for the Windows version of the Level 1 program, "Turtle Map").
 3. Open the application to run/play the game.
+
 > **NOTE:** For Mac, you may see a warning like
 > "TurtleMap_Solution cannot be opened because it is from an unidentified developer."
 > 1. In your MacOS **System Preferences** window, open **Security & Privacy**, and make sure you're in the **General** tab. At the bottom of the screen, under **Allow apps downloaded from:**, select **Anywhere**. If you don't see this option, proceed to step 2.
@@ -15,7 +16,14 @@ Follow these steps to download the programs and try them out:
 > * Click Enter. Then you can open the application directly. If you want to change back to the master switch, use this command: `sudo spctl --master-enable`
 > * Note that if you run the `master-disable` command (Step 2 above), then you will enable/add the **Allow apps downloaded from Anywhere** option to your settings.
 
+> **NOTE:** For Windows, you may see a warning and have to click the option "Keep" twice, in order to begin downloading the file.
+
 # Download the IncrediCoders Games and Programs
+
+* [[Level 1 download link|https://drive.google.com/file/d/1gNCeEwhJOYN4o0IoNt9bE6qNjuVDt8Fk/view?usp=sharing]]
+* [[Level 2 download link|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21118&authkey=AE3dq4Op2DCBxWs]]
+* [[Level 3 download link|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21119&authkey=AA6jLS6mFjPD6jY]]
+* [[Level 4 download link|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21122&authkey=AKTGkJAcM8Un-7k]]
 
 ## For Windows:
 * [[Level 1 download link|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21120&authkey=AOIwhwvI_CoYPDs]]
