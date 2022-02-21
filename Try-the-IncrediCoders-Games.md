@@ -20,7 +20,7 @@ Follow these steps to download the programs and try them out:
 
 # Download the IncrediCoders Games and Programs
 
-* [[Level 1 download link|https://drive.google.com/file/d/1gNCeEwhJOYN4o0IoNt9bE6qNjuVDt8Fk/view?usp=sharing]]
+* [[Level 1 download link|https://drive.google.com/file/d/1gNCeEwhJOYN4o0IoNt9bE6qNjuVDt8Fk/view?usp=sharing]]{:target="_blank"}
 * [[Level 2 download link|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21118&authkey=AE3dq4Op2DCBxWs]]
 * [[Level 3 download link|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21119&authkey=AA6jLS6mFjPD6jY]]
 * [[Level 4 download link|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21122&authkey=AKTGkJAcM8Un-7k]]
