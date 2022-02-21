@@ -24,23 +24,33 @@ Here are the downloads to run the Level 5 program - Creeper Chase:
 
 Let's start with some definitions so that you understand all the words that I've been telling you during class:
 
-1. **`from init import *`**: This code imports everything in the **init.py** file, which sets up the game and includes game features and functions that you'll use throughout this game.
+1. **`from init import *`**: On Line 2, this code imports everything in the **init.py** file, which sets up the game and includes the features and functions that you'll use throughout this game.
 
-2. **`def update(delta_time)`**: This function contains the code we want to run every time the game needs to be updated. It's where all the fun game logic happens! The function takes one parameter, `delta_time`, which represents the change in time since the last update. This helps us keep the animations in their proper places and helps keep the framerate running smoothly.
+2. **`def update(delta_time)`**: On Line 5, this function contains the code we want to run every time the game needs to be updated. It's where all the fun game logic happens! The function takes one parameter, **_`delta_time`_**, which represents the change in time since the last update. This helps us keep the animations in their proper places and helps keep the framerate running smoothly.
 
-3. **`for` loop**: A `for` loop is something that runs the same block of code a specific number of times, using the elements of a list in order.  In this program, you will see _`for event in pygame.event.get():`_, which means the code block below it will run again each time for every element in the list from `pygame.event.get()`. When the list is completed, the program will run the next line of code that is outside of the `for` loop block.
+3. **`for` loop**: A **_`for`_** loop is something that runs the same block of code a specific number of times. It can use the variables from a list (or array), one at a time. Or it can also be used to do the same thing every time, without using a list/array. 
 
-4. **Function**: A group of code that you can call from another section of your code. You can pass variables, which are parameters, into your function.
+3. **`for event in pygame.event.get():`**: In this program, on Line 6, you will see **_`for event in pygame.event.get():`_**, which means the code block below it will run again each time an event happens. After each event is checked, the program finishes the loop and will run the next line of code that is outside of the **_`for`_** loop block.
 
-5. **`pygame.event.get()`**: This function returns a list of all the events that have been sent to the game.
+4. **Function**: A group of code that you can call from another section of your code. You can pass parameters, which are variables, into your function.
 
-6. **`if event.type == pygame.QUIT`**: This `if` expression checks to see if the player has closed the window screen of the program (for example, the player quit the game).
+5. **`pygame.event.get()`**: This function returns a list of all the events that have happened.
 
-7. **`stop()`**: This function stops the game and exits the program entirely.
+6. **`if event.type == pygame.QUIT`**: On Line 7, this **_`if`_** expression checks to see if the player has closed the window screen of the program (for example, the player clicks the X and quits the game).
+
+7. **`stop()`**: On Line 8, this function stops the game and exits the program entirely.
  
-8. **`elif`**: This keyword comes from the combination of two other keywords: `else` and `if`, which you have seen before in previous levels. `elif` is used when you have more than one condition to check at the same time. You would start with an `if` statement, and then in every subsequent block that is similar to an `if` condition, you would instead write `elif`. At the end of these conditions, you would still put an `else` statement for the very last code block.
+8. **`elif`**: We use this on Line 9. This keyword comes from the combination of two other keywords: **_`else`_** and **_`if`_**, which you have seen before in previous levels. **_`elif`_** is used when you have more than one condition to check at the same time. You would start with an **_`if`_** statement (like we do on Line 7). Then, in the following blocks that are similar to an **_`if`_** condition, you would instead write **_`elif`_**. At the end of these conditions, you would still put an **_`else`_** statement for the very last code block (in case none of your **_`if`_** and **_`elif`_** statements are true).
 
-9. **`key_held_down(pygame.K_LEFT)`**: This function checks if the key for moving the character to the left is held down.
+8. **`elif key_down(event, " ")`** Line 9
+
+8. **`(My.grounded or MY.level_num > 3)`**
+
+8. **`My.player.velocity.y`**
+
+8. **`My.grounded = FALSE`**
+
+9. **`key_held_down(pygame.K_LEFT)`**: On Line 12, this function checks if the key for moving the character to the left is held down.
 
 10. **`PLAYER_ACCEL`**: This is the player acceleration argument.
 
