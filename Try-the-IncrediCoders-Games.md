@@ -20,7 +20,7 @@ Follow these steps to download the programs and try them out:
 
 # Download the IncrediCoders Games and Programs
 
-* [Level 1 download link](https://1drv.ms/u/s!AizbfB7o6NaBf0oZpAQaWeAxfJ4?download=1)
+* [Level 1 download link](https://1drv.ms/u/s!AizbfB7o6NaBf0oZpAQaWeAxfJ4?&download=1)
 * [[Level 2 download link|https://1drv.ms/u/s!AizbfB7o6NaBgQBIF0pRV5wz-5Fr?e=25NDAL]]
 * [[Level 3 download link|https://1drv.ms/u/s!AizbfB7o6NaBgQE8vOD7kNOTLmSH?e=XgqNgW]]
 * [[Level 4 download link|https://1drv.ms/u/s!AizbfB7o6NaBgQJkIjGlZGrru4LQ?e=jT0swx]]
