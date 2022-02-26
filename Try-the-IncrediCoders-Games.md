@@ -20,10 +20,9 @@ Follow these steps to download the programs and try them out:
 
 # Download the IncrediCoders Games and Programs
 
-* [Level 1 download link](https://1drv.ms/u/s!AizbfB7o6NaBf0oZpAQaWeAxfJ4?&download=1)
+* [[Level 1 download link|https://1drv.ms/u/s!AizbfB7o6NaBf0oZpAQaWeAxfJ4?&download=1]]
 * [[Level 2 download link|https://1drv.ms/u/s!AizbfB7o6NaBgQBIF0pRV5wz-5Fr?e=25NDAL]]
-* [[Level 3 download link|https://1drv.ms/u/s!AizbfB7o6NaBgQE8vOD7kNOTLmSH?e=XgqNgW]]
-* [[Level 3 direct download link|https://onedrive.live.com/download?cid=80A721C3DEAB7129&resid=80A721C3DEAB7129%21116&authkey=AI3rsor4h-HtPKA]]
+* [[Level 3 download link|https://onedrive.live.com/download?cid=80A721C3DEAB7129&resid=80A721C3DEAB7129%21116&authkey=AI3rsor4h-HtPKA]]
 * [[Level 4 download link|https://1drv.ms/u/s!AizbfB7o6NaBgQJkIjGlZGrru4LQ?e=jT0swx]]
 * [Level 5 download link](https://1drv.ms/u/s!AizbfB7o6NaBgQM0oiHK1ppXf8DI?e=AXGaWm)
 * [Level 7 download link](https://1drv.ms/u/s!AizbfB7o6NaBgQQpYa0_reUausCw?e=o0n0XE)
@@ -33,7 +32,7 @@ These URLs were updated to directly download the files (without taking you to th
 ## For Windows:
 * [[Level 1 download link|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21120&authkey=AOIwhwvI_CoYPDs]]
 * [[Level 2 download link|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21118&authkey=AE3dq4Op2DCBxWs]]
-* [[Level 3 download link|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21119&authkey=AA6jLS6mFjPD6jY]]
+* [[Level 3 download link|https://onedrive.live.com/download?cid=80A721C3DEAB7129&resid=80A721C3DEAB7129%21116&authkey=AI3rsor4h-HtPKA]]
 * [[Level 4 download link|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21122&authkey=AKTGkJAcM8Un-7k]]
 
 ## For Mac: 
