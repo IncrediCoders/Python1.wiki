@@ -23,7 +23,7 @@ Follow these steps to download the programs and try them out:
 * [Level 1 download link](https://1drv.ms/u/s!AizbfB7o6NaBf0oZpAQaWeAxfJ4?&download=1)
 * [[Level 2 download link|https://1drv.ms/u/s!AizbfB7o6NaBgQBIF0pRV5wz-5Fr?e=25NDAL]]
 * [[Level 3 download link|https://1drv.ms/u/s!AizbfB7o6NaBgQE8vOD7kNOTLmSH?e=XgqNgW]]
-* [[Level 3 direct download link|https://onedrive.live.com/embed?cid=80A721C3DEAB7129&resid=80A721C3DEAB7129%21116&authkey=AI3rsor4h-HtPKA]]
+* [[Level 3 direct download link|https://onedrive.live.com/download?cid=80A721C3DEAB7129&resid=80A721C3DEAB7129%21116&authkey=AI3rsor4h-HtPKA]]
 * [[Level 4 download link|https://1drv.ms/u/s!AizbfB7o6NaBgQJkIjGlZGrru4LQ?e=jT0swx]]
 * [Level 5 download link](https://1drv.ms/u/s!AizbfB7o6NaBgQM0oiHK1ppXf8DI?e=AXGaWm)
 * [Level 7 download link](https://1drv.ms/u/s!AizbfB7o6NaBgQQpYa0_reUausCw?e=o0n0XE)
