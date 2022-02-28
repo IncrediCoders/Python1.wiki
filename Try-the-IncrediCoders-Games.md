@@ -28,15 +28,9 @@ Follow these steps to download the programs and try them out:
 * [[Level 6 download link|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21133&authkey=AMmyrXocp2pswTI]]
 * [[Level 7 download link|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21132&authkey=AJPN6hqM5c5MMfA]]
 
-These URLs were updated to directly download the files (without taking you to the download page)...
+We need to verify that the EXE files (above) work on Mac as well. Then we can remove these older versions...
 
-## For Windows:
-* [[Level 1 download link|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21120&authkey=AOIwhwvI_CoYPDs]]
-* [[Level 2 download link|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21118&authkey=AE3dq4Op2DCBxWs]]
-* [[Level 3 download link|https://onedrive.live.com/download?cid=80A721C3DEAB7129&resid=80A721C3DEAB7129%21116&authkey=AI3rsor4h-HtPKA]]
-* [[Level 4 download link|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21122&authkey=AKTGkJAcM8Un-7k]]
-
-## For Mac: 
+# For Mac: 
 * [[Level 1 download link|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21115&authkey=ANr-HkShmfLz4vQ]]
 * [[Level 2 download link|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21116&authkey=AHzWO8xlVkFwqgA]]
 * [[Level 3 download link|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21117&authkey=AMfdMoLYA8AvBC8]]
