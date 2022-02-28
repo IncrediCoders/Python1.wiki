@@ -16,7 +16,7 @@ Follow these steps to download the programs and try them out:
 > * Click Enter. Then you can open the application directly. If you want to change back to the master switch, use this command: `sudo spctl --master-enable`
 > * Note that if you run the `master-disable` command (Step 2 above), then you will enable/add the **Allow apps downloaded from Anywhere** option to your settings.
 
-> **NOTE:** For Windows, you may see a warning and have to click the option "Keep" twice, in order to begin downloading the file.
+> **NOTE:** For Windows, you may see a warning and have to click the option "Keep" and then "Keep anyway", in order to begin downloading the file.
 
 # Download the IncrediCoders Games and Programs
 
