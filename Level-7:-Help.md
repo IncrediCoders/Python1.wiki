@@ -101,15 +101,17 @@ Let's start with some definitions so that you know what all the words mean. Thes
 
 15. **`damage`**: On Lines 130-136, we deal the amount of damage to the defending player's card. We check the different possibilities, if the defender is resistant (Line 132), weak to the attacking player's TechType (Line 134), or neutral to the attacking player's TechType (Line 136). This last one (neutral) means that the defender receives the normal amount of damage (3 points), because the defender isn't weak or resistant to the attacking card's TechType.
 
-16. **`turn_msg`**: This variable can be found on Lines 132, 134, and 136. (We also use it to display the final message on Line 137.) This collects the information to display about the current round of attack. It then adds that text into the **_`message`_** variable (on Line 137), in order to add it to the rest of the text in the dialog box. 
+16. **`turn_msg`**: This variable can be found on Lines 132, 134, 136, and 139. (We also use it to display the final message on Line 137.) This collects the information to display about the current round of attack. It then adds that text into the **_`message`_** variable (on Line 137), in order to add it to the rest of the text in the dialog box. 
 
 16. **`message`**: Just like earlier, we use the **_`message`_** variable (on Line 137) to update the dialog box with the information about what just happened. For example, it tells you who attacked and how much damage was received. The information about the new round gets added at the end.
 
 17. **`add_to_message(message, turn_msg)`**: Also on Line 137, we use the **_`add_to_message()`_** function to grab the message for the turn we're on (in the **_`turn_msg`_** variable), and we also take the existing message (that's stored in the **_`message`_** variable). The **_`add_to_message()`_** function combines both of those into one string (one long line of text), and then we assign it back to the message variable (on the left of the **_`=`_** operator). That way we update the message variable to show that message in the dialog box (like we mentioned above).
 
+17. **`else:`**: On Line 138, this **_`else`_** statement runs if the coin didn't land on heads (since Line 129 is checking if **_`self.side_up`_** equals **_`'Heads'`_**). In other words, the coin landed on tails.
+
 18. **`self.dialog_box.set_message(message)`**: On Line 143, this function shows the results (using the newly updated **_`message`_** variable) in the dialog box. 
 
-19. **`self.player1.refresh_hand()`**: On Line 146, this function shows the results (using **_`refresh_hand()`_** to update the players' cards). Each player has a hand of cards, which is the group of cards that they are given at the beginning of the game. Line 147 refreshed Player 2's cards.
+19. **`self.player1.refresh_hand()`**: On Line 146, this function shows the results (using **_`refresh_hand()`_** to update the players' cards). Each player has a hand of cards, which is the group of cards that they are given at the beginning of the game. Line 147 refreshes Player 2's cards.
 
 20. **`self.attacking = FALSE`**: On Line 149, we set **_`self.attacking`_** to **_`FALSE`_**, in order to end that round of the attack. This ends the current player's turn, in order to give the other player a turn to attack.
 
@@ -125,45 +127,49 @@ Let's start with some definitions so that you know what all the words mean. Thes
 
 24. **`self.done`**: On Line 158, we set this variable to **_`True`_** to identify that the game is over!
 
-25. **`flip_coin()`**: On Line 160, this function determines which side is up! Because we define the function here, in our **IncrediCards.py** file (and not in our **init.py** file), we can see the code that runs when we call this function (Lines 161-162).
+25. **`flip_coin()`**: On Line 160, this function determines which side is up! We define the function here, in our **IncrediCards.py** file (and not in our **init.py** file). This way, we can see the code that runs when we call this function (Lines 161-162).
 
 26. **`side`**: On Line 161, we start with the **_`side`_** variable. We're going to use the **_`=`_** operator to assign whether the coin lands on heads or tails.
 
-26. **`random.random()`**: Also on Line 161, we use this random number generator to pick a number between 0.1 and 1.0.
+26. **`random.random()`**: Also on Line 161, we use this random number generator to pick a number between 0.1 and 1.0. If the number is less than **_`0.5`_**, we assign **_`"Heads"`_** to the **_`side`_** variable. If the number is greater than **_`0.5`_** (the **_`else`_** statement), then we assign the **_`"Tails"`_** state to the **_`side`_** variable.
 
-27. switch_active_player()
+26. **`return side`**: On Line 162, this sends the contents of the **_`side`_** variable back through the function, in order to update the animation of the coin, for it to land on heads or tails.
 
-28. self.player1.active_turn
+27. **`switch_active_player()`**: On Line 164, we define this **_`switch_active_player()`_** function to set which player has the active turn.
 
-29. self.attacker
+28. **`self.player1.active_turn`**: On Line 165, we check if Player 1 is currently active. If so, we want to switch turns so that Player 2 becomes active.
 
-30. self.defender
+29. **`self.attacker`**: On Line 166, we set Player 2 as the attacker.
 
-31. else:
+30. **`self.defender`**: On Line 167, we set Player 1 as the new defender (in order to switch turns with Player 2).
 
-32. self.attacker.active_turn
+31. **`else:`** Line 168 runs, if it's not currently Player 1's turn. That means it was Player 2's turn. In this else block, on Line 169, we set Player 1 as the new attacker (using **_`self.attacker`_**). And on Line 170, we set Player 2 as the new defender (using **_`self.defender`_**).
 
-33. check_game_end()
+32. **`self.attacker.active_turn`**: On Line 172, we set the new attacker's turn to active, by assigning it the **_`True`_** value. Likewise, on Line 173, we set the defender's active turn to **_`False`_**.
 
-34. exiting = False
+33. **`check_game_end()`**: On Line 175, we define this function to check the status of both players. If one player survives, then we end the game.
 
-35. exiting = self.player2
+34. **`exiting = False`**: On Line 177, we set exiting to **_`False`_**, so that the game will continue. This is our default state.
 
-36. elif
+34. **`if not self.player1.active:`**: On Line 178, we check if Player 1 isn't active, which means that Player 1 has ran out of cards and lost the game.
 
-37. return exiting
+35. **`exiting = self.player2`**: On Line 179, since Player 1 lost the game, we assign Player 2 to the **_`exiting`_** variable, which means we will exit the game with Player 2 assigned as our winner!
 
-38. draw()
+36. **`elif`**: On Line 180, we run this **_`elif`_** statement if Player 2 isn't active, which means that Player 2 ran out of cards and lost the game. In this case, on Line 181, we set Player 1 to the **_`exiting`_** variable, as our winner!
 
-39. super().draw(surface)
+37. **`return exiting`**: On Line 182, we return the **_`exiting`_** variable back through our function, in order to end the game.
 
-40. self.turn_counter
+38. **`draw()`**: On Line 184, we define our **_`draw()`_** function. This block of code updates all of the graphics on the screen, for each new round.
 
-41. self.instructions_box.draw(surface)
+39. **`super().draw(surface)`**: On Line 185, this statement resets the background on the screen.
 
-42. self.player1_card_display.draw(surface)
+40. **`self.turn_counter`**: On Line 187, we check if this is the first turn in the game.
 
-43. self.player1_healthbar.draw(surface)
+41. **`self.instructions_box.draw(surface)`**: On Line 188, since this is the first turn, we display the initial instructions, so that the players know how the game works! Line 189 updates the dialog box.
+
+42. **`self.player1_card_display.draw(surface)`**: On Line 191, this statement displays Player 1's active card. Similarly, Line 192 displays Player 2's active card.
+
+43. **`self.player1_healthbar.draw(surface)`**: On Line 194, this statement displays Player 1's healthbar, so Player 1 knows how much health the currently active card has left. Similarly, Line 195 displays Player 2's healthbar.
 
 44. self.player1_ondeck.draw(surface)
 
