@@ -76,7 +76,6 @@ Let's start with some definitions so that you understand all the words that I've
 
 # 3. Advice on Writing the Code
 
-# 3. Advice on Writing the Code
 This section provides you hints on how to write your own code!
 
 First, we'll go back over the code that you copied from the book. 
