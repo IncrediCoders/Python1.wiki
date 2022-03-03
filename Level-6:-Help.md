@@ -39,7 +39,7 @@ Let's start with some definitions so that you understand all the coding terms th
 
 6. **`handle_pillar_collision()`**: *Line 18*. This function handles player collision detection with all the pillars in the simulator, so it checks if Paul is running into a pillar and stops him from walking through it.
 
-6. **`My.player.collides_with_boss()`**: *Line 21*. This function checks if Paul runs into the boss (the evil Cryptic Creeper).
+6. **`My.player.collides_with_boss()`**: *Line 21*. This function checks if Paul runs into the boss (the evil Cryptic Creeper). As part of the book instructions, you're going to copy in Lines 21-24. This code block makes Paul lose health if he collides with the Creeper.
 
 7. **`player_pain_anim()`**: *Line 22*. This function changes the current animation of Paul to show him in pain. We use this when he collides with the boss.
 
@@ -53,13 +53,13 @@ Let's start with some definitions so that you understand all the coding terms th
 
 12. **`pygame.math.Vector2()`**: *Line 28*. This function lets us declare where a box begins and ends. We use it to create the location for Paul's hitbox. _`Vector2`_ is a method that comes from Pygame's _`math`_ library.
 
-14. **`MY.player.location.x - 20`**: *Line 37*. This is the first argument in the parentheses. It tells us that we're looking to the left of Paul (because - 20 is negative on the X axis).
+14. **`MY.player.location.x - 20`**: *Line 37*. This is the first argument in the parentheses. It tells us that we're looking to the left of Paul (because - 20 is negative on the X axis). As part of the book instructions, you're going to copy in Lines 35-37. This code block adds the hit box to the left of Paul.
 
 15. **`MY.player.location.y`**: *Line 37*. This variable is also passed to the `Vector2()` function to make sure the hitbox starts on the right spot on the y axis.
 
-15. **`MY.player_dir == RIGHT`**: *Line 39*. This condition checks if Paul is facing to the right. If he is, then the rest of the `elif` block (Lines 40-41) places the hitbox in front of Paul. 
+15. **`MY.player_dir == RIGHT`**: *Line 39*. This condition checks if Paul is facing to the right. If he is, then the rest of the `elif` block (Lines 40-41) places the hitbox in front of Paul. As part of the book instructions, you're going to copy in Lines 39-41. This code block adds the hit box to the right of Paul.
 
-16. **`MY.boss_health`**: *Line 45*. This variable keeps track of how much health the Creeper has left.
+16. **`MY.boss_health`**: *Line 45*. This variable keeps track of how much health the Creeper has left. As part of the book instructions, you're going to copy in Lines 44-46. This code block reduces Creeper's health when he gets attacked.
 
 # 3. Advice on Writing the Code
 
@@ -67,23 +67,23 @@ My instructions get a little trickier as we go through Level 6 in the book. Even
 
 ### Player collision with walls: 
 
-On Lines 6-7, we make sure that Paul doesn't collide with the wall on the left side of the screen. We use **_`MY.wall_height`_**, to include the width of the wall (so that Paul doesn't go through the wall).  
+* On Lines 6-7, we make sure that Paul doesn't collide with the wall on the left side of the screen. We use **_`MY.wall_height`_**, to include the width of the wall (so that Paul doesn't go through the wall).  
 
-On Lines 9-10, you will need to remove the hashtags. This code will make sure that Paul doesn't walk through the wall on the right side of the screen.
+* On Lines 9-10, you will need to remove the hashtags. This code will make sure that Paul doesn't walk through the wall on the right side of the screen.
 
-On Line 11 in your **BossBattle.py** file, find the comment, **_`#TODO: Uncomment Lines 12-13 to make sure that Paul doesn't walk through the wall on the top of the screen`_**.  Make sure you remove the hash tags on Lines 12-13.
+* On Line 11 in your **BossBattle.py** file, find the comment, **_`#TODO: Uncomment Lines 12-13 to make sure that Paul doesn't walk through the wall on the top of the screen`_**.  Make sure you remove the hash tags on Lines 12-13.
 
-On Line 14, you'll find the comment, **_`#TODO: Copy the code here to make sure that Paul doesn't walk through the wall on the bottom of the screen`_**. You're going to write in the two missing lines of code, on Lines 15-16.
+* On Line 14, you'll find the comment, **_`#TODO: Copy the code here to make sure that Paul doesn't walk through the wall on the bottom of the screen`_**. You're going to write in the two missing lines of code, on Lines 15-16.
 
-Lines 15-16 are a little similar to Lines 9-10. You use the **_`y`_** axis (like you did on Lines 12-13) instead of the **_`x`_** axis (which is what you used on Lines 9-10). Instead of _`WINDOW_WIDTH - My.wall_height`_, set the variable to **_`WINDOW_LENGTH - (MY.wall-height + 15)`_** because we're looking at the location of the **_`y`_** axis.
+* Lines 15-16 are a little similar to Lines 9-10. You use the **_`y`_** axis (like you did on Lines 12-13) instead of the **_`x`_** axis (which is what you used on Lines 9-10). Instead of _`WINDOW_WIDTH - My.wall_height`_, set the variable to **_`WINDOW_LENGTH - (MY.wall-height + 15)`_** because we're looking at the location of the **_`y`_** axis.
 
-Here's the code that you need to type in, on Line 15 (make sure you include the colon at the end of the line):
+* Here's the code that you need to type in, on Line 15 (make sure you include the colon at the end of the line):
 
-**_`if MY.player.location.y > WINDOW_LENGTH - (MY.wall_height + 15):`_**
+  * **_`if MY.player.location.y > WINDOW_LENGTH - (MY.wall_height + 15):`_**
 
-Next, type in Line 16. Make sure you indent to the right, at the beginning of the line:
+* Next, type in Line 16. Make sure you indent to the right, at the beginning of the line:
 
-**_`MY.player.location.y = WINDOW_LENGTH - (MY.wall_height + 15)`_**
+  * **_`MY.player.location.y = WINDOW_LENGTH - (MY.wall_height + 15)`_**
 
 ### Player collision with boss:
 
