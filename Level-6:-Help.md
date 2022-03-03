@@ -65,7 +65,7 @@ Let's start with some definitions so that you understand all the coding terms th
 
 My instructions get a little trickier as we go through Level 6 in the book. Eventually, I ask you to write your own code. This section gives you some hints on how to write your code!
 
-Player collides with walls: 
+### Player collision with walls: 
 
 On Lines 6-7, we make sure that Paul doesn't collide with the wall on the left side of the screen. We use **_`MY.wall_height`_**, to include the width of the wall (so that Paul doesn't go through the wall).  
 
@@ -85,6 +85,8 @@ Next, type in Line 16. Make sure you indent to the right, at the beginning of th
 
 **_`MY.player.location.y = WINDOW_LENGTH - (MY.wall_height + 15)`_**
 
+### Player collision with boss:
+
 Line 20 has the comment, **_`#TODO: Copy the code here for Paul to lose health if he collides with the Creeper`_**. You're going to write four lines of code under that one.
 
 Starting on Line 21, this **_`if`_** block checks if Paul collides with the boss. You'll start with the **_`if`_** statement and then add in the function, **_`MY.player.collides_with_boss()`_**. Make sure you end the line with a colon.
@@ -94,6 +96,8 @@ On Line 22, make sure the code is indented, to the right of the **_`if`_** state
 On Line 23 (with the same indentation), type **_`MY.player_health -= 1`_** to subtract one of Paul's health points when the two collide. 
 
 On Line 24, type **_`MY.player_hitbox.active = False`_** to give Paul some time to recover before he is able to attack again. 
+
+### Placing player hitbox:
 
 On Lines 27-29, you uncommented more of the code. You're going to write more code on Lines 31-33.
 
@@ -127,6 +131,8 @@ Go ahead and type in the rest of the code on Line 41:
 
 **_`MY.player.location.x + 20, MY.player.location.y)`_**
 
+### Boss collision with player hitbox (successful attack):
+
 On Line 43, find the comment, **_`#TODO: Copy the code here, to reduce Creeper's health when he gets attacked`_**. Under that, you're going to write three lines of code. 
 
 On Line 44, this first line of code checks if Paul's hitbox is active and if the Creeper is in the hitbox. In other words, Paul's attack has hit the Creeper! Type in this code:
@@ -147,6 +153,8 @@ The attribute **_`.active`_** shows you that the hitbox is turned on.
 
 After the variable, add a space, the **_`=`_** equals sign, and type in **_`False`_** at the end of the line. The player will pause before being able to hit the Creeper again.
 
+### Animation, asset, and event management:
+
 On Line 48, the **_`player_attack_update()`_** function makes the hitbox active and starts Paul's attack animation. 
 
 On Line 50, the **_`update_assets(delta_time)`_** function updates the assets to make sure all the animations are running.  
@@ -154,6 +162,8 @@ On Line 50, the **_`update_assets(delta_time)`_** function updates the assets to
 On Line 52, the **_`check_win()`_** function checks if you've defeated the Creeper or lost all your health. 
 
 On Line 54, the **_`check_events()`_** function checks for different pygame events, including whether the Creeper is attacking Paul and if the player closed the window.
+
+### Game state management:
 
 On Lines 57-59, the three statements manage the game states (the different parts of the game): playing the game (Line 57), animating the "Game Over" or "You Win" overlay (Line 58), and the Play Again screen (Line 59). 
 
@@ -202,7 +212,7 @@ After you're completely done with Level 6 (did you do the challenges?), then it'
 
 * [Level 7: IncrediCards - All Online Resources](https://github.com/CodaKids/Python1/wiki/Level-7:-IncrediCards:-All-Online-Resources)
 
-I hope you had fun learning about the Creeper Chase!
+I hope you had fun learning about the Boss Battle!
 
 --Queen Cobra
 
