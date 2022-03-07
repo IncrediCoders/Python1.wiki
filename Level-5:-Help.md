@@ -40,19 +40,23 @@ Let's start with some definitions so that you understand all the words that I've
 
 7. **`stop()`**: On Line 8, this function stops the game and exits the program entirely.
  
-8. **`elif`**: We use this on Line 9. This keyword comes from the combination of two other keywords: **_`else`_** and **_`if`_**, which you have seen before in previous levels. **_`elif`_** is used when you have more than one condition to check at the same time. You would start with an **_`if`_** statement (like we do on Line 7). Then, in the following blocks that are similar to an **_`if`_** condition, you would instead write **_`elif`_**. At the end of these conditions, you would still put an **_`else`_** statement for the very last code block (in case none of your **_`if`_** and **_`elif`_** statements are true).
+8. **`elif`**: We use this on Line 9. This keyword comes from the combination of two other keywords: **_`else`_** and **_`if`_**, which you have seen before in previous levels. **_`elif`_** is used when you have more than one condition to check at the same time. You would start with an **_`if`_** statement (like we do on Line 7). Then, in the following blocks that are similar to an **_`if`_** condition, you would instead write **_`elif`_**. At the end of these conditions, you would still use an **_`else`_** statement for the very last code block (in case none of your **_`if`_** and **_`elif`_** statements are true).
 
-8. **`elif key_down(event, " ")`** Line 9
+8. **`elif key_down(event, " ")`**: Also on Line 9, this statement checks if the player presses the spacebar. The quotes, with the blank space in it, tell the Python programming language that the spacebar was pressed.
 
-8. **`(My.grounded or MY.level_num > 3)`**
+8. **`(My.grounded or MY.level_num > 3)`**: At the end of Line 9, this statement checks if Paul is on the ground or if he's on level 4 or higher. If he's on the ground, then he can jump. If he's in the air, but he's on level 4 or higher, then he can jump by using the jetpack.
 
-8. **`My.player.velocity.y`**
+8. **`My.player.velocity.y`**: This variable controls the speed that Paul is going up. (The _y_ axis is up and down.) That's why the number is negative (-700)... it sends Paul up into the air. (The top of the window is 0 in the y-axis.)
 
-8. **`My.grounded = FALSE`**
+8. **`MY.grounded = FALSE`**: This sets the **_`MY.grounded`_** variable show that Paul is in the air. Later on, you'll check this variable to bring Paul back down, if he is in the air.
 
-9. **`key_held_down(pygame.K_LEFT)`**: On Line 12, this function checks if the key for moving the character to the left is held down.
+9. **`key_held_down(pygame.K_LEFT)`**: On Line 12, this function checks if the left arrow key is held down.
 
-10. **`PLAYER_ACCEL`**: This is the player acceleration argument.
+9. **`MY.player.velocity.x`**: On Line 14, this variable tracks the speed Paul is moving to the left.
+
+9. **`max()`**: Also on Line 14, the **_`max()`_** function calculates whether the speed you're moving or your top speed is higher. It then sets the higher number to the **_`MY.player.velocity.x`_** variable.
+
+10. **`PLAYER_ACCEL`**: This is the player acceleration argument. It tracks how fast your character moves to get to the max speed.
 
 11. **`else`**: This function in this level is the block that controls the speed of the character's movement on the ground.
 
