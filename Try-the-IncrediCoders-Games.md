@@ -8,6 +8,8 @@ Follow these steps to download the programs and try them out:
 2. You will see an application with the level name (such as "Level1_Win_TurtleMap_Solution" for the Windows version of the Level 1 program, "Turtle Map").
 3. Open the application to run/play the game.
 
+> **NOTE:** For Windows, you may see a warning and have to click the option "Keep" and then "Keep anyway", in order to begin downloading the file.
+
 > **NOTE:** For Mac, you may see a warning like
 > "TurtleMap_Solution cannot be opened because it is from an unidentified developer."
 > 1. In your MacOS **System Preferences** window, open **Security & Privacy**, and make sure you're in the **General** tab. At the bottom of the screen, under **Allow apps downloaded from:**, select **Anywhere**. If you don't see this option, proceed to step 2.
@@ -15,8 +17,6 @@ Follow these steps to download the programs and try them out:
 > `sudo spctl --master-disable`
 > * Click Enter. Then you can open the application directly. If you want to change back to the master switch, use this command: `sudo spctl --master-enable`
 > * Note that if you run the `master-disable` command (Step 2 above), then you will enable/add the **Allow apps downloaded from Anywhere** option to your settings.
-
-> **NOTE:** For Windows, you may see a warning and have to click the option "Keep" and then "Keep anyway", in order to begin downloading the file.
 
 # Download the IncrediCoders Games and Programs
 
