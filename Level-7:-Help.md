@@ -45,7 +45,7 @@ Let's start with some definitions so that you know what all the words mean. Thes
 
 7. **`DECK = []`**: As I (Grafika) mentioned, this code (on Line 26) creates the _`DECK`_ list. Other programming languages call it an array. You're going to be adding each card's variable to another spot in the list. Then we can shuffle the order of the cards.
 
-  In the deck list, we include these 20 cards, which are appended to the list, in Lines 29-48 of the code:
+  - In the deck list, we include these 20 cards, which are appended to the list, in Lines 29-48 of the code:
 
   1. Annie Conda
   2. Bayo Wolf
