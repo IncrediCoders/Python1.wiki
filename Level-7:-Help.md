@@ -45,6 +45,29 @@ Let's start with some definitions so that you know what all the words mean. Thes
 
 7. **`DECK = []`**: As I (Grafika) mentioned, this code (on Line 26) creates the _`DECK`_ list. Other programming languages call it an array. You're going to be adding each card's variable to another spot in the list. Then we can shuffle the order of the cards.
 
+  In the deck list, we include these 20 cards, which are appended to the list, in Lines 29-48 of the code:
+
+  1. Annie Conda
+  2. Bayo Wolf
+  3. Captain Javo
+  4. Cryptic Creeper
+  5. Emily Airheart
+  6. Grafika Turtle
+  7. Intelli-Scents
+  8. Java Lynn
+  9. Jitter Bug
+  10. Justin Timbersnake
+  11. Mrs. Scratcher
+  12. Paul Python
+  13. Queen Cobra
+  14. Ram and Rom
+  15. Sidewinder
+  16. Syntax Turtle
+  17. Viralmuto
+  18. Virobotica
+  19. Virobots
+  20. Woodchuck Norris
+
 7. **`.append()`**: This is the function (or method) that adds something to a list. For example, on Line 29, _`DECK.append(annie_conda)`_ adds what is in the variable _`annie_conda`_ into the _`DECK`_ list. We use this to deal out the cards to the players.
 
 8. **`random.shuffle(DECK)`**: This is a function that shuffles the cards that are in the deck. This means that all the variables (the cards) that are in the _`DECK`_ list are arranged in a random order.
@@ -173,54 +196,33 @@ Let's start with some definitions so that you know what all the words mean. Thes
 
 44. **`self.player1_ondeck.draw(surface)`**: On Line 197, this statement displays Player 1's On Deck box, so players can keep track of the cards in their hand. Similarly, Line 198 displays Player 2's On Deck box.
 
-45. **`self.coin.draw(surface)`**: On line 200, this statement draws the coin on the game screen.
+45. **`self.coin.draw(surface)`**: On Line 200, this statement draws the coin on the game screen. In computer science, the term _draw_ means that the computer draws something on the screen. It means the same thing as showing or displaying an image.
 
-46. **`self.tech_attack_button.draw(surface)`**: On line 201, this statement draws the TechType Attack button on the game screen. 
+46. **`self.tech_attack_button.draw(surface)`**: On Line 201, this statement draws the TechType Attack button on the game screen. This is the only button that the player can use to attack (later, you'll create another button, the Coded Attack button, in Challenge 2).
 
-47. **`states = {}`**: This statement on line 203 declares a collection of 'states', or different screens needed for the game. This is when the state machine is formed.
+47. **`states = {}`**: This statement on Line 203 declares a collection of `states`, or different screens needed for the game. This is when the state machine is formed. A _state machine_ provides the overall structure for the game logic. That includes any different modes or screens. It's a logical structure for your game code, where you don't need to put all your code into a loop to run the game.
 
-48. **`"Title" : TitleScreen()`**: The title screen is the first screen you see when you run the game. There's some graphics for the title and cards and a button to start.
+48. **`"Title" : TitleScreen()`**: On Line 204, the title screen is the first screen you see when you run the game. There are some graphics for the title and cards and a button to start the game.
 
-49. **`"GetNames": GetNameScreen()`**: This screen is shown to get the names from the players, who click in the box and type their name before hitting the enter key to move forward.
+49. **`"GetNames": GetNameScreen()`**: On Line 205, this screen is shown to get the names from the players, who click in the box and type their name before hitting the Enter key to move forward.
 
-50. **`"CoinFlip": CoinFlipScreen()`**: This screen is to flip the coin between the two players to see who has the first turn. There's a coin animation and a button to continue.
+50. **`"CoinFlip": CoinFlipScreen()`**: On Line 206, this screen flips the coin between the two players, to see who gets to go first. This screen includes a coin animation and a button to continue.
 
-51. **`"ChooseHand" : ChooseHandScreen(DECK)`**: This screen displays each player's hand of cards so that they can choose their starting card. This method requires the deck to be passed since it was shuffled earlier.
+51. **`"ChooseHand" : ChooseHandScreen(DECK)`**: On Line 207, this screen displays each player's hand of cards, so that they can choose their starting card. We pass the `DECK` parameter in the `ChooseHandScreen()` method, because we've shuffled the order of the cards in the deck, and we want the new order of cards to be used for this screen.
 
-52. **`"Game" : PlayScreen()`**: This is the main game playing screen, where the turn action happens. There's a lot of elements on this screen like cards, info box, On Deck boxes, buttons, and the coin animation.
+52. **`"Game" : PlayScreen()`**: On Line 208, this is the main game playing screen, where the turn action happens. (This is where the players take turns attacking each other.) There are a lot of elements on this screen, like the cards, info box, On Deck boxes, the TechType Attack button, and the coin animation.
 
-53. **`"Victory" : VictoryScreen()`**: This screen displays at the end of the game when one player is named the winner. There is an option to play again, which starts the state machine back at the `GetNamesScreen`, or exit the game if they are done.
+53. **`"Victory" : VictoryScreen()`**: On Line 209, this screen displays at the end of the game, when one player is named the winner. There is an option to play again, which starts the state machine back at the `GetNameScreen`, or exit the game if they are done.
 
-54. **`game = GameRunner(SCREEN, states, "Title")`**: This line (212) is the line that actually starts the game runner. Everything up to this line was all setup but this is where the action starts.
+54. **`game = GameRunner(SCREEN, states, "Title")`**: Line 212 is the line that actually starts the game runner. Everything up to this line was all setup, but this is where the action starts. (The code starts running with this line.)
 
 # 3. Advice on Writing the Code
 
 My instructions get a little trickier as we go through Level 7 in the book. Eventually, I ask you to write your own code. This section gives you some hints on how to write your code!
 
-On Line 1, similar to the other challenges, this will import the code from the "init.py" file
+On Line 1, similar to the other challenges, this will import the code from the **init.py** file.
 
-On Lines 3-23, all the cards for all of the characters are created with their name, attack strengths and weaknesses, and an image of them. All the characters included are:
-
-1. Annie Conda
-2. Bayo Wolf
-3. Captain Javo
-4. Cryptic Creeper
-5. Emily Airheart
-6. Grafika Turtle
-7. Intelli-Scents
-8. Java Lynn
-9. Jitter Bug
-10. Justin Timbersnake
-11. Mrs. Scratcher
-12. Paul Python
-13. Queen Cobra
-14. Ram and Rom
-15. Sidewinder
-16. Syntax Turtle
-17. Viralmuto
-18. Virobotica
-19. Virobots
-20. Woodchuck Norris
+On Lines 4-24, all the cards for all of the characters are created with their name, attack strengths and weaknesses, and an image of them. All the characters included are:
 
 On Line 25, a new list _`DECK[]`_ is created
 
