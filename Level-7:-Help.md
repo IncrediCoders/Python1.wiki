@@ -209,11 +209,11 @@ Let's start with some definitions so that you know what all the words mean. Thes
 
 50. **`"CoinFlip": CoinFlipScreen()`**: On Line 206, this screen flips the coin between the two players, to see who gets to go first. This screen includes a coin animation and a button to continue.
 
-51. **`"ChooseHand" : ChooseHandScreen(DECK)`**: On Line 207, this screen displays each player's hand of cards, so that they can choose their starting card. We pass the `DECK` parameter in the `ChooseHandScreen()` method, because we've shuffled the order of the cards in the deck, and we want the new order of cards to be used for this screen.
+51. **`"ChooseHand" : ChooseHandScreen(DECK)`**: On Line 207, this screen displays each player's hand of cards, so that they can choose their starting card. We pass the `DECK` parameter in the _`ChooseHandScreen()`_ method, because we've shuffled the order of the cards in the deck, and we want the new order of cards to be used for this screen.
 
 52. **`"Game" : PlayScreen()`**: On Line 208, this is the main game playing screen, where the turn action happens. (This is where the players take turns attacking each other.) There are a lot of elements on this screen, like the cards, info box, On Deck boxes, the TechType Attack button, and the coin animation.
 
-53. **`"Victory" : VictoryScreen()`**: On Line 209, this screen displays at the end of the game, when one player is named the winner. There is an option to play again, which starts the state machine back at the `GetNameScreen`, or exit the game if they are done.
+53. **`"Victory" : VictoryScreen()`**: On Line 209, this screen displays at the end of the game, when one player is named the winner. There is an option to play again, which starts the state machine back at the _`GetNameScreen`_, or exit the game if they are done.
 
 54. **`game = GameRunner(SCREEN, states, "Title")`**: Line 212 is the line that actually starts the game runner. Everything up to this line was all setup, but this is where the action starts. (The code starts running with this line.)
 
@@ -223,11 +223,15 @@ My instructions get a little trickier as we go through Level 7 in the book. Even
 
 On Line 1, similar to the other challenges, this will import the code from the **init.py** file.
 
-On Lines 4-24, all the cards for all of the characters are created with their name, attack strengths and weaknesses, and an image of them. All the characters included are:
+On Lines 4-24, all the cards for all of the characters are created with their name, attack strengths and weaknesses, their TechType attack (the programming language that each character is associated with), an image of them, and their TechType icon.
 
-On Line 25, a new list _`DECK[]`_ is created
+We had you type out Lines 23-24. We had you copy Line 23, to add the Virobots card to the game! Note that _`'Virobots'`_ is the name of the card, _`'bash'`_ is the TechType for all our evil baddies, 'python' is the weakness of the Bash TechType, and _`'small_basic'`_ is the resistance of the Bash TechType (which means that Virobotica is resistant to Small Basic cards, like our cards, Grafika and Syntax). The variable _`virobots_img`_ brings in the card image, and _`icon_bash`_ shows the Virobots' TechType icon. This icon is shown by itself (off of the card) in the On Deck box.
 
-On Lines 27-47, each variable or card that was made on Lines 3-23 are put into the list _`DECK[]`_ that was just created on Line 25
+For Line 24, we broke it up more, and we had you type in one part of the code at a time. Just like how the code is formatted on Lines 4-21, Line 24 starts with the _`woodchuck_norris`_ variable. You assign to it the return value of the _`Card()`_ function. Just like on Line 23, you put in the parameters that we mentioned in the book. These parameters provide the card name, TechType, weakness, strength (or resistance), the card image, and the card's TechType icon. Be sure to end the line of code with the end parenthesis of the _`Card()`_ function!
+
+On Line 26, we created a new list, with the code _`DECK = []`_.
+
+On Lines 29-48, the card variables, which were made on Lines 4-24, are put into the _`DECK`_ list.
 
 On Line 49, the deck is randomly shuffled with the cards using the "shuffle" function
 
