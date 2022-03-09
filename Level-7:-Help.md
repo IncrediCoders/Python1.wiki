@@ -46,27 +46,28 @@ Let's start with some definitions so that you know what all the words mean. Thes
 7. **`DECK = []`**: As I (Grafika) mentioned, this code (on Line 26) creates the _`DECK`_ list. Other programming languages call it an array. You're going to be adding each card's variable to another spot in the list. Then we can shuffle the order of the cards.
 
     - In the deck list, we include these 20 cards, which are appended to the list, in Lines 29-48 of the code:
+ 
 
-    1. Annie Conda
-    2. Bayo Wolf
-    3. Captain Javo
-    4. Cryptic Creeper
-    5. Emily Airheart
-    6. Grafika Turtle
-    7. Intelli-Scents
-    8. Java Lynn
-    9. Jitter Bug
-    10. Justin Timbersnake
-    11. Mrs. Scratcher
-    12. Paul Python
-    13. Queen Cobra
-    14. Ram and Rom
-    15. Sidewinder
-    16. Syntax Turtle
-    17. Viralmuto
-    18. Virobotica
-    19. Virobots
-    20. Woodchuck Norris
+      1. Annie Conda
+      2. Bayo Wolf
+      3. Captain Javo
+      4. Cryptic Creeper
+      5. Emily Airheart
+      6. Grafika Turtle
+      7. Intelli-Scents
+      8. Java Lynn
+      9. Jitter Bug
+      10. Justin Timbersnake
+      11. Mrs. Scratcher
+      12. Paul Python
+      13. Queen Cobra
+      14. Ram and Rom
+      15. Sidewinder
+      16. Syntax Turtle
+      17. Viralmuto
+      18. Virobotica
+      19. Virobots
+      20. Woodchuck Norris
 
 7. **`.append()`**: This is the function (or method) that adds something to a list. For example, on Line 29, _`DECK.append(annie_conda)`_ adds what is in the variable _`annie_conda`_ into the _`DECK`_ list. We use this to deal out the cards to the players.
 
