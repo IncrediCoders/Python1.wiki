@@ -171,27 +171,27 @@ Let's start with some definitions so that you know what all the words mean. Thes
 
 43. **`self.player1_healthbar.draw(surface)`**: On Line 194, this statement displays Player 1's healthbar, so Player 1 knows how much health the currently active card has left. Similarly, Line 195 displays Player 2's healthbar.
 
-44. self.player1_ondeck.draw(surface)
+44. **`self.player1_ondeck.draw(surface)`**: On Line 197, this statement displays Player 1's On Deck box, so players can keep track of the cards in their hand. Similarly, Line 198 displays Player 2's On Deck box.
 
-45. self.coin.draw(surface)
+45. **`self.coin.draw(surface)`**: On line 200, this statement draws the coin on the game screen.
 
-46. self.tech_attack_button.draw(surface)
+46. **`self.tech_attack_button.draw(surface)`**: On line 201, this statement draws the TechType Attack button on the game screen. 
 
-47. states = {}
+47. **`states = {}`**: This statement on line 203 declares a collection of 'states', or different screens needed for the game. This is when the state machine is formed.
 
-48. "Title" : TitleScreen()
+48. **`"Title" : TitleScreen()`**: The title screen is the first screen you see when you run the game. There's some graphics for the title and cards and a button to start.
 
-49. "GetNames": GetNameScreen()
+49. **`"GetNames": GetNameScreen()`**: This screen is shown to get the names from the players, who click in the box and type their name before hitting the enter key to move forward.
 
-50. "CoinFlip": CoinFlipScreen()
+50. **`"CoinFlip": CoinFlipScreen()`**: This screen is to flip the coin between the two players to see who has the first turn. There's a coin animation and a button to continue.
 
-51. "ChooseHand" : ChooseHandScreen(DECK)
+51. **`"ChooseHand" : ChooseHandScreen(DECK)`**: This screen displays each player's hand of cards so that they can choose their starting card. This method requires the deck to be passed since it was shuffled earlier.
 
-52. "Game" : PlayScreen()
+52. **`"Game" : PlayScreen()`**: This is the main game playing screen, where the turn action happens. There's a lot of elements on this screen like cards, info box, On Deck boxes, buttons, and the coin animation.
 
-53. "Victory" : VictoryScreen()
+53. **`"Victory" : VictoryScreen()`**: This screen displays at the end of the game when one player is named the winner. There is an option to play again, which starts the state machine back at the `GetNamesScreen`, or exit the game if they are done.
 
-54. game = GameRunner(SCREEN, states, "Title")
+54. **`game = GameRunner(SCREEN, states, "Title")`**: This line (212) is the line that actually starts the game runner. Everything up to this line was all setup but this is where the action starts.
 
 # 3. Advice on Writing the Code
 
