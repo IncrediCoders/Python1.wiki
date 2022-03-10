@@ -31,7 +31,7 @@ Let's start with some definitions so that you understand all the coding terms th
 
 2. **`def update(delta_time)`**: *Line 4*. This function contains the code we want to run every time the simulator needs to be updated. It's where all the actual battle logic happens! The function takes one parameter, `delta_time`, which represents the change in time since the last update. This helps us keep the animations in their proper places and helps keep the framerate running smoothly.
 
-3. **Collision**: This is when an object touches another object. Collision detection (checking if collisions happened) is very important in building any simulator or game. Starting on Line 6, we use several `if` blocks to check if Paul collided with (ran into) each of the walls.
+3. **Collision**: This is when an object touches another object. Collision detection (checking if collisions happened) is very important in building any simulator or game. Starting on Line 6, we use several **`if`** blocks to check if Paul collided with (ran into) each of the walls.
 
 4. **`MY.player.location`**: *Line 6*. This is the variable that holds the current location of Paul Python. 
 
@@ -67,73 +67,67 @@ My instructions get a little trickier as we go through Level 6 in the book. Even
 
 ### Player collision with walls: 
 
-* On Lines 6-7, we make sure that Paul doesn't collide with the wall on the left side of the screen. We use **_`MY.wall_height`_**, to include the width of the wall (so that Paul doesn't go through the wall).  
+* On Lines 6-7, we make sure that Paul doesn't collide with the wall on the left side of the screen. `MY.wall_height` represents the size of all the walls surrounding the game, so we use it to prevent Paul from going through the wall itself.  
 
-* On Lines 9-10, you will need to remove the hashtags. This code will make sure that Paul doesn't walk through the wall on the right side of the screen.
+* On Lines 9-10, you will need to remove the hashtags. This code makes sure that Paul doesn't walk through the wall on the right side of the screen.
 
-* On Line 11 in your **BossBattle.py** file, find the comment, **_`#TODO: Uncomment Lines 12-13 to make sure that Paul doesn't walk through the wall on the top of the screen`_**.  Make sure you remove the hash tags on Lines 12-13.
+* On Line 11, you'll find the comment: _`#TODO: Uncomment Lines 12-13 to make sure that Paul doesn't walk through the wall on the top of the screen`_.  Make sure you remove the hash tags on Lines 12-13.
 
-* On Line 14, you'll find the comment, **_`#TODO: Copy the code here to make sure that Paul doesn't walk through the wall on the bottom of the screen`_**. You're going to write in the two missing lines of code, on Lines 15-16.
+* On Line 14, you'll find another TODO comment: _`#TODO: Copy the code here to make sure that Paul doesn't walk through the wall on the bottom of the screen`_. You're going to write in the missing code on Lines 15-16.
 
-* Lines 15-16 are a little similar to Lines 9-10. You use the **_`y`_** axis (like you did on Lines 12-13) instead of the **_`x`_** axis (which is what you used on Lines 9-10). Instead of _`WINDOW_WIDTH - My.wall_height`_, set the variable to **_`WINDOW_LENGTH - (MY.wall-height + 15)`_** because we're looking at the location of the **_`y`_** axis.
+* Lines 15-16 are a little similar to Lines 9-10. You use the **_y_** axis (like what you uncommented on Lines 12-13) instead of the **_x_** axis (which was used on Lines 9-10). Instead of `WINDOW_WIDTH - My.wall_height`, set the variable to `WINDOW_LENGTH - (MY.wall_height + 15)` because we're looking at the location on the **_y_** axis.
 
 * Here's the code that you need to type in, on Line 15 (make sure you include the colon at the end of the line):
 
-  * **_`if MY.player.location.y > WINDOW_LENGTH - (MY.wall_height + 15):`_**
+  * `if MY.player.location.y > WINDOW_LENGTH - (MY.wall_height + 15):`
 
 * Next, type in Line 16. Make sure you indent to the right, at the beginning of the line:
 
-  * **_`MY.player.location.y = WINDOW_LENGTH - (MY.wall_height + 15)`_**
+  * `MY.player.location.y = WINDOW_LENGTH - (MY.wall_height + 15)`
 
 ### Player collision with boss:
 
-* Line 20 has the comment, **_`#TODO: Copy the code here for Paul to lose health if he collides with the Creeper`_**. You're going to write four lines of code under that one.
+* Line 20 has the comment: _`#TODO: Copy the code here for Paul to lose health if he collides with the Creeper`_. You're going to write an **`if`** block under that line.
 
-* Starting on Line 21, this **_`if`_** block checks if Paul collides with the boss. You'll start with the **_`if`_** statement and then add in the function, **_`MY.player.collides_with_boss()`_**. Make sure you end the line with a colon.
+* Starting on Line 21, an **`if`** statement will check if Paul collides with the boss. You'll start with the **`if`** keyword and then call the function `MY.player.collides_with_boss()`. Make sure you end the line with a colon.
 
-* On Line 22, make sure the code is indented, to the right of the **_`if`_** statement. Then type in **_`player_pain_anim()`_** on that line. It's the function that switches Paul's art to show his pain animation, when he collides with the Creeper. 
+* On Line 22, make sure the code is indented to the right of the earlier **`if`** statement. Then type in `player_pain_anim()` on that line. You are calling the function that switches Paul's art to show his pain animation, when he collides with the Creeper (ouch). 
 
-* On Line 23 (with the same indentation), type **_`MY.player_health -= 1`_** to subtract one of Paul's health points when the two collide. 
+* On Line 23 (with the same indentation), type `MY.player_health -= 1` to subtract one of Paul's health points when the two collide. 
 
-* On Line 24, type **_`MY.player_hitbox.active = False`_** to give Paul some time to recover before he is able to attack again. 
+* On Line 24, type `MY.player_hitbox.active = False` to give Paul some time before being able to attack again, since he is still in pain from just being hit. 
 
 ### Placing player hitbox:
 
-* On Lines 27-29, you uncommented more of the code. You're going to write more code on Lines 31-33.
+* On Lines 27-29, you uncommented more of the code. You're going to write similar code on Lines 31-33.
 
-* Line 34 shows the comment, **_`#TODO: Copy the code here, to add the hit box to the left of Paul`_**.  
+* Line 34 contains the comment: _`#TODO: Copy the code here, to add the hit box to the left of Paul`_.  
 
-* On Line 35, type out **_`elif MY.player_dir == LEFT:`_** This will run if Paul faces to the left. 
+* On Line 35, type out `elif MY.player_dir == LEFT:` This checks if Paul is facing to the left. 
 
-* On Line 36, make sure you're indented to the right, and then type **_`MY.player_hitbox.location = pygame.math.Vector2(`_** on that line. Just like on Line 32, you're breaking up the code statement into two lines. This is to make it easier to read in the book and also to make sure the lines of code aren't too long (so that you don't have to scroll to the right to see all the code).
+* On Line 36, make sure you're indented to the right, and then type `MY.player_hitbox.location = pygame.math.Vector2(`. Just like on Line 32, you're breaking up one code statement over two lines. This way the lines of code aren't too long, and you don't have to scroll to the right to see all the code. It's easier for other developers (just like you) to read.
 
-* On Line 37, make sure you're indented to the right of Line 36, and then type the rest of the code statement **_`MY.player.location.x - 20, MY.player.location.y`_**) on the new line. 
+* On Line 37, make sure you're indented to the right of Line 36, and then finish the rest of the code statement `MY.player.location.x - 20, MY.player.location.y)` on the new line. 
 
-* Lines 36-37 make sure that the hitbox is in front of Paul, when he faces to the left.
+* Lines 36-37 place the hitbox in front of Paul, when he is facing to the left.
 
-* Line 38 contains the comment, **_`#TODO: Write the code here, to add the hit box to the right of Paul`_**.  
+* Line 38 contains the comment: _`#TODO: Write the code here, to add the hit box to the right of Paul`_.  
 
-* On Lines 39-41, you're going to write the code that sets the hitbox to the right of Paul, when he faces to the right. 
+* On Lines 39-41, you're going to write the code that sets the hitbox to the right of Paul, when he is facing right. 
 
-* On Line 39, start your **_`elif`_** block out with this statement:
+* On Line 39, start your **`elif`** block out with this statement: `elif MY.player_dir == RIGHT:`
 
-  * **_`elif MY.player_dir == RIGHT:`_**
+  * The **`elif`** statement checks for an additional condition in your **`if`**/**`elif`** ladder. We call it a _ladder_ because it kind of looks like a ladder of code, from the repeating pattern of how the code is indented and formatted. In this case, on Line 39, it's checking if Paul is facing to the right.
 
-  * The **_`elif`_** statement checks for an additional condition in your if/elif ladder. We call it a _ladder_ because it kind of looks like a ladder of code, where it shows a repeating pattern of how the code is indented and formatted. In this case, on Line 39, it's checking if Paul is facing to the right.
-
-* On Line 40, indent to the right, and then type in this code:
-
-  * **_`MY.player_hitbox.location = pygame.math.Vector2(`_**
+* On Line 40, indent to the right, and then type in this code: `MY.player_hitbox.location = pygame.math.Vector2(`
 
   * Just like on Line 36, you're only including part of the full line of code. The rest of the statement will be on the line below it. 
 
-* Go ahead and type in the rest of the code on Line 41:
-
-  * **_`MY.player.location.x + 20, MY.player.location.y)`_**
+* Go ahead and type in the rest of the code on Line 41: `MY.player.location.x + 20, MY.player.location.y)`
 
 ### Boss collision with player hitbox (successful attack):
 
-* On Line 43, find the comment, **_`#TODO: Copy the code here, to reduce Creeper's health when he gets attacked`_**. Under that, you're going to write three lines of code. 
+* On Line 43, find the comment: _`#TODO: Copy the code here, to reduce Creeper's health when he gets attacked`_. Under that, you're going to write three lines of code. 
 
 * On Line 44, this first line of code checks if Paul's hitbox is active and if the Creeper is in the hitbox. In other words, Paul's attack has hit the Creeper! Type in this code:
 
@@ -145,7 +139,7 @@ My instructions get a little trickier as we go through Level 6 in the book. Even
 
 * As you might expect, this code removes **_`1`_** from the **_`MY.boss_health`_** variable and then saves the new total back into the variable.
 
-* On Line 46 this is the last line under the **_`if`_** statement. Type the code that makes Paul's hitbox inactive. In the book, we broke down each part of this statement. Putting it together, you lead the line of code with the full variable that represents Paul's hitbox:
+* On Line 46 this is the last line under the **`if`** statement. Type the code that makes Paul's hitbox inactive. In the book, we broke down each part of this statement. Putting it together, you lead the line of code with the full variable that represents Paul's hitbox:
 
   * **_`MY.player_hitbox.active`_**
 
