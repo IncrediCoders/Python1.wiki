@@ -29,7 +29,7 @@ Let's start with some definitions so that you understand all the coding terms th
 
 1. **`from init import *`**: *Line 2*. This line imports the **init.py** file, which sets up the game and includes the features and functions that you'll use throughout this game.
 
-2. **`def update(delta_time)`**: *Line 4*. This function contains the code we want to run every time the simulator needs to be updated. It's where all the actual battle logic happens! The function takes one parameter, `delta_time`, which represents the change in time since the last update. This helps us keep the animations in their proper places and helps keep the framerate running smoothly.
+2. **`def update(delta_time)`**: *Line 4*. This function contains the code we want to run every time the simulator needs to be updated. It's where all the actual battle logic happens! The function takes one parameter, **`delta_time`**, which represents the change in time since the last update. This helps us keep the animations in their proper places and helps keep the framerate running smoothly.
 
 3. **Collision**: This is when an object touches another object. Collision detection (checking if collisions happened) is very important in building any simulator or game. Starting on Line 6, we use several **`if`** blocks to check if Paul collided with (ran into) each of the walls.
 
@@ -47,17 +47,17 @@ Let's start with some definitions so that you understand all the coding terms th
 
 9. **Hitbox**: The invisible box in front of a character that shows the range they can attack. In our case, this is the range in front of Paul Python, where he can hit the Creeper with a melee attack.
  
-10. **`MY.player_hitbox.active = False`**: *Line 22*. This line makes Paul's hitbox inactive by setting the variable to `False`. We do this when Paul collides with the boss so he is not able to attack while taking damage.
+10. **`MY.player_hitbox.active = False`**: *Line 22*. This line makes Paul's hitbox inactive by setting the variable to ***`False`**. We do this when Paul collides with the boss so he is not able to attack while taking damage.
 
 11. **`MY.player_hitbox.location`**: *Line 28*. This variable identifies the space in front of Paul, when he attacks. Attacks only succeed if the target is in his hitbox.
 
-12. **`pygame.math.Vector2()`**: *Line 28*. This function lets us declare where a box begins and ends. We use it to create the location for Paul's hitbox. _`Vector2`_ is a method that comes from Pygame's _`math`_ library.
+12. **`pygame.math.Vector2()`**: *Line 28*. This function lets us declare where a box begins and ends. We use it to create the location for Paul's hitbox. **`Vector2`** is a method that comes from Pygame's **`math`** library.
 
 14. **`MY.player.location.x - 20`**: *Line 37*. This is the first argument in the parentheses. It tells us that we're looking to the left of Paul (because - 20 is negative on the X axis). As part of the book instructions, you're going to copy in Lines 35-37. This code block adds the hit box to the left of Paul.
 
-15. **`MY.player.location.y`**: *Line 37*. This variable is also passed to the `Vector2()` function to make sure the hitbox starts on the right spot on the y axis.
+15. **`MY.player.location.y`**: *Line 37*. This variable is also passed to the **`Vector2()`** function to make sure the hitbox starts on the right spot on the y axis.
 
-15. **`MY.player_dir == RIGHT`**: *Line 39*. This condition checks if Paul is facing to the right. If he is, then the rest of the `elif` block (Lines 40-41) places the hitbox in front of Paul. As part of the book instructions, you're going to copy in Lines 39-41. This code block adds the hit box to the right of Paul.
+15. **`MY.player_dir == RIGHT`**: *Line 39*. This condition checks if Paul is facing to the right. If he is, then the rest of the **`elif`** block (Lines 40-41) places the hitbox in front of Paul. As part of the book instructions, you're going to copy in Lines 39-41. This code block adds the hit box to the right of Paul.
 
 16. **`MY.boss_health`**: *Line 45*. This variable keeps track of how much health the Creeper has left. As part of the book instructions, you're going to copy in Lines 44-46. This code block reduces Creeper's health when he gets attacked.
 
@@ -67,7 +67,7 @@ My instructions get a little trickier as we go through Level 6 in the book. Even
 
 ### Player collision with walls: 
 
-* On Lines 6-7, we make sure that Paul doesn't collide with the wall on the left side of the screen. `MY.wall_height` represents the size of all the walls surrounding the game, so we use it to prevent Paul from going through the wall itself.  
+* On Lines 6-7, we make sure that Paul doesn't collide with the wall on the left side of the screen. **`MY.wall_height`** represents the size of all the walls surrounding the game, so we use it to prevent Paul from going through the wall itself.  
 
 * On Lines 9-10, you will need to remove the hashtags. This code makes sure that Paul doesn't walk through the wall on the right side of the screen.
 
@@ -75,27 +75,27 @@ My instructions get a little trickier as we go through Level 6 in the book. Even
 
 * On Line 14, you'll find another TODO comment: _`#TODO: Copy the code here to make sure that Paul doesn't walk through the wall on the bottom of the screen`_. You're going to write in the missing code on Lines 15-16.
 
-* Lines 15-16 are a little similar to Lines 9-10. You use the **_y_** axis (like what you uncommented on Lines 12-13) instead of the **_x_** axis (which was used on Lines 9-10). Instead of `WINDOW_WIDTH - My.wall_height`, set the variable to `WINDOW_LENGTH - (MY.wall_height + 15)` because we're looking at the location on the **_y_** axis.
+* Lines 15-16 are a little similar to Lines 9-10. You use the **_y_** axis (like what you uncommented on Lines 12-13) instead of the **_x_** axis (which was used on Lines 9-10). Instead of **`WINDOW_WIDTH - My.wall_height`**, set the variable to **`WINDOW_LENGTH - (MY.wall_height + 15)`** because we're looking at the location on the **_y_** axis.
 
 * Here's the code that you need to type in, on Line 15 (make sure you include the colon at the end of the line):
 
-  * `if MY.player.location.y > WINDOW_LENGTH - (MY.wall_height + 15):`
+  * **`if MY.player.location.y > WINDOW_LENGTH - (MY.wall_height + 15):`**
 
 * Next, type in Line 16. Make sure you indent to the right, at the beginning of the line:
 
-  * `MY.player.location.y = WINDOW_LENGTH - (MY.wall_height + 15)`
+  * **`MY.player.location.y = WINDOW_LENGTH - (MY.wall_height + 15)`**
 
 ### Player collision with boss:
 
 * Line 20 has the comment: _`#TODO: Copy the code here for Paul to lose health if he collides with the Creeper`_. You're going to write an **`if`** block under that line.
 
-* Starting on Line 21, an **`if`** statement will check if Paul collides with the boss. You'll start with the **`if`** keyword and then call the function `MY.player.collides_with_boss()`. Make sure you end the line with a colon.
+* Starting on Line 21, an **`if`** statement will check if Paul collides with the boss. You'll start with the **`if`** keyword and then call the function **`MY.player.collides_with_boss()`**. Make sure you end the line with a colon.
 
-* On Line 22, make sure the code is indented to the right of the earlier **`if`** statement. Then type in `player_pain_anim()` on that line. You are calling the function that switches Paul's art to show his pain animation, when he collides with the Creeper (ouch). 
+* On Line 22, make sure the code is indented to the right of the earlier **`if`** statement. Then type in **`player_pain_anim()`** on that line. You are calling the function that switches Paul's art to show his pain animation, when he collides with the Creeper (ouch). 
 
-* On Line 23 (with the same indentation), type `MY.player_health -= 1` to subtract one of Paul's health points when the two collide. 
+* On Line 23 (with the same indentation), type **`MY.player_health -= 1`** to subtract one of Paul's health points when the two collide. 
 
-* On Line 24, type `MY.player_hitbox.active = False` to give Paul some time before being able to attack again, since he is still in pain from just being hit. 
+* On Line 24, type **`MY.player_hitbox.active = False`** to give Paul some time before being able to attack again, since he is still in pain from just being hit. 
 
 ### Placing player hitbox:
 
@@ -103,11 +103,13 @@ My instructions get a little trickier as we go through Level 6 in the book. Even
 
 * Line 34 contains the comment: _`#TODO: Copy the code here, to add the hit box to the left of Paul`_.  
 
-* On Line 35, type out `elif MY.player_dir == LEFT:` This checks if Paul is facing to the left. 
+* On Line 35, type out **`elif MY.player_dir == LEFT:`** This checks if Paul is facing to the left. 
 
-* On Line 36, make sure you're indented to the right, and then type `MY.player_hitbox.location = pygame.math.Vector2(`. Just like on Line 32, you're breaking up one code statement over two lines. This way the lines of code aren't too long, and you don't have to scroll to the right to see all the code. It's easier for other developers (just like you) to read.
+* On Line 36, make sure you're indented to the right, and then type **`MY.player_hitbox.location = pygame.math.Vector2(`**. 
 
-* On Line 37, make sure you're indented to the right of Line 36, and then finish the rest of the code statement `MY.player.location.x - 20, MY.player.location.y)` on the new line. 
+  * Just like on Line 32, you're breaking up one code statement over two lines. This way the lines of code aren't too long, and you don't have to scroll to the right to see all the code. It's easier for other developers (just like you) to read.
+
+* On Line 37, make sure you're indented to the right of Line 36, and then finish the rest of the code statement **`MY.player.location.x - 20, MY.player.location.y)`** on the new line. 
 
 * Lines 36-37 place the hitbox in front of Paul, when he is facing to the left.
 
@@ -115,57 +117,53 @@ My instructions get a little trickier as we go through Level 6 in the book. Even
 
 * On Lines 39-41, you're going to write the code that sets the hitbox to the right of Paul, when he is facing right. 
 
-* On Line 39, start your **`elif`** block out with this statement: `elif MY.player_dir == RIGHT:`
+* On Line 39, start your **`elif`** block out with this statement: **`elif MY.player_dir == RIGHT:`**
 
   * The **`elif`** statement checks for an additional condition in your **`if`**/**`elif`** ladder. We call it a _ladder_ because it kind of looks like a ladder of code, from the repeating pattern of how the code is indented and formatted. In this case, on Line 39, it's checking if Paul is facing to the right.
 
-* On Line 40, indent to the right, and then type in this code: `MY.player_hitbox.location = pygame.math.Vector2(`
+* On Line 40, indent to the right, and then type in this code: **`MY.player_hitbox.location = pygame.math.Vector2(`**
 
   * Just like on Line 36, you're only including part of the full line of code. The rest of the statement will be on the line below it. 
 
-* Go ahead and type in the rest of the code on Line 41: `MY.player.location.x + 20, MY.player.location.y)`
+* Go ahead and type in the rest of the code on Line 41: **`MY.player.location.x + 20, MY.player.location.y)`**
 
 ### Boss collision with player hitbox (successful attack):
 
-* On Line 43, find the comment: _`#TODO: Copy the code here, to reduce Creeper's health when he gets attacked`_. Under that, you're going to write three lines of code. 
+* On Line 43, you'll find the comment: _`#TODO: Copy the code here, to reduce Creeper's health when he gets attacked`_. Under that, you're going to write an **`if`** block of code. 
 
-* On Line 44, this first line of code checks if Paul's hitbox is active and if the Creeper is in the hitbox. In other words, Paul's attack has hit the Creeper! Type in this code:
+* On Line 44, write the condition that checks if Paul's hitbox is active and if the Creeper is in the hitbox. In other words, Paul's attack has hit the Creeper! Type in this code:
 
-  * **_`if MY.player_hitbox.active and MY.boss.collides_with_hitbox():`_**
+  * **`if MY.player_hitbox.active and MY.boss.collides_with_hitbox():`**
 
-* On Line 45, this next line of code will reduce the Creeper's health by one point, when Paul hits him. In the book (or the text messages that are recorded in the book), I mentioned how this line of code is very similar to Line 23. This time, you use the variable **_`MY.boss_health`_**:
+* On Line 45, you will reduce the Creeper's health by one point when Paul hits him. In the book (or the text messages that are recorded in the book), I mentioned how this line of code is very similar to Line 23. This time, you're using the variable **`MY.boss_health`**, so type: **`MY.boss_health -= 1`**
 
-  * **_`MY.boss_health -= 1`_**
+  * As you might expect, this code removes **`1`** from the **`MY.boss_health`** variable and then saves the new total back into the same variable.
 
-* As you might expect, this code removes **_`1`_** from the **_`MY.boss_health`_** variable and then saves the new total back into the variable.
+* Line 46 is the last line of this **`if`** block. Type the code that makes Paul's hitbox inactive. In the book, we broke down each part of this statement. Putting it together, you start the line of code with the full variable that represents Paul's hitbox: **_`MY.player_hitbox.active`_**
 
-* On Line 46 this is the last line under the **`if`** statement. Type the code that makes Paul's hitbox inactive. In the book, we broke down each part of this statement. Putting it together, you lead the line of code with the full variable that represents Paul's hitbox:
+  * The attribute **`.active`** shows you that the hitbox is turned on.
 
-  * **_`MY.player_hitbox.active`_**
-
-  * The attribute **_`.active`_** shows you that the hitbox is turned on.
-
-  * After the variable, add a space, the **_`=`_** equals sign, and type in **_`False`_** at the end of the line. The player will pause before being able to hit the Creeper again.
+  * After the variable, add a space, the **`=`** equals sign, and another space, then type in **`False`** to end the line. Now the player will have to wait before being able to hit the Creeper again.
 
 ### Animation, asset, and event management:
 
-* On Line 48, the **_`player_attack_update()`_** function makes the hitbox active and starts Paul's attack animation. 
+* On Line 48, calling the **`player_attack_update()`** function makes the player hitbox active and starts Paul's attack animation if the player is attacking.
 
-* On Line 50, the **_`update_assets(delta_time)`_** function updates the assets to make sure all the animations are running.  
+* On Line 50, calling the **`update_assets(delta_time)`** function updates the assets to make sure all the animations are running.  
 
-* On Line 52, the **_`check_win()`_** function checks if you've defeated the Creeper or lost all your health. 
+* On Line 52, calling the **`check_win()`** function checks if you've defeated the Creeper or lost all your health, and updates the game state accordingly if the game is over. 
 
-* On Line 54, the **_`check_events()`_** function checks for different pygame events, including whether the Creeper is attacking Paul and if the player closed the window.
+* On Line 54, the **`check_events()`** function checks for different pygame events, including whether the Creeper is attacking Paul and if the player closed the game window.
 
 ### Game state management:
 
-* On Lines 57-59, the three statements manage the game states (the different parts of the game): playing the game (Line 57), animating the "Game Over" or "You Win" overlay (Line 58), and the Play Again screen (Line 59). 
+* On Lines 57-59, the three **`Manager.register()`** function calls introduce code to manage the game states (the different parts of the game): playing the game (Line 57), animating the "Game Over"/"You Win" overlay (Line 58), and the Play Again screen (Line 59). 
 
-  * **_`Manager.register(sys.modules[__name__])`_** - On Line 57, **_`sys.modules`_** is the current file. It registers all the code that we've written.
-  * **_`Manager.register(GameOver)`_** - On Line 58, this opens the Game Over screen, where it says that you lost. You can choose to play the game again or quit.
-  * **_`Manager.register(PlayAgain)`_** - On Line 59, this opens the Play Again screen, where it says that you won. You can choose to play the game again or quit.
+  * **`Manager.register(sys.modules[__name__])`** - On Line 57, **`sys.modules`** is the current file. It registers all the code that we've written.
+  * **`Manager.register(GameOver)`** - On Line 58, this opens the Game Over screen, where it says that you lost. You can choose to play the game again or quit.
+  * **`Manager.register(PlayAgain)`** - On Line 59, this opens the Play Again screen, where it says that you won. You can choose to play the game again or quit.
 
-* Line 62 runs the game. The code is **_`Manager.run(SCREEN, WINDOW, BLACK, "MAIN")`_**. The **_`SCREEN`_** parameter designates that all the images and text go into the screen. The **_`WINDOW`_** parameter determines the window size. **_`BLACK`_** sets the background color. And then **_`"MAIN"`_** starts the game at the beginning.
+* Line 62 runs the game. The code is **`Manager.run(SCREEN, WINDOW, BLACK, "MAIN")`**. The **`SCREEN`** parameter designates that all the images and text go into the screen. The **`WINDOW`** parameter determines the window size. **`BLACK`** sets the background color. And then **`"MAIN"`** starts the game at the beginning.
 
   * Later, when you tackle the Challenges, you'll change the last parameter ("Main"), when you add in the new features, like new abilities and sounds.
 
