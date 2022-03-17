@@ -105,15 +105,15 @@ My instructions get a little trickier as we go through Level 6 in the book. Even
 
 * On Line 35, type out **`elif MY.player_dir == LEFT:`** This checks if Paul is facing to the left. 
 
+* On Lines 36-37, you'll place the hitbox in front of Paul, when he is facing to the left.
+
 * On Line 36, make sure you're indented to the right, and then type **`MY.player_hitbox.location = pygame.math.Vector2(`**. 
 
   * Just like on Line 32, you're breaking up one code statement over two lines. This way the lines of code aren't too long, and you don't have to scroll to the right to see all the code. It's easier for other developers (just like you) to read.
 
 * On Line 37, make sure you're indented to the right of Line 36, and then finish the rest of the code statement **`MY.player.location.x - 20, MY.player.location.y)`** on the new line. 
 
-* Lines 36-37 place the hitbox in front of Paul, when he is facing to the left.
-
-* Line 38 contains the comment: _`#TODO: Write the code here, to add the hit box to the right of Paul`_.  
+* Line 38 contains the comment: _`#TODO: Write the code here to add the hit box to the right of Paul`_.  
 
 * On Lines 39-41, you're going to write the code that sets the hitbox to the right of Paul, when he is facing right. 
 
@@ -131,9 +131,11 @@ My instructions get a little trickier as we go through Level 6 in the book. Even
 
 * On Line 43, you'll find the comment: _`#TODO: Copy the code here, to reduce Creeper's health when he gets attacked`_. Under that, you're going to write an **`if`** block of code. 
 
-* On Line 44, write the condition that checks if Paul's hitbox is active and if the Creeper is in the hitbox. In other words, Paul's attack has hit the Creeper! Type in this code:
+* On Line 44, write the condition that checks if Paul's hitbox is active and if the Creeper is in the hitbox. In other words, you're checking whether Paul's attack has hit the Creeper! Type in this code:
 
   * **`if MY.player_hitbox.active and MY.boss.collides_with_hitbox():`**
+
+  * The **`and`** operator adds a second condition so that both conditions have to be true. In other words, Paul's hitbox has to be both active and colliding with the Creeper, to meet this requirement.
 
 * On Line 45, you will reduce the Creeper's health by one point when Paul hits him. In the book (or the text messages that are recorded in the book), I mentioned how this line of code is very similar to Line 23. This time, you're using the variable **`MY.boss_health`**, so type: **`MY.boss_health -= 1`**
 
@@ -157,15 +159,15 @@ My instructions get a little trickier as we go through Level 6 in the book. Even
 
 ### Game state management:
 
-* On Lines 57-59, the three **`Manager.register()`** function calls introduce code to manage the game states (the different parts of the game): playing the game (Line 57), animating the "Game Over"/"You Win" overlay (Line 58), and the Play Again screen (Line 59). 
+* On Lines 57-59, the three **`Manager.register()`** lines introduce code to manage the game states (the different parts of the game): playing the game (Line 57), animating the "Game Over"/"You Win" overlay (Line 58), and the Play Again screen (Line 59).
 
   * **`Manager.register(sys.modules[__name__])`** - On Line 57, **`sys.modules`** is the current file. It registers all the code that we've written.
-  * **`Manager.register(GameOver)`** - On Line 58, this opens the Game Over screen, where it says that you lost. You can choose to play the game again or quit.
-  * **`Manager.register(PlayAgain)`** - On Line 59, this opens the Play Again screen, where it says that you won. You can choose to play the game again or quit.
+  * **`Manager.register(GameOver)`** - On Line 58, this opens the Game Over screen, where it says that you lost (Game Over) or that you won (You Win). You can choose to play the game again or quit.
+  * **`Manager.register(PlayAgain)`** - On Line 59, this adds the Play Again state, where you can click the screen to restart the game.
 
-* Line 62 runs the game. The code is **`Manager.run(SCREEN, WINDOW, BLACK, "MAIN")`**. The **`SCREEN`** parameter designates that all the images and text go into the screen. The **`WINDOW`** parameter determines the window size. **`BLACK`** sets the background color. And then **`"MAIN"`** starts the game at the beginning.
+* On Line 62, the code runs the game: **`Manager.run(SCREEN, WINDOW, BLACK, "MAIN")`**. The **`SCREEN`** argument designates that all the images and text go into the screen. The **`WINDOW`** argument determines the window size. **`BLACK`** sets the background color. And then **`"MAIN"`** starts the game at the beginning.
 
-  * Later, when you tackle the Challenges, you'll change the last parameter ("Main"), when you add in the new features, like new abilities and sounds.
+  * Later, when you tackle the Challenges, you'll change the last argument (**`"MAIN"`**), when you add in the new features, like new abilities and sounds.
 
 # 4. The Final Code
 
