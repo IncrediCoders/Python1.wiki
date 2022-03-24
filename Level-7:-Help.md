@@ -229,13 +229,15 @@ We had you type out Lines 23-24. We had you copy Line 23, to add the Virobots ca
 
 For Line 24, we broke it up more, and we had you type in one part of the code at a time. Just like how the code is formatted on Lines 4-21, Line 24 starts with the _`woodchuck_norris`_ variable. You assign to it the return value of the _`Card()`_ function. Just like on Line 23, you put in the parameters that we mentioned in the book. These parameters provide the card name, TechType, weakness, strength (or resistance), the card image, and the card's TechType icon. Be sure to end the line of code with the end parenthesis of the _`Card()`_ function!
 
-On Line 26, we created a new list, with the code _`DECK = []`_.
+On Line 26, we created a new list, with the code `**DECK = []`**.
 
-On Lines 29-48, the card variables, which were made on Lines 4-24, are put into the _`DECK`_ list.
+On Lines 29-48, the card variables, which were made on Lines 4-24, are put into the **`DECK`** list.
 
-On Line 49, the deck is randomly shuffled with the cards using the "shuffle" function
+On Line 51, the deck of cards is randomly shuffled using the **`random.shuffle(DECK)`** function. As we mentioned in our text conversation, the **`random`** object includes methods that allow you to randomly select something. We use the **`shuffle()`** method to randomly shuffle the order of the cards. **`DECK`** is our list, which includes all the variables that represent each card.
 
-On Lines 51-64, this sets up all the features to the "self" function, and sets up the display and other stuff around it before actually starting the game which will happen in the next section
+Line 53 defines the **`PlyScreen()`** class, with the code, **`class PlayScreen(GameState):`**
+
+In Lines 55-66, we pass the **`self`** variable into our **`_init_()`** function, to set up (or intiate) the display with all the graphics on it.
 
 On Lines 66-85, this section is the start of the game, once all of the cards are labeled and in the deck list. First, update the card display data for both players (Hint: look at lines 585-624 in the init.py file), then, update the on deck data for both players (Hint: look at lines 626-677 in the init.py file) this is the coding that you do on your own.
 
