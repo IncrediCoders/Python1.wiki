@@ -73,9 +73,9 @@ Let's start with some definitions so that you know what all the words mean. Thes
 
 8. **`random.shuffle(DECK)`**: This is a function that shuffles the cards that are in the deck. This means that all the variables (the cards) that are in the _`DECK`_ list are arranged in a random order.
  
-9. **`PlayScreen(GameState)`**: On Line 52, the game's play screen is one of a few different game states that are like modes or screens that the player can move between. Other game states are the welcome screen and the game over screen.
+9. **`PlayScreen(GameState)`**: On Line 53, the game's play screen is one of a few different game states that are like modes or screens that the player can move between. Other game states are the welcome screen and the game over screen.
 
-10. **`class`**: You can organize your program in sections so that you do not have to repeat the code. You can then call the class when you need to. (In Python, the class is called an _object_.) In other words, a class is a template that creates a new object and might include methods and variables. 
+10. **`class`**: Also on Line 53, you can organize your program in sections so that you do not have to repeat the code. You can then call the class when you need to. (In Python, the class is called an _object_.) In other words, a class is a template that creates a new object and might include methods and variables. 
 
 11. **`self`**: This is a parameter that we use to set what you see on the screen. For example, Line 55 adds the _`self`_ variable to initialize (to set up) the play screen.
 
@@ -235,17 +235,33 @@ On Lines 29-48, the card variables, which were made on Lines 4-24, are put into 
 
 On Line 51, the deck of cards is randomly shuffled using the **`random.shuffle(DECK)`** function. As we mentioned in our text conversation, the **`random`** object includes methods that allow you to randomly select something. We use the **`shuffle()`** method to randomly shuffle the order of the cards. **`DECK`** is our list, which includes all the variables that represent each card.
 
-Line 53 defines the **`PlyScreen()`** class, with the code, **`class PlayScreen(GameState):`**
+Line 53 defines the **`PlayScreen()`** class, with the code, **`class PlayScreen(GameState):`**
 
-In Lines 55-66, we pass the **`self`** variable into our **`_init_()`** function, to set up (or intiate) the display with all the graphics on it.
+In Lines 55-66, we pass the **`self`** variable into our **`_init_()`** function, to set up (or initiate) the display with all the graphics on it.
 
-On Lines 66-85, this section is the start of the game, once all of the cards are labeled and in the deck list. First, update the card display data for both players (Hint: look at lines 585-624 in the init.py file), then, update the on deck data for both players (Hint: look at lines 626-677 in the init.py file) this is the coding that you do on your own.
+On Lines 68-85, this section is the start of the game, once all of the cards are labeled and in the deck list. In the book, we asked you to remove the hash tags at the beginning of Lines 69-85.
 
-On Lines 87-92, this uses the "on deck" function and the self.attacking command that will get the current event or card for both player one and for player two
+On Lines 87-94, we check if the player clicks the TechType Attack button and if the players click an On Deck card.
 
-On Lines 94-97, this is the function for the button or the coin, labeling its sides, and what each of the sides means if the coin flips to that side and returning true or false accordingly
+On Line 90, you copy the code **`self.tech_attack_button.get_event(event)`** (at the same indentation level as the comment on Line 89). As I mentioned, this checks if the player clicks the button, and it stores that information into the **`get_event()`** function, to use it later.
 
-On Lines 99-112, the functions included in this section are mainly updates, where the health bar, on deck, and message are all updated, then, the flipping coin function is called resulting in either _`self.flipping`_ or _`self.attacking`_
+On Line 93, add the code **`self.player1_ondeck.get_event(event)`** to check if a player clicks a card in the Player 1 On Deck box. If so, this moves that card into the main position (for attacking and defending).
+
+On Line 94, add the code to check if a player clicks a card in the Player 2 On Deck box. This is almost the same line of code as Line 93. It just replaces the number "**`1`**" with "**`2`**" instead. It should look like **`self.player2_ondeck.get_event(event)`** and should be at the same indentation level as Line 93.
+
+On Lines 96-100, we define the **`button_action()`** function, which flips the coin when the player clicks the TechType Attack button.
+
+On Line 98, **`self.side_up`** is currently showing the static image of the coin (either showing heads or tails). The **`self.flip_coin()`** function captured whether the coin will flip to heads or tails, and then it gets saved back into the **`self.side_up`** variable to update it to either heads or tails. The full line of code is **`self.side_up = self.flip_coin()`** (on Line 98).
+
+Line 99 determines what part of the animation plays. So, if Line 98 sets the **`self.side.up`** variable to heads, then Line 99 sets how much of the animation to play, so that it lands on heads. If **`self.side.up`** is set to tails, then Line 99 determines how much of the animation to play, to show the coin land on tails. 
+
+On Line 99, type **`self.coin.set_side(self.side_up)`** to pass the variable **`self.side_up`** into the **`self.coin.set_side()`** function (which is what determines how much of the animation it's going to show).
+
+On Line 100, you set the variable **`self.flipping`** to **`True`**, which runs the animation. The full line is **`self.flipping = True`** and should be at the same indentation level as Lines 97-99.
+
+On Lines 102-158, we define the update() function. This is the main function of the game (the main turn loop). It updates all the parts of the screen, including the healthbars (Lines 104-105), the On Deck boxes (Lines 107-108), the main cards that are displayed (Lines 110-111), and the updated coin (Lines 114-117). It shows which card you picked to start the game with (Lines 119-122), it updates the messages (Lines 124-127), it deals damage to the cards and updates with those messages (Lines 129-140 and 143), it updates the players' hands (Lines 146-147), it counts the turns (Lines 149-150), it switches players between turns (Line 153), and it sets the winner to end the game (Lines 155-158). 
+
+[We're here]
 
 On Lines 114-120, this is the function for attacking a card with a card, and this if statement displays the message of what attack is being done
 
