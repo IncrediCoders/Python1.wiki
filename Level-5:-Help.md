@@ -84,7 +84,39 @@ This section provides you hints on how to write your own code!
 
 First, we'll go back over the code that you copied from the book. 
 
-[To fill out the advice for Level 5]
+On Lines 1-7,
+
+On Lines 8-16, 
+
+On Lines 17-22,
+
+On Lines 23-27,
+
+On Lines 28-42,
+
+On Lines 44-49,
+
+On Lines 51-52,
+
+On Lines 54-63,
+
+On Lines 65-66,
+
+On Lines 68-87,
+
+On Lines 88-89,
+
+On Lines 91-92,
+
+On Lines 94-96,
+
+On Lines 98-110,
+
+On Lines 112-113,
+
+On Lines 115-118,
+
+On Lines 120-121,
 
 # 4. The Final Code
 
