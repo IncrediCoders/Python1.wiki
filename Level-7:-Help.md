@@ -259,13 +259,44 @@ On Line 99, type **`self.coin.set_side(self.side_up)`** to pass the variable **`
 
 On Line 100, you set the variable **`self.flipping`** to **`True`**, which runs the animation. The full line is **`self.flipping = True`** and should be at the same indentation level as Lines 97-99.
 
-On Lines 102-158, we define the update() function. This is the main function of the game (the main turn loop). It updates all the parts of the screen, including the healthbars (Lines 104-105), the On Deck boxes (Lines 107-108), the main cards that are displayed (Lines 110-111), and the updated coin (Lines 114-117). It shows which card you picked to start the game with (Lines 119-122), it updates the messages (Lines 124-127), it deals damage to the cards and updates with those messages (Lines 129-140 and 143), it updates the players' hands (Lines 146-147), it counts the turns (Lines 149-150), it switches players between turns (Line 153), and it sets the winner to end the game (Lines 155-158). 
+On Lines 102-158, we define the **`update()`** function. This is the main function of the game (the main turn loop). It updates all the parts of the screen, including the healthbars (Lines 104-105), the On Deck boxes (Lines 107-108), the main cards that are displayed (Lines 110-111), and the updated coin (Lines 114-117). It shows which card you picked to start the game with (Lines 119-122), it updates the messages (Lines 124-127), it deals damage to the cards and updates with those messages (Lines 129-140 and 143), it updates the players' hands (Lines 146-147), it counts the turns (Lines 149-150), it switches players between turns (Line 153), and it sets the winner to end the game (Lines 155-158). 
 
-[We're here]
+Let's dig into what's inside the **`update()`** function! First, let's look at Lines 104-105, updating the healthbars.  As we mentioned in our text message, type in **`self.player1_healthbar.update()`** on Line 104 (keep the same indentation level as the comment on Line 103). In the attribute **`self.player1_healthbar`**, **`self`** represents the screen, **`player1`** makes it clear that the attribute is assigned to Player 1, and **`_healthbar`** clarifies that we're working with Player 1's healthbar. We're using the **`update()`** function to update the healthbar to show the correct HP (health points) for the player's active card.
 
-On Lines 114-120, this is the function for attacking a card with a card, and this if statement displays the message of what attack is being done
+Line 105 is very similar to Line 104. The only difference is that this is updating the healthbar for Player 2. The full line of code is **`self.player2_healthbar.update()`** on Line 105.
+
+Next, Lines 107-108 update the On Deck boxes. Line 107 is similar to Line 104. The only difference is that we use **`_ondeck`** instead of **`_healthbar`** in the attribute name. This updates our Player 1 On Deck box, in case Player 1 clicked a card in the box to switch to it (or their defending card got eliminated). As we mentioned in the text chat, the full line is **self.player1_ondeck.update()** on Line 107. 
+
+Similarly, the next line just clarifies that it's updating Player 2's On Deck box, and the full code is **`self.player2_ondeck.update()`** on Line 108. Both lines should be indented at the same level as Lines 103-105.
+
+Now let's look at how we update the main cards that are displayed, on Lines 110-111. Line 110 is also very similar to Lines 104 and 107. You can just update the end of the attribute to **`_card_display`** instead of **`_healthbar`** or **`_ondeck`**. This line updates Player 1's main card, in case they switched it (through the On Deck box) or it got eliminated. The full line of code is **`self.player1_card_display.update()`** on Line 110. 
+
+Line 111 is the same (there's a pattern here), but we swap out the **`player1`** part of the attribute with **`player2`** instead. This way we're updating the Player 2 card (in case it got switched or eliminated). The full code is **`self.player2_card_display.update()`** on Line 111.
+
+Lines 114-117 update the coin. On Line 114, the code **`if self.flipping:`** checks whether a player clicked the TechType Attack button. 
+
+On Line 115, we assign the **`self.coin.update(dt)`** function to the **`self.flipping`** variable. **`self.coin`** is our attribute to show that we're referring to the screen (with **`self`**) and to the coin. Our **`update()`** function updates the animation (and visual state) of the coin flipping. We pass the **`dt`** parameter into the function, which is our delta time (the speed that the number of frames are played). In other words, **`dt`** determines the speed of the coin flipping animation. The full line of code is **`self.flipping = self.coin.update(dt)`** on Line 115.
+
+On Line 116, we check if the coin flipping animation is done yet. The full line of code is **`if not self.flipping:`** 
+
+On Line 117, if the animation is done (as determined by Line 116), then we set the **`self.attacking`** variable to **`True`**. This sets the active card to attack for the next round. The full line of code is **`self.attacking = True`** on Line 117.
+
+Our final section of code that we need you to write is on Lines 121-122. These lines of code set which card is going to be attacking and which card is defending, at the beginning of each turn.
+
+On Line 121, we set the current attacking card to the **`offense_card`** variable. The full line of code is **`offense_card = self.attacker.current_card`** on Line 121. 
+
+Line 122 is very similar. Instead, we assign the defending card to the **`defense_card`** variable. The full line of code is **`defense_card = self.defender.current_card`** on Line 122.
+
+That's it for the new code that we hadn't written yet! Next, we'll just summarize the other lines of code in your **IncrediCards.py** file.
+
+On Lines 125-127, we create each turn's message. We include the **`turn_counter`** (Line 125), the name of who's attacking (Line 126), and the result of the last turn's coin flip (Line 127).
+
+Lines 129-140 include the logic when the attacking player gets heads after clicking the TechType Attack button. Line 130 assigns the damage to the defending card. Lines 131-132 display the message if the defending player loses 2 health. Lines 133-134 display the message if the defending player loses 4 health, and Lines 135-136 display the message if the defending player loses 3 health (which is the normal amount, without a weakness or resistance in place). Lines 138-140 run if the attacking player gets tails and the TechType Attack misses, and they set the message to the message variable.
+
+(We're Here)
 
 On Lines 122-152, this is the commands and functions of what happens when the players picks a card or uses a card. This function specifically checks for a "heads" from the next function which is the coin flip and displays the message of the result. Then, assigns the appropriate health deductions and then goes to the next turn
+
 
 On Lines 154-156, this is the function that returns the result of the coin flip, either heads or tails based on the number that was randomly generated
 
