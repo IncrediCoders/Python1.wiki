@@ -291,16 +291,25 @@ That's it for the new code that we hadn't written yet! Next, we'll just summariz
 
 On Lines 125-127, we create each turn's message. We include the **`turn_counter`** (Line 125), the name of who's attacking (Line 126), and the result of the last turn's coin flip (Line 127).
 
-Lines 129-140 include the logic when the attacking player gets heads after clicking the TechType Attack button. Line 130 assigns the damage to the defending card. Lines 131-132 display the message if the defending player loses 2 health. Lines 133-134 display the message if the defending player loses 4 health, and Lines 135-136 display the message if the defending player loses 3 health (which is the normal amount, without a weakness or resistance in place). Lines 138-140 run if the attacking player gets tails and the TechType Attack misses, and they set the message to the message variable.
+Lines 129-140 include the logic when the attacking player gets heads, after clicking the TechType Attack button. Line 130 assigns the damage to the defending card. Lines 131-132 display the message if the defending player loses 2 health. Lines 133-134 display the message if the defending player loses 4 health, and Lines 135-136 display the message if the defending player loses 3 health (which is the normal amount, without a weakness or resistance in place). Lines 138-140 run if the attacking player gets tails and the TechType Attack misses. On Line 140, we save that information into the message variable.
 
-(We're Here)
+On Line 143, we show the turn's full message in the dialog box in the middle of the screen.
 
-On Lines 122-152, this is the commands and functions of what happens when the players picks a card or uses a card. This function specifically checks for a "heads" from the next function which is the coin flip and displays the message of the result. Then, assigns the appropriate health deductions and then goes to the next turn
+On Lines 146-147, the **`refresh_hand()`** method makes sure that each card (the two main cards and the On Deck cards) are still alive (not yet defeated) and are playable.
 
+On Line 149, we end the turn, and then on Line 150, we update the turn counter to the next turn, in order to keep track of which turn we're on.
 
-On Lines 154-156, this is the function that returns the result of the coin flip, either heads or tails based on the number that was randomly generated
+On Line 153, we switch the active player so that the other player gets a turn to attack. 
 
-On Lines 158-167, this is the function that will switch who the active player is, or whose turn it is in the game, and return true or false accordingly
+On Line 155, we check to see if one player lost all their cards, and then we save the information of who won into the **`winner`** variable. If there is a winner captured in that variable (Line 156), then we update the player status as the winner (Line 157), and we end the game (Line 158). This brings up the victory screen (which shows you who won). The players can then choose to play again or exit the game.
+
+The next functions (on Lines 160-201) update animations and graphics on the screen.
+
+On Lines 160-162, the **`flip_coin()`** function randomly generates whether the coin lands on **`"Heads"`** (if the number is below 0.5) or **`"Tails"`** (the number is below 0.5). It returns the result of the coin flip.
+
+On Lines 164-173, the **`switch_active_player()`** function switches who the active player is (whose turn it is in the game). It sets the attacking player to active (Line 172) and the defending player to inactive (Line 173).
+
+(We're here)
 
 On Lines 169-177, there is a check to see if the game has ended. It checks the status of both players, and if one player surviving then the game is ended
 
