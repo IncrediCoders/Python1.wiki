@@ -32,7 +32,7 @@ Follow these steps to download the programs and try them out:
 
 We need to replace the Mac downloads with the new versions.
 
-# For Mac
+## For Mac
 
 * [[Level 1 download link|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21115&authkey=ANr-HkShmfLz4vQ]]
 * [[Level 2 download link|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21116&authkey=AHzWO8xlVkFwqgA]]
