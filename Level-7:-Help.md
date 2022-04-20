@@ -309,15 +309,17 @@ On Lines 160-162, the **`flip_coin()`** function randomly generates whether the 
 
 On Lines 164-173, the **`switch_active_player()`** function switches who the active player is (whose turn it is in the game). It sets the attacking player to active (Line 172) and the defending player to inactive (Line 173).
 
-(We're here)
+On Lines 175-182, we use the **`check_game_end()`** function to see if the game has ended. Line 177 starts by setting the **`exiting`** variable to **`False`**, so that we don't exit unless there's a winner. Line 178 checks if Player 1 lost, and if so, Line 179 assigns the winner, **`self.player2`**, to the **`exiting`** variable. On Line 180, the **`elif`** statement checks whether Player 2 lost the game. If so, Line 181 assigns the winner, **`self.player1`**, to the **`exiting`** variable.
 
-On Lines 169-177, there is a check to see if the game has ended. It checks the status of both players, and if one player surviving then the game is ended
+Line 182 returns the **`exiting`** variable, which is the result of who won the game. If the value of **`exiting`** is still set to **`False`**, then nobody has won yet, and the game continues.
 
-On Lines 179-196, it starts with the functions that draw a card from the deck. Then, it goes through each of the possible options with the card that is chosen. This is specifically using the "draw" and the "surface" functions
+On Lines 184-201, the **`draw()`** function draws (or displays) all the elements of the game screen. Line 189 displays the dialog box, and Lines 191-192 display each player's active card on the screen. (We refer to the screen with the variable **`surface`**.) Then, we display the healthbars (Lines 194-195), the On Deck boxes (Lines 197-198), the coin (Line 200), and the TechType Attack button (Line 201).
 
-On Lines 198-206, the state or the display of the game is stored, this includes the title, names, and coin flip and also there is a second argument for the "choose hands" parameter that is true
+On Lines 203-210, we define the different **`states`** of the game. The states are the different game modes or screens. This is also called the _state machine_. 
 
-On Line 208, the game ends and the final screen is a display of the stats and other information that happened during the game
+Line 204 opens the **`Title`** screen, where you click the button to start the game. Line 205 opens the **`GetNames`** screen, where the players enter their names at the beginning of the game. Line 206 opens the **`CoinFlip`** screen, where you flip the coin to see which player gets to go first. Line 207 opens the **`ChooseHand`** screens, where each player picks which card to start with. Line 208 opens the Game screen, where you play the game. (You're on this screen the most.) Finally, Line 209 opens the **`Victory`** screen, where you can choose to play again or to exit the game.
+
+Line 212 loads everything into the **`GameRunner()`** function (including the different screens, turn game logic, and everything else), and it starts the game!
 
 # 4. The Final Code
 
@@ -354,4 +356,3 @@ After you're completely done with Level 6 (did you do the challenges?), then it'
 Syntax and I love to make card games like IncrediCards! hope you had fun learning about it too!
 
 --Grafika and Syntax Turtle
-
