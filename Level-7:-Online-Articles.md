@@ -18,7 +18,7 @@ Here's the definition of _class_, which I sent you in our text conversation:
 
 **Class**: You can organize your program in sections so that you don't have to repeat your code, and you can then call the class when you need it (in Python, it's an object). In other words, a class is a template that creates a new object and might include methods and variables.
 
-Check out these articles which explain how classes work in Python:
+Check out these articles, which explain how classes work in Python:
 
 * [Understanding How Python Class Works - bitdegree.org](https://www.bitdegree.org/learn/python-class) - This site gives a brief definition of what a class in Python is and how it works. Then, it describes each of the steps to create a class in Python and also provides coded examples for each of these steps. 
 
