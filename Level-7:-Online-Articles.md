@@ -44,6 +44,10 @@ Check out these articles, which explain how classes work in Python:
 
 # More About Random Functions
 
+A Python random function generates indiscriminate numbers. You use this in order to make a random decision, like a coin flip (in our case, for IncrediCards).
+
+Check out these articles, which show you a few options in how to randomly generate numbers in Python:
+
 * [Python Random Module - tutorialsteacher.com](https://www.tutorialsteacher.com/python/random-module) - This site gives a brief description on the different ways that you can use the random function in Python. It provides coded examples for generating random floats and integers, and also how to randomly shuffle numbers. 
 
 * [Python Random Functions - tecadmin.net](https://tecadmin.net/what-are-the-python-random-functions/) - This site is a question and answer page, and the question posed is "What are the random functions in Python?" Then, the answer provides a list of the different functions, and then below it coded examples of each of those functions being used. 
