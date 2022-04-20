@@ -74,6 +74,8 @@ Check out these articles, which show you a few options in how to randomly genera
 
 # More About State Machines
 
+A state machine is an initial set of states, or screens/modes in our case, which get updated from the user input. It reads a series of input and updates the screen.
+
 * [State Machine - readthedocs.io](https://python-3-patterns-idioms-test.readthedocs.io/en/latest/StateMachine.html) - This page gives an in depth description of state machines and how they work in Python. It also provides a couple of written out coded examples that use state machines, and it describes each line's meaning.
 
 * [Building a Simple State Machine in Python - dev.to](https://dev.to/karn/building-a-simple-state-machine-in-python) - This page goes into the many different parts of a state machine. It talks about state machines, how to use a state machine, and use cases and provides coded examples for each of these sections. 
