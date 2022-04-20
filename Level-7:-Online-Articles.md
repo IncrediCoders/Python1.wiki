@@ -46,7 +46,7 @@ Check out these articles, which explain how classes work in Python:
 
 A Python random function generates indiscriminate numbers. You use this in order to make a random decision, like a coin flip (in our case, for IncrediCards).
 
-Check out these articles, which show you a few options in how to randomly generate numbers in Python:
+Check out these articles, which show you a few options of how to randomly generate numbers in Python:
 
 * [Python Random Module - tutorialsteacher.com](https://www.tutorialsteacher.com/python/random-module) - This site gives a brief description on the different ways that you can use the random function in Python. It provides coded examples for generating random floats and integers, and also how to randomly shuffle numbers. 
 
@@ -75,6 +75,8 @@ Check out these articles, which show you a few options in how to randomly genera
 # More About State Machines
 
 A state machine is an initial set of states, or screens/modes in our case, which get updated from the user input. It reads a series of input and updates the screen.
+
+Check out these articles, which help you understand state machines:
 
 * [State Machine - readthedocs.io](https://python-3-patterns-idioms-test.readthedocs.io/en/latest/StateMachine.html) - This page gives an in depth description of state machines and how they work in Python. It also provides a couple of written out coded examples that use state machines, and it describes each line's meaning.
 
