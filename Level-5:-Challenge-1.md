@@ -1,3 +1,59 @@
+Let's begin your first challenge for Level 5!
+
+You are going to add the sounds of the bullet for both Player 1 and Player 2 in the Space Wars game!
+
+To find the Level 4 Challenge 1 code template, open the **Level 5** folder, the **Challenges** folder, and then the **Challenge 1** folder. You should already have the files downloaded onto your computer (see [Load the IncrediCoders Files](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files)). Open the [SpaceWarsChallenge1.py](https://github.com/CodaKids/Python1/blob/IncrediCoders/Level5/Challenges/Challenge1/SpaceWarsChallenge1.py) file in Visual Studio Code to build the program by following along with my instructions below!
+
+I broke these instructions down into a few sections:
+
+* [Explaining the Code](https://github.com/CodaKids/Python1/wiki/Level-5:-Challenge-1#explaining-the-code)
+* [Write Your Own Code](https://github.com/CodaKids/Python1/wiki/Level-5:-Challenge-1#write-your-own-code)
+* [Copy the Code](https://github.com/CodaKids/Python1/wiki/Level-5:-Challenge-1#copy-the-code)
+
+
+On Lines 1-7,
+
+On Lines 8-16, 
+
+On Lines 17-22,
+
+On Lines 23-27,
+
+On Lines 28-42,
+
+On Lines 44-49,
+
+On Lines 51-52,
+
+On Lines 54-63,
+
+On Lines 65-66,
+
+On Lines 68-87,
+
+On Lines 88-89,
+
+On Lines 91-92,
+
+On Lines 94-96,
+
+On Lines 98-110,
+
+On Lines 112-113,
+
+On Lines 115-118,
+
+On Lines 120-121,
+
+# 4. The Final Code
+
+I included a solution file for Level 5: Creeper Chase. This file has all the code filled in, so if you run into any issues with your code (for example, it doesn't compile/run, or something isn't working correctly in your program), then you can take a look at the final code file to see what you did differently:
+
+* [Creeper Chase Solution file](https://github.com/CodaKids/Python1/blob/IncrediCoders/Solutions/Level5/CreeperChase_Solution.py)
+ 
+> **IMPORTANT:** Please don't cheat yourself! Finish the game first!
+
+
 # Next Steps
 
 Next, you can take on the two extra challenges to chase the Creeper and learn more! When you're done, you can move on to Level 6, the Boss Battle!
