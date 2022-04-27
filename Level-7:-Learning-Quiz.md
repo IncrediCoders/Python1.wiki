@@ -1,8 +1,8 @@
 I prepared some questions to check what you learned!
 
-1. How many total parameters are in the "Card" function?
+1. How many total parameters are in the _`Card()`_ function?
 
-2. In the "Card" function, what is the name for the second parameter and what is an example of that type?
+2. In the _`Card()`_ function, what is the name for the second parameter and what is an example of that type?
 
 3. What does _`.append`_ do to the "Deck" function?
 
