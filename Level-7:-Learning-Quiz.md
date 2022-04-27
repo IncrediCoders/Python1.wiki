@@ -12,11 +12,11 @@ I prepared some questions to check what you learned!
 
 6. What does the _`start()`_ method do?
 
-7. What is the code command for checking if player 1 clicked on a different "On Deck" card?
+7. What does the code statement _`self.player1_ondeck.get_event(event)`_ do?
 
-8. What will change from the last question for checking the same thing, but this time for player 2?
+8. What is the "self.flipping" if statement?
 
-9. What is the "self.flipping" if statement?
+9. How much damage do you do to a card if you have a resistance to that card? 
 
 10. What are the names of the 6 game states?
 
