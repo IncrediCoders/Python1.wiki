@@ -10,15 +10,15 @@ I prepared some questions to check what you learned!
 
 5. What is the definition of a class?
 
-6. What is the argument "self" used for?
+6. What does the _`start()`_ method do?
 
-7. What does the _`start()`_ method do?
+7. What is the code command for checking if player 1 clicked on a different "On Deck" card?
 
-8. What is the code command for checking if player 1 clicked on a different "On Deck" card?
+8. What will change from the last question for checking the same thing, but this time for player 2?
 
-9. What will change from the last question for checking the same thing, but this time for player 2?
+9. What is the "self.flipping" if statement?
 
-10. What is the "self.flipping" if statement?
+10. What are the names of the 6 game states?
 
 # Next Steps
 
