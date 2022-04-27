@@ -6,7 +6,7 @@ I prepared some questions to check what you learned!
 
 3. What does the _`.append()`_ function do to the _`DECK[]`_ list?
 
-4. What are two things that the _`PlayScreen()`_ class does?
+4. What is at least one thing that the _`PlayScreen()`_ class does?
 
 5. What is the definition of a class?
 
