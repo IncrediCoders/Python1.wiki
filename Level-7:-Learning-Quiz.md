@@ -4,9 +4,9 @@ I prepared some questions to check what you learned!
 
 2. In the _`Card()`_ function, what does the second parameter represent, and what is an example of that parameter?
 
-3. What does _`.append`_ do to the "Deck" function?
+3. What does the _`.append()`_ function do to the _`DECK[]`_ list?
 
-4. What is _`GameScreen()`_ and what is something that works inside of the parentheses?
+4. What are two things that the _`PlayScreen()`_ class does?
 
 5. What is the definition of a class?
 
