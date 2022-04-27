@@ -74,7 +74,7 @@ Check out these articles, which show you a few options of how to randomly genera
 
 # More About State Machines
 
-A state machine is an initial set of states, or screens/modes in our case, which get updated from the user input. It reads a series of input and updates the screen.
+A state machine is an initial set of states, or screens/modes in our case, which get updated from the user input. It reads multiple input events and updates the screen.
 
 Check out these articles, which help you understand state machines:
 
