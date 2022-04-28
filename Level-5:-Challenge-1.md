@@ -12,25 +12,35 @@ I broke these instructions down into a few sections:
 
 On Line 2, _from init import *_, initializes the program (init). This includes code that sets up the file path for the images and text file, gets the fonts ready for this game, sets the window size, and loads the images. This statement allows you to use all the information in that file, for the rest of your program.
 
-On Line 5, _def update(delta_time)_ updates each time a key is pressed or a button is clicked (these are called an events). This method will continuously check for these events while the game is running.
+On Line 5, you wrote code to set MY.timer equal to 45 seconds.
 
-On Line 6, _for event in pygame.event.get():_ starts a for loop that runs for every event in the pygame file.
+On Line 8, _def update(delta_time)_ updates each time a key is pressed or a button is clicked (these are called an events). This method will continuously check for these events while the game is running.
 
-On Line 7, there is the statement _if event.type == pygame.QUIT: _which checks if the player has clicked to close the game window. 
+On Line 9, _for event in pygame.event.get():_ starts a for loop that runs for every event in the pygame file.
 
-On Line 8, if the if statement above is true, _the stop()_ method closes the game window.
+On Line 10, there is the statement _if event.type == pygame.QUIT: _which checks if the player has clicked to close the game window. 
 
-On Line 9, _elif key_down(event, " ") and (MY.grounded or MY.level_num > 3):_ checks three conditions. It checks if the spacebar has been pressed and if the player is on the  ground (_MY.grounded_) or if the current level is 4 or higher (_MY.level_num > 3_). 
+On Line 11, if the if statement above is true, _the stop()_ method closes the game window.
 
-On Line 10, MY.player.velocity.y = -700 which allows Paul to use his jetpack to jump.
+On Line 12, _elif key_down(event, " ") and (MY.grounded or MY.level_num > 3):_ checks three conditions. It checks if the spacebar has been pressed and if the player is on the  ground (_MY.grounded_) or if the current level is 4 or higher (_MY.level_num > 3_). 
 
-On Line 11, the boolean _MY.grounded = False_ so that the program knows that Paul is no longer on the ground. This will effect the animations and Paul's velocity later on in the code.
+On Line 13, MY.player.velocity.y = -700 which allows Paul to use his jetpack to jump.
 
-On Line 12, the method jetpack_up_animation() animates Paul's jetpack moving upward.
+On Line 14, the boolean _MY.grounded = False_ so that the program knows that Paul is no longer on the ground. This will effect the animations and Paul's velocity later on in the code.
 
-On Lines 13-22,
+On Line 15, the method _jetpack_up_animation()_ animates Paul's jetpack moving upward.
 
-On Lines 23-27,
+On Line 17, if _key_held_down(pygame.K_LEFT):_ checks if the left arrow key has been pressed.
+
+On Line 19, the code _MY.player.velocity.x = max(MY.player.velocity.x - PLAYER_ACCEL, -PLAYER_MAX_SPEED)_ sets Paul's velocity when he is moving to the left.
+
+On Line 21, _MY.player.sprite = MY.paul_run_left_ sets Paul's sprite to the running to the left animation.
+
+On Line 23, key presses are check again, this time to see if it is the right arrow. _elif key_held_down(pygame.K_RIGHT):_ does this.
+
+On Line 25, the code _MY.player.velocity.x = max(MY.player.velocity.x - PLAYER_ACCEL, -PLAYER_MAX_SPEED)_ sets Paul's velocity when he is moving to the right.
+
+On Lines 26-27,
 
 On Lines 28-42,
 
@@ -50,13 +60,9 @@ On Lines 91-92,
 
 On Lines 94-96,
 
-On Lines 98-110,
+On Lines 98-107
 
-On Lines 112-113,
-
-On Lines 115-118,
-
-On Lines 120-121,
+On Lines 108-121
 
 # 4. The Final Code
 
