@@ -18,13 +18,13 @@ On Line 8, _def update(delta_time)_ updates each time a key is pressed or a butt
 
 On Line 9, _for event in pygame.event.get():_ starts a for loop that runs for every event in the pygame file.
 
-On Line 10, there is the statement _if event.type == pygame.QUIT: _which checks if the player has clicked to close the game window. 
+On Line 10, there is the statement _if event.type == pygame.QUIT:_ which checks if the player has clicked to close the game window. 
 
 On Line 11, if the if statement above is true, _the stop()_ method closes the game window.
 
 On Line 12, _elif key_down(event, " ") and (MY.grounded or MY.level_num > 3):_ checks three conditions. It checks if the spacebar has been pressed and if the player is on the  ground (_MY.grounded_) or if the current level is 4 or higher (_MY.level_num > 3_). 
 
-On Line 13, MY.player.velocity.y = -700 which allows Paul to use his jetpack to jump.
+On Line 13, _MY.player.velocity.y = -700_ which allows Paul to use his jetpack to jump.
 
 On Line 14, the boolean _MY.grounded = False_ so that the program knows that Paul is no longer on the ground. This will effect the animations and Paul's velocity later on in the code.
 
