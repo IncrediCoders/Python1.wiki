@@ -10,12 +10,25 @@ I broke these instructions down into a few sections:
 * [Write Your Own Code](https://github.com/CodaKids/Python1/wiki/Level-5:-Challenge-1#write-your-own-code)
 * [Copy the Code](https://github.com/CodaKids/Python1/wiki/Level-5:-Challenge-1#copy-the-code)
 
+On Line 2, _from init import *_, initializes the program (init). This includes code that sets up the file path for the images and text file, gets the fonts ready for this game, sets the window size, and loads the images. This statement allows you to use all the information in that file, for the rest of your program.
 
-On Lines 1-7,
+On Line 5, _def update(delta_time)_ updates each time a key is pressed or a button is clicked (these are called an events). This method will continuously check for these events while the game is running.
 
-On Lines 8-16, 
+On Line 6, _for event in pygame.event.get():_ starts a for loop that runs for every event in the pygame file.
 
-On Lines 17-22,
+On Line 7, there is the statement _if event.type == pygame.QUIT: _which checks if the player has clicked to close the game window. 
+
+On Line 8, if the if statement above is true, _the stop()_ method closes the game window.
+
+On Line 9, _elif key_down(event, " ") and (MY.grounded or MY.level_num > 3):_ checks three conditions. It checks if the spacebar has been pressed and if the player is on the  ground (_MY.grounded_) or if the current level is 4 or higher (_MY.level_num > 3_). 
+
+On Line 10, MY.player.velocity.y = -700 which allows Paul to use his jetpack to jump.
+
+On Line 11, the boolean _MY.grounded = False_ so that the program knows that Paul is no longer on the ground. This will effect the animations and Paul's velocity later on in the code.
+
+On Line 12, the method jetpack_up_animation() animates Paul's jetpack moving upward.
+
+On Lines 13-22,
 
 On Lines 23-27,
 
