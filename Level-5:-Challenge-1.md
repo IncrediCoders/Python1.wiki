@@ -12,7 +12,7 @@ I broke these instructions down into a few sections:
 
 On Line 2, _from init import *_, initializes the program (init). This includes code that sets up the file path for the images and text file, gets the fonts ready for this game, sets the window size, and loads the images. This statement allows you to use all the information in that file, for the rest of your program.
 
-On Line 5, you wrote code to set MY.timer equal to 45 seconds.
+On Line 5, you wrote code to set _MY.timer_ equal to 45 seconds.
 
 On Line 8, _def update(delta_time)_ updates each time a key is pressed or a button is clicked (these are called an events). This method will continuously check for these events while the game is running.
 
