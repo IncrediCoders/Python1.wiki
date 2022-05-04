@@ -50,7 +50,7 @@ For example, if a Python TechType attacks a Bash TechType, then you do 4 damage 
 
 If Python attacks Java, then you do 2 damage instead of 3 (because Java is resistant to the Python attack). 
 
-But if a Python attacks another Python, Scratch, or Small Basic, then you do the 3 damage. 
+But if a Python attacks another Python, Scratch, or Small Basic card, then you do the 3 damage. 
 
 ### Advanced Version
 
