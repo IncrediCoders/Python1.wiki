@@ -12,7 +12,7 @@ You'll need a dice, a coin, and each person will need to have ten objects, like 
 
 ### Basic Version
 
-In the basic version, you each get only one type of attack, the TechType Attack. Each player targets any other player and flips a coin. If it's heads, then you do three points of damage to the other player, and you take away three of the Health Points (the objects) from that player. If it's tails, then you don't do any damage. You take turns, going clockwise around the room, until only one person is left. You can have any number of players playing this game.
+In the basic version, you each get only one type of attack, the TechType Attack. Each player targets any other player and flips a coin. If it's heads, then you do three points of damage to the other player, and you take away three of the Health Points (the objects) from that player. If it's tails, then you don't do any damage. You take turns, going clockwise around the room, until only one person is left. (Remember that each player can target any one player they want, per turn.) You can have any number of players playing this game.
 
 Here are the steps to take to play the basic version of this game:
 
