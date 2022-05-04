@@ -2,7 +2,7 @@ Let's begin your first challenge for Level 3!
 
 You're going to add a score to the game, so you can try to get all the questions right. When the game ends, you'll display the score!
 
-To find the Level 3 Challenge 1 code template, open the **Level 3** folder, the **Challenges** folder, and then the **Challenge 1** folder. You should already have the files downloaded onto your computer (see [Load the IncrediCoders Files](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files)). Open the [ClassroomQuizChallenge1.py](https://github.com/CodaKids/Python1/blob/IncrediCoders/Level3/Challenges/Challenge1/ClassroomQuizChallenge1.py) file in Visual Studio Code to build the program by following along with my instructions below!
+To find the Level 3 Challenge 1 code template, open the **Level 3** folder, the **Challenges** folder, and then the **Challenge 1** folder. If you're using VS Code, you should already have the files downloaded onto your computer (see [Load the IncrediCoders Files](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files)). Open the [ClassroomQuizChallenge1.py](https://github.com/CodaKids/Python1/blob/IncrediCoders/Level3/Challenges/Challenge1/ClassroomQuizChallenge1.py) file in Visual Studio Code to build the program by following along with my instructions below!
 
 # Explaining the Code
 
