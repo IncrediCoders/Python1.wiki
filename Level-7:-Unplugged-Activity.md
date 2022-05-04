@@ -72,7 +72,7 @@ For your Coded Special Attack, you have four options:
 
 ## Printed-Out Cards
 
-Optionally, you can print out the cards, and use those! To print out the cards, you can find them in [Level 7's Assets folder](https://github.com/CodaKids/Python1/tree/IncrediCoders/Level7/Assets).
+Optionally, you can print out the cards, and use those! To print out the cards, you can find them in [Level 7's Assets folder](https://github.com/CodaKids/Python1/tree/IncrediCoders/Level7/Assets). You only need to print the front of the cards (with the characters on them). There are 14 cards. After you print out the cards, cut them out! If you print them out on thicker paper, they'll last a little longer.
 
 Here's how each version of the game would change...
 
