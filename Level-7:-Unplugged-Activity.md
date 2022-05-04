@@ -78,7 +78,7 @@ Here's how each version of the game would change...
 
 ### Basic Version
 
-It's the same! Pick your card when you start the game. You can randomly pick your card, or you can roll the dice and pick the cards based on the order of who had the highest roll.
+It's the same! Pick your card when you start the game. The players can randomly pick their cards, or they can roll the dice and pick the cards based on the order of who had the highest roll.
 
 Make sure you call each player by their card's name, while playing the game!
 
