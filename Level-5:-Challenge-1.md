@@ -1,6 +1,6 @@
 Let's begin your first challenge for Level 5!
 
-You are going to write code that will add a time limit for 45 seconds for each stage of the game.!
+You are going to write code that will add a time limit for 45 seconds for each stage of the game!
 
 To find the Level 5 Challenge 1 code template, open the **Level 5** folder, the **Challenges** folder, and then the **Challenge 1** folder. You should already have the files downloaded onto your computer (see [Load the IncrediCoders Files](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files)). Open the [CreeperChase_Challenge1.py](https://github.com/CodaKids/Python1/blob/IncrediCoders/Level5/Challenges/Challenge1/CreeperChase_Challenge1.py) file in Visual Studio Code to build the program by following along with my instructions below!
 
@@ -40,9 +40,23 @@ On Line 23, key presses are check again, this time to see if it is the right arr
 
 On Line 25, the code _MY.player.velocity.x = max(MY.player.velocity.x - PLAYER_ACCEL, -PLAYER_MAX_SPEED)_ sets Paul's velocity when he is moving to the right.
 
-On Lines 26-27,
+On Line 27, _MY.player.sprite = MY.paul_run_right_ is almost exactly like line 21, this time setting Paul's sprite to the running to the right animation.
 
-On Lines 28-42,
+On Line 28, we have an _else:_ statement, which is entered if no keys have been pressed.
+
+On Line 29, we check if Paul is currently on the ground with the _if MY.grounded:_ statement.
+
+On Line 31, _if MY.player.velocity.x > 0:_ checks if Paul is idle and facing the right while on the ground.
+
+On Line 32, the variable _MY.player.velocity.x_ is Paul's speed when he is moving to the right, it is set to _max(0, MY.player.velocity.x - PLAYER_DECEL)_ which means he is not moving at all.
+
+On Line 33, Paul's sprite is set to the right facing idle animation by making _MY.player.sprite_ equal to _MY.paul_idle_right_.
+
+On Line 34, which is just like line 31 but with a < rather than a >, we check if Paul is idle and facing the left.
+
+One Line 35, we set the velocity of Paul to be idle in a similar way as we did on line 32 but with some key changes. The variable _MY.player.velocity.x_ is the same, but this time is set equal to _min(0, MY.player.velocity.x + PLAYER_DECEL)_ instead. The key differences between this line and 32 is min rather than max is us, and _PLAYER_DECEL_ is added rather that subtracted.
+
+On Line 36, Paul's sprite, _MY.player.sprite_, is set facing the left and idle by equaling it to _MY.paul_idle_left_.
 
 On Lines 44-49,
 
