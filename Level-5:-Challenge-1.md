@@ -58,25 +58,25 @@ One Line 35, we set the velocity of Paul to be idle in a similar way as we did o
 
 On Line 36, Paul's sprite, _MY.player.sprite_, is set facing the left and idle by equaling it to _MY.paul_idle_left_.
 
-On Line 38,
+On Line 38, this _else:_ statement means Paul is falling and not yet on the ground.
 
-On Line 39,
+On Line 39, _if MY.player.velocity.x > 0:_ checks if Paul is facing the right, like Line 31 does.
 
-On Line 40,
+On Line 40, which is almost identical to line 32, _MY.player.velocity.x = max(0, MY.player.velocity.x - PLAYER_AIR_DECEL)_. The only difference between the two lines is that _PLAYER_AIR_DECEL_ is used rather than _PLAYER_DECEL_.
 
-On Line 41,
+On Line 41, _if MY.player.velocity.x < 0:_ checks if Paul is facing the right, like Line 34 does.
 
-On Line 42,
+On Line 42, is like 35, except it replaces _PLAYER_DECEL_ with _PLAYER_AIR_DECEL_, making the statement _MY.player.velocity.x = min(0, MY.player.velocity.x + PLAYER_AIR_DECEL)_.
 
-On Line 45,
+On Line 45, the _if not MY.grounded:_ statement is entered if Paul is not on the ground (so when he is jumping or flying).
 
-On Line 46,
+On Line 46, _if MY.player.velocity.x > 0:_ is used to check if Paul is facing right, exactly like it is on Lines 31 and 39.
 
-On Line 47,
+On Line 47, Paul's jetpack animation where he is facing the right is set by writing _MY.player.sprite = MY.paul_jetpack_right_.
 
-On Line 48,
+On Line 48, _elif MY.player.velocity.x < 0:_ sees if Paul is facing the left, like Lines 34 and 41 do.
 
-On Line 49,
+On Line 49, the animation for left hand jetpack movement is set with the statement _MY.player.sprite = MY.paul_jetpack_left_.
 
 On Line 52,
 
