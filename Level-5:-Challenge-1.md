@@ -58,7 +58,99 @@ One Line 35, we set the velocity of Paul to be idle in a similar way as we did o
 
 On Line 36, Paul's sprite, _MY.player.sprite_, is set facing the left and idle by equaling it to _MY.paul_idle_left_.
 
-On Lines 37-113
+On Line 38,
+
+On Line 39,
+
+On Line 40,
+
+On Line 41,
+
+On Line 42,
+
+On Line 45,
+
+On Line 46,
+
+On Line 47,
+
+On Line 48,
+
+On Line 49,
+
+On Line 52,
+
+On Line 55,
+
+On Line 56,
+
+On Line 57,
+
+On Line 58,
+
+On Line 59,
+
+On Line 60,
+
+On Line 61,
+
+On Line 62,
+
+On Line 63,
+
+On Line 66,
+
+On Line 69,
+
+On Line 70,
+
+On Line 71,
+
+On Line 72,
+
+On Line 73,
+
+On Line 74,
+
+On Line 75,
+
+On Line 76,
+
+On Line 77,
+
+On Line 78,
+
+On Line 79,
+
+On Line 81,
+
+On Line 82,
+
+On Line 83,
+
+On Line 84,
+
+On Line 85,
+
+On Line 86,
+
+On Line 87,
+
+On Line 88,
+
+On Line 89,
+
+On Line 92,
+
+On Line 95,
+
+On Line 96,
+
+On Line 99,
+
+On Line 110,
+
+On Line 113,
 
 On Line 116, _Manager.register(sys.modules[__name__])_ # The current file, registers the name of the current file and stores that in the manager module. This file runs the main game.
 
