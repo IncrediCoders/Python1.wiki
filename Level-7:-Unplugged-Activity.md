@@ -20,7 +20,7 @@ Here are the steps to take to play the basic version of this game:
 
 2. The first player starts and targets any other player to attack.
 
-3. The first player rolls the dice, to see if the attack was successful.
+3. The first player flips the coin, to see if the attack was successful. (Heads is successful, and tails misses the attack.)
 
 4. If the attack was successful, the player that was attacked will lose three Health Points. Remove three objects from that player.
 
