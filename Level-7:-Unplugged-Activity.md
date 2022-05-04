@@ -46,7 +46,7 @@ Then show the others your TechType (after everyone picked one). The TechTypes al
 | Java | Scratch | Python |
 | Bash | Python | Small Basic |
    
-For example, if a Python TechType attacks a Java TechType, then you do 4 damage instead of 3 (because Java is weak to a Python attack). 
+For example, if a Python TechType attacks a Bash TechType, then you do 4 damage instead of 3 (because Bash is weak to a Python attack). 
 
 If Python attacks Bash, then you do 2 damage instead of 3 (because Bash is resistant to the Python attack). 
 
