@@ -14,7 +14,7 @@ I prepared some questions to check what you learned!
 
 7. What does the code statement _`self.player1_ondeck.get_event(event)`_ do?
 
-8. What does the "self.flipping" if statement do?
+8. What does the _`self.flipping`_ if statement do?
 
 9. How much damage do you do to a card if you have a resistance to that card? 
 
