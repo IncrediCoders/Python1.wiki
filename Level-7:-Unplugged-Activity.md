@@ -70,6 +70,24 @@ For your Coded Special Attack, you have four options:
 
 * Opponent Flips Tails - If you get heads, your opponent (that you already picked) will automatically get tails on their next turn! 
 
+# Printed-Out Cards
+
+Optionally, you can print out the cards, and use those! To print out the cards, you can find them in [Level 7's Assets folder](https://github.com/CodaKids/Python1/tree/IncrediCoders/Level7/Assets).
+
+Here's how each version of the game would change...
+
+## Basic Version
+
+It's the same! Pick your card when you start the game. Make sure you call each player by their card's name, while playing the game!
+
+### Intermediate Version
+
+Instead of picking your TechType and writing it on a piece of paper, you're going to either:
+
+* Randomly pick an IncrediCards card. Roll the dice to see who goes first!
+* Place all the cards face up. Roll a dice to see who goes first. Each player can pick their card, based on the order of who had the highest roll.
+
+
 # Next Steps
 
 Next, you can take on the two extra challenges to add more features to the IncrediCards game and to learn more about programming in Python! 
