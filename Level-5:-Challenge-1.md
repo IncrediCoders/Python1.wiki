@@ -58,25 +58,15 @@ One Line 35, we set the velocity of Paul to be idle in a similar way as we did o
 
 On Line 36, Paul's sprite, _MY.player.sprite_, is set facing the left and idle by equaling it to _MY.paul_idle_left_.
 
-On Lines 44-49,
+On Lines 37-113
 
-On Lines 51-52,
+On Line 116, _Manager.register(sys.modules[__name__])_ # The current file, registers the name of the current file and stores that in the manager module. This file runs the main game.
 
-On Lines 54-63,
+On Line 117, _Manager.register(Lose)_ registers the game state when the player loses the game.
 
-On Lines 65-66,
+On Line 118, _Manager.register(Win)_ registers the game state when the player wins the game.
 
-On Lines 68-87,
-
-On Lines 88-89,
-
-On Lines 91-92,
-
-On Lines 94-96,
-
-On Lines 98-107
-
-On Lines 108-121
+On Line 121, Manager.run(SCREEN, WINDOW, BLUE, "CHALLENGE1"), runs the game, with "CHALLENGE1" as one of the parameters so that it knows which version to run.
 
 # 4. The Final Code
 
