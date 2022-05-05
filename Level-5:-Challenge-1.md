@@ -78,27 +78,27 @@ On Line 48, _elif MY.player.velocity.x < 0:_ sees if Paul is facing the left, li
 
 On Line 49, the animation for left hand jetpack movement is set with the statement _MY.player.sprite = MY.paul_jetpack_left_.
 
-On Line 52,
+On Line 52, the game's gravity is calculated and set using the statement _MY.player.velocity.y = min(MY.player.velocity.y + GRAVITY_ACCEL, PLAYER_TERMINAL_VEL)_. 
 
-On Line 55,
+On Line 55, there is the first statement that starts the block of code that checks for hazard collision. It is _for hazard in MY.hazards:_ which loops through all hazards in the level to see whether Paul has run into them.
 
-On Line 56,
+On Line 56, _if MY.player.collides_with(hazard):_ is the specific statement that checks if Paul has touched a hazard tile while moving through the level.
 
-On Line 57,
+On Line 57, if the if statement above is true, Paul's health will be reduced by 1. This is done by _MY.player_health -= 1_.
 
-On Line 58,
+On Line 58, checks to see if Paul's health has reached zero with the statement _if MY.player_health == 0:_.
 
-On Line 59,
+On Line 59, restarts the level with the method _restart_level(MY.level_num)_ if Paul's health has gone down to 0.
 
-On Line 60,
+On Line 60, the _else:_ block is entered if Paul's health is greater than 0 after running into a hazard tile.
 
-On Line 61,
+On Line 61, to show that Paul is hurt after running into a hazard tile, his pain animation is played with the code _MY.player.sprite = MY.paul_pain_right_.
 
-On Line 62,
+On Line 62, _MY.player.location = MY.player_start_position_ moves Paul back to the entrance portal of the current level to try the level again.
 
-On Line 63,
+On Line 63, Paul's velocity is reset with _MY.player.set_velocity(0, 0)_.
 
-On Line 66,
+On Line 66, the movement and animations of Paul are updated with the method _MY.player.update(delta_time)_ which uses delta_time as a parameter to keep all the updates in sync.
 
 On Line 69,
 
