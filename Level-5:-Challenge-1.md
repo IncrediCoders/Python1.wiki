@@ -122,13 +122,13 @@ On Line 78, Paul's speed while moving horizontally is set to 0 to stop him from 
 
 On Line 79, the boolean _touching_ is set equal to _True_ so that the game knows Paul has hit a wall.
 
-On Line 81,
+On Line 81, is just like Line 77 but with a different parameter, which is RIGHT instead of LEFT. _MY.player.snap_to_object_x(wall, RIGHT)_ then places Paul's sprite to the right of a wall when he runs into it.
 
-On Line 82,
+On Line 82, _MY.player.velocity.x = 0_ sets his horizontal movement speed to 0 so that he does not move through the wall that he just collided with.
 
-On Line 83,
+On Line 83, since Paul has now touched a wall, the boolean _touching_ is set _= True_ so that the game knows what' just happened.
 
-On Line 84,
+On Line 84, 
 
 On Line 85,
 
