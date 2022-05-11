@@ -138,41 +138,41 @@ On Line 87, like when Paul collides with any other wall, `touching = True` so th
 
 On Line 88, if the `touching` boolean is `False` it will enter the `if not touching:` code block.
 
-On Line 89, _MY.grounded = False_ is set if he has not collided with anything, meaning he is in the air and not touching the ground.
+On Line 89, `MY.grounded = False` is set if he has not collided with anything, meaning he is in the air and not touching the ground.
 
-On Line 92, you wrote code to make the timer count down. This is done by subracting delta_time _-= delta_time_ from _MY.timer_. The variable _delta_time_ is another word for milliseconds.
+On Line 92, you wrote code to make the timer count down. This is done by the subtraction `MY.timer -= delta_time`. The variable `delta_time` is another word for milliseconds.
 
-On Line 95, you will write code that checks if the timer has reached 0 and has run out. This is done with an if statement _if MY.timer <= 0:_.
+On Line 95, you will write code that checks if the timer has reached 0 and has run out. This is done with an if statement `if MY.timer <= 0:`.
 
-On Line 96, the function _change()_ is used, like later in the program on Line 110 when you show the Win screen. The difference with this one is that instead of using _2_ as the parameter, you will use _1_ to show the Lose screen.
+On Line 96, the function `change() `is used, like later in the program on Line 110 when you show the Win screen. The difference with this one is that instead of using `2` as the parameter, you will use `1` to show the Lose screen.
 
-On Line 99, _if MY.player.collides_with(MY.exit_portal):_ checks if Paul has collided with the exit portal to move to the next level or win the game.
+On Line 99, `if MY.player.collides_with(MY.exit_portal):` checks if Paul has collided with the exit portal to move to the next level or win the game.
 
-On Line 100, the if statement _if MY.level_num >= 1 and MY.level_num < 6:_ check if the current level is between 1 and 5. If the level is 1-5, then Paul will move to the next level.
+On Line 100, the if statement `if MY.level_num >= 1 and MY.level_num < 6:` check if the current level is between 1 and 5. If the level is 1-5, then Paul will move to the next level.
 
-On Line 102, To move to the next level, first the variable _MY.level_num_ is increased by one by setting it _= MY.level_num + 1_.
+On Line 102, To move to the next level, first the variable `MY.level_num` is increased by one by setting it `= MY.level_num + 1`.
 
-On Line 103, Then the level name is increased by one as well, by writing _level_name_as_string = 'Level' + str(MY.level_num)_.
+On Line 103, Then the level name is increased by one as well, by writing `level_name_as_string = 'Level' + str(MY.level_num)`.
 
-On Line 104, the variable _tilemap_, which is the layout of the level, is loaded by using the _read_file()_ function. This function has the file location as its parameter to load and read a file. In this case the parameter is _"Assets/" + level_name_as_string + ".txt"_.
+On Line 104, the variable `tilemap` is the layout of the level and is loaded by using the `read_file()` function. This function has the file location as its parameter to load and read a file. In this case the parameter is `"Assets/" + level_name_as_string + ".txt"`.
 
-On Line 105, the function _load_level(tilemap)_ takes the level information stored in _tilemap_ and updates the game to show this new level.
+On Line 105, the function `load_level(tilemap)` takes the level information stored in `tilemap` and updates the game to show this new level.
 
-On Line 107, you will write code that resets the timer to be at 45 seconds again. You do this by setting the variable _MY.timer = 45_.
+On Line 107, you will write code that resets the timer to be at 45 seconds again. You do this by setting the variable `MY.timer = 45`.
 
-On Line 108, if Paul is currently on the last level, number 6, and has collided with the exit portal he has won the game. We check the level number is 6 with the statement _elif MY.level_num == 6:_.
+On Line 108, if Paul is currently on the last level, number 6, and has collided with the exit portal he has won the game. We check the level number is 6 with the statement `elif MY.level_num == 6:`.
 
-On Line 110, shows the Win screen with the same function you used before on Line 96 to show the Lose screen. This time the parameter is 2, making the function _change(2)_.
+On Line 110, shows the Win screen with the same function you used before on Line 96 to show the Lose screen. This time the parameter is `2`, making the function `change(2)`.
 
-On Line 113, the function _update_level(delta_time)_ updates all the animations and other information about the level according to _delta_time_, which keeps all the animations on the level in sync.
+On Line 113, the function `update_level(delta_time)` updates all the animations and other information about the level according to `delta_time` which keeps all the animations on the level in sync.
 
-On Line 116, _Manager.register(sys.modules[__name__])_ # The current file, registers the name of the current file and stores that in the manager module. This file runs the main game.
+On Line 116, `Manager.register(sys.modules[__name__])` registers the name of the current file and stores that in the manager module. This file runs the main game.
 
-On Line 117, _Manager.register(Lose)_ registers the game state when the player loses the game.
+On Line 117, `Manager.register(Lose)` registers the game state when the player loses the game.
 
-On Line 118, _Manager.register(Win)_ registers the game state when the player wins the game.
+On Line 118, `Manager.register(Win)` registers the game state when the player wins the game.
 
-On Line 121, Manager.run(SCREEN, WINDOW, BLUE, "CHALLENGE1"), runs the game, with "CHALLENGE1" as one of the parameters so that it knows which version to run.
+On Line 121, `Manager.run(SCREEN, WINDOW, BLUE, "CHALLENGE1")` runs the game, with "CHALLENGE1" as one of the parameters so that it knows which version to run.
 
 # 4. The Final Code
 
