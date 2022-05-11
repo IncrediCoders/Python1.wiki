@@ -10,51 +10,51 @@ I broke these instructions down into a few sections:
 * [Write Your Own Code](https://github.com/CodaKids/Python1/wiki/Level-5:-Challenge-1#write-your-own-code)
 * [Copy the Code](https://github.com/CodaKids/Python1/wiki/Level-5:-Challenge-1#copy-the-code)
 
-On Line 2, _from init import *_, initializes the program (init). This includes code that sets up the file path for the images and text file, gets the fonts ready for this game, sets the window size, and loads the images. This statement allows you to use all the information in that file, for the rest of your program.
+On Line 2, `from init import *`, initializes the program (init). This includes code that sets up the file path for the images and text file, gets the fonts ready for this game, sets the window size, and loads the images. This statement allows you to use all the information in that file, for the rest of your program.
 
-On Line 5, you wrote code to set _MY.timer_ equal to 45 seconds.
+On Line 5, you wrote code to set `MY.timer` equal to 45 seconds.
 
-On Line 8, _def update(delta_time)_ updates each time a key is pressed or a button is clicked (these are called an events). This method will continuously check for these events while the game is running.
+On Line 8, `def update(delta_time)` updates each time a key is pressed or a button is clicked (these are called an events). This method will continuously check for these events while the game is running.
 
-On Line 9, _for event in pygame.event.get():_ starts a for loop that runs for every event in the pygame file.
+On Line 9, `for event in pygame.event.get():` starts a for loop that runs for every event in the pygame file.
 
-On Line 10, there is the statement _if event.type == pygame.QUIT:_ which checks if the player has clicked to close the game window. 
+On Line 10, there is the statement `if event.type == pygame.QUIT:` which checks if the player has clicked to close the game window. 
 
-On Line 11, if the if statement above is true, _the stop()_ method closes the game window.
+On Line 11, if the if statement above is true, the `stop()` method closes the game window.
 
-On Line 12, _elif key_down(event, " ") and (MY.grounded or MY.level_num > 3):_ checks three conditions. It checks if the spacebar has been pressed and if the player is on the  ground (_MY.grounded_) or if the current level is 4 or higher (_MY.level_num > 3_). 
+On Line 12, `elif key_down(event, " ") and (MY.grounded or MY.level_num > 3):` checks three conditions. It checks if the spacebar has been pressed and if the player is on the  ground (`MY.grounded`) or if the current level is 4 or higher (`MY.level_num > 3`). 
 
-On Line 13, _MY.player.velocity.y = -700_ which allows Paul to use his jetpack to jump.
+On Line 13, `MY.player.velocity.y = -700` which allows Paul to use his jetpack to jump.
 
-On Line 14, the boolean _MY.grounded = False_ so that the program knows that Paul is no longer on the ground. This will effect the animations and Paul's velocity later on in the code.
+On Line 14, the boolean `MY.grounded = False` so that the program knows that Paul is no longer on the ground. This will effect the animations and Paul's velocity later on in the code.
 
-On Line 15, the method _jetpack_up_animation()_ animates Paul's jetpack moving upward.
+On Line 15, the method `jetpack_up_animation()` animates Paul's jetpack moving upward.
 
-On Line 17, if _key_held_down(pygame.K_LEFT):_ checks if the left arrow key has been pressed.
+On Line 17, `if key_held_down(pygame.K_LEFT):` checks if the left arrow key has been pressed.
 
-On Line 19, the code _MY.player.velocity.x = max(MY.player.velocity.x - PLAYER_ACCEL, -PLAYER_MAX_SPEED)_ sets Paul's velocity when he is moving to the left.
+On Line 19, the code `MY.player.velocity.x = max(MY.player.velocity.x - PLAYER_ACCEL, -PLAYER_MAX_SPEED)` sets Paul's velocity when he is moving to the left.
 
-On Line 21, _MY.player.sprite = MY.paul_run_left_ sets Paul's sprite to the running to the left animation.
+On Line 21, `MY.player.sprite = MY.paul_run_left` sets Paul's sprite to the running to the left animation.
 
-On Line 23, key presses are check again, this time to see if it is the right arrow. _elif key_held_down(pygame.K_RIGHT):_ does this.
+On Line 23, key presses are check again, this time to see if it is the right arrow. The statment `elif key_held_down(pygame.K_RIGHT):` does this.
 
-On Line 25, the code _MY.player.velocity.x = max(MY.player.velocity.x - PLAYER_ACCEL, -PLAYER_MAX_SPEED)_ sets Paul's velocity when he is moving to the right.
+On Line 25, the code `MY.player.velocity.x = max(MY.player.velocity.x - PLAYER_ACCEL, -PLAYER_MAX_SPEED)` sets Paul's velocity when he is moving to the right.
 
-On Line 27, _MY.player.sprite = MY.paul_run_right_ is almost exactly like line 21, this time setting Paul's sprite to the running to the right animation.
+On Line 27, `MY.player.sprite = MY.paul_run_right` is almost exactly like line 21, this time setting Paul's sprite to the running to the right animation.
 
-On Line 28, we have an _else:_ statement, which is entered if no keys have been pressed.
+On Line 28, we have an `else:` statement, which is entered if no keys have been pressed.
 
-On Line 29, we check if Paul is currently on the ground with the _if MY.grounded:_ statement.
+On Line 29, we check if Paul is currently on the ground with the `if MY.grounded:` statement.
 
-On Line 31, _if MY.player.velocity.x > 0:_ checks if Paul is idle and facing the right while on the ground.
+On Line 31, `if MY.player.velocity.x > 0:` checks if Paul is idle and facing the right while on the ground.
 
-On Line 32, the variable _MY.player.velocity.x_ is Paul's speed when he is moving to the right, it is set to _max(0, MY.player.velocity.x - PLAYER_DECEL)_ which means he is not moving at all.
+On Line 32, the variable `MY.player.velocity.x` is Paul's speed when he is moving to the right, it is set to `max(0, MY.player.velocity.x - PLAYER_DECEL)` which means he is not moving at all.
 
-On Line 33, Paul's sprite is set to the right facing idle animation by making _MY.player.sprite_ equal to _MY.paul_idle_right_.
+On Line 33, Paul's sprite is set to the right facing idle animation by making `MY.player.sprite = MY.paul_idle_right`.
 
-On Line 34, which is just like line 31 but with a < rather than a >, we check if Paul is idle and facing the left.
+On Line 34, which is just like line 31 but with a `<` rather than a `>`, we check if Paul is idle and facing the left.
 
-One Line 35, we set the velocity of Paul to be idle in a similar way as we did on line 32 but with some key changes. The variable _MY.player.velocity.x_ is the same, but this time is set equal to _min(0, MY.player.velocity.x + PLAYER_DECEL)_ instead. The key differences between this line and 32 is min rather than max is us, and _PLAYER_DECEL_ is added rather that subtracted.
+One Line 35, we set the velocity of Paul to be idle in a similar way as we did on line 32 but with some key changes. The variable `MY.player.velocity.x` is the same, but this time is set equal to `min(0, MY.player.velocity.x + PLAYER_DECEL)` instead. The key differences between this line and 32 is min rather than max is us, and `PLAYER_DECEL` is added rather that subtracted.
 
 On Line 36, Paul's sprite, _MY.player.sprite_, is set facing the left and idle by equaling it to _MY.paul_idle_left_.
 
