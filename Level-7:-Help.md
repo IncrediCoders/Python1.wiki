@@ -237,7 +237,7 @@ On Line 51, the deck of cards is randomly shuffled using the **`random.shuffle(D
 
 Line 53 defines the **`PlayScreen()`** class, with the code, **`class PlayScreen(GameState):`**
 
-In Lines 55-66, we pass the **`self`** variable into our **`_init_()`** function, to set up (or initiate) the display with all the graphics on it.
+In Lines 55-66, we pass the **`self`** variable into our **`_init_()`** function, to set up (or initialize) the display with all the graphics on it.
 
 On Lines 68-85, this section is the start of the game, once all of the cards are labeled and in the deck list. In the book, we asked you to remove the hash tags at the beginning of Lines 69-85.
 
