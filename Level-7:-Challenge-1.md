@@ -6,11 +6,38 @@ To find the Level 7 Challenge 1 code template, open the Level 7 folder, the Chal
 
 # Explaining the Code
 
-On Line 1, 
+On Line 1, _`from init import *`_ imports code from the **init.py** file, which sets up the game and includes the features and functions that you'll use throughout this game. The asterisk specifies that we're importing everything from the file.
+
+Lines 4-23 create all the cards, including the primary variables for the cards. Then, we also create all the attributes for the cards... the names on the cards, the primary programming languages they use (we call these their "TechTypes"), the TechTypes that they are weak to, the TechTypes that they are strong/resistant to, their PNG file variables (such as _`annie_conda_img`_), and their TechType icon variables (such as _`icon_python`_). For example, on Line 4, we have the code, _`annie_conda = Card('Annie Conda', 'python', 'java', 'bash', annie_conda_img, icon_python)`_. Can you describe what content is in each variable?
+
+On Line 25, the code _`DECK = []`_ creates the _`DECK`_ list. A list is a variable that's an array. You can put a lot of information into the one list, like other variables, strings, numbers, etc. It's just like how you can use multiple drawers in one filing cabinet. Each drawer is like a spot in that list. Annie mentioned this to Paul back in Level 3. 
+
+And that's what we do in our code! Lines 28-47 append our variables into different spots in our _`DECK`_ list. For example, on Line 44, _`DECK.append(viralmuto)`_ appends all the attributes (back from Line 20) into the one spot in the _`DECK`_ list.
+
+On Line 49, _`random.shuffle(DECK)`_ shuffles the cards that are in the deck. This means that all the variables (the cards) that are in the _`DECK`_ list are arranged in a random order.
+
+On Line 51, you'll see the code, _`class PlayScreen(GameState):`_ The game's play screen is one of a few different game states, which are like modes or screens, that the player can move between. Other game states are the welcome screen and the game over screen.
+
+In Lines 53-64, we pass the _`self`_ variable into our _`_init_()`_ function, to set up (or initialize) the play screen, with all the graphics on it.
+
+On Line 66, we define the _`start()`_ function, with the code, _`def start(self, players):`_ Lines 67-69 set up the _`self.players`_, _`self.player1`_, and _`self.player2`_ variables, so that we can use them later in the game.
+
+On Line 71, we set the active player to be the attacker. This is based on the coin toss that the players see, before they pick their cards.
+
+On Line 72, we set the defender, which is the player who is going to be attacked for that turn.
+
+Next, you're going to update Lines 75-76. See the next section, "Write Your Own Code." Let's keep explaining the code for now.
+
+On Lines 78-79, we display the players' healthbars. This is what visually shows how much life the players have left.
+
+Next, you're going to update some more code, on Lines 82-83. See the next section, "Write Your Own Code," for some guidance.
+
+On Line 85, _`self.dialog_box = DialogBox((200,300), (X_CENTER-100, 50))`_ displays the dialog box in the middle of the screen, between the two players' cards. This is the box where the players will see the instructions and information about the game they're playing.
+
 
 # Write Your Own Code
 
-On Line 56
+On Line 74,
 
 
 
