@@ -56,87 +56,87 @@ On Line 34, which is just like line 31 but with a `<` rather than a `>`, we chec
 
 One Line 35, we set the velocity of Paul to be idle in a similar way as we did on line 32 but with some key changes. The variable `MY.player.velocity.x` is the same, but this time is set equal to `min(0, MY.player.velocity.x + PLAYER_DECEL)` instead. The key differences between this line and 32 is min rather than max is us, and `PLAYER_DECEL` is added rather that subtracted.
 
-On Line 36, Paul's sprite, _MY.player.sprite_, is set facing the left and idle by equaling it to _MY.paul_idle_left_.
+On Line 36, Paul's sprite, `MY.player.sprite`, is set facing the left and idle by equaling it to `MY.paul_idle_left`.
 
-On Line 38, this _else:_ statement means Paul is falling and not yet on the ground.
+On Line 38, this `else:` statement means Paul is falling and not yet on the ground.
 
-On Line 39, _if MY.player.velocity.x > 0:_ checks if Paul is facing the right, like Line 31 does.
+On Line 39, `if MY.player.velocity.x > 0:` checks if Paul is facing the right, like Line 31 does.
 
-On Line 40, which is almost identical to line 32, _MY.player.velocity.x = max(0, MY.player.velocity.x - PLAYER_AIR_DECEL)_. The only difference between the two lines is that _PLAYER_AIR_DECEL_ is used rather than _PLAYER_DECEL_.
+On Line 40, which is almost identical to line 32, `MY.player.velocity.x = max(0, MY.player.velocity.x - PLAYER_AIR_DECEL)`. The only difference between the two lines is that `PLAYER_AIR_DECEL` is used rather than `PLAYER_DECEL`.
 
-On Line 41, _if MY.player.velocity.x < 0:_ checks if Paul is facing the right, like Line 34 does.
+On Line 41, `if MY.player.velocity.x < 0:` checks if Paul is facing the right, like Line 34 does.
 
-On Line 42, is like 35, except it replaces _PLAYER_DECEL_ with _PLAYER_AIR_DECEL_, making the statement _MY.player.velocity.x = min(0, MY.player.velocity.x + PLAYER_AIR_DECEL)_.
+On Line 42, is like 35, except it replaces `PLAYER_DECEL` with `PLAYER_AIR_DECEL`, making the statement `MY.player.velocity.x = min(0, MY.player.velocity.x + PLAYER_AIR_DECEL)`.
 
-On Line 45, the _if not MY.grounded:_ statement is entered if Paul is not on the ground (so when he is jumping or flying).
+On Line 45, the `if not MY.grounded:` statement is entered if Paul is not on the ground (so when he is jumping or flying).
 
-On Line 46, _if MY.player.velocity.x > 0:_ is used to check if Paul is facing right, exactly like it is on Lines 31 and 39.
+On Line 46, `if MY.player.velocity.x > 0:` is used to check if Paul is facing right, exactly like it is on Lines 31 and 39.
 
-On Line 47, Paul's jetpack animation where he is facing the right is set by writing _MY.player.sprite = MY.paul_jetpack_right_.
+On Line 47, Paul's jetpack animation where he is facing the right is set by writing `MY.player.sprite = MY.paul_jetpack_right`.
 
-On Line 48, _elif MY.player.velocity.x < 0:_ sees if Paul is facing the left, like Lines 34 and 41 do.
+On Line 48, `elif MY.player.velocity.x < 0:` sees if Paul is facing the left, like Lines 34 and 41 do.
 
-On Line 49, the animation for left hand jetpack movement is set with the statement _MY.player.sprite = MY.paul_jetpack_left_.
+On Line 49, the animation for left hand jetpack movement is set with the statement `MY.player.sprite = MY.paul_jetpack_left`.
 
-On Line 52, the game's gravity is calculated and set using the statement _MY.player.velocity.y = min(MY.player.velocity.y + GRAVITY_ACCEL, PLAYER_TERMINAL_VEL)_. 
+On Line 52, the game's gravity is calculated and set using the statement `MY.player.velocity.y = min(MY.player.velocity.y + GRAVITY_ACCEL, PLAYER_TERMINAL_VEL)`. 
 
-On Line 55, there is the first statement that starts the block of code that checks for hazard collision. It is _for hazard in MY.hazards:_ which loops through all hazards in the level to see whether Paul has run into them.
+On Line 55, there is the first statement that starts the block of code that checks for hazard collision. It is `for hazard in MY.hazards:` which loops through all hazards in the level to see whether Paul has run into them.
 
-On Line 56, _if MY.player.collides_with(hazard):_ is the specific statement that checks if Paul has touched a hazard tile while moving through the level.
+On Line 56, `if MY.player.collides_with(hazard):` is the specific statement that checks if Paul has touched a hazard tile while moving through the level.
 
-On Line 57, if the if statement above is true, Paul's health will be reduced by 1. This is done by _MY.player_health -= 1_.
+On Line 57, if the if statement above is true, Paul's health will be reduced by 1. This is done by `MY.player_health -= 1`.
 
-On Line 58, checks to see if Paul's health has reached zero with the statement _if MY.player_health == 0:_.
+On Line 58, checks to see if Paul's health has reached zero with the statement `if MY.player_health == 0:`.
 
-On Line 59, restarts the level with the method _restart_level(MY.level_num)_ if Paul's health has gone down to 0.
+On Line 59, restarts the level with the method `restart_level(MY.level_num)` if Paul's health has gone down to 0.
 
-On Line 60, the _else:_ block is entered if Paul's health is greater than 0 after running into a hazard tile.
+On Line 60, the `else:` block is entered if Paul's health is greater than 0 after running into a hazard tile.
 
-On Line 61, to show that Paul is hurt after running into a hazard tile, his pain animation is played with the code _MY.player.sprite = MY.paul_pain_right_.
+On Line 61, to show that Paul is hurt after running into a hazard tile, his pain animation is played with the code `MY.player.sprite = MY.paul_pain_right`.
 
-On Line 62, _MY.player.location = MY.player_start_position_ moves Paul back to the entrance portal of the current level to try the level again.
+On Line 62, `MY.player.location = MY.player_start_position` moves Paul back to the entrance portal of the current level to try the level again.
 
-On Line 63, Paul's velocity is reset with _MY.player.set_velocity(0, 0)_.
+On Line 63, Paul's velocity is reset with `MY.player.set_velocity(0, 0)`.
 
-On Line 66, the movement and animations of Paul are updated with the method _MY.player.update(delta_time)_ which uses delta_time as a parameter to keep all the updates in sync.
+On Line 66, the movement and animations of Paul are updated with the method `MY.player.update(delta_time)` which uses `delta_time` as a parameter to keep all the updates in sync.
 
-On Line 69, the boolean _touching_ is set _= False_ before checking for wall collisions. Later on, if Paul does collided with a wall, this boolean will be set to True.
+On Line 69, the boolean `touching = False ` before checking for wall collisions. Later on, if Paul does collided with a wall, this boolean will be set to True.
 
-On Line 70, _for wall in MY.walls:_ is a loop that checks each wall in the current level.
+On Line 70, `for wall in MY.walls: `is a loop that checks each wall in the current level.
 
-On Line 71, if a player collides with any wall, it is caught by the statement _if MY.player.collides_with(wall):_.
+On Line 71, if a player collides with any wall, it is caught by the statement `if MY.player.collides_with(wall):`.
 
-On Line 72, _if MY.player.collision[DOWN]:_ checks to see if Paul is moving downward when he collided with the wall. If he has, Line 73-75 will run.
+On Line 72, `if MY.player.collision[DOWN]:` checks to see if Paul is moving downward when he collided with the wall. If he has, Line 73-75 will run.
 
-On Line 73, the _.snap_to_object_y(wall, DOWN)_ method is used on _MY.player_, which makes Paul land on the floor.
+On Line 73, the `snap_to_object_y(wall, DOWN)` method is used on `MY.player`, which makes Paul land on the floor.
 
-On Line 74, Paul's vertical speed (_MY.player.velocity.y_) is then set _= 0_ to stop him from falling further.
+On Line 74, Paul's vertical speed `MY.player.velocity.y = 0` to stop him from falling further.
 
-On Line 75, to note than Paul is now on the ground and touching a tile, two corresponding booleans are set to true. This makes the statement _MY.grounded = touching = True_.
+On Line 75, to note than Paul is now on the ground and touching a tile, two corresponding booleans are set to true. This makes the statement `MY.grounded = touching = True`.
 
-On Line 76, _if MY.player.collision[LEFT]:_ checks if Paul has hit a wall on the left.
+On Line 76, `if MY.player.collision[LEFT]:` checks if Paul has hit a wall on the left.
 
-On Line 77, _MY.player.snap_to_object_x(wall, LEFT)_ put's Paul's sprite to the left of the wall he hit.
+On Line 77, `MY.player.snap_to_object_x(wall, LEFT)` put's Paul's sprite to the left of the wall he hit.
 
-On Line 78, Paul's speed while moving horizontally is set to 0 to stop him from moving through the wall with the code _MY.player.velocity.x = 0_.
+On Line 78, Paul's speed while moving horizontally is set to 0 to stop him from moving through the wall with the code `MY.player.velocity.x = 0`.
 
-On Line 79, the boolean _touching_ is set equal to _True_ so that the game knows Paul has hit a wall.
+On Line 79, the boolean `touching = True` so that the game knows Paul has hit a wall.
 
-On Line 81, is just like Line 77 but with a different parameter, which is RIGHT instead of LEFT. _MY.player.snap_to_object_x(wall, RIGHT)_ then places Paul's sprite to the right of a wall when he runs into it.
+On Line 81, is just like Line 77 but with a different parameter, which is `RIGHT` instead of `LEFT`. `MY.player.snap_to_object_x(wall, RIGHT)` places Paul's sprite to the right of a wall when he runs into it.
 
-On Line 82, _MY.player.velocity.x = 0_ sets his horizontal movement speed to 0 so that he does not move through the wall that he just collided with.
+On Line 82, `MY.player.velocity.x = 0` sets his horizontal movement speed to 0 so that he does not move through the wall that he just collided with.
 
-On Line 83, since Paul has now touched a wall, the boolean _touching_ is set _= True_ so that the game knows what' just happened.
+On Line 83, since Paul has now touched a wall, the boolean `touching = True` so that the game knows what' just happened.
 
-On Line 84, _if MY.player.collision[UP]:_ checks if Paul has hit a tile above him. 
+On Line 84, `if MY.player.collision[UP]:` checks if Paul has hit a tile above him. 
 
-On Line 85, like with the other collisions, it Paul has hit the wall above the function _MY.player.snap_to_object_y(wall, UP)_ is used to snap him into place on the ceiling.
+On Line 85, like with the other collisions, it Paul has hit the wall above the function `MY.player.snap_to_object_y(wall, UP)` is used to snap him into place on the ceiling.
 
-On Line 86, _MY.player.velocity.y = 0_ makes sure Paul is no longer moving and doesn't go through the wall above him.
+On Line 86, `MY.player.velocity.y = 0` makes sure Paul is no longer moving and doesn't go through the wall above him.
 
-On Line 87, like when Paul collides with any other wall, _touching = True_ so that the program can handle his movement and animations accordingly.
+On Line 87, like when Paul collides with any other wall, `touching = True` so that the program can handle his movement and animations accordingly.
 
-On Line 88, if the _touching_ boolean is false it will enter the _if not touching:_ code block.
+On Line 88, if the `touching` boolean is `False` it will enter the `if not touching:` code block.
 
 On Line 89, _MY.grounded = False_ is set if he has not collided with anything, meaning he is in the air and not touching the ground.
 
