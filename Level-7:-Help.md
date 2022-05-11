@@ -71,7 +71,7 @@ Let's start with some definitions so that you know what all the words mean. Thes
 
 7. **`.append()`**: This is the function (or method) that adds something to a list. For example, on Line 29, _`DECK.append(annie_conda)`_ adds what is in the variable _`annie_conda`_ into the _`DECK`_ list. We use this to deal out the cards to the players.
 
-8. **`random.shuffle(DECK)`**: This is a function that shuffles the cards that are in the deck. This means that all the variables (the cards) that are in the _`DECK`_ list are arranged in a random order.
+8. **`random.shuffle(DECK)`**: On Line 51, this is a function that shuffles the cards that are in the deck. This means that all the variables (the cards) that are in the _`DECK`_ list are arranged in a random order.
  
 9. **`PlayScreen(GameState)`**: On Line 53, the game's play screen is one of a few different game states that are like modes or screens that the player can move between. Other game states are the welcome screen and the game over screen.
 
