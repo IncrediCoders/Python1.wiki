@@ -11,7 +11,7 @@ Follow these steps to download the programs and try them out:
 > **NOTE:** For Windows, you may see a warning and have to click the option "Keep" and then "Keep anyway", in order to begin downloading the file.
 
 > **NOTE:** For Mac, you may see a warning like
-> "TurtleMap_Solution cannot be opened because it is from an unidentified developer."
+> "TurtleMap_Solution cannot be opened because it is from an unidentified developer." Follow these steps:
 > 1. In your MacOS **System Preferences** window, open **Security & Privacy**, and make sure you're in the **General** tab. At the bottom of the screen, under **Allow apps downloaded from:**, select **Anywhere**. If you don't see this option, proceed to step 2.
 > 2. If there is no such choice in your current MacOS version, you can open the Mac Terminal and change the setting with this command:
 > `sudo spctl --master-disable`
