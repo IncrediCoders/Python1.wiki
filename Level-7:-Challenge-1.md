@@ -26,18 +26,41 @@ On Line 71, we set the active player to be the attacker. This is based on the co
 
 On Line 72, we set the defender, which is the player who is going to be attacked for that turn.
 
-Next, you're going to update Lines 75-76. See the next section, "Write Your Own Code." Let's keep explaining the code for now.
+**NEW CODE:** Next, you're going to update Lines 75-76. See the next section, "Write Your Own Code." Let's keep explaining the code for now.
 
 On Lines 78-79, we display the players' healthbars. This is what visually shows how much life the players have left.
 
-Next, you're going to update some more code, on Lines 82-83. See the next section, "Write Your Own Code," for some guidance.
+**NEW CODE:** Next, you're going to update some more code, on Lines 82-83. See the next section, "Write Your Own Code," for some guidance.
 
 On Line 85, _`self.dialog_box = DialogBox((200,300), (X_CENTER-100, 50))`_ displays the dialog box in the middle of the screen, between the two players' cards. This is the box where the players will see the instructions and information about the game they're playing.
 
+On Lines 87-92, you define the _`get_event()`_ function. It checks if the currently active player clicks the TechType Attack button or any of the On Deck cards.
+
+On Lines 94-97, you define the _`button_action()`_ function. This function flips the coin when the active player clicks the TechType Attack button.
+
+On Lines 99-152, you define the _`update()`_ function. This is the main function of the game. It updates the graphics on the screen, transitions between the players' turns, and it displays the messages that describe the results of each turn. 
+
+Lines 150 check if there's a winner yet (if one of the players ran out of cards). Line 151 then assigns the winner, using the code _`winner.set_as_winner()`_. Line 152 (_`self.done = True`_) tells the play screen that there's a winner, and it needs to go to the victory screen.
+
+Lines 154-156 define the _`flip_coin()`_ function. It randomly determines which side is up.
+
+Lines 169-177 define the _`check_game_end()`_ function. It checks the status of both players. If one player survives, then we end the game (see Line 177).
+
+Lines 179-196 define the _`draw()`_ function. It updates all of the graphics on the screen, for each new round.
+
+On Lines 198-205, _`states = {}`_ declares a collection of states, or different screens that are needed for the game. This is also called a state machine, which provides the overall structure for the game logic. That includes any different modes or screens. It's a logical structure for your game code, where you don't need to put all your code into a loop to run the game.
+
+Line 199 enters the _`TitleScreen()`_ into the state machine, which is the screen you see when you start the game. Line 200 adds in _`GetNameScreen()`_, which is the screen where you enter in the names of the two players. Line 201 adds in the _`CoinFlipScreen()`_, which is where you flip a coin to see who goes first.
+
+**NEW CODE:** On Line 202, the code comment says, "_`#TODO: Add a second argument (boolean True) to the ChooseHandScreen parameters`_". You're going to update the code on Line 203. See the next section, "Write Your Own Code," for some guidance.
+
+Currently, Line 203 adds in _`ChooseHandScreen(DECK)`_, which is where you pick the card that you want to start with. Line 204 adds in PlayScreen(), which is the main game screen. And, finally, Line 205 adds in VictoryScreen(), which is the screen you go to when the game is over.
+
+Line 208 is _`game = GameRunner(SCREEN, states, "Title")`_. It's the line that actually starts the game runner. Everything up to this line was all the setup, but the code starts running with this line.
 
 # Write Your Own Code
 
-On Line 74,
+On Line 74, 
 
 
 
