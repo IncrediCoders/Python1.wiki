@@ -10,8 +10,8 @@ If you plan to use the Replit online editor, follow these quick steps to get sta
 
 If you plan to use Visual Studio Code, you should make sure you have completed these two steps:
 
-1. [Install Visual Studio Code, Python, and Pygame](https://github.com/CodaKids/Python1/wiki/IncrediCoders:-Install-Visual-Studio-Code,-Python,-and-Pygame).
-2. [Load the IncrediCoders files into Visual Studio Code](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files).
+1. [Install Visual Studio Code, Python, and Pygame](https://github.com/CodaKids/Python1/wiki/IncrediCoders:-Install-Visual-Studio-Code,-Python,-and-Pygame)
+2. [Load the IncrediCoders files into Visual Studio Code](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files)
 
 Here are some additional Visual Studio Code resources for you to check out:
 
@@ -22,4 +22,22 @@ Here are some additional Visual Studio Code resources for you to check out:
 
 Try out the games before you build them:
 
-* [Try the IncrediCoders Games](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games).
+* [Try the IncrediCoders Games](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games)
+
+# Next Steps
+
+Once you're all set up, it's time to head back to the level you're on, to continue your programming journey:
+
+1. [Level 1 - Turtle Map](https://github.com/CodaKids/Python1/wiki/Level-1:-Turtle-Map:-All-Online-Resources)
+
+2. [Level 2 - Class Introductions](https://github.com/CodaKids/Python1/wiki/Level-2:-Class-Introductions:-All-Online-Resources)
+
+3. [Level 3 - Classmate Quiz](https://github.com/CodaKids/Python1/wiki/Level-3:-Classroom-Quiz:-All-Online-Resources)
+
+4. [Level 4 - Space Wars](https://github.com/CodaKids/Python1/wiki/Level-4:-Space-Wars:-All-Online-Resources)
+
+5. [Level 5 - Creeper Chase](https://github.com/CodaKids/Python1/wiki/Level-5:-CreeperChase:-All-Online-Resources)
+
+6. [Level 6 - Boss Battle](https://github.com/CodaKids/Python1/wiki/Level-6:-Boss-Battle:-All-Online-Resources)
+
+7. [Level 7 - IncrediCards](https://github.com/CodaKids/Python1/wiki/Level-7:-IncrediCards:-All-Online-Resources)
