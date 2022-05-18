@@ -4,7 +4,7 @@ Welcome to the Online Resources for our book, "IncrediCoders: Python Adventures:
 
 I'm Grafika Turtle, and I'll be your guide through this online content! If you're wondering why we made the book, and why IncrediCoders Academy exists, see [What's the Big Idea?](https://github.com/CodaKids/Python1/wiki/What's-the-Big-Idea%3F) - Why we do what we do.
 
-Before we help you out with each Level of the book, start with these important steps:
+Before we help you out with each Level of the book, start with these steps:
 
 * [Set up the files](https://github.com/CodaKids/Python1/wiki/Set-up-the-files)
 * [Try the IncrediCoders Games](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games)
