@@ -18,10 +18,9 @@ You're going to build this IncrediCards game (if you haven't already).
 
 But first you can run the program to see what the finished program looks like, before you build it (or while you're building it). You can see the full instructions on how to download and run the program at [Try the IncrediCoders Games](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games).
 
-Here are the downloads to run the Level 7 game - IncrediCards:
+Here is the download to run the Level 7 game - IncrediCards:
 
-* [IncrediCards for Windows](https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21118&authkey=AE3dq4Op2DCBxWs)
-* [IncrediCards for Mac](https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21116&authkey=AHzWO8xlVkFwqgA)
+* [IncrediCards for Windows](https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21142&authkey=APSa9GwZ7VnF2fM)
 
 # 2. Glossary of Terms
 
