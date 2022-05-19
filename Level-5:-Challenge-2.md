@@ -96,7 +96,13 @@ On Line 59, `MY.player.location = MY.player_start_position` moves Paul back to t
 
 On Line 60, Paul's velocity is reset with `MY.player.set_velocity(0, 0)`.
 
-## Lines 63-66 batteries instructions here
+On Line 63, you began the for loop `for battery in MY.batteries:` that will go through the list of the level's batteries to check if Paul has collided with one. Batteries increase Paul's health points. 
+
+On Line 64, the statement `if MY.player.collides_with(battery):` is what checks if Paul has hit one of the floating batteries.
+
+On Line 65, if Paul has hit a battery `MY.batteries.remove(battery)` removes the one he hit from the battery list.
+
+On Line 66, `MY.player_health += 1` will increase Paul's health points by one.
 
 On Line 69, the movement and animations of Paul are updated with the method `MY.player.update(delta_time)` which uses `delta_time` as a parameter to keep all the updates in sync.
 
