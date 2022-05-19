@@ -56,8 +56,6 @@ One Line 32, we set the velocity of Paul to be idle in a similar way as we did o
 
 On Line 33, Paul's sprite, `MY.player.sprite`, is set facing the left and idle by equaling it to `MY.paul_idle_left`.
 
-
-WIP****
 On Line 35, this `else:` statement means Paul is falling and not yet on the ground.
 
 On Line 36, `if MY.player.velocity.x > 0:` checks if Paul is facing the right.
@@ -92,33 +90,35 @@ On Line 56, restarts the level with the method `restart_level(MY.level_num)` if 
 
 On Line 57 the `else:` block is entered if Paul's health is greater than 0 after running into a hazard tile.
 
-STOPPED HERE ***
+On Line 58, to show that Paul is hurt after running into a hazard tile, his pain animation is played with the code `MY.player.sprite = MY.paul_pain_right`.
 
-On Line 61, to show that Paul is hurt after running into a hazard tile, his pain animation is played with the code `MY.player.sprite = MY.paul_pain_right`.
+On Line 59, `MY.player.location = MY.player_start_position` moves Paul back to the entrance portal of the current level to try the level again.
 
-On Line 62, `MY.player.location = MY.player_start_position` moves Paul back to the entrance portal of the current level to try the level again.
+On Line 60, Paul's velocity is reset with `MY.player.set_velocity(0, 0)`.
 
-On Line 63, Paul's velocity is reset with `MY.player.set_velocity(0, 0)`.
+## Lines 63-66 batteries instructions here
 
-On Line 66, the movement and animations of Paul are updated with the method `MY.player.update(delta_time)` which uses `delta_time` as a parameter to keep all the updates in sync.
+On Line 69, the movement and animations of Paul are updated with the method `MY.player.update(delta_time)` which uses `delta_time` as a parameter to keep all the updates in sync.
 
-On Line 69, the boolean `touching = False ` before checking for wall collisions. Later on, if Paul does collided with a wall, this boolean will be set to True.
+On Line 72, the boolean `touching = False ` before checking for wall collisions. Later on, if Paul does collided with a wall, this boolean will be set to True.
 
-On Line 70, `for wall in MY.walls: `is a loop that checks each wall in the current level.
+On Line 73, `for wall in MY.walls: `is a loop that checks each wall in the current level.
 
-On Line 71, if a player collides with any wall, it is caught by the statement `if MY.player.collides_with(wall):`.
+On Line 74, if a player collides with any wall, it is caught by the statement `if MY.player.collides_with(wall):`.
 
-On Line 72, `if MY.player.collision[DOWN]:` checks to see if Paul is moving downward when he collided with the wall. If he has, Line 73-75 will run.
+On Line 75, `if MY.player.collision[DOWN]:` checks to see if Paul is moving downward when he collided with the wall. If he has, Line 73-75 will run.
 
-On Line 73, the `snap_to_object_y(wall, DOWN)` method is used on `MY.player`, which makes Paul land on the floor.
+On Line 76, the `snap_to_object_y(wall, DOWN)` method is used on `MY.player`, which makes Paul land on the floor.
 
-On Line 74, Paul's vertical speed `MY.player.velocity.y = 0` to stop him from falling further.
+On Line 77, Paul's vertical speed `MY.player.velocity.y = 0` to stop him from falling further.
 
-On Line 75, to note than Paul is now on the ground and touching a tile, two corresponding booleans are set to true. This makes the statement `MY.grounded = touching = True`.
+On Line 78, to note than Paul is now on the ground and touching a tile, two corresponding booleans are set to true. This makes the statement `MY.grounded = touching = True`.
 
-On Line 76, `if MY.player.collision[LEFT]:` checks if Paul has hit a wall on the left.
+On Line 79, `if MY.player.collision[LEFT]:` checks if Paul has hit a wall on the left.
 
-On Line 77, `MY.player.snap_to_object_x(wall, LEFT)` put's Paul's sprite to the left of the wall he hit.
+On Line 80, `MY.player.snap_to_object_x(wall, LEFT)` put's Paul's sprite to the left of the wall he hit.
+
+## STOPPED HERE
 
 On Line 78, Paul's speed while moving horizontally is set to 0 to stop him from moving through the wall with the code `MY.player.velocity.x = 0`.
 
