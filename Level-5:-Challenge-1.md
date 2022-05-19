@@ -174,7 +174,7 @@ On Line 117, `Manager.register(Lose)` registers the game state when the player l
 
 On Line 118, `Manager.register(Win)` registers the game state when the player wins the game.
 
-On Line 121, `Manager.run(SCREEN, WINDOW, BLUE, "CHALLENGE1")` runs the game, with "CHALLENGE1" as one of the parameters so that it knows which version to run.
+On Line 121, `Manager.run(SCREEN, WINDOW, BLUE, "CHALLENGE1")` runs the game, with "CHALLENGE1" as one of the parameters so that it knows which challenge of Level 5 to run.
 
 # 4. The Final Code
 
