@@ -172,4 +172,39 @@ On Line 111, `Manager.register(Lose)` registers the game state when the player l
 
 On Line 112, `Manager.register(Win)` registers the game state when the player wins the game.
 
-On Line 115, `Manager.run(SCREEN, WINDOW, BLUE, "CHALLENGE2")` runs the game, with "CHALLENGE2" as one of the parameters so that it knows which challenge of Lebel 5 to run.
+On Line 115, `Manager.run(SCREEN, WINDOW, BLUE, "CHALLENGE2")` runs the game, with "CHALLENGE2" as one of the parameters so that it knows which challenge of Level 5 to run.
+
+# The Final Code
+
+I included a solution file for Level 5: Creeper Chase Challenge 2. This file has all the code filled in, so if you run into any issues with your code (for example, it doesn't compile/run, or something isn't working correctly in your program), then you can take a look at the final code file to see what you did differently:
+
+* [Creeper Chase Solution file](https://github.com/CodaKids/Python1/blob/IncrediCoders/Solutions/Level5/CreeperChase_Challenge2_Solution.py)
+ 
+> **IMPORTANT:** Please don't cheat yourself! Finish the game first!
+
+
+# Next Steps
+
+Next, you can take on the other challenge to chase the Creeper and learn more! When you're done, you can move on to Level 6, the Boss Battle!
+
+## Take the other Challenge!
+
+**[Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-5:-Challenge-1):** In this challenge, you are going to write code that will add a time limit for 45 seconds for each stage of the game.
+
+## More Level 5 Resources
+
+* **[Level 5: Unplugged Activity](https://github.com/CodaKids/Python1/wiki/Level-5:-Unplugged-Activity)** - I wrote this page with more details than what you saw in the book. In this game,
+
+* **[Level 5: Rewards](https://github.com/CodaKids/Python1/wiki/Level-5:-Rewards)** - If you completed the Creeper Chase program that we talked about, then I set up this page to act as a reward. You can see some illustrations of me and learn more about who I am! You'll also find the **WHAT **Award digital download, to show off your accomplishment!
+
+* **[Level 5: Creeper Chase: All Online Articles](https://github.com/CodaKids/Python1/wiki/Level-5:-Creeper-Chase:-All-Online-Resources)** - Return back to the main Level 5 page, with all our online resources!
+
+## Level 6
+
+After you're completely done with Level 5 (did you do the challenges?), then it's time to move on to Level 6! While you read through Level 6 in your book, you can check out the resources from Paul Python, as he teaches you how to build the Boss Battle program:
+
+* [Level 6: Boss Battle - All Online Resources](https://github.com/CodaKids/Python1/wiki/Level-6:-Boss-Battle:-All-Online-Resources)
+
+I hope you had fun learning about the Creeper Chase!
+
+-- 
