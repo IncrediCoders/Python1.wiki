@@ -8,7 +8,6 @@ I broke these instructions down into a few sections:
 
 * [Explaining the Code](https://github.com/CodaKids/Python1/wiki/Level-5:-Challenge-2#explaining-the-code)
 * [Write Your Own Code](https://github.com/CodaKids/Python1/wiki/Level-5:-Challenge-2#write-your-own-code)
-* [Copy the Code](https://github.com/CodaKids/Python1/wiki/Level-5:-Challenge-2#copy-the-code)
 
 # Explaining the Code
 
