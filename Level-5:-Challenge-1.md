@@ -10,9 +10,11 @@ I broke these instructions down into a few sections:
 * [Write Your Own Code](https://github.com/CodaKids/Python1/wiki/Level-5:-Challenge-1#write-your-own-code)
 * [Copy the Code](https://github.com/CodaKids/Python1/wiki/Level-5:-Challenge-1#copy-the-code)
 
+# Explaining the Code
+
 On Line 2, `from init import *`, initializes the program (init). This includes code that sets up the file path for the images and text file, gets the fonts ready for this game, sets the window size, and loads the images. This statement allows you to use all the information in that file, for the rest of your program.
 
-On Line 5, you wrote code to set `MY.timer` equal to 45 seconds.
+**NEW CODE:** On Line 5, you are going to write your own code to set the timer for 45 seconds. See the next section, "Write Your Own Code", for guidance. 
 
 On Line 8, `def update(delta_time)` updates each time a key is pressed or a button is clicked (these are called an events). This method will continuously check for these events while the game is running.
 
@@ -142,11 +144,11 @@ On Line 88, if the `touching` boolean is `False` it will enter the `if not touch
 
 On Line 89, `MY.grounded = False` is set if he has not collided with anything, meaning he is in the air and not touching the ground.
 
-On Line 92, you wrote code to make the timer count down. This is done by the subtraction `MY.timer -= delta_time`. The variable `delta_time` is another word for milliseconds.
+**NEW CODE:** On Line 92, you will write code to make the timer count down. See the next section, "Write Your Own Code," for some guidance.
 
-On Line 95, you will write code that checks if the timer has reached 0 and has run out. This is done with an if statement `if MY.timer <= 0:`.
+**NEW CODE:** On Line 95, you will write code that checks if the timer has reached 0 and has run out. See the next section, "Write Your Own Code," for some guidance.
 
-On Line 96, the function `change() `is used, like later in the program on Line 110 when you show the Win screen. The difference with this one is that instead of using `2` as the parameter, you will use `1` to show the Lose screen.
+**NEW CODE:** On Line 96, you will show the lose screen if the timer has run out. See the next section, "Write Your Own Code," for some guidance.
 
 On Line 99, `if MY.player.collides_with(MY.exit_portal):` checks if Paul has collided with the exit portal to move to the next level or win the game.
 
@@ -160,7 +162,7 @@ On Line 104, the variable `tilemap` is the layout of the level and is loaded by 
 
 On Line 105, the function `load_level(tilemap)` takes the level information stored in `tilemap` and updates the game to show this new level.
 
-On Line 107, you will write code that resets the timer to be at 45 seconds again. You do this by setting the variable `MY.timer = 45`.
+**NEW CODE:** On Line 107, you will write code that resets the timer to be at 45 seconds again. See the next section, "Write Your Own Code," for some guidance.
 
 On Line 108, if Paul is currently on the last level, number 6, and has collided with the exit portal he has won the game. We check the level number is 6 with the statement `elif MY.level_num == 6:`.
 
@@ -176,7 +178,18 @@ On Line 118, `Manager.register(Win)` registers the game state when the player wi
 
 On Line 121, `Manager.run(SCREEN, WINDOW, BLUE, "CHALLENGE1")` runs the game, with "CHALLENGE1" as one of the parameters so that it knows which challenge of Level 5 to run.
 
-# 4. The Final Code
+# Write Your Own Code
+
+On Line 5, you are going to make the timer last 45 seconds. The timer variable is MY.timer and you will make it equal to 45.
+
+On Line 92, you wrote code to make the timer count down. This is done by the subtraction `MY.timer -= delta_time`. The variable `delta_time` is another word for milliseconds.
+
+On Line 95, you will write code that checks if the timer has reached 0 and has run out. This is done with an if statement `if MY.timer <= 0:`.
+
+On Line 96, the function `change() `is used, like later in the program on Line 110 when you show the Win screen. The difference with this one is that instead of using `2` as the parameter, you will use `1` to show the Lose screen.
+
+On Line 107, you will write code that resets the timer to be at 45 seconds again. You do this by setting the variable `MY.timer = 45`.
+# The Final Code
 
 I included a solution file for Level 5: Creeper Chase. This file has all the code filled in, so if you run into any issues with your code (for example, it doesn't compile/run, or something isn't working correctly in your program), then you can take a look at the final code file to see what you did differently:
 
