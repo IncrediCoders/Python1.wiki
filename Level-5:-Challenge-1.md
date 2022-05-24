@@ -179,15 +179,15 @@ On Line 121, `Manager.run(SCREEN, WINDOW, BLUE, "CHALLENGE1")` runs the game, wi
 
 # Write Your Own Code
 
-On Line 5, you are going to make the timer last 45 seconds. The timer variable is MY.timer and you will make it equal to 45.
+On Line 5, you are going to make the timer last 45 seconds. The timer variable is `MY.timer` and you will make it equal to 45.
 
-On Line 92, you wrote code to make the timer count down. This is done by the subtraction `MY.timer -= delta_time`. The variable `delta_time` is another word for milliseconds.
+On Line 92, you are going to write code that makes the timer count down. This is done by using `-=` to subtract `delta_time` from the timer variable. The variable `delta_time` is another word for milliseconds.
 
-On Line 95, you will write code that checks if the timer has reached 0 and has run out. This is done with an if statement `if MY.timer <= 0:`.
+On Line 95, you will write an if statement that checks if the timer has reached 0. Use the timer variable and check it with `<= 0:`.
 
-On Line 96, the function `change() `is used, like later in the program on Line 110 when you show the Win screen. The difference with this one is that instead of using `2` as the parameter, you will use `1` to show the Lose screen.
+On Line 96, you will write the same function that is on Line 110. Line 110 shows the Win screen, but here you will show the Lose screen. This is done by using `1` as the parameter, instead of `2`.
 
-On Line 107, you will write code that resets the timer to be at 45 seconds again. You do this by setting the variable `MY.timer = 45`.
+On Line 107, you will write code that resets the timer to be at 45 seconds again. You do this by setting the `MY.timer` variable equal to `45`.
 
 # The Final Code
 
