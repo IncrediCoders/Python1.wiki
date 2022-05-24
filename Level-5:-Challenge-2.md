@@ -177,13 +177,13 @@ On Line 115, `Manager.run(SCREEN, WINDOW, BLUE, "CHALLENGE2")` runs the game, wi
 
 # Write Your Own Code
 
-On Line 63, you began the for loop `for battery in MY.batteries:` that will go through the list of the level's batteries to check if Paul has collided with one. Batteries increase Paul's health points. 
+On Line 63, you will write a `for` loop that will loop through each `battery in MY.batteries:`. Batteries increase Paul's health points. 
 
-On Line 64, the statement `if MY.player.collides_with(battery):` is what checks if Paul has hit one of the floating batteries.
+On Line 64, you will write an `if` statement that checks if Paul has hit one of the floating batteries, using the function `MY.player.collides_with():` with `battery` as the parameter.
 
-On Line 65, if Paul has hit a battery `MY.batteries.remove(battery)` removes the one he hit from the battery list.
+On Line 65, if Paul has hit a battery then it will be removed from `MY.batteries` with the function `remove()`. Like the Line 64, `battery` will be the parameter in this function.
 
-On Line 66, `MY.player_health += 1` will increase Paul's health points by one.
+On Line 66, you will write code to increase Paul's health by 1. Paul's health is the variable `MY.player_health` and you can add to his health by using `+=`and then `1`.
 
 # The Final Code
 
