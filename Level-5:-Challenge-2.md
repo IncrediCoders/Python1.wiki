@@ -10,6 +10,8 @@ I broke these instructions down into a few sections:
 * [Write Your Own Code](https://github.com/CodaKids/Python1/wiki/Level-5:-Challenge-2#write-your-own-code)
 * [Copy the Code](https://github.com/CodaKids/Python1/wiki/Level-5:-Challenge-2#copy-the-code)
 
+# Explaining the Code
+
 On Line 2, `from init import *`, initializes the program (init). This includes code that sets up the file path for the images and text file, gets the fonts ready for this game, sets the window size, and loads the images. This statement allows you to use all the information in that file, for the rest of your program.
 
 On Line 5, `def update(delta_time)` updates each time a key is pressed or a button is clicked (these are called an events). This method will continuously check for these events while the game is running.
@@ -96,13 +98,13 @@ On Line 59, `MY.player.location = MY.player_start_position` moves Paul back to t
 
 On Line 60, Paul's velocity is reset with `MY.player.set_velocity(0, 0)`.
 
-On Line 63, you began the for loop `for battery in MY.batteries:` that will go through the list of the level's batteries to check if Paul has collided with one. Batteries increase Paul's health points. 
+**NEW CODE:** On Line 63, you will write a loop that checks every battery. See the next section, "Write Your Own Code," for some guidance. 
 
-On Line 64, the statement `if MY.player.collides_with(battery):` is what checks if Paul has hit one of the floating batteries.
+**NEW CODE:** On Line 64, you will write code that checks if Paul has hit one of the floating batteries. See the next section, "Write Your Own Code," for some guidance.
 
-On Line 65, if Paul has hit a battery `MY.batteries.remove(battery)` removes the one he hit from the battery list.
+**NEW CODE:** On Line 65, you will write code that removes a battery that Paul has hit from the level. See the next section, "Write Your Own Code," for some guidance.
 
-On Line 66, `MY.player_health += 1` will increase Paul's health points by one.
+**NEW CODE:** On Line 66, you will write code that increase Paul's health points. See the next section, "Write Your Own Code," for some guidance.
 
 On Line 69, the movement and animations of Paul are updated with the method `MY.player.update(delta_time)` which uses `delta_time` as a parameter to keep all the updates in sync.
 
@@ -173,6 +175,16 @@ On Line 111, `Manager.register(Lose)` registers the game state when the player l
 On Line 112, `Manager.register(Win)` registers the game state when the player wins the game.
 
 On Line 115, `Manager.run(SCREEN, WINDOW, BLUE, "CHALLENGE2")` runs the game, with "CHALLENGE2" as one of the parameters so that it knows which challenge of Level 5 to run.
+
+# Write Your Own Code
+
+On Line 63, you began the for loop `for battery in MY.batteries:` that will go through the list of the level's batteries to check if Paul has collided with one. Batteries increase Paul's health points. 
+
+On Line 64, the statement `if MY.player.collides_with(battery):` is what checks if Paul has hit one of the floating batteries.
+
+On Line 65, if Paul has hit a battery `MY.batteries.remove(battery)` removes the one he hit from the battery list.
+
+On Line 66, `MY.player_health += 1` will increase Paul's health points by one.
 
 # The Final Code
 
