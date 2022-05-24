@@ -189,24 +189,23 @@ On Line 95, you will write code that checks if the timer has reached 0 and has r
 On Line 96, the function `change() `is used, like later in the program on Line 110 when you show the Win screen. The difference with this one is that instead of using `2` as the parameter, you will use `1` to show the Lose screen.
 
 On Line 107, you will write code that resets the timer to be at 45 seconds again. You do this by setting the variable `MY.timer = 45`.
+
 # The Final Code
 
-I included a solution file for Level 5: Creeper Chase. This file has all the code filled in, so if you run into any issues with your code (for example, it doesn't compile/run, or something isn't working correctly in your program), then you can take a look at the final code file to see what you did differently:
+I included a solution file for Level 5: Creeper Chase Challenge 1. This file has all the code filled in, so if you run into any issues with your code (for example, it doesn't compile/run, or something isn't working correctly in your program), then you can take a look at the final code file to see what you did differently:
 
-* [Creeper Chase Solution file](https://github.com/CodaKids/Python1/blob/IncrediCoders/Solutions/Level5/CreeperChase_Solution.py)
+* [Creeper Chase Solution file](https://github.com/CodaKids/Python1/blob/IncrediCoders/Solutions/Level5/CreeperChase_Challenge1_Solution.py)
  
 > **IMPORTANT:** Please don't cheat yourself! Finish the game first!
 
 
 # Next Steps
 
-Next, you can take on the two extra challenges to chase the Creeper and learn more! When you're done, you can move on to Level 6, the Boss Battle!
+Next, you can take on the other challenge to chase the Creeper and learn more! When you're done, you can move on to Level 6, the Boss Battle!
 
-## Take the Challenges!
+## Take the other Challenge!
 
-1. **[Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-5:-Challenge-1):** In this challenge, you are going to write code that will add a time limit for 45 seconds for each stage of the game.
-
-2. **[Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-5:-Challenge-2):** In this challenge, you are going to add batteries to the game. Paul collects the batteries to regain his health.
+**[Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-5:-Challenge-2):** In this challenge, you are going to add batteries to the game. Paul collects the batteries to regain his health.
 
 ## More Level 5 Resources
 
