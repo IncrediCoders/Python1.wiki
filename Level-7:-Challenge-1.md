@@ -6,6 +6,8 @@ To find the Level 7 Challenge 1 code template, open the Level 7 folder, the Chal
 
 # Explaining the Code
 
+You should have your **IncrediCards_Challenge1.py** file loaded into your code editor.
+
 On Line 1, _`from init import *`_ imports code from the **init.py** file, which sets up the game and includes the features and functions that you'll use throughout this game. The asterisk specifies that we're importing everything from the file.
 
 Lines 4-23 create all the cards, including the primary variables for the cards. Then, we also create all the attributes for the cards... the names on the cards, the primary programming languages they use (we call these their "TechTypes"), the TechTypes that they are weak to, the TechTypes that they are strong/resistant to, their PNG file variables (such as _`annie_conda_img`_), and their TechType icon variables (such as _`icon_python`_). For example, on Line 4, we have the code, _`annie_conda = Card('Annie Conda', 'python', 'java', 'bash', annie_conda_img, icon_python)`_. Can you describe what content is in each variable?
@@ -60,9 +62,29 @@ Line 208 is _`game = GameRunner(SCREEN, states, "Title")`_. It's the line that a
 
 # Write Your Own Code
 
-On Line 74, 
+On Line 74, in your **IncrediCards_Challenge1.py** file, you should see the code comment, "_`#TODO: Update the card display data for both players (Hint: look at lines 585-624 in the init.py file)`_".
 
+You're going to update Lines 75-76, to redraw the play screen. This will change the size and placement of the active cards (one for Player 1 and one for Player 2). This way, we can show the larger On Deck box, which will now start with four cards in it, instead of two.
 
+As the comment's hint says, take a look at Lines 585-624 in the **init.py** file. You can click this link to go directly to that file, in our GitHub repo: [Level 7, Challenge 1 **init.py** file](https://github.com/CodaKids/Python1/blob/IncrediCoders/Level7/Challenges/Challenge1/init.py)
+
+Specifically, look on Line 606 (of the **init.py** file), to see what we renamed the Player 1 card data variable.
+
+Similarly, on Line 76 in the **IncrediCards_Challenge1.py** file, you need to update the Player 2 card display data variable. The variable name is what you'd expect, based on your change to Line 75, but you can find the full new variable name on Line 616 of the **init.py** file.
+
+Next, you're going to update Lines 82-83 (back in our **IncrediCards_Challenge1.py** file). See the code comment on Line 81, "#TODO: Update the on deck data for both players (Hint: look at lines 626-677 in the init.py file)".
+
+On Line 82, you're going to update the Player 1 On Deck data variable. The new variable name is what you'd expect, based on your changes to Lines 75-76. You can find the new variable name on Line 653 of the **init.py** file.
+
+Similarly, on Line 83, you're going to update the Player 2 On Deck data variable. The new variable name is what you'd expect, based on your changes to Lines 75-76 and Line 82. The new variable name is on Line 666 of the **init.py** file.
+
+For your final change you'll make, to get the extra two On Deck cards (per character), take a look at the code comment way down on Line 202, of your **IncrediCards_Challenge1.py** file. The comment says, "_`#TODO: Add a second argument (boolean True) to the ChooseHandScreen parameters`_".
+
+Inside the _`ChooseHandScreen()`_ initializer, you're going to add a second parameter (in addition to the _`DECK`_ parameter). Inside the parentheses, add a comma after _`DECK`_, and then add a space. Type in the argument that activates the challenge form (that shows 5 cards instead of 3, on the ChooseHand screen).  A hint is that the name of the argument is one word, and it's in the code comment. 
+
+Okay, fine. You can have another hint. It's the word after "boolean" in the code comment. Remember, you can check the final code file in the repo, if you really get stuck. See the next section, below.
+
+By the way, an _initializer_ is responsible for creating the ChooseHand screen (that's the screen at the beginning of the game, where you pick which card you want to start with). It's part of the state machine that we have (on Lines 198-206).
 
 # The Final Code
 
