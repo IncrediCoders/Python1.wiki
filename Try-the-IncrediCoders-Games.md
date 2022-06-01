@@ -39,6 +39,23 @@ We need to replace the Mac downloads with the new versions.
 * [[Level 3 download link|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21117&authkey=AMfdMoLYA8AvBC8]]
 * [[Level 4 download link|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21121&authkey=AAGlN8MTJ5IELNc]]
 
+# Game Instructions
+
+Now we'll show you how to play all the games that you'll build in the book.
+
+## Level 1: Turtle Map
+
+[[Download Level 1 for Windows|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21127&authkey=AEiv5x8jDuVw1lM]]
+[[Download Level 1 for Mac|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21115&authkey=ANr-HkShmfLz4vQ]]
+
+There are no instructions! You tell the turtle what to do in the code. The program moves the turtle along the path you chose, in the **TurtleMap.py** file.
+
+Things to look out for when you run the program:
+* Do you see the turtle fly into place in the lower right corner?
+* Do you see Grafika's house? It's the house on the turtle's back!
+* Do you see Syntax Turtle? He's flying to school on his hoverboard!
+* Do you see Intelli-Scents in her time machine? She's outside the IncrediCoders Academy!
+
 # Next Steps
 
 Now it's time to head back to the level you're on, to continue your programming journey:
