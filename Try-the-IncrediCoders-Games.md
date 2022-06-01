@@ -45,9 +45,9 @@ Now we'll show you how to play all the games that you'll build in the book.
 
 ## Level 1: Turtle Map
 
-[[Download Level 1 for Windows|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21127&authkey=AEiv5x8jDuVw1lM]]
-
-[[Download Level 1 for Mac|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21115&authkey=ANr-HkShmfLz4vQ]]
+Download the game:
+* [[Level 1 for Windows|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21127&authkey=AEiv5x8jDuVw1lM]]
+* [[Level 1 for Mac|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21115&authkey=ANr-HkShmfLz4vQ]]
 
 There are no instructions! You tell the turtle what to do in the code. The program moves the turtle along the path you chose, in the **TurtleMap.py** file.
 
