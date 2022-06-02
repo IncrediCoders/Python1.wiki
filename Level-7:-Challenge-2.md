@@ -2,9 +2,18 @@ It's time for your second challenge for Level 7!
 
 Hopefully, Challenge 1 wasn't too hard. :)
 
-For this challenge, you're going to add a second attack option to the game, the Coded Attack! First, you always delivery one hit of damage to the opponent card. This is significant, because unlike the TechType Attack, you're guaranteed to deliver this one point of damage!
+For this challenge, you're going to add a second attack option to the game, the Coded Attack! First, you always delivery one hit of damage to the opponent card. This is important, because unlike the TechType Attack, you're guaranteed to deliver this one point of damage!
 
-The Coded Attack also gives your card a special ability, if you get Heads on the coin flip! What that special ability is, depends on the card. For some cards, you deliver an extra hit (if you get Heads), totaling two damage. For other cards, you get another turn! For some cards, you get one health back. And, finally, for some cards, you make your opponent get Tails in their next turn!
+The Coded Attack also gives your card a special ability, if you get Heads on the coin flip! 
+
+**What are the special abilities?**
+
+What that special ability is, depends on the card. Each card has one of these special abilities (if the coin lands on Heads):
+
+1. You deliver an extra hit, totaling two damage. 
+2. You get another turn! 
+3. You get one health back. 
+4. You make your opponent get Tails in their next turn!
 
 To find the Level 7 Challenge 2 code template, open the Level 7 folder, the Challenges folder, and then the Challenge2 folder. (In our GitHub repo, you can find the code template in the [Challenge2 folder](https://github.com/CodaKids/Python1/tree/IncrediCoders/Level7/Challenges/Challenge2).) You should already have the files all set up and ready to go (see (see [Set up the files](https://github.com/CodaKids/Python1/wiki/Set-up-the-files))). Open the [IncrediCards_Challenge2.py](https://github.com/CodaKids/Python1/blob/IncrediCoders/Level7/Challenges/Challenge2/IncrediCards_Challenge2.py) file to build the program by following along with my instructions below!
 
