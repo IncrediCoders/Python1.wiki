@@ -6,7 +6,7 @@ For this challenge, you're going to add a second attack option to the game, the 
 
 The Coded Attack also gives your card a special ability, if you get Heads on the coin flip! 
 
-**What are the special abilities?**
+**What are the Coded Attack special abilities?**
 
 What that special ability is, depends on the card. Each card has one of these special abilities (if the coin lands on Heads):
 
@@ -15,7 +15,7 @@ What that special ability is, depends on the card. Each card has one of these sp
 3. You get one health back. 
 4. You make your opponent get Tails in their next turn!
 
-To find the Level 7 Challenge 2 code template, open the Level 7 folder, the Challenges folder, and then the Challenge2 folder. (In our GitHub repo, you can find the code template in the [Challenge2 folder](https://github.com/CodaKids/Python1/tree/IncrediCoders/Level7/Challenges/Challenge2).) You should already have the files all set up and ready to go (see (see [Set up the files](https://github.com/CodaKids/Python1/wiki/Set-up-the-files))). Open the [IncrediCards_Challenge2.py](https://github.com/CodaKids/Python1/blob/IncrediCoders/Level7/Challenges/Challenge2/IncrediCards_Challenge2.py) file to build the program by following along with my instructions below!
+To find the Level 7 Challenge 2 code template, open the Level 7 folder, the Challenges folder, and then the Challenge2 folder. (In our GitHub repo, you can find the code template in the [Challenge2 folder](https://github.com/CodaKids/Python1/tree/IncrediCoders/Level7/Challenges/Challenge2).) You should already have the files all set up and ready to go (see [Set up the files](https://github.com/CodaKids/Python1/wiki/Set-up-the-files)). Open the [IncrediCards_Challenge2.py](https://github.com/CodaKids/Python1/blob/IncrediCoders/Level7/Challenges/Challenge2/IncrediCards_Challenge2.py) file to build the program, by following along with my instructions below!
 
 # Explaining the Code
 
@@ -25,7 +25,9 @@ You should have your **IncrediCards_Challenge2.py** file loaded into your code e
 
 On Line 1, _`from init import *`_ imports code from the **init.py** file, which sets up the game and includes the features and functions that you'll use throughout this game. The asterisk specifies that we're importing everything from the file.
 
-Lines 4-23 create all the cards, including the primary variables for the cards. Then, we also create all the attributes for the cards... the names on the cards, the primary programming languages they use (we call these their "TechTypes"), the TechTypes that they are weak to, the TechTypes that they are strong/resistant to, their PNG file variables (such as _`annie_conda_img`_), and their TechType icon variables (such as _`icon_python`_). For example, on Line 4, we have the code, _`annie_conda = Card('Annie Conda', 'python', 'java', 'bash', annie_conda_img, icon_python)`_. Can you describe what content is in each variable?
+**NEW CODE:** On Line 4, we have our first _`#TODO`_ code comment! See the next section, "Write Your Own Code" below, with instructions on how you're going to add two more parameters to each character card's function. They are the Coded Attack special attack type and the name of the Coded Attack. For now, let's keep explaining the code that's already in the file!
+
+Lines 5-24 create all the cards, including the primary variables for the cards. Then, we also create all the attributes for the cards... the names on the cards, the primary programming languages they use (we call these their "TechTypes"), the TechTypes that they are weak to, the TechTypes that they are strong/resistant to, their PNG file variables (such as _`annie_conda_img`_), and their TechType icon variables (such as _`icon_python`_). For example, on Line 4, we have the code, _`annie_conda = Card('Annie Conda', 'python', 'java', 'bash', annie_conda_img, icon_python)`_. Can you describe what content is in each variable?
 
 On Line 25, the code _`DECK = []`_ creates the _`DECK`_ list. A list is a variable that's an array. You can put a lot of information into the one list, like other variables, strings, numbers, etc. It's just like how you can use multiple drawers in one filing cabinet. Each drawer is like a spot in that list. Annie mentioned this to Paul back in Level 3. 
 
