@@ -53,6 +53,7 @@ There are no instructions! You tell the turtle what to do in the code. The progr
 
 Things to look out for when you run the program:
 * Do you see the turtle fly into place in the lower right corner?
+* Can you follow along with the turtle, as it moves from the Turtle house to IncrediCoders Academy?
 * Do you see Grafika's house? It's the house on the turtle's back!
 * Do you see Syntax Turtle? He's flying to school on his hoverboard!
 * Do you see Intelli-Scents walking out of her time machine? She's outside the IncrediCoders Academy!
