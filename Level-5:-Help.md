@@ -1,10 +1,10 @@
-Hello, class! This page is to help you, in case you get stuck with the instructions that I gave you during class. My class notes are in the book, so please refer to that first.
+Hello, class! This page is to help you, in case you get stuck with the instructions that I gave you, while you were hunting down Bayo Wolf and the Virobots! My text messages are all archived in the Python Adventures book, so please refer to that first.
 
-You'll want to make sure that your Level 5 files are loaded in Visual Studio Code. If you have any problems, please read the instructions at [Load the IncrediCoders Files](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files).
+You'll want to make sure that your Level 5 files are loaded in your editor, in Visual Studio Code or in Replit. If you have any problems, please read the instructions at [Set up the files](https://github.com/CodaKids/Python1/wiki/Set-up-the-files) and [Load the IncrediCoders Files](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files).
 
 Here are the different sections on this page to help you out with your Class Introductions:
 
-1. **[Play the Game](https://github.com/CodaKids/Python1/wiki/Level-5:-Help#1-play-the-game)** -
+1. **[Play the Game](https://github.com/CodaKids/Python1/wiki/Level-5:-Help#1-play-the-game)** - Download the Creeper Chase game and play it, to see what it's like before you code the game. I mentioned in my text messages that this is a simulator to help Paul practice as he chases down the Cryptic Creeper!
 1. **[Glossary of Terms](https://github.com/CodaKids/Python1/wiki/Level-5:-Help#2-glossary-of-terms)** - This list goes through the my instructions I sent you, and it explains every term and idea in depth, one topic at a time, as I bring it up in the book!
 1. **[Advice on Writing the Code](https://github.com/CodaKids/Python1/wiki/Level-5:-Help#3-advice-on-writing-the-code)** - Eventually, in the book, I ask you to write your own code. Still stuck? Well, here are some hints on how to write the code!
 1. **[The Final Code](https://github.com/CodaKids/Python1/wiki/Level-5:-Help#4-the-final-code)** - After you're done, it might not work the way you expected, or it might not work the same as our version (see Play the Game). Check out my code to see what you missed! IMPORTANT: Please don't cheat yourself! Finish the game first!
