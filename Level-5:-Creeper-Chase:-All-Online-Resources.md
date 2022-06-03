@@ -14,6 +14,8 @@ Here are all our Level 5 online resources:
 
 * **[Level 5: Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-5:-Challenge-2)** - In this second challenge, you are going to add batteries to the game. Paul collects the batteries to regain his health.
 
+* **Level 5: Bonus Challenge** - In this extra challenge, you're going to design your own levels for the game! Then you can play your game that you designed. After you design each level, you'll need to play the game and then go back and update your level in order to perfect it! You don't want it to be too easy or too hard (or impossible)!
+
 * **[Level 5: Online Articles](https://github.com/CodaKids/Python1/wiki/Level-5:-Online-Articles)** - I provided a list of articles that will you learn more about our assignment's core concepts.
 
 * **[Level 5: Learning Quiz](https://github.com/CodaKids/Python1/wiki/Level-5:-Learning-Quiz)** - These questions are for a quiz you can take that will tell us what you've learned from today's assignment. You'll find the answers to the quiz in the Level 5 Solutions folder.
