@@ -17,6 +17,11 @@ What that special ability is, depends on the card. Each card has one of these sp
 
 To find the Level 7 Challenge 2 code template, open the Level 7 folder, the Challenges folder, and then the Challenge2 folder. (In our GitHub repo, you can find the code template in the [Challenge2 folder](https://github.com/CodaKids/Python1/tree/IncrediCoders/Level7/Challenges/Challenge2).) You should already have the files all set up and ready to go (see [Set up the files](https://github.com/CodaKids/Python1/wiki/Set-up-the-files)). Open the [IncrediCards_Challenge2.py](https://github.com/CodaKids/Python1/blob/IncrediCoders/Level7/Challenges/Challenge2/IncrediCards_Challenge2.py) file to build the program, by following along with my instructions below!
 
+I broke these instructions down into a few sections:
+
+* [Explaining the Code](https://github.com/CodaKids/Python1/wiki/Level-7:-Challenge-2#explaining-the-code)
+* [Write Your Own Code](https://github.com/CodaKids/Python1/wiki/Level-7:-Challenge-2#write-your-own-code)
+
 # Explaining the Code
 
 You should have your **IncrediCards_Challenge2.py** file loaded into your code editor.
