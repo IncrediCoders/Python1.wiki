@@ -73,7 +73,7 @@ On Line 66, _`check_events()`_, this line will go through each of the seperate c
 
 On Line 69, _`Manager.register(sys.modules[__name__]) # The current file`_, Line 70, _`Manager.register(GameOver)`_, and Line 71, _`Manager.register(PlayAgain)`_, similar to other levels, these are registering the game states. 
 
-On Line 74, Manager.run(SCREEN, WINDOW, BLACK, "CHALLENGE1") runs the game and opens a new window for the game.
+On Line 74, _`Manager.run(SCREEN, WINDOW, BLACK, "CHALLENGE1")`_ runs the game and opens a new window for the game.
 
 # Write Your Own Code
 
