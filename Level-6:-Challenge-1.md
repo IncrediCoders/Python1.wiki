@@ -109,6 +109,22 @@ On Line 63, if the statment on Line 62 is true, then you should load (from the m
 
 On Line 64, using the same mixer music, you need to play that sound once it is loaded.
 
+# The Final Code
+
+I included a solution file for Level 6: Boss Battle Challenge 1. This file has all the code filled in, so if you run into any issues with your code (for example, it doesn't compile/run, or something isn't working correctly in your program), then you can take a look at the final code file to see what you did differently:
+
+* [Boss Battle Solution file](https://github.com/CodaKids/Python1/blob/IncrediCoders/Solutions/Level6/BossBattle_Challenge1_Solution.py)
+ 
+> **IMPORTANT:** Please don't cheat yourself! Finish the game first!
+
+# Next Steps
+
+Next, you can take on the other challenge to battle the Creeper and learn more! When you're done, you can move on to Level 7, IncrediCards!
+
+## Take the other Challenge!
+
+**[Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-6:-Challenge-2):** In this challenge, you are going to add in another plasma ball projectile for the Cryptic Creeper to attack with.
+
 ## More Level 6 Resources
 
 In addition to this Online Articles page and the instructions for our Level 6 challenges, we also have a Help Page, a Learning Quiz, an Unplugged Activity, and a Rewards article:
