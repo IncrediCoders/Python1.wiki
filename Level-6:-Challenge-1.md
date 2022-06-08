@@ -1,6 +1,6 @@
 Let's begin your first challenge for Level 6!
 
-You are going to write code that will check to see if Paul's sprite hits the wall and other hitbox collisions!
+You're going to add in sound files to the game, so that you can hear when Paul and the Cryptic Creeper attack!
 
 To find the Level 6 Challenge 1 code template, open the **Level 6** folder, the **Challenges** folder, and then the **Challenge 1** folder. You should already have the files downloaded onto your computer (see [Load the IncrediCoders Files](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files)). Open the [BossBattle_Challenge1.py](https://github.com/CodaKids/Python1/blob/IncrediCoders/Level6/Challenges/Challenge1/BossBattle_Challenge1.py) file in Visual Studio Code to build the program by following along with my instructions below!
 
