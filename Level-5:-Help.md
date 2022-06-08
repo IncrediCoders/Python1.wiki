@@ -99,6 +99,76 @@ _`key_down(event, pygame.K_RETURN)`_
 
 This checks to see if the player has pressed the return key.
 
+The next part of the code has to do with rotating the player's ship which is on Lines 18-23:
+
+_`MY.player1.add_rotation(ship_rotate * delta_time)`_
+
+This line of code will rotate the ship for Player 1 in a clockwise direction. 
+
+_`MY.player1.add_rotation(-ship_rotate * delta_time)`_
+
+Then this code above will rotate that same ship for Player 1 in a counter-clockwise direction.
+
+It is important to note the _`if`_ and _`elif`_ before each of these lines of code:
+
+_`if key_held_down(pygame.K_a):`_
+
+Going back to the first set of lines with key pressing, this line is checking for the "a" button to be pressed and when it is, it will run the code below it that is indented which in this case is _`MY.player1.add_rotation(ship_rotate * delta_time)`_ as seen earlier which rotates the ship clockwise.
+
+_`elif key_held_down(pygame.K_d):`_
+
+This line is checking for the "d" button to be pressed and when it is, it will run the code below it that is indented which in this case, as seen above, is _`MY.player1.add_rotation(-ship_rotate * delta_time)`_
+
+Then next part, on Lines 25-30, you are shown how to move the ship for Player 1 forward and then you solve for how to move it backwards:
+
+To move it forward, the if statement will be as follows:
+
+_`if key_held_down(pygame.K_w):`_
+    _`MY.player1.add_velocity(MY.player1.rotation, ship_accel, ship_max_speed)`_
+
+This follows the same format as rotating the ship, except for moving the ship, you check to see if the player has pressed the w button to run the code below it.
+
+To move it back, you follow similar steps to the rotation as well. Look at the differences between the code that actually rotates the ship either direction, notice that there is a negative sign next to ship rotate. 
+
+To solve:
+
+What key (instead of w) needs to be pressed in order to move the ship backwards. Also think will this also be an if statement, or is there another term that should be used here (look back at the rotation code).
+
+The indented part should mostly be the same, however, what value should be changed to make the ship go backwards?
+
+Next, on Lines 32-42, you are writing the code to rotate and move the ship for Player 2,
+
+The first thing that is important to know is that the key presses that you will need are LEFT, RIGHT, UP, and DOWN.
+
+Look back at the code for Player 1 and it is going to be almost the same, just with different key presses for the different directions since it would not make sense to have Player 1 and Player 2 press the same buttons to move and rotate.
+
+Here is the code for Player 2 rotating clockwise, then use the same format and code (with the different key presses) for the rest of Player 2's movement:
+
+_`if key_held_down(pygame.K_LEFT):`_
+    _`MY.player2.add_rotation(ship_rotate * delta_time)`_
+
+This is the end of the code for each Player's movement!
+
+_`update_players(delta_time)`_
+
+This code will update the player's object on the screen
+
+_`update_bullets(delta_time)`_
+
+This code checks if bullets have been fired and updates their behavior on screen
+
+_`check_win()`_
+
+This code checks the win condition
+
+_`Manager.register(sys.modules[__name__]) # The current file`_
+_`Manager.register(GameOver)`_
+
+These two lines of code are registering the states
+
+_`Manager.run(SCREEN, WINDOW, BLACK, "LEVEL4")`_
+
+And finally this line runs the actual game in its own window
 
 
 # 4. The Final Code
