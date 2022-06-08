@@ -10,9 +10,9 @@ Here are all our Level 6 online resources:
 
 * **[Level 6: Help](https://github.com/CodaKids/Python1/wiki/Level-6:-Help)** - This page will help you if you get stuck on any of the ideas in Level 6 as well as going a bit deeper on someone of the topics discussed in class.
 
-* **[Level 6: Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-6:-Challenge-1)** - In this first challenge, you will...
+* **[Level 6: Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-6:-Challenge-1)** - In this first challenge, you will add sounds to the game, when Paul and the Cryptic Creeper attack each other!
 
-* **[Level 6: Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-6:-Challenge-2)** - In the second challenge, you will...
+* **[Level 6: Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-6:-Challenge-2)** - In the second challenge, you will add another plasma bolt projectile for the Cryptic Creeper to attack with!
 
 * **[Level 6: Online Articles](https://github.com/CodaKids/Python1/wiki/Level-6:-Online-Articles)** - I provided a list of articles that will you learn more about our assignment's core concepts.
 
