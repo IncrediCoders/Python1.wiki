@@ -83,39 +83,23 @@ This section provides you hints on how to write your own code!
 
 First, we'll go back over the code that you copied from the book. 
 
-On Lines 1-7,
+On Lines 5-16, the goal is to check for all possible key or button presses
 
-On Lines 8-16, 
+An important new coding word to remember is _`elif `_which is used first on Line 13. This keyword comes from the combination of two other keywords: **_`else`_** and **_`if`_**, which you have seen before in previous levels. **_`elif`_** is used when you have more than one condition to check at the same time. You would start with an **_`if`_** statement (like we do on Line 7). Then, in the following blocks that are similar to an **_`if`_** condition, you would instead write **_`elif`_**. At the end of these conditions, you would still use an **_`else`_** statement for the very last code block (in case none of your **_`if`_** and **_`elif`_** statements are true).
 
-On Lines 17-22,
+_`check_replay_click(event)`_
 
-On Lines 23-27,
+This checks to see if the player has clicked the replay button
 
-On Lines 28-42,
+_`key_down(event, pygame.K_SPACE)`_
 
-On Lines 44-49,
+This checks to see if the player has pressed the space button or bar.
 
-On Lines 51-52,
+_`key_down(event, pygame.K_RETURN)`_
 
-On Lines 54-63,
+This checks to see if the player has pressed the return key.
 
-On Lines 65-66,
 
-On Lines 68-87,
-
-On Lines 88-89,
-
-On Lines 91-92,
-
-On Lines 94-96,
-
-On Lines 98-110,
-
-On Lines 112-113,
-
-On Lines 115-118,
-
-On Lines 120-121,
 
 # 4. The Final Code
 
