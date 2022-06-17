@@ -134,6 +134,6 @@ After you're completely done with Level 6 (did you do both challenges and get yo
 
 * [Level 7: IncrediCards - All Online Resources](https://github.com/CodaKids/Python1/wiki/Level-7:-IncrediCards:-All-Online-Resources)
 
-I hope you had fun learning about the Boss Battle!
+Thank you for helping build the Boss Battle simulation, so that Paul Python could have a fighting chance!
 
 --Queen Cobra
