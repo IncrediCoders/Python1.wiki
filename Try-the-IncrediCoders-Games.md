@@ -69,36 +69,23 @@ In this program, you press keys on your keyboard to switch to different students
 **NOTE:** Be sure to pay attention to what you read, because you're going to be quizzed on it in Level 3, Classroom Quiz!
 
 Press the following keys to switch to the different characters:
-
-  1 - Annie Conda
-
-  2 - Bayo Wolf
-
-  3 - Grafika Turtle
-
-  4 - Intelli-Scents
-
-  5 - Java Lynn
-
-  6 - Captain Javo
-
-  7 - Jitter Bug
-
-  8 - Paul Python
-
-  9 - Quackintosh
-
-  Q - SideWinder
-
-  W - Syntax Turtle
+* 1 - Annie Conda
+* 2 - Bayo Wolf
+* 3 - Grafika Turtle
+* 4 - Intelli-Scents
+* 5 - Java Lynn
+* 6 - Captain Javo
+* 7 - Jitter Bug
+* 8 - Paul Python
+* 9 - Quackintosh
+* Q - SideWinder
+* W - Syntax Turtle
 
 **NOTE:** Later, after you finish [Level 2: Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-2:-Challenge-1), you'll have add in two more characters to your game! The version you download here doesn't have those characters yet (it's called a challenge for a reason!). :)
 
 Here are the characters (and their keyboard keys) that you'll add in:
-
-  E - Ram & Rom
-
-  R - Amphib Ian
+* E - Ram & Rom
+* R - Amphib Ian
      
 ## Level 3: Classroom Quiz
 
