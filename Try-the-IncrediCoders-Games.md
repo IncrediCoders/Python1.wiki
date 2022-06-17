@@ -58,6 +58,44 @@ Things to look out for when you run the program:
 * Do you see Syntax Turtle? He's flying to school on his hoverboard!
 * Do you see Intelli-Scents walking out of her time machine? She's outside the IncrediCoders Academy!
 
+## Level 2: Class Introductions
+
+Download the game:
+* [[Level 2 for Windows|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21127&authkey=AEiv5x8jDuVw1lM]]
+* [[Level 2 for Mac|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21115&authkey=ANr-HkShmfLz4vQ]]
+
+## Level 3: Classroom Quiz
+
+Download the game:
+* [[Level 3 for Windows|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21127&authkey=AEiv5x8jDuVw1lM]]
+* [[Level 3 for Mac|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21115&authkey=ANr-HkShmfLz4vQ]]
+
+## Level 4: Space Wars
+
+Download the game:
+* [[Level 4 for Windows|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21127&authkey=AEiv5x8jDuVw1lM]]
+* [[Level 4 for Mac|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21115&authkey=ANr-HkShmfLz4vQ]]
+
+## Level 5: Creeper Chase
+
+Download the game:
+* [[Level 5 for Windows|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21127&authkey=AEiv5x8jDuVw1lM]]
+* [[Level 5 for Mac|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21115&authkey=ANr-HkShmfLz4vQ]]
+
+## Level 6: Boss Battle
+
+Download the game:
+* [[Level 6 for Windows|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21127&authkey=AEiv5x8jDuVw1lM]]
+* [[Level 6 for Mac|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21115&authkey=ANr-HkShmfLz4vQ]]
+
+## Level 7: IncrediCards
+
+Download the game:
+* [[Level 7 for Windows|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21127&authkey=AEiv5x8jDuVw1lM]]
+* [[Level 7 for Mac|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21115&authkey=ANr-HkShmfLz4vQ]]
+
+
+
 # Next Steps
 
 Now it's time to head back to the level you're on, to continue your programming journey:
