@@ -10,6 +10,8 @@ You will use these numbers to design your own custom level. Delete a number in t
 
 A special note is that in order to create the exit portal there must be two 3's stacked vertically. The entrance portal, on the other hand, only requires one 4 to create. Each level should only have one entrance portal and one exit portal.
 
+If you want to create more than one custom level, open any of the other level text files and repeat the process.
+
 # Next Steps
 
 After you are finished creating your new text file, run the game to play your new level! 
