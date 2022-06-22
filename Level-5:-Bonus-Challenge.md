@@ -4,9 +4,17 @@ To start this bonus challenge, first open your completed Level 5 code and build 
 
 # Creating Your Own Levels
 
-TODO: Instructions for the player/user to update the text file(s) in order to design their own levels. 
+TODO: Instructions for the player/user to update the text file(s) in order to design their own levels. copy over the folder (new version of the game) and to update the existing text files to create the new levels. 
+
+First, copy the Assets folder and rename it Assets1. This will save all the original level designs. In your new Assets folder (named Assets), open Level1.txt. You will see a file that includes 0's, 1's, 2's, two 3's and one 4. Each of these numbers represents a different part of a level. The 0's are the air tiles, the 1's are the ground tiles, the 2's are the pain tiles, the 3's are the exit portals, and the 4 is the entrance portal.
+
+You will use these numbers to design your own custom level. Delete a number in the original file and replace it with the number (tile) of your choosing. Make sure to save the file after you are done editing it. 
+
+A special note is that in order to create the exit portal there must be two 3's stacked vertically. The entrance portal, on the other hand, only requires one 4 to create. Each level should only have one entrance portal and one exit portal.
 
 # Next Steps
+
+After your finish creating your new text file, run the game to play your new level! 
 
 Next, you can take on the other challenge to chase the Creeper and learn more! When you're done, you can move on to Level 6, the Boss Battle!
 
