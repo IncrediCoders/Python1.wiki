@@ -183,7 +183,7 @@ On Line 5, you are going to make the timer last 45 seconds. The timer variable i
 
 On Line 92, you are going to write code that makes the timer count down. This is done by using _`-=`_ to subtract _`delta_time`_ from the timer variable which is represented by _`MY.timer`_. However, since _`delta_time`_ is being subtracted, you want to put that at the end after the _`-=`_. The variable _`delta_time_` is another word for milliseconds.
 
-On Line 95, you will write an if statement that checks if the timer has reached 0. To do this, you first want to start with _`if`_ since it is an "if" statement. Next, you want to check if the player's timer: _`MY.timer`_ is less than or equal to (`_<=_`) zero (_`0`_). Make sure to add a colon at the end of the line after the 0 since it is an "if" statment.
+On Line 95, you will write an if statement that checks if the timer has reached 0. To do this, you first want to start with _`if`_ since it is an "if" statement. Next, you want to check if the player's timer: _`MY.timer`_ is less than or equal to (_`<=`_) zero (_`0`_). Make sure to add a colon at the end of the line after the 0 since it is an "if" statment.
 
 On Line 96, you will write the same function that is on Line 110. Line 110 shows the win screen, but here you will show the lose screen. This is done by using the same _`change()`_ parameter but instead of the 2 for winning, you will use _`1`_ since this is for the losing screen.
 
