@@ -91,7 +91,33 @@ Line 208 is _`game = GameRunner(SCREEN, states, "Title")`_. It's the line that a
 
 # Write Your Own Code
 
-=======
+On Line 61, 
+
+On Line 62, 
+
+On Line 64, 
+
+On Line 161, 
+
+On Line 162, 
+
+On Line 164, 
+
+On Line 166, 
+
+On Line 170, 
+
+On Line 173, 
+
+On Line 186, 
+
+On Line 191, 
+
+On Line 194, 
+
+On Line 200, 
+
+On Line 210, 
 
 # The Final Code
 
