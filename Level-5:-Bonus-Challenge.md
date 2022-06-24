@@ -4,11 +4,16 @@ To start this bonus challenge, open your completed Level 5 code and build your o
 
 # Creating Your Own Levels
 
-First, copy the Assets folder and rename it Assets1. This will save all the original level designs. In your new Assets folder (named Assets), open Level1.txt. You will see a file that includes 0's, 1's, 2's, two 3's and one 4. Each of these numbers represents a different part of a level. The 0's are the air tiles, the 1's are the ground tiles, the 2's are the pain tiles, the 3's are the exit portals, and the 4 is the entrance portal.
+Folder setup:
+1. First, copy the **Assets** folder and rename it **Assets1**. This will save all the original level designs in the **Assets 1** folder (in case you need to switch back to use those levels). 
+2. In your new **Assets** folder (named **Assets**), open **Level1.txt**. You will see a file that includes 0's, 1's, 2's, two 3's and one 4. Each of these numbers represents a different part of a level. The 0's are the air tiles (open space where the player can run, jump, or fly), the 1's are the ground tiles (regular tiles to run on), the 2's are the pain tiles (that kill or cause damage to the player), the 3's are the exit portals (you need two 3 tiles), and the 4 is the entrance portal (you need just one 4 tile).
 
-You will use these numbers to design your own custom level. Delete a number in the original file and replace it with the number (tile) of your choosing. Make sure to save the file after you are done editing it. 
+You will use these numbers to design your own custom level:
+1. Delete numbers in the original file and replace them with the numbers (tiles) of your choosing. 
+2. Make sure to save the file after you are done editing it. 
+3. Test the level by playing the game. In videogame production, this is done by the developers and then is often done at scale by multiple people, in a process called Quality Assurance. As you play the game, take notes of all the changes you want to make. Return to Step 1 above, to refine your game level(s).
 
-A special note is that in order to create the exit portal there must be two 3's stacked vertically. The entrance portal, on the other hand, only requires one 4 to create. Each level should only have one entrance portal and one exit portal.
+**Special Note:** In order to create the exit portal, there must be two 3's stacked vertically. The entrance portal, on the other hand, only requires one 4 to create (put the 4 two or three tiles above the surface). Each level should only have one entrance portal and one exit portal.
 
 If you want to create more than one custom level, open any of the other level text files and repeat the process.
 
@@ -16,7 +21,7 @@ If you want to create more than one custom level, open any of the other level te
 
 After you are finished creating your new text file, run the game to play your new level! 
 
-Next, you can take on the other challenge to chase the Creeper and learn more! When you're done, you can move on to Level 6, the Boss Battle!
+Next, you can take on the other challenges to add a time limit and to add batteries (health) to the game! When you're done, you can move on to Level 6, the Boss Battle!
 
 ## Take the other Challenges!
 
@@ -26,7 +31,7 @@ Next, you can take on the other challenge to chase the Creeper and learn more! W
 
 ## More Level 5 Resources
 
-* **[Level 5: Unplugged Activity](https://github.com/CodaKids/Python1/wiki/Level-5:-Unplugged-Activity)** - I wrote this page with more details than what you saw in the book. In this game,
+* **[Level 5: Unplugged Activity](https://github.com/CodaKids/Python1/wiki/Level-5:-Unplugged-Activity)** - In this activity, you're going to test out videogame and velocity while physically moving through an obstacle course!
 
 * **[Level 5: Rewards](https://github.com/CodaKids/Python1/wiki/Level-5:-Rewards)** - If you completed the Creeper Chase program that we talked about, then I set up this page to act as a reward. You can see some illustrations of me and learn more about who I am! You'll also find the **WHAT **Award digital download, to show off your accomplishment!
 
