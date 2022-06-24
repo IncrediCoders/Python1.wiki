@@ -202,9 +202,11 @@ I included a solution file for Level 5: Creeper Chase Challenge 1. This file has
 
 Next, you can take on the other challenge to chase the Creeper and learn more! When you're done, you can move on to Level 6, the Boss Battle!
 
-## Take the other Challenge!
+## Take the other Challenges!
 
 **[Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-5:-Challenge-2):** In this challenge, you are going to add batteries to the game. Paul collects the batteries to regain his health.
+
+**[Bonus Challenge](https://github.com/CodaKids/Python1/wiki/Level-5:-Bonus-Challenge):** In this extra challenge, you'll see how to make your own levels for Paul to run and jump (and fly) through! Practice your game design skills!
 
 ## More Level 5 Resources
 
