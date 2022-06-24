@@ -177,13 +177,13 @@ On Line 115, `Manager.run(SCREEN, WINDOW, BLUE, "CHALLENGE2")` runs the game, wi
 
 # Write Your Own Code
 
-On Line 63, you will write a `for` loop that will loop through each `battery in MY.batteries:`. Batteries increase Paul's health points. 
+On Line 63, you want to see if the general class of batteries is in the player's batteries (batteries are what increase Paul's health points). Since this is a continuous loop while this is true, you want to make it a _`for`_ loop. Then, using the general class _`battery`_ and the preposition of _`in`_, you will want to connect that to the player's batteries which is represented by _`MY.batteries:`_. Do not forget the colon at the end since it is a "for" loop.
 
-On Line 64, you will write an `if` statement that checks if Paul has hit one of the floating batteries, using the function `MY.player.collides_with():` with `battery` as the parameter.
+On Line 64, you will write write a nested _`if`_ statement that checks to see if the player has collided with the battery. You will want to use the _`MY.player`_ function and connect that to the function that represents the collision with the battery _`collides_with(battery):`_ by using a _`.`_ between those two parts. Do not forget the colon at the end since it is an "if" statement.
 
-On Line 65, if Paul has hit a battery then it will be removed from `MY.batteries` with the function `remove()`. Like the Line 64, `battery` will be the parameter in this function.
+On Line 65, if Paul has hit a battery then it will be removed from _`MY.batteries`_ with the function _`remove()`_. Like Line 64, _`battery`_ will be the parameter in this function. So in this case, you will want to use the _`.`_ to once again combine the two parts which is the _`MY.batteries`_ and the _`remove(battery)`_ since it one continuous path to see if this statement is true. 
 
-On Line 66, you will write code to increase Paul's health by 1. Paul's health is the variable `MY.player_health` and you can add to his health by using `+=`and then `1`.
+On Line 66, you will write code to increase Paul's health by 1. Paul's health is the variable _`MY.player_health`_ and you can add to his health by using _`+=`_ and then _`1`_ since you are increasing his health by 1.
 
 # The Final Code
 
