@@ -179,15 +179,15 @@ On Line 121, `Manager.run(SCREEN, WINDOW, BLUE, "CHALLENGE1")` runs the game, wi
 
 # Write Your Own Code
 
-On Line 5, you are going to make the timer last 45 seconds. The timer variable is `MY.timer` and you will make it equal to 45.
+On Line 5, you are going to make the timer last 45 seconds. The timer variable is _`MY.timer`_ and you will want to make it equal (_`=`_) to 45 seconds which the timing in seconds is implied, so you can just write _`45`_.
 
-On Line 92, you are going to write code that makes the timer count down. This is done by using `-=` to subtract `delta_time` from the timer variable. The variable `delta_time` is another word for milliseconds.
+On Line 92, you are going to write code that makes the timer count down. This is done by using _`-=`_ to subtract _`delta_time`_ from the timer variable which is represented by _`MY.timer`_. However, since _`delta_time`_ is being subtracted, you want to put that at the end after the _`-=`_. The variable _`delta_time_` is another word for milliseconds.
 
-On Line 95, you will write an if statement that checks if the timer has reached 0. Use the timer variable and check it with `<= 0:`.
+On Line 95, you will write an if statement that checks if the timer has reached 0. To do this, you first want to start with _`if`_ since it is an "if" statement. Next, you want to check if the player's timer: _`MY.timer`_ is less than or equal to (`_<=_`) zero (_`0`_). Make sure to add a colon at the end of the line after the 0 since it is an "if" statment.
 
-On Line 96, you will write the same function that is on Line 110. Line 110 shows the Win screen, but here you will show the Lose screen. This is done by using `1` as the parameter, instead of `2`.
+On Line 96, you will write the same function that is on Line 110. Line 110 shows the win screen, but here you will show the lose screen. This is done by using the same _`change()`_ parameter but instead of the 2 for winning, you will use _`1`_ since this is for the losing screen.
 
-On Line 107, you will write code that resets the timer to be at 45 seconds again. You do this by setting the `MY.timer` variable equal to `45`.
+On Line 107, you will write code that resets the timer to be at 45 seconds again. Look back at Line 5 where you set the _`MY.timer`_ variable equal to _`45`_, do the same thing for this line.
 
 # The Final Code
 
