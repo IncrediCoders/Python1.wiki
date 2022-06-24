@@ -200,7 +200,9 @@ Next, you can take on the other challenge to chase the Creeper and learn more! W
 
 ## Take the other Challenge!
 
-**[Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-5:-Challenge-1):** In this challenge, you are going to write code that will add a time limit for 45 seconds for each stage of the game.
+**[Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-5:-Challenge-1):** If you haven't taken this challenge yet, in this one, you're going to write code that will add a time limit for 45 seconds for each stage of the game.
+
+**[Bonus Challenge](https://github.com/CodaKids/Python1/wiki/Level-5:-Bonus-Challenge):** In this extra challenge, you'll see how to make your own levels for Paul to run and jump (and fly) through! Practice your game design skills!
 
 ## More Level 5 Resources
 
