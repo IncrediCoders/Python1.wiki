@@ -22,6 +22,10 @@ I prepared some questions to check what you learned!
 
 10. What is the statement _`MY.grounded`_ set to when Paul is not touching the wall or the floor?
 
+# Answers
+
+Ready to check the answers to these questions? You'll find them in the Level 5 solution folder.
+
 # Next Steps
 
 Next, you can take on the two extra challenges to chase the Creeper and learn more! When you're done, you can move on to Level 6, the Boss Battle!
