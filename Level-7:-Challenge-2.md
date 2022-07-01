@@ -91,33 +91,27 @@ Line 208 is _`game = GameRunner(SCREEN, states, "Title")`_. It's the line that a
 
 # Write Your Own Code
 
-On Line 61, 
+On Line 61, you are going to follow what is written out on Line 58. You are going to have the same start _`self.coded_attack_button = Button(`_, however this time, instead of a "TechType Attack" it is going to be a _`"Coded Attack",`_ with an _`X_CENTER-85, 575, 170, 40,`_ and the color of the coins is going to be _`coin_yellow, coin_dark_yellow,`_, and then the very end is going to be the same as Line 58 where _`parent = self)`_.
 
-On Line 62, 
+On Line 62, this will be a similar to line to what you saw on Line 59 where _`self.tech_attack_button.action_params = "tech"`_, however this time you are writing the code for a "Coded Attack". In this case,  _`self.tech_attack_button.action_params_` is going to _`= coded`_.
 
-On Line 64, 
+On Line 64, you are given this line of code: _`self.instructions_box = InfoBox(INSTRUCTIONS, dialog_inst, BLACK, (200, 300), (X_CENTER, 200), 200)`_ and your task is to change it so that the argument for the Info Box uses the CHALLENGE_INSTRUCTIONS instead so you would replace "INSTRUCTIONS" with _`CHALLENGE_INSTRUCTIONS`_.
 
-On Line 161, 
+On Line 161, the goal is to write one line of code to make the defense card take 1 damage. There are two different code functions that you will be using. The first is the variable for the defense card which is _`defense_card`_ and the other function is _`take_damage()`_ and since you are writing the code for the defense card taking one damage the take damage function will look like this: _`take_damage(1)`_ and remember to connect the two functions with a _`.`_.
 
-On Line 162, 
+On Line 170, this line will be the same process as Line 161 where the goal is to write one line of code to make the defense card take 1 damage. There are two different code functions that you will be using. The first is the variable for the defense card which is _`defense_card`_ and the other function is _`take_damage()`_ and since you are writing the code for the defense card taking one damage the take damage function will look like this: _`take_damage(1)`_ and remember to connect the two functions with a _`.`_.
 
-On Line 164, 
+On Line 173, you are going to add the code to switch to the active character. The first part of it is recognizing that the _`self`_ function is the active player because it is Player 1 which is yourself. The next part of this challenge is switching to this character, however there is a straightforward function, _`switch_active_player()`_ that you can use with no parameters needed. Also, do not forget to add a _`.`_ between these two code commands and functions.
 
-On Line 166, 
+On Line 186, you are going to do the same thing as you did on Line 173 where you are going to add the code to switch to the active character. The first part of it is recognizing that the _`self`_ function is the active player because it is Player 1 which is yourself. The next part of this challenge is switching to this character, however there is a straightforward function, _`switch_active_player()`_ that you can use with no parameters needed. Also, do not forget to add a _`.`_ between these two code commands and functions. 
 
-On Line 170, 
+On Line 191, you are going to add the code to set the game's attribute for forcing tails to be True. The function that you are going to use for forcing tails is _`self.force_tails`_ and then you are going to set that equal to (_`=`_) the boolean statement _`True`_.
 
-On Line 173, 
+On Line 194, you are going to do the same thing as you did on Line 186 where you are going to add the code to switch to the active character. The first part of it is recognizing that the _`self`_ function is the active player because it is Player 1 which is yourself. The next part of this challenge is switching to this character, however there is a straightforward function, _`switch_active_player()`_ that you can use with no parameters needed. Also, do not forget to add a _`.`_ between these two code commands and functions. 
 
-On Line 186, 
+On Line 200, you are going to do the same thing as you did on Line 186 where you are going to add the code to switch to the active character. The first part of it is recognizing that the _`self`_ function is the active player because it is Player 1 which is yourself. The next part of this challenge is switching to this character, however there is a straightforward function, _`switch_active_player()`_ that you can use with no parameters needed. Also, do not forget to add a _`.`_ between these two code commands and functions. 
 
-On Line 191, 
-
-On Line 194, 
-
-On Line 200, 
-
-On Line 210, 
+On Line 210, you are going to add the code to set the game's coded attack attribute to False. The function that you are going to use for the attack attribute is _`self.coded_attack`_ and then you are going to set that equal to (_`=`_) the boolean statement _`False`_. Refer back to Line 70 if you need more help putting it together. 
 
 # The Final Code
 
