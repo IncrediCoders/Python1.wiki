@@ -133,6 +133,21 @@ Download the game:
 * [[Level 5 for Windows|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21127&authkey=AEiv5x8jDuVw1lM]]
 * [[Level 5 for Mac|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21115&authkey=ANr-HkShmfLz4vQ]]
 
+In this game you will be moving throughout different levels to try and reach the diamond at the end.
+
+Here are the movements:
+* Up Arrow - move up
+* Left Arrow- move to the left
+* Down Arrow - move down
+* Right Arrow - move to the right
+* Spacebar - jump
+
+**Note:** In the final few levels a jetpack will be introduced. When this is the case, tapping on the spacebar will activate it, tapping rapidly will move the character more to the top of the screen, tapping once will still just be one jump with regular gravity effects. 
+
+There are a total of 5 levels, each with a different challenge and/or scene. Avoid falling into gaps or into the lava below. However, do not worry your progress will only be reset to the beginning of what level you are on, not all the way back at Level 1.
+
+Finish all 5 levels and there will be an animation screen telling you Good job! Also, if you would like to play again, click the box that says "Replay."
+
 ## Level 6: Boss Battle
 
 Download the game:
