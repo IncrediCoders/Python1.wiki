@@ -106,6 +106,27 @@ Download the game:
 * [[Level 4 for Windows|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21127&authkey=AEiv5x8jDuVw1lM]]
 * [[Level 4 for Mac|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21115&authkey=ANr-HkShmfLz4vQ]]
 
+This is a two player game with two spaceships battling each other:
+
+Player 1 Movement: 
+* W key - move up
+* A key - move to the left
+* S key - move down
+* D key - move to the right
+* Space button - shoot
+
+Player 2 Movement: 
+* Up Arrow - move up
+* Left Arrow- move to the left
+* Down Arrow - move down
+* Right Arrow - move to the right
+* Enter key - shoot
+
+You're goal, whichever player you are is to shoot the other player's space ship (with your respective shoot button) until they have lost all of their health. The amount of health can be seen at the top of each space ship with the progress bar.
+
+At the end there will be an animation saying either "Player 1 Wins" or "Player 2 Wins!"
+
+
 ## Level 5: Creeper Chase
 
 Download the game:
