@@ -1,4 +1,4 @@
-[Python Adventures - Resources](https://github.com/CodaKids/Python1/wiki)
+[Python Adventures - All Resources](https://github.com/CodaKids/Python1/wiki)
 
 [Level 1 - Turtle Map](https://github.com/CodaKids/Python1/wiki/Level-1:-Turtle-Map:-All-Online-Resources)
 
