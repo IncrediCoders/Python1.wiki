@@ -154,6 +154,23 @@ Download the game:
 * [[Level 6 for Windows|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21127&authkey=AEiv5x8jDuVw1lM]]
 * [[Level 6 for Mac|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21115&authkey=ANr-HkShmfLz4vQ]]
 
+In this game you will be fighting against the boss in an ultimate boss battle! 
+
+Here are the movements:
+* Up Arrow - move up
+* Left Arrow- move to the left
+* Down Arrow - move down
+* Right Arrow - move to the right
+* Spacebar - attack
+
+The goal of this game is to sneak up on the boss and attack using the spacebar when you are next to it and they are facing the other direction. The boss has long and close range attacks so attack close range and quickly get away! Make good use of the barricades.
+
+The boss has more health than you as their health bar goes down slower (seen in the top where your health is also) so do not camp near the boss and spam attacks as the boss will quickly turn and use their close range attack and deplete all your health.
+
+Based on the result of the battle, you will get a "GAME OVER" and a losing animation screen with an option to Play Again, or a "GAME OVER" and a winning animation screen also with the option to play again. 
+
+Keep trying this battle to see how little health you can lose before defeating the boss!
+
 ## Level 7: IncrediCards
 
 Download the game:
