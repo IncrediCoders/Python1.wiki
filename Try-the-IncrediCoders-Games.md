@@ -93,6 +93,13 @@ Download the game:
 * [[Level 3 for Windows|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21127&authkey=AEiv5x8jDuVw1lM]]
 * [[Level 3 for Mac|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21115&authkey=ANr-HkShmfLz4vQ]]
 
+In this program, you are given several questions that quiz you on different pieces of information on the characters that you learned in Level 2: Class Introductions. 
+
+In this program, after reading the question, and deciding what your answer, you click on that answer choice. If the answer is correct, there will be a pop-up with an encouraging message that says that you got the question right, then it will move on to the next question. If it is incorrect, there will be a pop-up saying "You may want to try again" or "Hmmm... that's not quite right" and then move onto the next question.
+
+There are 10 total questions each time that you play! Keep track of your score to see if you can keep improving or even get 10/10!
+
+
 ## Level 4: Space Wars
 
 Download the game:
