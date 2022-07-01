@@ -1,4 +1,4 @@
-It's time for an extra challenge, this time you're going to create your own level designs! 
+It's time for an extra challenge. This time you're going to create your own level designs! 
 
 To start this bonus challenge, open your completed Level 5 code and build your own levels by following along with my instructions below!
 
