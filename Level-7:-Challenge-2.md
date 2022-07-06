@@ -68,26 +68,39 @@ On Lines 100-105, you define the _`button_action()`_ function. This function fli
 
 On Lines 107-217, you define the _`update()`_ function. This is the main function of the game. It updates the graphics on the screen, transitions between the players' turns, and it displays the messages that describe the results of each turn. This function is a lot longer for Challenge 2, because this is where we put the logic for the new CodedAttack button!
 
-======= The following information needs to be checked/updated. It's from the Challenge 1 explanations.
+We're now going to break down the _`update()`_ function to see all the different things that this function does!
+
+Lines 108-115 update the players' healthbars, On Deck boxes, and displayed cards, if needed. For example, if Player 1 picked a new On Deck card, then when the _`update()`_ function runs, it will show the new displayed card on the screen, and it will update what cards are listed in Player 1's On Deck box.
+
+On Lines 117-120, we check if the coin is flipping during this turn. If so, then we animate the coin flipping.
+
+On Lines 122-124, we then check if the turn is ready to move on to the action part (after the coin flip). If so, we set which card is attacking (the _`offense_card`_) and which card is defending (_`defense_card`_).
+
+On Lines 126-128, we add the messages into the _`message`_ variable, to update the players on what happened with the attack. Later, we display these messages in the Dialog box in the middle of the screen.
+
+Lines 131-156 contain our logic for running the TechType Attack. On Line 131, the code _`if not self.coded_attack:`_ makes sure you clicked the TechType Attack button and not the Coded Attack button. You previously wrote some of the code when you first made this game (following along with the book's instructions). For more details, see the [Level 7: Help](https://github.com/CodaKids/Python1/wiki/Level-7:-Help) **Glossary of Terms**, #35-46, to follow through this process more. The **Advice on Writing the Code** section also gives more details.
+
+Because we already covered the TechType Attack logic, the _`else:`_ statement on Line 159 begins our logic for the new Coded Attack option.
+
+====== Fill in new explanation and point out where we add in code for Lines 161-217.
 
 
-Lines 150 check if there's a winner yet (if one of the players ran out of cards). Line 151 then assigns the winner, using the code _`winner.set_as_winner()`_. Line 152 (_`self.done = True`_) tells the play screen that there's a winner, and it needs to go to the victory screen.
+Lines 219-224 define the _`flip_coin()`_ function. It randomly determines which side is up, and then it returns that information (in the _`side`_ variable).
 
-Lines 154-156 define the _`flip_coin()`_ function. It randomly determines which side is up.
+========= Need switch_active_player(self) - This is Lines 226-235.
+ - It's in Challenge 1, so we might need to add it there as well.
 
-Lines 169-177 define the _`check_game_end()`_ function. It checks the status of both players. If one player survives, then we end the game (see Line 177).
+Lines 237-245 define the _`check_game_end()`_ function. It checks the status of both players. If one player survives, then we end the game (see Line 245).
 
-Lines 179-196 define the _`draw()`_ function. It updates all of the graphics on the screen, for each new round.
+Lines 247-265 define the _`draw()`_ function. It updates all of the graphics on the screen, for each new round.
 
-On Lines 198-205, _`states = {}`_ declares a collection of states, or different screens that are needed for the game. This is also called a state machine, which provides the overall structure for the game logic. That includes any different modes or screens. It's a logical structure for your game code, where you don't need to put all your code into a loop to run the game.
+On Lines 267-274, _`states = {}`_ declares a collection of states, or different screens that are needed for the game. This is also called a state machine, which provides the overall structure for the game logic. That includes any different modes or screens. It's a logical structure for your game code, where you don't need to put all your code into a loop to run the game.
 
-Line 199 enters the _`TitleScreen()`_ into the state machine, which is the screen you see when you start the game. Line 200 adds in _`GetNameScreen()`_, which is the screen where you enter in the names of the two players. Line 201 adds in the _`CoinFlipScreen()`_, which is where you flip a coin to see who goes first.
+Line 268 enters the _`TitleScreen()`_ into the state machine, which is the screen you see when you start the game. Line 269 adds in _`GetNameScreen()`_, which is the screen where you enter in the names of the two players. Line 270 adds in the _`CoinFlipScreen()`_, which is where you flip a coin to see who goes first.
 
-**NEW CODE:** On Line 202, the code comment says, "_`#TODO: Add a second argument (boolean True) to the ChooseHandScreen parameters`_". You're going to update the code on Line 203. See the next section, "Write Your Own Code," for some guidance.
+Line 271 adds in _`ChooseHandScreen(DECK)`_, which is where you pick the card that you want to start with. Line 272 adds in _`PlayScreen()`_, which is the main game screen. And, finally, Line 273 adds in _`VictoryScreen()`_, which is the screen you go to when the game is over.
 
-Currently, Line 203 adds in _`ChooseHandScreen(DECK)`_, which is where you pick the card that you want to start with. Line 204 adds in PlayScreen(), which is the main game screen. And, finally, Line 205 adds in VictoryScreen(), which is the screen you go to when the game is over.
-
-Line 208 is _`game = GameRunner(SCREEN, states, "Title")`_. It's the line that actually starts the game runner. Everything up to this line was all the setup, but the code starts running with this line.
+Line 276 is _`game = GameRunner(SCREEN, states, "Title")`_. It's the line that starts the game runner. Everything up to this line was all the setup, but the code starts running with this line.
 
 # Write Your Own Code
 
