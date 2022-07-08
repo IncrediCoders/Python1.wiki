@@ -16,10 +16,11 @@ The best place to look for new questions is by re-reading the chapter in the boo
 
 # Create Your Own Quiz
 
-Folder setup:
+Folder setup: (Add instructions on how to copy the Trivia.txt file into the same folder and rename it something else, like MyTrivia.txt)
 
 Here's how to create your own new Trivia file with any questions and answers you want. (It could be about Pokemon, Harry Potter, Marvel characters, Star Wars, or whatever you want! - Then get your family and friends to play your trivia game!) 
 
+(Add instructions. In the new TXT file, you replace the text with questions and answers. Start with a question, and then the correct answer on a new line, and then the two wrong answers after that. And so every four lines is a new question and set of answers.)
 
 # Next Steps
 
