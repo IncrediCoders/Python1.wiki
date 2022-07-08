@@ -61,8 +61,8 @@ Things to look out for when you run the program:
 ## Level 2: Class Introductions
 
 Download the game:
-* [[Level 2 for Windows|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21127&authkey=AEiv5x8jDuVw1lM]]
-* [[Level 2 for Mac|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21115&authkey=ANr-HkShmfLz4vQ]]
+* [[Level 2 for Windows|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21143&authkey=ACogyOiV_wTVf0E]]
+* [[Level 2 for Mac|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21116&authkey=AHzWO8xlVkFwqgA]]
 
 In this program, you press keys on your keyboard to switch to different students at IncrediCoders Academy! Learn more about the students, including their names, where they live, and some of their favorite things. 
 
@@ -176,6 +176,32 @@ Keep trying this battle to see how little health you can lose before defeating t
 Download the game:
 * [[Level 7 for Windows|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21127&authkey=AEiv5x8jDuVw1lM]]
 * [[Level 7 for Mac|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21115&authkey=ANr-HkShmfLz4vQ]]
+
+In this game you will be using different attacks on a character card to defeat your opponents characters!
+
+First, press the Start button in the middle of the screen to begin the game. 
+
+This is a two player game, choose in your own way who will be player 1 and player 2.
+
+Once this is decided, have Player 1 enter their name in the first box provided after pressing start. Press enter once the name is inputted correctly.
+
+After, there will be another similar screen for Player 2 to put their name. Press enter once the name is inputted correctly.
+
+Next, press the "Flip the Coin" button on the next screen to see who will go first. Tails and Heads will be randomly assigned.
+
+Whoever got first pick will choose from three cards for their first character. 
+
+You will continued to go back and forth until your team is decided. 
+
+For your turn, you can select which character that you want to use. Some important things to look at:
+
+* What character does your opponent have up that you are going to attack?
+* Which of my characters will do the most damage?
+* Do I have any players at risk of defeat?
+
+Evaluating the risk of defeat is done by looking at the health bar at the top of each character. There are 15 total health points, and once that is used up, that character is defeated.
+
+The goal of the game is keep as much health as possible and defeat the opponent's three characters. 
 
 
 
