@@ -1,6 +1,10 @@
-It's time for an extra challenge. This time you're going to create your own quiz questions!
+It's time for some extra challenges. First, you're going to load in a new quiz with more questions! Then, you're going to add in some of your own quiz questions! Finally, you're going to make your own quiz about whatever you want!
 
-To start this bonus challenge, open your completed Level 3 code and make your own quiz by following along with my instructions below!
+To start this bonus challenge, open your completed Level 3 code.
+
+# Load the Trivia2 Quiz
+
+The Trivia2.txt file has all new questions about the IncrediCoders kids! And instead of 12 questions, you get 36 questions... three about each student!
 
 # Add Questions to the Quiz
 
