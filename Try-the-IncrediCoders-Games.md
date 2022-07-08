@@ -1,22 +1,16 @@
 You can try out the IncrediCoders games and programs (Levels 1-7), in order to see what they're like, before you build them (or while you're still in progress of developing your programs). 
 
-# Installation
-
-Follow these steps to download the programs and try them out:
-
-1. Download the applications to your computer. (The links are below.)
-2. You will see an application with the level name (such as "Level1_Win_TurtleMap_Solution" for the Windows version of the Level 1 program, "Turtle Map").
-3. Open the application to run/play the game.
-
-> **NOTE:** For Windows, you may see a warning and have to click the option "Keep" and then "Keep anyway", in order to begin downloading the file.
-
-> **NOTE:** For Mac, you may see a warning like
-> "TurtleMap_Solution cannot be opened because it is from an unidentified developer." Follow these steps:
-> 1. In your MacOS **System Preferences** window, open **Security & Privacy**, and make sure you're in the **General** tab. At the bottom of the screen, under **Allow apps downloaded from:**, select **Anywhere**. If you don't see this option, proceed to step 2.
-> 2. If there is no such choice in your current MacOS version, you can open the Mac Terminal and change the setting with this command:
-> `sudo spctl --master-disable`
-> * Click Enter. Then you can open the application directly. If you want to change back to the master switch, use this command: `sudo spctl --master-enable`
-> * Note that if you run the `master-disable` command (Step 2 above), then you will enable/add the **Allow apps downloaded from Anywhere** option to your settings.
+On this page:
+* [Download the IncrediCoders Games and Programs](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games#download-the-incredicoders-games-and-programs)
+* [Installation Instructions](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games#installation)
+* [Game Instructions](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games#game-instructions)
+    * [Level 1: Turtle Map](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games#level-1-turtle-map)
+    * [Level 2: Class Introductions](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games#level-2-class-introductions)
+    * [Level 3: Classroom Quiz](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games#level-3-classroom-quiz)
+    * [Level 4: Space Wars](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games#level-4-space-wars)
+    * [Level 5: Creeper Chase](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games#level-5-creeper-chase)
+    * [Level 6: Boss Battle](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games#level-6-boss-battle)
+    * [Level 7: IncrediCards](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games#level-7-incredicards)
 
 # Download the IncrediCoders Games and Programs
 
@@ -30,14 +24,43 @@ Follow these steps to download the programs and try them out:
 * [[Level 6 download link|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21146&authkey=APzidIerMfcYf0Y]]
 * [[Level 7 download link|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21142&authkey=APSa9GwZ7VnF2fM]]
 
-We need to replace the Mac downloads with the new versions.
-
 ## For Mac
 
 * [[Level 1 download link|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21115&authkey=ANr-HkShmfLz4vQ]]
 * [[Level 2 download link|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21116&authkey=AHzWO8xlVkFwqgA]]
 * [[Level 3 download link|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21117&authkey=AMfdMoLYA8AvBC8]]
 * [[Level 4 download link|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21121&authkey=AAGlN8MTJ5IELNc]]
+
+# Installation Instructions
+
+## Windows Instructions
+
+Follow these steps to download the programs and try them out:
+
+1. Download the applications to your computer. (The links are below.)
+2. You will see an application with the level name (such as "Level1_Win_TurtleMap_Solution" for the Windows version of the Level 1 program, "Turtle Map").
+3. Open the application to run/play the game.
+
+> **NOTE:** For Windows, you may see a warning and have to click the option "Keep" and then "Keep anyway", in order to begin downloading the file.
+
+## Mac Instructions
+
+> **NOTE:** We currently have Games 1-4 available for Mac.
+
+Follow these steps to download the programs and try them out:
+
+1. Download the zip files to your computer. (The links are below.)
+2. Unzip the file, and you will see the folder with the level name (such as "Level1_Mac_TurtleMap_Solution" for the Level 1 program, "Turtle Map").
+3. Open the folder, and scroll down to the bottom. There is an executable APP file among all the other setup files (such as "TurtleMap_Solution").
+4. Open the APP file to run/play the game.
+
+> **NOTE:** For Mac, you may see a warning like
+> "TurtleMap_Solution cannot be opened because it is from an unidentified developer." Follow these steps:
+> 1. In your MacOS **System Preferences** window, open **Security & Privacy**, and make sure you're in the **General** tab. At the bottom of the screen, under **Allow apps downloaded from:**, select **Anywhere**. If you don't see this option, proceed to step 2.
+> 2. If there is no such choice in your current MacOS version, you can open the Mac Terminal and change the setting with this command:
+> `sudo spctl --master-disable`
+> * Click Enter. Then you can open the application directly. If you want to change back to the master switch, use this command: `sudo spctl --master-enable`
+> * Note that if you run the `master-disable` command (Step 2 above), then you will enable/add the **Allow apps downloaded from Anywhere** option to your settings.
 
 # Game Instructions
 
@@ -93,12 +116,17 @@ Download the game:
 * [[Level 3 for Windows|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21127&authkey=AEiv5x8jDuVw1lM]]
 * [[Level 3 for Mac|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21115&authkey=ANr-HkShmfLz4vQ]]
 
-In this program, you are given several questions that quiz you on different pieces of information on the characters that you learned in Level 2: Class Introductions. 
+In this program, you are given several questions that quiz you on different pieces of information on the characters that you learned in Level 2: Class Introductions.
 
-In this program, after reading the question, and deciding what your answer, you click on that answer choice. If the answer is correct, there will be a pop-up with an encouraging message that says that you got the question right, then it will move on to the next question. If it is incorrect, there will be a pop-up saying "You may want to try again" or "Hmmm... that's not quite right" and then move onto the next question.
+After you read the question, decide what your answer is, and then click on that answer choice. 
+* If the answer is correct, there will be a pop-up with an encouraging message that says that you got the question right. Then it will move on to the next question. 
+* If the answer is incorrect, there will be a pop-up saying, "You may want to try again" or "Hmmm... that's not quite right". It will then move onto the next question.
 
 There are 10 total questions each time that you play! Keep track of your score to see if you can keep improving or even get 10/10!
 
+> NOTE: Although the questions are the same, the answers are in a random order, to keep you on your toes!
+
+As an added Bonus Challenge, you can create your own quiz questions (and answers)! See [Level 3: Bonus Challenge](https://github.com/CodaKids/Python1/wiki/Level-3:-Bonus-Challenge).
 
 ## Level 4: Space Wars
 
@@ -106,7 +134,7 @@ Download the game:
 * [[Level 4 for Windows|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21127&authkey=AEiv5x8jDuVw1lM]]
 * [[Level 4 for Mac|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21115&authkey=ANr-HkShmfLz4vQ]]
 
-This is a two player game with two spaceships battling each other:
+This is a two-player game with two spaceships battling each other:
 
 Player 1 Movement: 
 * W key - move up
@@ -122,18 +150,20 @@ Player 2 Movement:
 * Right Arrow - move to the right
 * Enter key - shoot
 
-You're goal, whichever player you are is to shoot the other player's space ship (with your respective shoot button) until they have lost all of their health. The amount of health can be seen at the top of each space ship with the progress bar.
+Your goal is to shoot the other player's spaceship (with your respective shoot button), until they have lost all of their health. The amount of health can be seen at the top of each spaceship with the progress bar.
 
 At the end there will be an animation saying either "Player 1 Wins" or "Player 2 Wins!"
 
+Click **Replay** to start again!
+
+> NOTE: There is sound when your projectile hits the other ship! To add sound for when your projectiles fire, see [Level 4: Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-4:-Challenge-1). And in Challenge 2, you'll add asteroids to the game, which you can shoot and hide behind! See [Level 4: Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-4:-Challenge-2).
 
 ## Level 5: Creeper Chase
 
 Download the game:
 * [[Level 5 for Windows|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21127&authkey=AEiv5x8jDuVw1lM]]
-* [[Level 5 for Mac|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21115&authkey=ANr-HkShmfLz4vQ]]
 
-In this game you will be moving throughout different levels to try and reach the diamond at the end.
+In this game, you will be moving throughout different levels to try and reach the diamond at the end.
 
 Here are the movements:
 * Up Arrow - move up
@@ -152,7 +182,6 @@ Finish all 5 levels and there will be an animation screen telling you Good job! 
 
 Download the game:
 * [[Level 6 for Windows|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21127&authkey=AEiv5x8jDuVw1lM]]
-* [[Level 6 for Mac|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21115&authkey=ANr-HkShmfLz4vQ]]
 
 In this game you will be fighting against the boss in an ultimate boss battle! 
 
@@ -175,15 +204,16 @@ Keep trying this battle to see how little health you can lose before defeating t
 
 Download the game:
 * [[Level 7 for Windows|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21127&authkey=AEiv5x8jDuVw1lM]]
-* [[Level 7 for Mac|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21115&authkey=ANr-HkShmfLz4vQ]]
 
-In this game you will be using different attacks on a character card to defeat your opponents characters!
+In this game you will attack your opponent's character cards to defeat them!
 
-First, press the Start button in the middle of the screen to begin the game. 
+Get started:
 
-This is a two player game, choose in your own way who will be player 1 and player 2.
+* First, click the **Start** button in the middle of the screen to begin the game. 
 
-Once this is decided, have Player 1 enter their name in the first box provided after pressing start. Press enter once the name is inputted correctly.
+* This is a two-player game. Choose who will be player 1 and who will be player 2.
+
+* Have Player 1 enter their name in the first box provided after clicking Start. Press Enter once the name is inputted correctly.
 
 After, there will be another similar screen for Player 2 to put their name. Press enter once the name is inputted correctly.
 
@@ -202,8 +232,6 @@ For your turn, you can select which character that you want to use. Some importa
 Evaluating the risk of defeat is done by looking at the health bar at the top of each character. There are 15 total health points, and once that is used up, that character is defeated.
 
 The goal of the game is keep as much health as possible and defeat the opponent's three characters. 
-
-
 
 # Next Steps
 
