@@ -12,13 +12,13 @@ To add questions, find the end of the 10th question hit enter twice for spacing 
 1. So you do not copy questions that have already been written.
 2. So you have an idea of what information that you are looking for to write these new questions. 
 
-The best place to look for new questions is by re-reading the chapter in the book, and first locating where the answers to the original 10 questions can be found, and then using that to create your own questions!
+The best place to look for new questions is by re-reading the chapter in the book, first locating where the answers to the original 10 questions can be found, and then using that to create your own questions!
 
 # Create Your Own Quiz
 
 Folder setup:
 
-
+Here's how to create your own new Trivia file with any questions and answers you want. (It could be about Pokemon, Harry Potter, Marvel characters, Star Wars, or whatever you want! - Then get your family and friends to play your trivia game!) 
 
 
 # Next Steps
