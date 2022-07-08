@@ -17,6 +17,7 @@ You will use these numbers to design your own custom level:
 
 If you want to create more than one custom level, open any of the other level text files and repeat the process.
 
+
 # Next Steps
 
 After you are finished creating your new text file, run the game to play your new level! 
