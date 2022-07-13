@@ -82,6 +82,24 @@ Lines 131-156 contain our logic for running the TechType Attack. On Line 131, th
 
 Because we already covered the TechType Attack logic, the _`else:`_ statement on Line 159 begins our logic for the new Coded Attack option.
 
+**NEW CODE:** Next, you're going to write the code on Line 161. See the next section, "Write Your Own Code." Let's keep explaining the rest of the code.
+
+On Line 164, you'll see the code, _`if self.side_up == 'Heads':`_ This _`if`_ statement checks if the coin lands on heads (for the Coded Attack). As the code comment on Line 165 explains, if the coin lands on heads, then there are four different paths that the code logic can take. Those are the four if statements on Lines 168, 175, 178, and 189. Let's take a look at each one!
+
+On Line 168, you'll see the statement, _`if offense_card.coded_type == 'extra_hit':`_ This statements checks if the particular character card uses the Coded Attack special ability known as _`'extra hit'`_. This ability makes it so that the attacking card deals an extra one damage, for a total of two damage. 
+
+The TechType Attack can deal three damage, but it only deals two damage if your opponent is resistant to your TechType, and you only have a 50% chance of success. With this Coded Attack, you always deal one damage to your opponent, and you have a 50% chance of dealing two damage instead. So you can see why this attack can be valuable in certain situations.
+
+**NEW CODE:** Next, you're going to write the code on Line 170, which makes the defense card take an extra point of damage. See the next section, "Write Your Own Code."
+
+Line 171 displays the message to announce that the attacking card has dealt two damage points to the defending card.
+
+**NEW CODE:** Next, you're going to write the code on Line 173, which switches to the active player. This function switches the players on the new turn, so the player who was on defense, is now on offense. See the next section, "Write Your Own Code."
+
+On Lines 175-176, this _`if`_ statement gives the active player an extra turn!
+
+On Line 178, you'll see our third type of special ability, with the code, _`if offense_card.coded_type == 'gain_health':`_ 
+
 ====== Fill in new explanation and point out where we add in code for Lines 161-217.
 
 
