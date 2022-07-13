@@ -2,6 +2,10 @@ It's time for your second challenge for Level 7!
 
 Hopefully, Challenge 1 wasn't too hard. :)
 
+This challenge is going to be harder. If you think about it, this is the last level of the book, and the second/last challenge of the last level! So, this should be the most difficult of the challenges! They aren't called "challenges" for no reason! 
+
+However, we (Syntax and Grafika) are going to help you through each step! You can do it!
+
 For this challenge, you're going to add a second attack option to the game, the Coded Attack! First, you always delivery one hit of damage to the opponent card. This is important, because unlike the TechType Attack, you're guaranteed to deliver this one point of damage!
 
 The Coded Attack also gives your card a special ability, if you get Heads on the coin flip! 
@@ -98,15 +102,47 @@ Line 171 displays the message to announce that the attacking card has dealt two 
 
 On Lines 175-176, this _`if`_ statement gives the active player an extra turn!
 
-On Line 178, you'll see our third type of special ability, with the code, _`if offense_card.coded_type == 'gain_health':`_ 
+On Line 178, you'll see our third type of special ability, with the code, _`if offense_card.coded_type == 'gain_health':`_
 
-====== Fill in new explanation and point out where we add in code for Lines 161-217.
+Each character card is already assigned to one of the four Coded Attack special abilities (each card includes text that explains its Coded Attack special ability). For this _`'gain_health'`_ ability, your character gains one health back (if you flipped heads). 
 
+**NEW CODE:** Line 180 was started for you! You're going to add the second part of that line of code, to call the gain_health() method, to add 1 health back to your character. If your current card already has full health, you'll get a health point back on another card (if applicable). See the next section, "Write Your Own Code."
+
+On Lines 181-182, the _`if`_ statement checks if all the cards have full health. That means no cards can be healed. The message on Line 182 announces that to the players.
+
+On Line 183, the _`else:`_ statement runs to display a message (Line 184) that tells the players which character gained back 1 health point.
+
+**NEW CODE:** Next, you're going to write the code on Line 186, which switches the active player, for the next turn. See the next section, "Write Your Own Code."
+
+It's time for the last Coded Attack special ability! On Line 189, the _`if`_ statement checks if the attacking player's Coded Attack special ability is _`'opponent_tails'`_. This special ability forces your opponent to get tails on their next turn's coin flip (no matter what attack they choose). (If they're smart, they'd pick the Coded Attack, because at least then they'd still do one damage to their opponent.)
+
+**NEW CODE:** Next, you're going to write the code on Line 191, which makes the opponent get tails in their next turn's coin flip. See the next section, "Write Your Own Code."
+
+On Line 192, the code displays a message that lets the players know that the opponent will get tails on their next coin flip.
+
+**NEW CODE:** Next, you're going to write the code on Line 194, which switches the active player, for the next turn. You should be great at writing that line of code by now! See the next section, "Write Your Own Code."
+
+Line 196 is another _`else:`_ statement. This one runs if the attacking player gets tails for their Coded Attack. The defending player still takes 1 damage point.
+
+On Line 198, the code displays the message on the screen, explaining that the defending player took 1 damage point. It's time to switch players again!
+
+**NEW CODE:** Next, you're going to write the code on Line 200, which switches the active player, for the next turn. See the next section, "Write Your Own Code."
+
+On Lines 203-204, the code adds the last turn's message to the dialog box, based on the outcome of the turn.
+
+On Lines 206-207, we refresh the hands of the players, for the new turn. For example, if one card lost, then the next card becomes the attacking card.
+
+**NEW CODE:** Next, you're going to write the code on Line 210, which turns off the Coded Attack, to reset it for the next turn. See the next section, "Write Your Own Code."
+
+Line 211 resets the action for the next turn. The turn is now over, and it sets up the next turn. This is a signal for the coin animation to reset, so that it's ready for the next turn. Line 212 increments 1 to the counter, so that the game counts the total number of turns and knows which turn we're on.
+
+Lines 214-217 check if a player ran out of cards and if there's a winner. If so, then it sets the winner and ends the game.
 
 Lines 219-224 define the _`flip_coin()`_ function. It randomly determines which side is up, and then it returns that information (in the _`side`_ variable).
 
-========= Need switch_active_player(self) - This is Lines 226-235.
- - It's in Challenge 1, so we might need to add it there as well.
+Lines 226-235 complete the steps of switching the attacking player to the defending player and vice versa.
+
+=======================
 
 Lines 237-245 define the _`check_game_end()`_ function. It checks the status of both players. If one player survives, then we end the game (see Line 245).
 
