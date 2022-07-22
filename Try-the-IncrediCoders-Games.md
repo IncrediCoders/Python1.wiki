@@ -163,40 +163,40 @@ Click **Replay** to start again!
 Download the game:
 * [[Level 5 for Windows|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21127&authkey=AEiv5x8jDuVw1lM]]
 
-In this game, you will be moving throughout different levels to try and reach the diamond at the end.
+In this game, you will be moving throughout each level to try and reach the portal at the end. There are six levels. The first three are on foot, where you can run and jump. The next three levels give you the ability to fly with your jetpack!
 
-Here are the movements:
+Here are the player movements:
 * Up Arrow - move up
 * Left Arrow- move to the left
 * Down Arrow - move down
 * Right Arrow - move to the right
-* Spacebar - jump
+* Spacebar - jump (aided by your jetpack)
 
-**Note:** In the final few levels a jetpack will be introduced. When this is the case, tapping on the spacebar will activate it, tapping rapidly will move the character more to the top of the screen, tapping once will still just be one jump with regular gravity effects. 
+**Note:** In the final three levels, you can fly with your jetpack! When this is the case, tap on the spacebar to fly. Tap rapidly to move Paul more to the top of the screen. Tap once to jump with regular gravity effects. 
 
-There are a total of 5 levels, each with a different challenge and/or scene. Avoid falling into gaps or into the lava below. However, do not worry your progress will only be reset to the beginning of what level you are on, not all the way back at Level 1.
+There are a total of 6 levels, each with a different challenge and scene. Avoid falling into gaps and into the lava (or onto fiery pepper tiles). However, don't worry. Your progress will only be reset to the beginning of the level that you're on, not all the way back to Level 1.
 
-Finish all 5 levels and there will be an animation screen telling you Good job! Also, if you would like to play again, click the box that says "Replay."
+Finish all 6 levels, and there will be an animation screen telling you that you won! Also, you can click in the game window to play again. If you're done, click the exit button (a red "X" in the upper right, on Windows) to close the game.
 
 ## Level 6: Boss Battle
 
 Download the game:
 * [[Level 6 for Windows|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21127&authkey=AEiv5x8jDuVw1lM]]
 
-In this game you will be fighting against the boss in an ultimate boss battle! 
+In this game, you will be fighting as Paul Python against the Cryptic Creeper, in an ultimate boss battle! 
 
-Here are the movements:
+Here are the player movements:
 * Up Arrow - move up
 * Left Arrow- move to the left
 * Down Arrow - move down
 * Right Arrow - move to the right
 * Spacebar - attack
 
-The goal of this game is to sneak up on the boss and attack using the spacebar when you are next to it and they are facing the other direction. The boss has long and close range attacks so attack close range and quickly get away! Make good use of the barricades.
+The goal of this game is to get close to the Cryptic Creeper and attack him, by using the spacebar. The Creeper shoots projectiles, so attack in close range and quickly get away! Try not to run into the pillars, when you're trying to run away!
 
-The boss has more health than you as their health bar goes down slower (seen in the top where your health is also) so do not camp near the boss and spam attacks as the boss will quickly turn and use their close range attack and deplete all your health.
+The Creeper has more health than you, because his health bar goes down slower. (His health bar is shown at the top of the window, where your health is also.) So, do not camp near the boss and spam your attacks all at once. The Creeper will quickly use his close-range attack to deplete all your health.
 
-Based on the result of the battle, you will get a "GAME OVER" and a losing animation screen with an option to Play Again, or a "GAME OVER" and a winning animation screen also with the option to play again. 
+Based on the result of the battle, you will see a "GAME OVER" losing animation screen, with an option to Play Again. Or, if you win, you'll see a "YOU WIN" animation screen, also with the option to Play Again. 
 
 Keep trying this battle to see how little health you can lose before defeating the boss!
 
@@ -205,33 +205,51 @@ Keep trying this battle to see how little health you can lose before defeating t
 Download the game:
 * [[Level 7 for Windows|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21127&authkey=AEiv5x8jDuVw1lM]]
 
-In this game you will attack your opponent's character cards to defeat them!
+In this game, you will attack your opponent's character cards to defeat them!
 
 Get started:
 
 * First, click the **Start** button in the middle of the screen to begin the game. 
 
-* This is a two-player game. Choose who will be player 1 and who will be player 2.
+* This is a two-player game. Choose who will be Player 1 and who will be Player 2.
 
-* Have Player 1 enter their name in the first box provided after clicking Start. Press Enter once the name is inputted correctly.
+* Have Player 1 enter their name in the first box, which is provided after you click Start. Press Enter once you enter the name correctly.
 
-After, there will be another similar screen for Player 2 to put their name. Press enter once the name is inputted correctly.
+* After that, there will be another, similar screen for Player 2 to input their name. Press Enter, once you enter the name.
 
-Next, press the "Flip the Coin" button on the next screen to see who will go first. Tails and Heads will be randomly assigned.
+* Press the "Flip the Coin" button on the next screen. The game randomly chooses Heads or Tails, to determine who goes first. If you get Heads, Player 1 goes first. If the coin lands on Tails, then Player 2 goes first.
 
-Whoever got first pick will choose from three cards for their first character. 
+* After you see who gets to go first, click Start.
 
-You will continued to go back and forth until your team is decided. 
+* Whoever got to go first will choose from three cards to decide which character they want to start with. (The three cards are randomly chosen for the player.)
 
-For your turn, you can select which character that you want to use. Some important things to look at:
+* Then the other player will get to pick which card to start with (their three cards are also randomly chosen).
+
+For each turn, here's what you can do:
+
+* Select which character that you want to use, from your On Deck box. Either player can do this, at any time.
+*  When the attacking player is ready, click TechType Attack to attack the other player's card.
+
+While you play, here are some important things to look at:
 
 * What character does your opponent have up that you are going to attack?
-* Which of my characters will do the most damage?
+* Which of my characters will do the most damage? (Note that characters have weaknesses and strengths, depending on their TechType, such as Python, Java, Scratch, Small Basic, and Bash.)
 * Do I have any players at risk of defeat?
+* If you're the defending player, and your opponent switched to a character that has an advantage over your card (your card's TechType is weak to their card's TechType), then you should try to switch your card before they attack!
 
-Evaluating the risk of defeat is done by looking at the health bar at the top of each character. There are 15 total health points, and once that is used up, that character is defeated.
+You can see if your character card might be about to lose, by looking at the health bar at the top of each character. There are 15 total health points, and once that is used up, that card is defeated (and the next card in your On Deck box becomes your active card).
 
-The goal of the game is keep as much health as possible and defeat the opponent's three characters. 
+The goal of the game is to keep as much health as possible and to defeat the other player's three cards.
+
+**Resistance and weaknesses**:
+
+Here are how the TechType strengths and weaknesses work: 
+* If a defending character's TechType is weak to the attacking character's TechType, then you lose 4 health points, instead of 3. 
+* If a defending character's TechType is resistant to the attacking character's TechType, then you lose 2 health, instead of 3. 
+* If the defending character is not weak or resistant to the attacking character, then the defending character receives 3 damage. 
+
+Use this list to determine which cards you want to use to attack with, in order to do the most damage:
+* 
 
 # Next Steps
 
