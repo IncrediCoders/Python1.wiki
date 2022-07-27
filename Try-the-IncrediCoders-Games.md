@@ -213,13 +213,13 @@ Get started:
 
 * This is a two-player game. Choose who will be Player 1 and who will be Player 2.
 
-* Have Player 1 enter their name in the first box, which is provided after you click Start. Press Enter once you enter the name correctly.
+* Have Player 1 enter their name in the first box, which is provided after you click **Start**. Press Enter once you enter the name correctly.
 
 * After that, there will be another, similar screen for Player 2 to input their name. Press Enter, once you enter the name.
 
-* Press the "Flip the Coin" button on the next screen. The game randomly chooses Heads or Tails, to determine who goes first. If you get Heads, Player 1 goes first. If the coin lands on Tails, then Player 2 goes first.
+* Click the **Flip the Coin** button on the next screen. The game randomly chooses Heads or Tails, to determine who goes first. If you get Heads, Player 1 goes first. If the coin lands on Tails, then Player 2 goes first.
 
-* After you see who gets to go first, click Start.
+* After you see who gets to go first, click **Start**.
 
 * Whoever got to go first will choose from three cards to decide which character they want to start with. (The three cards are randomly chosen for the player.)
 
@@ -227,29 +227,45 @@ Get started:
 
 For each turn, here's what you can do:
 
-* Select which character that you want to use, from your On Deck box. Either player can do this, at any time.
-*  When the attacking player is ready, click TechType Attack to attack the other player's card.
+* Select which character that you want to use, from your On Deck box. Either player can switch their active card, at any time.
+*  When the attacking player is ready, click **TechType Attack** to attack the other player's card.
 
 While you play, here are some important things to look at:
 
-* What character does your opponent have up that you are going to attack?
-* Which of my characters will do the most damage? (Note that characters have weaknesses and strengths, depending on their TechType, such as Python, Java, Scratch, Small Basic, and Bash.)
-* Do I have any players at risk of defeat?
+* What is your opponent's active card?
+* Which of my cards will do the most damage to that card? (Note that characters have weaknesses and strengths, depending on their TechType, such as Python, Java, Scratch, Small Basic, and Bash.)
+* Do I have a card that's about to be defeated?
 * If you're the defending player, and your opponent switched to a character that has an advantage over your card (your card's TechType is weak to their card's TechType), then you should try to switch your card before they attack!
 
-You can see if your character card might be about to lose, by looking at the health bar at the top of each character. There are 15 total health points, and once that is used up, that card is defeated (and the next card in your On Deck box becomes your active card).
+You can see if your character card might be about to lose, by looking at the health bar that's above each active card. There are 15 total health points, and once that is used up, that card is defeated (and the next card in your On Deck box becomes your active card).
 
-The goal of the game is to keep as much health as possible and to defeat the other player's three cards.
+The goal of the game is to keep as much of your cards' health as possible and to defeat the other player's three cards.
 
 **Resistance and weaknesses**:
 
-Here are how the TechType strengths and weaknesses work: 
+Here is how the TechType strengths and weaknesses work: 
 * If a defending character's TechType is weak to the attacking character's TechType, then you lose 4 health points, instead of 3. 
 * If a defending character's TechType is resistant to the attacking character's TechType, then you lose 2 health, instead of 3. 
 * If the defending character is not weak or resistant to the attacking character, then the defending character receives 3 damage. 
 
-Use this list to determine which cards you want to use to attack with, in order to do the most damage:
-* 
+Use the next list to determine which cards you want to use to attack with, in order to do the most damage.
+
+These TechTypes (named after programming languages) have the following resistances and weaknesses to other TechTypes:
+* Python
+  * Weakness: Java
+  * Resistance: Bash
+* Java
+  * Weakness: Scratch
+  * Resistance: Python
+* Scratch
+  * Weakness: Small Basic
+  * Resistance: Java
+* Small Basic
+  * Weakness: Bash
+  * Resistance: Scratch
+* Bash
+  * Weakness: Python
+  * Resistance: Small Basic
 
 # Next Steps
 
