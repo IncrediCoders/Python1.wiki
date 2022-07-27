@@ -32,7 +32,7 @@ You should have your **IncrediCards_Challenge2.py** file loaded into your code e
 
 On Line 1, _`from init import *`_ imports code from the **init.py** file, which sets up the game and includes the features and functions that you'll use throughout this game. The asterisk specifies that we're importing everything from the file.
 
-**NEW CODE:** On Line 4, we have our first _`#TODO`_ code comment! See the next section, "Write Your Own Code" below, with instructions on how you're going to add two more parameters to each character card's function. They are the Coded Attack special attack type and the name of the Coded Attack. For now, let's keep explaining the code that's already in the file!
+**NEW CODE:** On Line 4, we have our first _`#TODO`_ code comment! See the next section, "Write Your Own Code" below, with instructions on how you're going to add one more parameter to each character card's function. It's the name of the Coded Attack. For now, let's keep explaining the code that's already in the file!
 
 Lines 5-24 create all the cards, including the primary variables for the cards. Then, we also create all the attributes for the cards... the names on the cards, the primary programming languages that each student uses (we call these their "TechTypes"), the TechTypes that they are weak to, the TechTypes that they are strong/resistant to, their PNG file variables (such as _`annie_conda_img`_), and their TechType icon variables (such as _`icon_python`_). These PNG and icon variables are what show the images on the screen. For example, on Line 4, we have the code, _`annie_conda = Card('Annie Conda', 'python', 'java', 'bash', annie_conda_img, icon_python)`_. Can you describe what content is in each variable?
 
@@ -142,9 +142,7 @@ Lines 219-224 define the _`flip_coin()`_ function. It randomly determines which 
 
 Lines 226-235 complete the steps of switching the attacking player to the defending player and vice versa.
 
-=======================
-
-Lines 237-245 define the _`check_game_end()`_ function. It checks the status of both players. If one player survives, then we end the game (see Line 245).
+Lines 237-245 define the _`check_game_end()`_ function. This function checks the status of both players. If one player survives, then we end the game (see Line 245).
 
 Lines 247-265 define the _`draw()`_ function. It updates all of the graphics on the screen, for each new round.
 
@@ -154,11 +152,51 @@ Line 268 enters the _`TitleScreen()`_ into the state machine, which is the scree
 
 Line 271 adds in _`ChooseHandScreen(DECK)`_, which is where you pick the card that you want to start with. Line 272 adds in _`PlayScreen()`_, which is the main game screen. And, finally, Line 273 adds in _`VictoryScreen()`_, which is the screen you go to when the game is over.
 
-Line 276 is _`game = GameRunner(SCREEN, states, "Title")`_. It's the line that starts the game runner. Everything up to this line was all the setup, but the code starts running with this line.
+Line 276 is _`game = GameRunner(SCREEN, states, "Title")`_. It's the line that starts the game runner. Everything up to this line was all the setup, but this line starts running the code.
 
 # Write Your Own Code
 
-On Line 61, you are going to follow what is written out on Line 58. You are going to have the same start _`self.coded_attack_button = Button(`_, however this time, instead of a "TechType Attack" it is going to be a _`"Coded Attack",`_ with an _`X_CENTER-85, 575, 170, 40,`_ and the color of the coins is going to be _`coin_yellow, coin_dark_yellow,`_, and then the very end is going to be the same as Line 58 where _`parent = self)`_.
+On Line 4, we have our first _`#TODO`_ code comment! You're going to add one more parameter to each character card's function. It's the name of the Coded Attack.
+
+Lines 5-24 create all the cards, including the primary variables for the cards. Next, you'll add in the missing attributes... the names of the CodedAttacks.
+
+On Line 5, Annie Conda's CodedAttack was already added in for you. It's called _`'Super Squeeze'`_.
+
+On Lines 6-24, you're going to add in the 8th attribute for each character card:
+1. Inside (to the left of) the end parenthesis, add a comma.
+2. After the comma, add a space.
+3. Type in the name of the character's CodedAttack. Be sure to use title casing (where the first letter of each word is capitalized) and put the title in single quotes.
+4. Make sure each line ends with the end parenthesis.
+
+Here are the character card CodedAttack names to add in:
+1. On Line 6, for Bayo Wolf, add in _`'Bitter Bite'`_ as the eighth attribute.
+2. On Line 7, for Captain Javo, add in _`'Punch Line'`_ as the eighth attribute.
+3. On Line 8, for Cryptic Creeper, add in _`'Viper Strike'`_ as the eighth attribute.
+4. On Line 9, for Emily Airheart, add in _`'Helmet Headbutt'`_ as the eighth attribute.
+5. On Line 10, for Grafika Turtle, add in _`'Shell Smash'`_ as the eighth attribute.
+6. On Line 11, for Intelli-Scents, add in _`'Cranium Caning'`_ as the eighth attribute.
+7. On Line 12, for Java Lynn, add in _`'Flying Kick'`_ as the eighth attribute.
+8. On Line 13, for Jitter Bug, add in _`'Dance Fight'`_ as the eighth attribute.
+9. On Line 14, for Justin Timbersnake, add in _`'Pop'`_ as the eighth attribute.
+10. On Line 15, for Mrs. Scratcher, add in _`'Purrfect Pounce'`_ as the eighth attribute.
+11. On Line 16, for Paul Python, add in _`'Mech Mash'`_ as the eighth attribute.
+12. On Line 17, for Queen Cobra, add in _`'Class Lecture'`_ as the eighth attribute.
+13. On Line 18, for RAM and ROM, add in _`'Twin Spin'`_ as the eighth attribute.
+14. On Line 19, for SideWinder, add in _`'Goth Glare'`_ as the eighth attribute.
+15. On Line 20, for Syntax Turtle, add in _`'Board Slam'`_ as the eighth attribute.
+16. On Line 21, for ViralMuto, add in _`'Cape Whip'`_ as the eighth attribute.
+17. On Line 22, for Virobotica, add in _`'Scepter Smash'`_ as the eighth attribute.
+18. On Line 23, for the Virobots, add in _`'Dog Pile'`_ as the eighth attribute.
+19. On Line 24, for Woodchuck norrs, add in _`'Roundhouse Kick'`_ as the eighth attribute.
+
+============
+
+Line 61 is similar to what you wrote on Line 58:
+* Start by adding the variable _`self.coded_attack_button`_ onto Line 61.
+* Next, type in a space, an equal sign, and another space.
+* Then type in the _`Button()`_ function. 
+* This time, instead of a "TechType Attack", add in the text that appears as the button to be _`"Coded Attack",`_ instead. (Be sure to use the comma.) 
+with an _`X_CENTER-85, 575, 170, 40,`_ and the color of the coins is going to be _`coin_yellow, coin_dark_yellow,`_, and then the very end is going to be the same as Line 58 where _`parent = self)`_.
 
 On Line 62, this will be a similar to line to what you saw on Line 59 where _`self.tech_attack_button.action_params = "tech"`_, however this time you are writing the code for a "Coded Attack". In this case,  _`self.tech_attack_button.action_params_` is going to _`= coded`_.
 
