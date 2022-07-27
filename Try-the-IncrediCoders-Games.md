@@ -241,7 +241,7 @@ You can see if your character card might be about to lose, by looking at the hea
 
 The goal of the game is to keep as much of your cards' health as possible and to defeat the other player's three cards.
 
-**Resistance and weaknesses**:
+**Resistance and Weaknesses**
 
 Here is how the TechType strengths and weaknesses work: 
 * If a defending character's TechType is weak to the attacking character's TechType, then you lose 4 health points, instead of 3. 
