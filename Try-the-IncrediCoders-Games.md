@@ -18,7 +18,7 @@ On this page:
 
 * [[Level 1 download link|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21127&authkey=AEiv5x8jDuVw1lM]]
 * [[Level 2 download link|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21143&authkey=ACogyOiV_wTVf0E]]
-* [[Level 3 download link|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21139&authkey=AFIKfka4Pi8jnP0]]
+* [[Level 3 download link|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21148&authkey=ABMFou9tgqFWBxw]]
 * [[Level 4 download link|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21147&authkey=AJAMr3Z77gzDCIU]]
 * [[Level 5 download link|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21145&authkey=ADjlAQ2NYyFzusM]]
 * [[Level 6 download link|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21146&authkey=APzidIerMfcYf0Y]]
