@@ -163,7 +163,7 @@ Click **Replay** to start again!
 Download the game:
 * [[Level 5 for Windows|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21127&authkey=AEiv5x8jDuVw1lM]]
 
-In this game, you will be moving throughout each level to try and reach the portal at the end. There are six levels. The first three are on foot, where you can run and jump. The next three levels give you the ability to fly with your jetpack!
+In this game, you will be moving throughout each level to try and reach the portal at the end. There are six levels that alternate between our two planets that you'll visit, Lavash and Foodera. The first three levels are on foot, where you can run and jump. The next three levels give you the ability to fly with your jetpack!
 
 Here are the player movements:
 * Up Arrow - move up
@@ -190,22 +190,22 @@ Here are the player movements:
 * Left Arrow- move to the left
 * Down Arrow - move down
 * Right Arrow - move to the right
-* Spacebar - attack
+* Spacebar - attack with your Laser Blade
 
-The goal of this game is to get close to the Cryptic Creeper and attack him, by using the spacebar. The Creeper shoots projectiles, so attack in close range and quickly get away! Try not to run into the pillars, when you're trying to run away!
+The goal of this game is to get close to the Cryptic Creeper and attack him, by using the Spacebar. The Creeper shoots projectiles, so attack in close range and quickly get away! Try not to run into the pillars, when you're running away!
 
-The Creeper has more health than you, because his health bar goes down slower. (His health bar is shown at the top of the window, where your health is also.) So, do not camp near the boss and spam your attacks all at once. The Creeper will quickly use his close-range attack to deplete all your health.
+The Creeper has more health than you, because his health bar goes down slower. (Both of your health bars are shown at the top of the window.) So, don't camp near the boss and spam your attacks all at once. The Creeper will quickly use his close-range attack to deplete all your health.
 
-Based on the result of the battle, you will see a "GAME OVER" losing animation screen, with an option to Play Again. Or, if you win, you'll see a "YOU WIN" animation screen, also with the option to Play Again. 
+Based on the result of the battle, you will see a "GAME OVER" losing animation screen, with an option to Play Again. Or, if you win, you'll see a "YOU WIN" animation screen, also with the option to Play Again.
 
-Keep trying this battle to see how little health you can lose before defeating the boss!
+Keep trying this battle to win the game, and then to see how little health you can lose before defeating the boss!
 
 ## Level 7: IncrediCards
 
 Download the game:
 * [[Level 7 for Windows|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21127&authkey=AEiv5x8jDuVw1lM]]
 
-In this game, you will attack your opponent's character cards to defeat them!
+In this game, you'll attack your opponent's character cards to defeat them!
 
 Get started:
 
@@ -230,14 +230,16 @@ For each turn, here's what you can do:
 * Select which character that you want to use, from your On Deck box. Either player can switch their active card, at any time.
 *  When the attacking player is ready, click **TechType Attack** to attack the other player's card.
 
+If the attacking player gets Heads, then the attack is a success, and you'll deal 2-4 damage points to the defending player's card. If the attacking player gets Tails, then it's a miss, and no damage is done.
+
 While you play, here are some important things to look at:
 
 * What is your opponent's active card?
-* Which of my cards will do the most damage to that card? (Note that characters have weaknesses and strengths, depending on their TechType, such as Python, Java, Scratch, Small Basic, and Bash.)
-* Do I have a card that's about to be defeated?
+* Which of your cards will do the most damage to that card? (Note that characters have weaknesses and strengths, depending on their TechType, such as Python, Java, Scratch, Small Basic, and Bash.)
+* Do you have a card that's about to be defeated? You might want to switch cards.
 * If you're the defending player, and your opponent switched to a character that has an advantage over your card (your card's TechType is weak to their card's TechType), then you should try to switch your card before they attack!
 
-You can see if your character card might be about to lose, by looking at the health bar that's above each active card. There are 15 total health points, and once that is used up, that card is defeated (and the next card in your On Deck box becomes your active card).
+You can see if your character card might be about to lose, by looking at the health bar that's above each of the two active cards. There are 15 total health points, and once that is used up, that card is defeated (and the next card in your On Deck box becomes your active card). This continues until one of the players runs out of cards.
 
 The goal of the game is to keep as much of your cards' health as possible and to defeat the other player's three cards.
 
@@ -248,7 +250,7 @@ Here is how the TechType strengths and weaknesses work:
 * If a defending character's TechType is resistant to the attacking character's TechType, then you lose 2 health, instead of 3. 
 * If the defending character is not weak or resistant to the attacking character, then the defending character receives 3 damage. 
 
-Use the next list to determine which cards you want to use to attack with, in order to do the most damage.
+Use the next list to determine which cards you want to use to attack with, in order to do the most damage. (Or, you can choose which characters to defend with, to minimize damage.)
 
 These TechTypes (named after programming languages) have the following resistances and weaknesses to other TechTypes:
 * Python
