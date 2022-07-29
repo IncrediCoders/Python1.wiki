@@ -1,4 +1,4 @@
-Hello, class! This page is to help you, in case you get stuck with the instructions that I gave you, while you were hunting down Bayo Wolf and the Virobots! My text messages are all archived in the Python Adventures book, so please refer to that first.
+Hello, Paul Python's posse! I'm your friendly teacher's aide, Intelli-Scents. This page is to help you, in case you get stuck with the instructions that I gave you, while you were hunting down Bayo Wolf and the Virobots! My text messages are all archived in the Python Adventures book, so please refer to that first. For this level, you're going to build a simulator to help Paul Python chase down the Cryptic Creeper!
 
 You'll want to make sure that your Level 5 files are loaded in your editor, in Visual Studio Code or in Replit. If you have any problems, please read the instructions at [Set up the files](https://github.com/CodaKids/Python1/wiki/Set-up-the-files) and [Load the IncrediCoders Files](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files).
 
@@ -11,7 +11,7 @@ Here are the different sections on this page to help you out with your Class Int
 
 # 1. Play the Game
 
-In this game we will create...
+In this game we will create a simulator to help Paul track down the Cryptic Creeper. Paul will need to chase the Creeper through the portals and across the planets of Lavash and Foodera. This simulator will show Paul how to navigate the terrain and how to use his jetpack to jump and float down to the ground (for the first three levels), and then how to fly in levels 4-6!
 
 You can run the program to see what the finished program looks like, before you build it (or while you're building it). You can see the full instructions on how to download and run the program at [Try the IncrediCoders Games](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games).
 
