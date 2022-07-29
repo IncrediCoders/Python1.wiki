@@ -17,6 +17,8 @@ Here are the downloads to run the Level 1 program - Turtle Map:
 * [[Turtle Map for Windows |https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21127&authkey=AEiv5x8jDuVw1lM]]
 * [[Turtle Map for Mac |https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21115&authkey=ANr-HkShmfLz4vQ]]
 
+Here are the instructions on how to use the Level 1 program: [Level 1 Instructions](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games#level-1-turtle-map)
+
 # 3. Glossary of Terms
 
 Each programming language talks to the computer in a different way (much like how C-3PO is the only one who can understand R2-D2). That's called the syntax, which is the set of rules that the Python programming language uses to communicate with the computer. This glossary helps explain each of the Python code statements in depth, and then we also define more general terms that will be useful to you, when learning how to write code.
