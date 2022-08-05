@@ -14,6 +14,8 @@ Here are the different sections on this page to help you out with your IncrediCa
 
 # 1. Play the Game
 
+In this IncrediCards game, you can run the game to see what the finished game looks like before you build it (or while you're building it). You can see the full instructions on how to download and run the game at [Try the IncrediCoders Games](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games). 
+
 You're going to build this IncrediCards game (if you haven't already).
 
 But first you can run the program to see what the finished program looks like, before you build it (or while you're building it). You can see the full instructions on how to download and run the program at [Try the IncrediCoders Games](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games).
