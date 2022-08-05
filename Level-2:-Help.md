@@ -11,7 +11,7 @@ Here are the different sections on this page to help you out with your Class Int
 
 # 1. Play the Game
 
-In this Class Introductions game, you can run the game to see what the finished program looks like before you build it (or while you're building it). You can see the full instructions on how to download and run the game at [Try the IncrediCoders Games](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games). 
+In this Class Introductions game, you can run the game to see what the finished game looks like before you build it (or while you're building it). You can see the full instructions on how to download and run the game at [Try the IncrediCoders Games](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games). 
 
 In this game we will create an introduction program for our class (called class introductions). The class introductions include an image of our characters and a piece of text next to it to describe the character. Characters are your classmates and we introduce each character in one page. Our class introductions will have 12 pages, one for each student. In Challenge 1, you'll add two more students (total 14 introduction pages).
 
