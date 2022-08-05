@@ -14,6 +14,8 @@ Here are the different sections on this page to help you out with your Boss Batt
 
 # 1. Play the Game
 
+In this Boss Battle game, you can run the game to see what the finished game looks like before you build it (or while you're building it). You can see the full instructions on how to download and run the game at [Try the IncrediCoders Games](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games). 
+
 In this game it's up to you two to help build a Boss Battle simulator. Paul is off fighting some Virobots, and he's going to need the simulator done to learn how he can defeat the Cryptic Creeper. And I'm not sure where SideWinder has slithered off to...
 
 You can run the program to see what the finished simulator looks like before you build it (or while you're building it). You can see the full instructions on how to download and run the program at [Try the IncrediCoders Games](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games).
