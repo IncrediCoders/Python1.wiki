@@ -11,6 +11,8 @@ Here are the different sections on this page to help you out with your Classroom
 
 # 1. Play the Game
 
+In this Classroom Quiz game, you can run the game to see what the finished game looks like before you build it (or while you're building it). You can see the full instructions on how to download and run the game at [Try the IncrediCoders Games](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games). 
+
 In this game, we will create a quiz for our class (called Classroom Quiz) to examine how well you know your classmates (the characters). The quiz includes an intro page, question page, and an end page. In the question page, we will show the question and its three answer choices for the player to choose from. All the questions are about information on the characters and there is only one correct answer for each question.
 
 You can run the program to see what the finished game looks like before you build it (or while you're building it). You can see the full instructions on how to download and run the program at [Try the IncrediCoders Games](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games). 
