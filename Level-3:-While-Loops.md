@@ -10,9 +10,9 @@ However, for coding there are actual code command words that correlate with the 
 
 The first of these is the while loop. This loop has the same function as the conditional loop described above. Using the same example, moving one pixel with your sprite until you reach the bottom, a while loop would look like this:
 
-_`while (MY.y_position != 280) 
+_`while (MY.y_position != 280)_` 
 
-{`_
+_`{`_
     
     _`MY.y_position += 1;`_
 
