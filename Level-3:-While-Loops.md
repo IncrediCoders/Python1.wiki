@@ -14,7 +14,7 @@ _`while (MY.y_position != 280)`_
 
 {
     
-    _`MY.y_position += 1;`_
+_`MY.y_position += 1;`_
 
 }
 
