@@ -13,3 +13,12 @@
 [Level 6 - Boss Battle](https://github.com/CodaKids/Python1/wiki/Level-6:-Boss-Battle:-All-Online-Resources)
 
 [Level 7 - IncrediCards](https://github.com/CodaKids/Python1/wiki/Level-7:-IncrediCards:-All-Online-Resources)
+
+More Resources:
+
+[Try the IncrediCoders Games](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games)
+
+[Set-up the Files](https://github.com/CodaKids/Python1/wiki/Set-up-the-files)
+
+[File a GitHub Issue](https://github.com/CodaKids/Python1/wiki/Create-a-GitHub-Issue)
+
