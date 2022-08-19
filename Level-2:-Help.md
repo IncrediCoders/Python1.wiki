@@ -21,6 +21,8 @@ Here are the downloads to run the Level 2 program - Class Introductions:
 
 * [Class Introductions for Windows](https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21143&authkey=ACogyOiV_wTVf0E)
 * [Class Introductions for Mac](https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21116&authkey=AHzWO8xlVkFwqgA)
+
+Here are the instructions on how to use the Level 2 program: [Level 2 Instructions](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games#level-2-class-introductions)
  
 # 2. Glossary of Terms
 
