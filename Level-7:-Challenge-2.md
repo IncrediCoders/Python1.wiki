@@ -189,28 +189,56 @@ Here are the character card CodedAttack names to add in:
 18. On Line 23, for the Virobots, add in _`'Dog Pile'`_ as the eighth attribute.
 19. On Line 24, for Woodchuck norrs, add in _`'Roundhouse Kick'`_ as the eighth attribute.
 
-============
+The next section where you need to add in missing code is at Lines 61-62.
 
 Line 61 is similar to what you wrote on Line 58:
-* Start by adding the variable _`self.coded_attack_button`_ onto Line 61.
+* Make sure you're indented at the same level as Lines 59 and 60.
+* Type in the variable _`self.coded_attack_button`_ onto Line 61.
 * Next, type in a space, an equal sign, and another space.
 * Then type in the _`Button()`_ function. 
-* This time, instead of a "TechType Attack", add in the text that appears as the button to be _`"Coded Attack",`_ instead. (Be sure to use the comma.) 
-with an _`X_CENTER-85, 575, 170, 40,`_ and the color of the coins is going to be _`coin_yellow, coin_dark_yellow,`_, and then the very end is going to be the same as Line 58 where _`parent = self)`_.
+* This time, it won't be the "TechType Attack" text. Instead, type in _`"Coded Attack",`_ as the text that appears on the button. (Be sure to use the comma.)
+* Next, still inside the function parentheses, type _`X_CENTER-85, 575, 170, 40,`_ to determine the position/placement of the button. 
+* Type _`coin_yellow, coin_dark_yellow,`_ to make the color of the button and the button outline to be different shades of yellow. ("Coin yellow" is a color that means it's yellow, like how you'd expect a gold coin to appear.)
+* The last code you're going to add (still in the function's parentheses), is the same as Line 58. Type in _`parent = self`_ to make the button independent (so it's not attached to a parent element or object on the screen). Make sure you end the line with the closing parenthesis.
 
-On Line 62, this will be a similar to line to what you saw on Line 59 where _`self.tech_attack_button.action_params = "tech"`_, however this time you are writing the code for a "Coded Attack". In this case,  _`self.tech_attack_button.action_params_` is going to _`= coded`_.
+On Line 62, this will be similar to Line 59, which is _`self.tech_attack_button.action_params = "tech"`_. However, this time you are writing the code for a "Coded Attack". In this case, instead of ending the line with _`"tech"`_, write _`"coded"`_ at the end of Line 62.
 
-On Line 64, you are given this line of code: _`self.instructions_box = InfoBox(INSTRUCTIONS, dialog_inst, BLACK, (200, 300), (X_CENTER, 200), 200)`_ and your task is to change it so that the argument for the Info Box uses the CHALLENGE_INSTRUCTIONS instead so you would replace "INSTRUCTIONS" with _`CHALLENGE_INSTRUCTIONS`_.
+This line changes the function of the button to the Coded Attack function (and features) for each card. In other words, this line sets up the _`button_action`_ function on Line 100, to go into the Coded Attack (instead of the TechType Attack).
 
-On Line 161, the goal is to write one line of code to make the defense card take 1 damage. There are two different code functions that you will be using. The first is the variable for the defense card which is _`defense_card`_ and the other function is _`take_damage()`_ and since you are writing the code for the defense card taking one damage the take damage function will look like this: _`take_damage(1)`_ and remember to connect the two functions with a _`.`_.
+Now we're moving onto the next line of code that you'll need to update, Line 64.
 
-On Line 170, this line will be the same process as Line 161 where the goal is to write one line of code to make the defense card take 1 damage. There are two different code functions that you will be using. The first is the variable for the defense card which is _`defense_card`_ and the other function is _`take_damage()`_ and since you are writing the code for the defense card taking one damage the take damage function will look like this: _`take_damage(1)`_ and remember to connect the two functions with a _`.`_.
+On Line 64, you're given this line of code: _`self.instructions_box = InfoBox(INSTRUCTIONS, dialog_inst, BLACK, (200, 300), (X_CENTER, 200), 200)`_. Next, you need to change it so that the argument for the Info Box uses the CHALLENGE_INSTRUCTIONS instead. This calls the new instructions into the info box, which explain the Coded Attack feature. Here's what you need to change:
+* Replace _`INSTRUCTIONS`_ with _`CHALLENGE_INSTRUCTIONS`_.
 
-On Line 173, you are going to add the code to switch to the active character. The first part of it is recognizing that the _`self`_ function is the active player because it is Player 1 which is yourself. The next part of this challenge is switching to this character, however there is a straightforward function, _`switch_active_player()`_ that you can use with no parameters needed. Also, do not forget to add a _`.`_ between these two code commands and functions.
+Now, let's hop on down to Line 161! You're going to add a line of code that makes the defense card take 1 damage. (The Coded Attack always gives the opponent one point of damage.)
 
-On Line 186, you are going to do the same thing as you did on Line 173 where you are going to add the code to switch to the active character. The first part of it is recognizing that the _`self`_ function is the active player because it is Player 1 which is yourself. The next part of this challenge is switching to this character, however there is a straightforward function, _`switch_active_player()`_ that you can use with no parameters needed. Also, do not forget to add a _`.`_ between these two code commands and functions. 
+On Line 161, add the following code:
+* Type in _`defense_card`_ to identify the variable. This points to the card that you're going to attack.
+* Next, type in a period _`.`_ with no spaces. This signals you're going to be calling a function on the _`defense_card`_ variable.
+* Then type the function _`take_damage()`_ to cause the defense card to take damage.
+* Type the number _`1`_ in the parentheses. The card will take one damage.
 
-On Line 191, you are going to add the code to set the game's attribute for forcing tails to be True. The function that you are going to use for forcing tails is _`self.force_tails`_ and then you are going to set that equal to (_`=`_) the boolean statement _`True`_.
+Next, you're going to add in Line 170. Find the code comment on Line 169, _`#TODO: Add the code to make the defense card take 1 damage`_. 
+
+Line 170 is the exact same text as Line 161. Type it in! 
+
+Just like before, the defense card takes 1 damage. We run Line 170 when the attacking card has the Coded Attack special ability to provide an extra hit!
+
+Next is Line 173. You're going to add code that switches to the active player (for the next turn). Type in the code:
+* Type _`self`_ as the variable that you're running the function on. The variable _`self`_ represents the game screen. We're just telling the game screen to switch players.
+* Next, type in a period _`.`_ with no spaces. This signals you're going to be calling a function on the variable.
+* Finally, type in the _`switch_active_player()`_ function. You don't need to add any parameters in the parentheses.
+
+Now move on to Line 186! You're going to do the same thing that you did on Line 173, where you switch to the active character. It's exact same code, so type it in!
+
+Now, move down to Line 191. This time, you're adding code that sets the game's attribute to force tails to be _`True`_. Type in the code:
+* Type in the _`self.force_tails`_ variable. This variable will make sure the next time the coin is flipped, it lands on tails.
+* Add a space, an equal sign, and then another space.
+* End the line with the boolean statement _`True`_ to activate this state.
+
+============
+
+
 
 On Line 194, you are going to do the same thing as you did on Line 186 where you are going to add the code to switch to the active character. The first part of it is recognizing that the _`self`_ function is the active player because it is Player 1 which is yourself. The next part of this challenge is switching to this character, however there is a straightforward function, _`switch_active_player()`_ that you can use with no parameters needed. Also, do not forget to add a _`.`_ between these two code commands and functions. 
 
