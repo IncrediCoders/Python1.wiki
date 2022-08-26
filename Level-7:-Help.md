@@ -24,6 +24,8 @@ Here is the download to run the Level 7 game - IncrediCards:
 
 * [IncrediCards for Windows](https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21142&authkey=APSa9GwZ7VnF2fM)
 
+Here are the instructions on how to play the Level 7 game: [Level 7 Instructions](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games#level-7-incredicards)
+
 # 2. Glossary of Terms
 
 Let's start with some definitions so that you know what all the words mean. These map to those text messages that we sent you, which you'll find in Level 7 of the book:
