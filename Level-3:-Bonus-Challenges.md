@@ -8,7 +8,8 @@ The Trivia2.txt file has all new questions about the IncrediCoders kids! And ins
 
 # Add Questions to the Quiz
 
-Folder setup: 1. First, copy the **Assets** folder and rename it **Assets1**. This will save all the original level designs in the **Assets 1** folder (in case you need to switch back to use those levels). 
+Folder setup: 
+1. First, copy the **Assets** folder and rename it **Assets1**. This will save all the original level designs in the **Assets 1** folder (in case you need to switch back to use those levels). 
 2. In your new **Assets** folder (named **Assets**), open **Trivia2.txt**. You will see a file that includes all of the questions and answers that you answered in this level. There should be 10 questions right now.
 
 To add questions, find the end of the 10th question hit enter twice for spacing and that is where you will enter your own first question. Even though this is your own question, you can label it as 11. to keep the flow of the questions going. However, go back and look at the previous questions for two main reasons: 
