@@ -24,7 +24,7 @@ Here are the downloads to run the Level 4 program - Space Wars:
 * [Space Wars for Windows](https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21147&authkey=AJAMr3Z77gzDCIU)
 * [Space Wars for Mac](https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21121&authkey=AAGlN8MTJ5IELNc)
 
-Here are the instructions on how to use the Level 4 program: [Level 4 Instructions](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games#level-4-space-wars)
+Here are the instructions on how to play the Level 4 game: [Level 4 Instructions](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games#level-4-space-wars)
  
 # 2. Glossary of Terms
 
