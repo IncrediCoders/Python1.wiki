@@ -21,7 +21,7 @@ Here are the downloads to run the Level 3 program – Classroom Quiz:
 * [[Classroom Quiz for Windows | https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21139&authkey=AFIKfka4Pi8jnP0]]
 * [[Classroom Quiz for Mac | https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21117&authkey=AMfdMoLYA8AvBC8]]
 
-Here are the instructions on how to use the Level 3 program: [Level 3 Instructions](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games#level-3-classroom-quiz)
+Here are the instructions on how to use the Level 3 game: [Level 3 Instructions](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games#level-3-classroom-quiz)
 
 
 # 2. Glossary of Terms
