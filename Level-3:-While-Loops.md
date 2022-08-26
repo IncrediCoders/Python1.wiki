@@ -20,6 +20,8 @@ _`MY.y_position += 1;`_
 
 _`MY.y_position`_ is just a placeholder representing where the sprite is vertically on the page, the _`!=`_ means not equal to 280 pixels which all together means when the sprites vertical position is not equal to 280 pixels (the bottom) do the following line of code indented below. Then on that line below, _`+=`_ means that you add 1 pixel to the variable representing the vertical position of the sprite until that variable's value is 280 pixels.
 
+Here is a video with a lot more helpful information: [What are Loops?](https://www.youtube.com/watch?v=r3Ti5Xp9W8A)
+
 # Next Steps
 
 Next, you can take on the two extra challenges and a bonus challenge to add to your Classroom Quiz program and learn more! When you're done, you can move on to Level 4, the Space Wars game!
