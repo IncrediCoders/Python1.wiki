@@ -9,23 +9,41 @@ The Trivia2.txt file has all new questions about the IncrediCoders kids! And ins
 # Add Questions to the Quiz
 
 Folder setup: 
-1. First, copy the **Assets** folder and rename it **Assets1**. This will save all the original level designs in the **Assets 1** folder (in case you need to switch back to use those levels). 
-2. In your new **Assets** folder (named **Assets**), open **Trivia2.txt**. You will see a file that includes all of the questions and answers that you answered in this level. There should be 10 questions right now.
+1. First, copy the **Assets** folder and rename it **Assets1**. This will save all the original level designs in the **Assets1** folder (in case you need to switch back to use those levels). 
+2. In the **Assets** folder, open **Trivia2.txt**. (This is if you completed the "Load the Trivia 2 Quiz" bonus challenge. If not, you'll open **Trivia.txt**) You'll see a file that includes all of the questions and answers that you answered in this level. There should be 36 questions right now in **Trivia2.txt**, which means it ends on Line 144.
 
-To add questions, find the end of the 10th question hit enter twice for spacing and that is where you will enter your own first question. Even though this is your own question, you can label it as 11. to keep the flow of the questions going. However, go back and look at the previous questions for two main reasons: 
+(If you haven't completed the "Load the Trivia 2 Quiz" bonus challenge, you can add questions to **Trivia.txt** instead. This file has 12 questions and ends on Line 48 (four lines per character, for 12 characters).)
 
-1. So you do not copy questions that have already been written.
-2. So you have an idea of what information that you are looking for to write these new questions. 
+To add questions, scroll to the bottom of the text file (Line 144 in **Trivia2.txt**). Press Enter to go to the next line. This is where you'll enter your own first question. 
 
-The best place to look for new questions is by re-reading the chapter in the book, first locating where the answers to the original 10 questions can be found, and then using that to create your own questions!
+Be sure to go back and look at the previous questions for two main reasons: 
+
+1. So you don't copy questions that have already been written.
+2. So you have an idea of what information that you are looking for, to write these new questions. 
+
+The best place to look for new questions you can ask (about the IncrediCoders students) is by using the Level 2 program, Class Introductions. You can also read the introductions in your [ClassIntroductions.py](https://github.com/CodaKids/Python1/blob/IncrediCoders/Level2/ClassIntroductions.py) file, on Lines 19-30.
 
 # Create Your Own Quiz
 
-Folder setup: You want to be at the location in the folder where you can see the Trivia.txt file. Do not click on it directly, instead right click and select "copy" or "copy file" it will give you a chance to rename this copied file and you can rename it to something else, like MyTrivia.txt. Then go into this file and follow the instructions below to write new questions.
+Folder setup: 
+1. Go to the **Assets** folder. 
+2. You're going to copy the file and paste it in as a new file.
+    * In Windows, right-click the **Trivia.txt** file. Select "Copy" (this could be the Copy icon on the top of the menu, of two overlapping rectangles) or "Copy file". Paste the file into your folder, and rename it **MyTrivia.txt** or another name that you prefer. 
+    * In the GitHub interface, click the **Trivia.txt** file, and then in the page that shows the content of the file, right-click the "Raw" button, and then click "Save link as". Save the file with a new name, such as **MyTrivia.txt**.
 
-Here's how to create your own new Trivia file with any questions and answers you want (it could be about Pokemon, Harry Potter, Marvel characters, Star Wars, or whatever you want!) Then get your family and friends to play your trivia game! 
+In your new TXT file (such as **MyTrivia.txt**), you're going to replace each question with a new question, on any topic you want. (It could be about Pokémon, Harry Potter, Marvel characters, Star Wars, or whatever you want!)
 
-In the new TXT file, you replace the text with questions and answers. Start with a question, and then the correct answer on a new line, and then the two wrong answers after that. And so every four lines is a new question and set of answers.
+Go ahead and delete all the text in your TXT file. You'll start over in building out your new list of questions and answers...
+
+To create your new trivia questions and answers:
+1. On Line 1 of the TXT file, type out your first question.
+2. On Line 2, type the correct answer.
+3. On Line 3, type the first incorrect answer.
+4. On Line 4, type the second incorrect answer.
+
+Repeat these steps for every question you want. Each question gets four lines, with three answers. The code will randomly order your three answers for the player. It doesn't matter how many questions you have. The game will end when it runs out of questions!
+
+Next, you'll need to update the code to point to your new TXT file, to use your new questions and answers...
 
 # Next Steps
 
