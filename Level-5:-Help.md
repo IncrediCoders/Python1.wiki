@@ -21,7 +21,7 @@ Here is the download to run the Level 5 program - Creeper Chase:
 
 * [Creeper Chase for Windows](https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21145&authkey=ADjlAQ2NYyFzusM)
 
-Here are the instructions on how to use the Level 5 program: [Level 5 Instructions](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games#level-5-creeper-chase)
+Here are the instructions on how to play the Level 5 game: [Level 5 Instructions](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games#level-5-creeper-chase)
  
 # 2. Glossary of Terms
 
