@@ -208,7 +208,7 @@ This line changes the function of the button to the Coded Attack function (and f
 Now we're moving onto the next line of code that you'll need to update, Line 64.
 
 On Line 64, you're given this line of code: _`self.instructions_box = InfoBox(INSTRUCTIONS, dialog_inst, BLACK, (200, 300), (X_CENTER, 200), 200)`_. Next, you need to change it so that the argument for the Info Box uses the CHALLENGE_INSTRUCTIONS instead. This calls the new instructions into the info box, which explain the Coded Attack feature. Here's what you need to change:
-* Replace _`INSTRUCTIONS`_ with _`CHALLENGE_INSTRUCTIONS`_.
+* Replace _`INSTRUCTIONS`_ with _`CHALLENGE_INSTRUCTIONS`_ instead.
 
 Now, let's hop on down to Line 161! You're going to add a line of code that makes the defense card take 1 damage. (The Coded Attack always gives the opponent one point of damage.)
 
@@ -236,15 +236,24 @@ Now, move down to Line 191. This time, you're adding code that sets the game's a
 * Add a space, an equal sign, and then another space.
 * End the line with the boolean statement _`True`_ to activate this state.
 
-============
+Next, you're going to write the code on Line 194, which switches the active player again (for the new turn). 
+* Write the same code that you did on Line 186.
 
+In the first part, the _`self`_ variable represents the game screen. After the period, you added the function that switches to the active character, for the new turn. You can use this function, _`switch_active_player()`_, with no parameters needed (nothing inside the parentheses). Don't forget to add a _`.`_ between the variable and the function. This one sets up the Coded Card attack that forces the opponent to get tails on the next coin flip.
 
+On Line 200, you're going to add the code to switch the active player again.
+* Type in the same code that you added on Lines 173, 186, and 194.
 
-On Line 194, you are going to do the same thing as you did on Line 186 where you are going to add the code to switch to the active character. The first part of it is recognizing that the _`self`_ function is the active player because it is Player 1 which is yourself. The next part of this challenge is switching to this character, however there is a straightforward function, _`switch_active_player()`_ that you can use with no parameters needed. Also, do not forget to add a _`.`_ between these two code commands and functions. 
+This time, your code isn't indented as far. Make sure it's indented at the same level as Lines 197-199. This time it's after a Coded Attack gets tails. The defending player still takes one damage.
 
-On Line 200, you are going to do the same thing as you did on Line 186 where you are going to add the code to switch to the active character. The first part of it is recognizing that the _`self`_ function is the active player because it is Player 1 which is yourself. The next part of this challenge is switching to this character, however there is a straightforward function, _`switch_active_player()`_ that you can use with no parameters needed. Also, do not forget to add a _`.`_ between these two code commands and functions. 
+On Line 210, you are going to add the code to set the game's coded attack attribute to _`False`_. 
+1. Start by typing the _`self`_ variable.
+2. Add a _`.`_ symbol (a period). (No space.)
+3. Type in the next variable (that's associated with the _`self`_ variable) _`coded_attack`_ after the period.
+4. Add a space, a _`=`_ symbol (an equals sign), and another space.
+5. Type in _`False`_ to turn off the Coded Attack mode.
 
-On Line 210, you are going to add the code to set the game's coded attack attribute to False. The function that you are going to use for the attack attribute is _`self.coded_attack`_ and then you are going to set that equal to (_`=`_) the boolean statement _`False`_. Refer back to Line 70 if you need more help putting it together. 
+Make sure you're indented at the same level as Lines 209 and 211. Refer back to Line 70 if you need more help putting it together (it's the same line of code). 
 
 # The Final Code
 
