@@ -16,7 +16,11 @@ Folder setup:
 
 To add questions, scroll to the bottom of the text file (Line 144 in **Trivia2.txt**). Press Enter to go to the next line. This is where you'll enter your own first question.
 
-For this, you want to write the first new question on Line 145, then add the correct answer on Line 146, and then two wrong answers, and then repeat for the next question, for as many questions as you want.   
+1. Write the first new question on Line 145.
+2. Add the correct answer on Line 146
+3. Add the two wrong answers on Lines 147 and 148.
+
+Repeat this for the next question, for as many questions as you want. Each question should take up four lines: the question, the right answer, and then the two wrong answers (in that order).
 
 Be sure to go back and look at the previous questions for two main reasons: 
 
@@ -38,7 +42,7 @@ In your new TXT file (such as **MyTrivia.txt**), you're going to replace each qu
 Go ahead and delete all the text in your TXT file. You'll start over in building out your new list of questions and answers...
 
 To create your new trivia questions and answers:
-1. On Line 1 of the TXT file, type out your first question.
+1. On Line 1 of the new TXT file, type out your first question.
 2. On Line 2, type the correct answer.
 3. On Line 3, type the first incorrect answer.
 4. On Line 4, type the second incorrect answer.
