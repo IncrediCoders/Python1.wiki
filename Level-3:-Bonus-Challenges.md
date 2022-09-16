@@ -4,7 +4,7 @@ To start this bonus challenge, open your completed Level 3 code.
 
 # Load the Trivia2 Quiz
 
-The Trivia2.txt file has all new questions about the IncrediCoders kids! And instead of 12 questions, you get 36 questions... three about each student!
+The Trivia2.txt file has all new questions about the IncrediCoders kids! And instead of 12 questions, you get 36 questions... three about each student! In order to switch to Trivia2, go one step back from where you found the Trivia1 file. Now you should be in the Assets section (Python1 -> Level 3 -> Assets). Here you will see the Trivia2 file which you can click on and download like the other files. 
 
 # Add Questions to the Quiz
 
@@ -14,7 +14,9 @@ Folder setup:
 
 (If you haven't completed the "Load the Trivia 2 Quiz" bonus challenge, you can add questions to **Trivia.txt** instead. This file has 12 questions and ends on Line 48 (four lines per character, for 12 characters).)
 
-To add questions, scroll to the bottom of the text file (Line 144 in **Trivia2.txt**). Press Enter to go to the next line. This is where you'll enter your own first question. 
+To add questions, scroll to the bottom of the text file (Line 144 in **Trivia2.txt**). Press Enter to go to the next line. This is where you'll enter your own first question.
+
+For this, you want to write the first new question on Line 145, then add the correct answer on Line 146, and then two wrong answers, and then repeat for the next question, for as many questions as you want.   
 
 Be sure to go back and look at the previous questions for two main reasons: 
 
@@ -42,6 +44,8 @@ To create your new trivia questions and answers:
 4. On Line 4, type the second incorrect answer.
 
 Repeat these steps for every question you want. Each question gets four lines, with three answers. The code will randomly order your three answers for the player. It doesn't matter how many questions you have. The game will end when it runs out of questions!
+
+In order to switch to MyTrivia.txt, go one step back from where you found the Trivia2 file. Now you should be in the Assets section (Python1 -> Level 3 -> Assets). Here you will see the MyTrivia.txt file which you can click on and download like the other files. 
 
 Next, you'll need to update the code to point to your new TXT file, to use your new questions and answers...
 
