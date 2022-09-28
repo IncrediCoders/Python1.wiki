@@ -27,23 +27,23 @@ Here are the instructions on how to play the Level 5 game: [Level 5 Instructions
 
 Let's start with some definitions so that you understand all the words that I've been telling you during class. These help define and explain the code and terms that I used in our text conversations (which can be found in the book):
 
-1. **State**: In this game, we're going to update the state of Paul's health, movement, and location. The state is everything that the computer knows about the variables and objects in your game, at a specific point in time.
+1. **State**: In this game, we're going to update the state of Paul's health, movement, and location. The state includes everything that the computer knows about the variables and the objects in your game, at a specific point in time.
 
 1. **`from init import *`**: On Line 2, this code imports everything in the **init.py** file, which sets up the game and includes the features and functions that you'll use throughout this game.
 
-2. **`def update(delta_time)`**: On Line 5, this function contains the code we want to run every time the game needs to be updated. It's where all the fun game logic happens! The function takes one parameter, **_`delta_time`_**, which represents the change in time since the last update. This helps us keep the animations in their proper places and helps keep the framerate running smoothly.
+2. **`def update(delta_time)`**: On Line 5, this function contains the code that we want to run every time the game needs to be updated. It's where all the fun game logic happens! The function takes one parameter, **_`delta_time`_**, which represents the change in time since the last update. This helps us keep the animations in their proper places and helps keep the framerate running smoothly.
 
-3. **`for` loop**: A **_`for`_** loop is something that runs the same block of code a specific number of times. We first use the **_`for`_** loop on Line 6. It can use the variables from a list (or array), one at a time. Or it can also be used to do the same thing every time, without using a list/array. 
+3. **`for` loop**: A **_`for`_** loop is something that runs the same block of code a specific number of times. We first use the **_`for`_** loop on Line 6. It can use the variables from a list (also called an array), one at a time. Or it can also be used to do the same thing every time, without using a list/array. 
 
 3. **`for event in pygame.event.get():`**: In this program, on Line 6, you will see **_`for event in pygame.event.get():`_**, which means the code block below it will run again each time an event happens. After each event is checked, the program finishes the loop and will run the next line of code that is outside of the **_`for`_** loop block.
 
-4. **Function**: A group of code that you can call from another section of your code. You can pass parameters, which are variables, into your function.
+4. **Function**: A group of code that you can call from anywhere in your code. You can pass parameters, which are variables, into your function.
 
 5. **`pygame.event.get()`**: This function returns a list of all the events that have happened. This is still on Line 6.
 
 5. **Event**: An event is any kind of input from the user. In this case, it's button presses to make the Paul Python character move and jump.
 
-6. **`if event.type == pygame.QUIT`**: On Line 7, this **_`if`_** expression checks to see if the player has closed the window screen of the program (for example, the player clicks the X in the top right corner of the window and quits the game).
+6. **`if event.type == pygame.QUIT`**: On Line 7, this **_`if`_** expression checks to see if the player has closed the window screen of the program (for example, the player clicks the X in the top-right corner of the window and quits the game).
 
 7. **`stop()`**: On Line 8, this function stops the game and exits the program entirely. It runs if the player exits the window (based on the **_`if`_** statement on Line 7).
  
@@ -53,13 +53,13 @@ Let's start with some definitions so that you understand all the words that I've
 
 8. **`(My.grounded or MY.level_num > 3)`**: At the end of Line 9, this statement checks if Paul is on the ground or if he's on level 4 or higher. If he's on the ground, then he can jump, by using his jetpack. If he's in the air, but he's on level 4 or higher, then he can use his jetpack to fly even higher.
 
-8. **`My.player.velocity.y`**: On Line 10, this variable controls the speed that Paul is going up. (The _y_ axis is up and down.) The top of the window is 0 in the y-axis, Below the y-axis, the numbers are positive. So, we subtract from Paul's y-axis velocity to send him up. That's why the number is negative (-700)... it sends Paul up into the air!
+8. **`My.player.velocity.y`**: On Line 10, this variable controls the speed that Paul is going up. (The _y_ axis is up and down.) The top of the window is 0 in the y-axis. Below the y-axis, the numbers are positive. So, we subtract from Paul's y-axis velocity to send him up. That's why the number is negative (-700)... it sends Paul up into the air!
 
-8. **`MY.grounded = FALSE`**: On Line 11, this sets the **_`MY.grounded`_** variable to show that Paul is in the air. Later on, you'll check this variable to bring Paul back down, if he is in the air.
+8. **`MY.grounded = FALSE`**: On Line 11, this sets the **_`MY.grounded`_** variable to show that Paul is in the air. Later on, you'll check this variable to bring Paul back down, if he's in the air.
 
 8. **_`jetpack_up_animation()`_**:  On Line 12, this function displays the jetpack animation.
 
-8. **`key_held_down()`**: This function tells us whether a key is being held down. Just like `key_down()`, the key can be a letter key, number key, or special character key, but the difference is we are checking if the key is being pressed down for a longer period of time.
+8. **`key_held_down()`**: This function tells us whether a key is being held down. Just like `key_down()`, the key can be a letter key, number key, or special character key. The difference is we are checking if the key is being pressed down for a longer period of time.
 
 9. **`key_held_down(pygame.K_LEFT)`**: On Line 13, this function checks if the left arrow key is held down.
 
@@ -71,13 +71,13 @@ Let's start with some definitions so that you understand all the words that I've
 
 11. **`else`**: We're jumping down to Line 23. This **_`else`_** block runs if the player isn't holding down the right or left key.
 
-14. **MY.grounded **: On Line 24, we run this **_`if`_** block, if Paul is touching the floor.
+14. **`MY.grounded`**: On Line 24, we run this **_`if`_** block, if Paul is touching the floor.
 
-16. **Velocity**: This is the speed that something is moving. In this level, it's the speed that Paul is moving. When the velocity gets lower, Paul slows down.
+16. **`velocity`**: This is the speed that something is moving. In this level, it's the speed that Paul is moving. When the velocity gets lower, Paul slows down.
 
-18. **Register**: This is the act of informing the computer about a state. "Registering" stores collected data in a state for later use. For our game, this is done on Lines 102-104.
+18. **`register()`**: This is the act of informing the computer about a state. "Registering" stores collected data in a state for later use. For our game, this is done on Lines 102-104.
 
-20. **`Manager.run()`**: This is on our last line of the game, Line 107. This is the function that actually runs the game on your computer, after all the code logic has been completed. It initializes the screen, window, and the version of the game. ("MAIN" is the game you're making now. In Challenge 1 and Challenge 2, you'll make new versions of the game.)
+20. **`Manager.run()`**: This is on our last line of the game, Line 107. This is the function that actually runs the game on your computer, after all the code logic has been completed. It initializes the screen, window, and the version of the game. (**`"MAIN"`** is the game you're making now. In Challenge 1 and Challenge 2, you'll make new versions of the game.)
 
 # 3. Advice on Writing the Code
 
