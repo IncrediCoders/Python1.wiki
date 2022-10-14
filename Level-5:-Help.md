@@ -132,8 +132,71 @@ On Line 43,
 
 On Line 44,
 
+On Line 47, it sets the gravity...
+
+Next, on Lines 50-58 will check if Paul collides with hazards
+
+On Line 50,
+
+On Line 51,
+
+On Line 52,
+
+On Line 53,
+
+On Line 54,
+
+On Line 55,
+
+On Line 56,
+
+On Line 57,
+
+On Line 58,
 
 Then, on Lines 64-82, you copy code that checks if Paul runs into a wall
+
+On Line 64,
+
+On Line 65,
+
+On Line 66,
+
+On Line 67,
+
+On Line 68,
+
+On Line 69,
+
+On Line 70,
+
+On Line 71,
+
+On Line 72,
+
+On Line 73,
+
+On Line 74,
+
+On Line 75,
+
+On Line 76,
+
+On Line 77,
+
+On Line 78,
+
+On Line 79,
+
+On Line 80,
+
+On Line 81,
+
+On Line 82,
+
+On Line 83,
+
+Finally on Lines 84-107...
 
 
 
