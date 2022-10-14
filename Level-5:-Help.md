@@ -98,6 +98,44 @@ First, you copied Line 18, to check if the player holds down the Right Arrow key
 
 Like I mentioned in the book, make sure Line 18 is lined up with the line above it!
 
+Then on Line 20, you copied more code...
+
+Next, under the code comment on Line 21, you copied the code onto Line 22...
+
+Then, starting on Line 23 and going through Line 31, you are controlling the speed of Paul movement and his animations on the ground...
+
+Next, under the code comment on Line 32, on Line 33...
+
+Then on Lines 34-37...
+
+Then, you copy the code to start a new if-statement that starts on Line 40 going through Line 44:
+
+On Line 40,
+
+On Line 41,
+
+On Line 42,
+
+On Line 43,
+
+On Line 44,
+
+Then, Line 47 sets the gravity...
+
+Next, Lines 50-58 will check if Paul collides with hazard tiles...
+
+On Line 41,
+
+On Line 42,
+
+On Line 43,
+
+On Line 44,
+
+
+Then, on Lines 64-82, you copy code that checks if Paul runs into a wall
+
+
 
 
 
