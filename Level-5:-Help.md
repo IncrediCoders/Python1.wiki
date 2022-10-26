@@ -98,15 +98,28 @@ First, you copied Line 18, to check if the player holds down the Right Arrow key
 
 Like I mentioned in the book, make sure Line 18 is lined up with the line above it!
 
-Then on Line 20, you copied more code...
+Then on Line 20, you copied more code. You set **`MY.player.velocity.x`** to the **`min()`** function. As I mentioned, this line of code is similar to Line 15. This time, we add the acceleration argument (PLAYER_ACCEL) instead of subtracting it, like we did on Line 15. The reason is because Paul is moving to the right instead of to the left.
 
-Next, under the code comment on Line 21, you copied the code onto Line 22...
+Next, you'll see the code comment on Line 21, **`#TODO: Write the code here to set Paul's righthand movement animation`**. 
 
-Then, starting on Line 23 and going through Line 31, you are controlling the speed of Paul movement and his animations on the ground...
+Under that line, on Line 22, you copy the code I sent you. You can see the book, to review the texts I sent. The code's similar to Line 16. You just change the Paul running variable from **`paul_run_left`** to **`paul_run_right`** instead (because we're animating Paul running to our right).
 
-Next, under the code comment on Line 32, on Line 33...
+Starting on Line 23 and going through Line 31, these are the deceleration statements to stop Paul after the player stops pressing the arrow keys. On Line 25, you'll find the comment, **`#TODO: Copy the code here to track and control velocity when grounded`**. By _velocity_, we mean the speed Paul is moving, where he slows down and speeds up a little, to make it feel more realistic.
 
-Then on Lines 34-37...
+In the text messages, and the book, I sent you the code for Lines 26-31. Line 26 starts an **`if`** statement, to check if Paul's directional movement (**`MY.player.velocity.x`**) is greater than zero (whether he's facing to the right or to the left). If Paul is facing to the right, then Line 27 slows Paul down, and Line 28 plays Paul's standing/idling animation, where he's facing to the right.
+
+Similarly, on Line 29, we check if Paul is facing to the left. If he is, then we slow him down (on Line 30). On Line 31, we play his standing/idling animation, where he's facing to the left.
+
+Next, the code comment on Line 32 is **`#TODO: Write the code here to track and control velocity when flying`**. This is the part of the game (levels 4-6), where Paul flies around with his jetpack!
+
+On Line 33, type **`else:`** Back on Line 24, we had the statement, **`if MY.grounded:`** So this else statement runs if Paul isn't on the ground.
+
+In the text messages, I had you copy Lines 34-37. This is similar to Lines 26-31. Instead of slowing Paul down on the ground, you're slowing down his forward movement so that he stops and falls. Lines 34-35 stop Paul if he's facing to the right, and Lines 36-37 stop Paul if he's facing to the left.
+
+You'll notice that we use the variable **`PLAYER_AIR_DECEL`** on Lines 35 and 37, instead of **`PLAYER_DECEL`** (like we do on Lines 27 and 30). This is because Paul is falling through the air and not on the ground. You'll also notice that we have fewer lines of code for the air deceleration. This because we aren't displaying Paul's idle animation, like we did on Lines 28 and 31.
+
+
+
 
 Then, you copy the code to start a new if-statement that starts on Line 40 going through Line 44:
 
