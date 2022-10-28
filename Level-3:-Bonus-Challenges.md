@@ -4,6 +4,8 @@ To start this bonus challenge, open your completed Level 3 code.
 
 # Load the Trivia2 Quiz
 
+On Line 4, you change 'Assets/Trivia.txt' to  'Assets/Trivia2.txt' (you add the "2" so that it calls the new TXT file with the additional questions). 
+
 The Trivia2.txt file has all new questions about the IncrediCoders kids! And instead of 12 questions, you get 36 questions... three about each student! In order to switch to Trivia2, go one step back from where you found the Trivia1 file. Now you should be in the Assets section (Python1 -> Level 3 -> Assets). Here you will see the Trivia2 file which you can click on and download like the other files. 
 
 # Add Questions to the Quiz
@@ -30,6 +32,8 @@ Be sure to go back and look at the previous questions for two main reasons:
 The best place to look for new questions you can ask (about the IncrediCoders students) is by using the Level 2 program, Class Introductions. You can also read the introductions in your [ClassIntroductions.py](https://github.com/CodaKids/Python1/blob/IncrediCoders/Level2/ClassIntroductions.py) file, on Lines 19-30.
 
 # Create Your Own Quiz
+
+On Line 4, you change 'Assets/Trivia.txt' to  'Assets/Trivia2.txt' (you add the "2" so that it calls the new TXT file with the additional questions). 
 
 Folder setup: 
 1. Go to the **Assets** folder. 
@@ -59,7 +63,7 @@ Next, you can take on the two extra challenges to add to your Classroom Quiz pro
 
 ## Take the Challenges!
 
-1. **[Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-3:-Challenge-1):** Add a score to the game, so you can try to get all the questions right. When the game ends, display the score!
+1. **[Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-3:-Challenge-1):** Add in a score to the game, so you can try to get all the questions right. When the game ends, display the score!
 
 2. **[Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-3:-Challenge-2):** Make the text of the answer choices turn red and green to show which one is the correct answer, as a visual feedback effect.
 
