@@ -4,13 +4,17 @@ To start this bonus challenge, open your completed Level 3 code.
 
 # Load the Trivia2 Quiz
 
-On Line 4, you change 'Assets/Trivia.txt' to  'Assets/Trivia2.txt' (you add the "2" so that it calls the new TXT file with the additional questions). 
+On Line 4, you change 'Assets/Trivia.txt' to 'Assets/Trivia2.txt' (you add the "2" so that it calls the new TXT file with the additional questions). 
 
-Line 4 should look like this:
+Line 4 should now look like this:
 
-> `TRIVIA = read_file('Assets/Trivia.txt')`
+> `TRIVIA = read_file('Assets/Trivia2.txt')`
 
-The Trivia2.txt file has all new questions about the IncrediCoders kids! And instead of 12 questions, you get 36 questions... three about each student! In order to switch to Trivia2, go one step back from where you found the Trivia1 file. Now you should be in the Assets section (Python1 -> Level 3 -> Assets). Here you will see the Trivia2 file which you can click on and download like the other files. 
+The Trivia2.txt file has two new questions about each of the IncrediCoders kids! Instead of 12 questions, you get 36 questions... three about each student! 
+
+Make sure you've got the **Trivia2** file in your Assets folder. Go one step back from where you found the Trivia1 file. Now you should be in the Assets folder (Python1 -> Level 3 -> Assets). Here you will see the **Trivia2** file, which you can click on and download like the other files.
+
+[Here is the Level 3 Assets folder on GitHub](https://github.com/CodaKids/Python1/tree/IncrediCoders/Level3/Assets). 
 
 # Add Questions to the Quiz
 
