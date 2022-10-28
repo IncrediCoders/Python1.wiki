@@ -37,19 +37,17 @@ Be sure to go back and look at the previous questions for two main reasons:
 1. So you don't copy questions that have already been written.
 2. So you have an idea of what information that you are looking for, to write these new questions. 
 
-The best place to look for new questions you can ask (about the IncrediCoders students) is by using the Level 2 program, Class Introductions. You can also read the introductions in your [ClassIntroductions.py](https://github.com/CodaKids/Python1/blob/IncrediCoders/Level2/ClassIntroductions.py) file, on Lines 19-30.
+The best place to look for new questions you can ask (about the IncrediCoders students) is by using the Level 2 program, Class Introductions. Download the program, [Level 2: Class Introductions](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games#level-2-class-introductions). You can also read the students' introductions in your [ClassIntroductions.py file](https://github.com/CodaKids/Python1/blob/IncrediCoders/Level2/ClassIntroductions.py), on Lines 19-30.
 
 # Create Your Own Quiz
 
-On Line 4, you change 'Assets/Trivia.txt' to  'Assets/Trivia2.txt' (you add the "2" so that it calls the new TXT file with the additional questions). 
-
 Folder setup: 
-1. Go to the **Assets** folder. 
+1. Go to the **Assets** folder (on your computer, for example). 
 2. You're going to copy the file and paste it in as a new file.
     * In Windows, right-click the **Trivia.txt** file. Select "Copy" (this could be the Copy icon on the top of the menu, of two overlapping rectangles) or "Copy file". Paste the file into your folder, and rename it **MyTrivia.txt** or another name that you prefer. 
     * In the GitHub interface, click the **Trivia.txt** file, and then in the page that shows the content of the file, right-click the "Raw" button, and then click "Save link as". Save the file with a new name, such as **MyTrivia.txt**.
 
-In your new TXT file (such as **MyTrivia.txt**), you're going to replace each question with a new question, on any topic you want. (It could be about Pokémon, Harry Potter, Marvel characters, Star Wars, or whatever you want!)
+In your new TXT file (such as **MyTrivia.txt**), you're going to replace each question with a new question, on any topic you want. (It could be about Pokémon, Harry Potter, Minecraft, Marvel characters, Star Wars, or whatever you want!)
 
 Go ahead and delete all the text in your TXT file. You'll start over in building out your new list of questions and answers...
 
@@ -59,11 +57,21 @@ To create your new trivia questions and answers:
 3. On Line 3, type the first incorrect answer.
 4. On Line 4, type the second incorrect answer.
 
-Repeat these steps for every question you want. Each question gets four lines, with three answers. The code will randomly order your three answers for the player. It doesn't matter how many questions you have. The game will end when it runs out of questions!
+Repeat these steps for every question you want. Each question gets four lines, with three answers. The code will randomly order your three answers for the player (so that the player doesn't automatically know which answer is correct). 
+
+It doesn't matter how many questions you have. The game will end when it runs out of questions!
 
 In order to switch to MyTrivia.txt, go one step back from where you found the Trivia2 file. Now you should be in the Assets section (Python1 -> Level 3 -> Assets). Here you will see the MyTrivia.txt file which you can click on and download like the other files. 
 
+Make sure you've got the **MyTrivia.txt** file in your Assets folder. Go one step back from where you found the **Trivia1.txt** file. Now you should be in the Assets folder (Python1 -> Level 3 -> Assets). Here you will see the **MyTrivia.txt** file, which you can click on and download like the other files.
+
 Next, you'll need to update the code to point to your new TXT file, to use your new questions and answers...
+
+In your **ClassroomQuiz.py** file, you're going to change Line 4 to point to your new trivia TXT file. Change 'Assets/Trivia.txt' (or 'Assets/Trivia2.txt') to the name of your new TXT file (such as `MyTrivia.txt`).
+
+Line 4 should now look like this (if you named your file, **MyTrivia.txt**):
+
+> `TRIVIA = read_file('Assets/MyTrivia.txt')`
 
 # Next Steps
 
