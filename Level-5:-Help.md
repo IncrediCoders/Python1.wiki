@@ -112,11 +112,19 @@ Similarly, on Line 29, we check if Paul is facing to the left. If he is, then we
 
 Next, the code comment on Line 32 is **`#TODO: Write the code here to track and control velocity when flying`**. This is the part of the game (levels 4-6), where Paul flies around with his jetpack!
 
-On Line 33, type **`else:`** Back on Line 24, we had the statement, **`if MY.grounded:`** So this else statement runs if Paul isn't on the ground.
+On Line 33, type **`else:`** Back on Line 24, we had the statement, **`if MY.grounded:`** So this else statement runs if Paul isn't on the ground. Line 33 should be at the same indentation level as the comment on Line 32.
 
 In the text messages, I had you copy Lines 34-37. This is similar to Lines 26-31. Instead of slowing Paul down on the ground, you're slowing down his forward movement so that he stops and falls. Lines 34-35 stop Paul if he's facing to the right, and Lines 36-37 stop Paul if he's facing to the left.
 
-You'll notice that we use the variable **`PLAYER_AIR_DECEL`** on Lines 35 and 37, instead of **`PLAYER_DECEL`** (like we do on Lines 27 and 30). This is because Paul is falling through the air and not on the ground. You'll also notice that we have fewer lines of code for the air deceleration. This because we aren't displaying Paul's idle animation, like we did on Lines 28 and 31.
+Here is the code that you'll need to type in:
+
+`if MY.player.velocity.x > 0:`
+    `MY.player.velocity.x = max(0, MY.player.velocity.x - PLAYER_AIR_DECEL)`
+`elif MY.player.velocity.x < 0:`
+    `MY.player.velocity.x = min(0, MY.player.velocity.x + PLAYER_AIR_DECEL)`
+ 
+
+You'll notice that we use the variable **`PLAYER_AIR_DECEL`** on Lines 35 and 37, instead of **`PLAYER_DECEL`** (like we do on Lines 27 and 30). This is because Paul is falling through the air and not on the ground. You'll also notice that we have fewer lines of code for the air deceleration. This is because we aren't displaying Paul's idle animation, like we did on Lines 28 and 31.
 
 
 
