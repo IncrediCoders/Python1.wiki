@@ -116,50 +116,36 @@ On Line 33, type **`else:`** Back on Line 24, we had the statement, **`if MY.gro
 
 In the text messages, I had you copy Lines 34-37. This is similar to Lines 26-31. Instead of slowing Paul down on the ground, you're slowing down his forward movement so that he stops and falls. Lines 34-35 stop Paul if he's facing to the right, and Lines 36-37 stop Paul if he's facing to the left.
 
-Here is the code that you'll need to type in:
+Here is the code that you'll need to type in,on Lines 34-37:
 
      `if MY.player.velocity.x > 0:`
          `MY.player.velocity.x = max(0, MY.player.velocity.x - PLAYER_AIR_DECEL)`
      `elif MY.player.velocity.x < 0:`
         `MY.player.velocity.x = min(0, MY.player.velocity.x + PLAYER_AIR_DECEL)`
  
-
 You'll notice that we use the variable **`PLAYER_AIR_DECEL`** on Lines 35 and 37, instead of **`PLAYER_DECEL`** (like we do on Lines 27 and 30). This is because Paul is falling through the air and not on the ground. You'll also notice that we have fewer lines of code for the air deceleration. This is because we aren't displaying Paul's idle animation, like we did on Lines 28 and 31.
 
+Then, you copy the code to start a new **`if`** statement that begins on Line 40:
 
+    `if not MY.grounded:`
 
+Make sure you align the indentation of Line 40 with the comment on Line 39 above it. This **`if`** block goes through Line 44.
 
-Then, you copy the code to start a new if-statement that starts on Line 40 going through Line 44:
+In the Level 5 text messages, I shared what to type on Lines 41-44. Make sure you indent to the right, under the **`if`** statement on Line 40. 
 
-On Line 40,
+Line 40 checks if Paul is in the air. Line 41 checks if Paul is moving to the right. Line 42 then displays the animation of Paul flying to the right. Line 43 checks if Paul is flying to the left. And Line 44 displays the animation of Paul flying to the left.
 
-On Line 41,
+Here is all of Line 44 (because I gave it to you in pieces in the text message):
 
-On Line 42,
+    `MY.player.sprite = MY.paul_jetpack_left`
 
-On Line 43,
+Then, Line 47 sets the gravity to determine how fast Paul moves. This line is already written in your **CreeperChase.py** template file.
 
-On Line 44,
+Next, Lines 50-58 will check if Paul collides with the hazard tiles. Basically, it's whether or not Paul touches the lava tiles (when on Planet Lav-ash) or the pepper tiles (on Planet Foodera).
 
-Then, Line 47 sets the gravity...
+On Line 50, you create a **`for`** loop to check if Paul is touching a hazard tile. 
 
-Next, Lines 50-58 will check if Paul collides with hazard tiles...
-
-On Line 41,
-
-On Line 42,
-
-On Line 43,
-
-On Line 44,
-
-On Line 47, it sets the gravity...
-
-Next, on Lines 50-58 will check if Paul collides with hazards
-
-On Line 50,
-
-On Line 51,
+On Line 51, 
 
 On Line 52,
 
