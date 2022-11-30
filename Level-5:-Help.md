@@ -118,10 +118,10 @@ In the text messages, I had you copy Lines 34-37. This is similar to Lines 26-31
 
 Here is the code that you'll need to type in:
 
-`if MY.player.velocity.x > 0:`
-    `MY.player.velocity.x = max(0, MY.player.velocity.x - PLAYER_AIR_DECEL)`
-`elif MY.player.velocity.x < 0:`
-    `MY.player.velocity.x = min(0, MY.player.velocity.x + PLAYER_AIR_DECEL)`
+     `if MY.player.velocity.x > 0:`
+         `MY.player.velocity.x = max(0, MY.player.velocity.x - PLAYER_AIR_DECEL)`
+     `elif MY.player.velocity.x < 0:`
+        `MY.player.velocity.x = min(0, MY.player.velocity.x + PLAYER_AIR_DECEL)`
  
 
 You'll notice that we use the variable **`PLAYER_AIR_DECEL`** on Lines 35 and 37, instead of **`PLAYER_DECEL`** (like we do on Lines 27 and 30). This is because Paul is falling through the air and not on the ground. You'll also notice that we have fewer lines of code for the air deceleration. This is because we aren't displaying Paul's idle animation, like we did on Lines 28 and 31.
