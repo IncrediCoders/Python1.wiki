@@ -143,71 +143,37 @@ Then, Line 47 sets the gravity to determine how fast Paul moves. This line is al
 
 Next, Lines 50-58 will check if Paul collides with the hazard tiles. Basically, it's whether or not Paul touches the lava tiles (when on Planet Lav-ash) or the pepper tiles (on Planet Foodera).
 
-On Line 50, you create a **`for`** loop to check if Paul is touching a hazard tile. 
+Find the code comment, `#TODO: Write the code here to check for hazard collisions`, on Line 49. You're going to write on the line below that...
 
-On Line 51, 
+On Line 50, create a **`for`** loop to check if Paul is touching a hazard tile:
 
-On Line 52,
+     `for hazard in MY.hazards:`
 
-On Line 53,
+On Line 51, we're going to embed an `if` statement, to run if Paul collides with a hazard tile (which are the lava tile on planet Lav-ash and the pepper tile on planet Foodera). Be sure to indent to the right of the `for` statement (on Line 50). After the `if` keyword, type `MY.player.collides_with(hazard):` This function detects that the player collides with an object. In this case, we put the `hazard` variable in the parentheses, so it's detecting whether Paul collided with a hazard tile. 
 
-On Line 54,
+We end the line with a colon (`:`) as part of the `if` statement. If the statement is true (if Paul collided with a hazard tile), then the rest of the `if` block runs, starting with Line 52.
 
-On Line 55,
+On Line 52, you're going to subtract one health point from Paul's total health. Start by typing in the `MY.player_health` variable that represents Paul's health. Add a space, and then type in `-= 1` to subtract one health. 
+
+The `-=` operator symbol subtracts one and then sets the new value to the `MY.player_health` variable. 
+
+On Line 53, you check if Paul's health has been reduced down to zero. In the regular game (that you're building now), Paul only has one health. So, this `if` statement runs when Paul touches one hazard tile. (Challenge 2 shows you how to add batteries and gain more than just one health point.)
+
+Since it's an `if` statement, you start Line 53 with the `if` keyword. Then, add a space and then type in the variable for Paul's health, `MY.player_health` (this is the same variable that you used on Line 52). Then type in the `==` equals operator, followed by a space, the number `0` and a colon.
+
+As mentioned, this line determines if Paul is out of health.
+
+The final code on Line 53 will look like this: `if MY.player_health == 0:`
+
+Line 54 runs if Paul is out of health. Be sure to indent to the right of the `if` statement on Line 53. Type in the function, `restart_level(MY.level_num)` (this code restarts the level over, and the player has to try again). The good news is that if the player dies, they don't have to start the whole game over again... just the level.
+
+On Line 55, 
 
 On Line 56,
 
 On Line 57,
 
 On Line 58,
-
-Then, on Lines 64-82, you copy code that checks if Paul runs into a wall
-
-On Line 64,
-
-On Line 65,
-
-On Line 66,
-
-On Line 67,
-
-On Line 68,
-
-On Line 69,
-
-On Line 70,
-
-On Line 71,
-
-On Line 72,
-
-On Line 73,
-
-On Line 74,
-
-On Line 75,
-
-On Line 76,
-
-On Line 77,
-
-On Line 78,
-
-On Line 79,
-
-On Line 80,
-
-On Line 81,
-
-On Line 82,
-
-On Line 83,
-
-Finally on Lines 84-107...
-
-
-
-
 
 # 4. The Final Code
 
