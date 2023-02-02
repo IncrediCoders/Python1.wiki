@@ -179,7 +179,7 @@ On Line 57, you're going to reset Paul to the player's starting position on that
 
 The final line of code on Line 57 is `MY.player.location = MY.player_start_position` (to move Paul back to the starting point of the level).
 
-Finally, on Line 58, stay at the same indentation level as Lines 56-57. Type in the `MY.player.set_velocity()` function. Next, type in the `0, 0` parameters into the function parentheses. Make sure you use a comma between the two numbers. The first 0 sets the horizontal velocity (sideways movement), and the second `0` sets the vertical velocity (moving up and down). This sets Paul back to a state where he's not moving.
+Finally, on Line 58, stay at the same indentation level as Lines 56-57. Type in the `MY.player.set_velocity()` function. Next, type in the `0, 0` parameters into the function parentheses. Make sure you use a comma between the two numbers. The first `0` sets the horizontal velocity (sideways movement), and the second `0` sets the vertical velocity (moving up and down). This sets Paul back to a state where he's not moving.
 
 The final line of code on Line 58 is `MY.player.set_velocity(0, 0)` (to make sure Paul is no longer moving, after he is repositioned to the beginning of the level).
 
