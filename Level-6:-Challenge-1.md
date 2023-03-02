@@ -11,63 +11,71 @@ I broke these instructions down into a few sections:
 
 # Explaining the Code
 
-On Line 2, _`from init import *`_, initializes the program (init). This includes code that sets up the file path for the images and text file, gets the fonts ready for this game, sets the window size, and loads the images. This statement allows you to use all the information in that file, for the rest of your program.
+On Line 2, _`from init import *`_ initializes the program by running the **init** file. This includes code that sets up the file path for the images and text file, gets the fonts ready for this game, sets the window size, and loads the images. This statement allows you to use all the information in that file, for the rest of your program.
 
 On Line 4, _`def update(delta_time)`_ updates each time a key is pressed or a button is clicked (these are called an events). This method will continuously check for these events while the game is running.
 
-On Line 6, _`if MY.player.location.x < MY.wall_height:`_ checks to see if the current location of the player sprite is less than the maximum height from the dimensions of the wall.
+The comment on Line 5 says, _`# Check if Paul collides with the walls`_. Lines 6-13 check whether or not the Paul Python sprite collides with the four walls. They make sure the Paul sprite doesn't appear inside of the walls.
 
-On Line 7, _`MY.player.location.x = MY.wall_height`_ is run if the if statment on Line 6 is true, and it sets the player's location to the maximum height set by the dimensions of the wall.
+On Line 6, _`if MY.player.location.x < MY.wall_height:`_ checks to see if the current location of the player sprite is less than the maximum height from the dimensions of the wall. This code makes sure that the character is rendered to the right side of the left wall.
 
-On Line 8, _`if MY.player.location.x > WINDOW_WIDTH - MY.wall_height:`_ checks to see if the current location of the player sprite is greater than the width of the window subtracted by the maximum height from the dimensions of the wall.
+On Line 7, _`MY.player.location.x = MY.wall_height`_ is run if the _`if`_ statement on Line 6 is true, and it sets the player's location to the maximum height set by the dimensions of the wall.
 
-On Line 9, _`MY.player.location.x = WINDOW_WIDTH - MY.wall_height`_ is run if the if statment on Line 8 is true, and it sets the player's location to the location that is the width of the window subtracted by the height of the wall.
+On Line 8, _`if MY.player.location.x > WINDOW_WIDTH - MY.wall_height:`_ checks to see if the current location of the player sprite is greater than the width of the window, subtracted by the maximum height from the dimensions of the wall. This code makes sure that the character is rendered to the left side of the right wall.
 
-On Line 10, _`if MY.player.location.y < MY.wall_height:`_ checks to see if the current location of the player sprite is less than the maximum height from the dimensions of the wall.
+On Line 9, _`MY.player.location.x = WINDOW_WIDTH - MY.wall_height`_ is run if the _`if`_ statement on Line 8 is true, and it sets the player's location to the location that is the width of the window, subtracted by the height of the wall.
 
-On Line 11, _`MY.player.location.y = MY.wall_height`_ is run if the if statment on Line 10 is true, and it sets the player's location to the maximum height set by the dimensions of the wall.
+On Line 10, _`if MY.player.location.y < MY.wall_height:`_ checks to see if the current location of the player sprite is less than the maximum height from the dimensions of the wall. This code makes sure that the character is rendered below the top wall.
 
-On Line 12, _` if MY.player.location.y > WINDOW_LENGTH - (MY.wall_height + 15):`_ checks to see if the current location of the player sprite is greater than the length of the window subtracted by the height of the wall plus 15.
+On Line 11, _`MY.player.location.y = MY.wall_height`_ is run if the _`if`_ statement on Line 10 is true, and it sets the player's location to the maximum height set by the dimensions of the wall.
 
-On Line 13, _`MY.player.location.y = WINDOW_LENGTH - (MY.wall_height + 15)`_ is run if the if statment on Line 12 is true, and it sets the player's location to the the length of the window subtracted by the height of the wall plus 15.
+On Line 12, _` if MY.player.location.y > WINDOW_LENGTH - (MY.wall_height + 15):`_ checks to see if the current location of the player sprite is greater than the length of the window, subtracted by the height of the wall plus 15. This code makes sure that the character is rendered above the bottom wall.
 
-On Line 15, _`handle_pillar_collision`_ this function is run when Paul run into a pillar and there is code in this function that checks to see the location of Paul's sprite.
+On Line 13, _`MY.player.location.y = WINDOW_LENGTH - (MY.wall_height + 15)`_ is run if the _`if`_ statement on Line 12 is true, and it sets the player's location to the length of the window, subtracted by the height of the wall plus 15.
 
-On Line 18, _`if MY.player.collides_with_boss():`_ checks to see if Paul has collided with the Creeper which is the boss.
+On Line 15, the _`handle_pillar_collision()`_ function runs when Paul collides with a pillar. There's code in this function that checks to see the location of Paul's sprite.
 
-On Line 19, _`player_pain_anim()`_ if the above statment is true on Line 18, you run this function which displays the player's pain animation.
+On Line 18, _`if MY.player.collides_with_boss():`_ checks to see if Paul has collided with the Creeper, which is the boss. In this code block (Lines 18-21), if Paul does collide with the Creeper, then Paul's pain animation plays, he loses one health, and his hitbox isn't active for a short time (to give the player a chance to run away).
 
-On Line 20, _`MY.player_health -= 1`_ subtracts one health from the player's current health, so if the player had been hit before, it would go down one more from that value.
+On Line 19, the _`player_pain_anim()`_ function runs, if the above statement is true on Line 18. This function displays Paul's pain animation.
+
+On Line 20, _`MY.player_health -= 1`_ subtracts one health from the player's current health, so the player's health goes down one hit point from its current value.
 
 On Line 21, _`MY.player_hitbox.active = False`_ allows the player time to recover and move away from the boss by removing the active hitbox for a few seconds. 
 
-On Line 30, _`if MY.player_dir == UP:`_ this is checking to see if the direction that the player is going is up.
+**NEW CODE**: On Lines 24-27, you're going to write your own code that plays a sound when Paul gets hit by the Creeper or the Creeper's projectiles. See the next section, "Write Your Own Code", for guidance.
 
-On Lines 31-32,  _`MY.player_hitbox.location = pygame.math.Vector2(MY.player.location.x + 20, MY.player.location.y - 20)`_ if the above statment is true, then it will set the hitbox for when the player goes up.
+On Line 30, _`if MY.player_dir == UP:`_ checks to see if the direction that the player is facing up. This code block (Lines 30-32) places Paul's hit box above him, when he's facing up.
 
-On Line 33, _`elif MY.player_dir == DOWN:`_ this is checking to see if the direction that the player is going is down.
+On Lines 31-32,  _`MY.player_hitbox.location = pygame.math.Vector2(MY.player.location.x + 20, MY.player.location.y - 20)`_ runs. We put this on two lines code because it's a long code statement! We want to make sure each line of code is short enough, so that we can refer to it in the book. If this statement is true, then it will set the hitbox for when the player goes up.
 
-On Lines 34-35, _`MY.player_hitbox.location = pygame.math.Vector2(MY.player.location.x - 10, MY.player.location.y + 25)`_ if the above statment is true, then it will set the hitbox for when the player goes down.
+On Line 33, _`elif MY.player_dir == DOWN:`_ checks to see if the direction that the player is going is down.
 
-On Line 36, _`elif MY.player_dir == LEFT:`_ this is checking to see if the direction that the player is going is to the left.
+On Lines 34-35, _`MY.player_hitbox.location = pygame.math.Vector2(MY.player.location.x - 10, MY.player.location.y + 25)`_ runs if the _`if`_ statement on Line 33 is true. It sets the hitbox below the character for when the player goes down.
 
-On Lines 37-38, _`MY.player_hitbox.location = pygame.math.Vector2(MY.player.location.x - 20, MY.player.location.y)`_ if the above statment is true, then it will set the hitbox for when the player goes to the left.
+On Line 36, _`elif MY.player_dir == LEFT:`_ checks to see if the direction that the player is going is to the left.
 
-On Line 39, _`elif MY.player_dir == RIGHT:`_ this is checking to see if the direction that the player is going is to the right.
+On Lines 37-38, _`MY.player_hitbox.location = pygame.math.Vector2(MY.player.location.x - 20, MY.player.location.y)`_ checks if Line 36 is true. It so, it sets the hitbox to the left of the player, for when the player goes to the left.
 
-On Lines 40-41, _`MY.player_hitbox.location = pygame.math.Vector2(MY.player.location.x + 20, MY.player.location.y)`_ if the above statment is true, then it will set the hitbox for when the player goes to the left.
+On Line 39, _`elif MY.player_dir == RIGHT:`_ checks to see if the direction that the player is going is to the right.
 
-On Line 44, _`if MY.player_hitbox.active and MY.boss.collides_with_hitbox():`_ this is the setup to the code that you write which is checking to see if the Creeper has been attacked. 
+On Lines 40-41, _`MY.player_hitbox.location = pygame.math.Vector2(MY.player.location.x + 20, MY.player.location.y)`_ runs if the Line 39 is true. It sets the hitbox for when the player goes to the left.
 
-On Line 49, _`MY.boss_health -= 1`_, after the sound is played that you wrote the code for, the health of the boss will go down by 1.
+On Line 44, _`if MY.player_hitbox.active and MY.boss.collides_with_hitbox():`_ checks to see if the player attacks the Creeper (the boss). 
 
-On Line 50, _`MY.player_hitbox.active = False`_, gives the boss time to recover/retreat to avoid spamming hitting them and doing a lot of damage at once. 
+**NEW CODE**: On Lines 46-48, you're going to write your own code that plays a sound when Paul attacks the Creeper. See the next section, "Write Your Own Code", for guidance.
 
-On Line 52, _`player_attack_update() `_ updates all of the attack animations for both the player and the Creeper. 
+On Line 49, _`MY.boss_health -= 1`_ runs, after the sound is played that you wrote the code for. The Creeper's health is reduced by one hit point.
 
-On Line 54, _`update_assets(delta_time) `_ updates all the animations and other information about the level according to delta_time which keeps all the animations on the level in sync.      
+On Line 50, _`MY.player_hitbox.active = False`_ gives the boss time to recover. This prevents the player from hitting the Creeper a lot repeatedly, to do a lot of damage at once. 
 
-On Line 56, _`check_win()`_, this runs and it is a check to see if the player has won, if they have one, it runs the ending code starting on Line 66.
+On Line 52, _`player_attack_update()`_ makes sure we run all of the attack animations for both the player and the Creeper. 
+
+On Line 54, _`update_assets(delta_time)`_ updates all the animations and other information about the level, according to _`delta_time`_. This keeps all the animations on the level in sync.
+
+On Line 56, the _`check_win()`_ function runs. It checks to see if the player has won. If so, it runs the ending code that starts on Line 66.
+
+**NEW CODE**: On Lines 59-64, you're going to write your own code that plays a sound when Paul wins or loses. See the next section, "Write Your Own Code", for guidance.
 
 On Line 66, _`check_events()`_, this line will go through each of the seperate coding events, and run them as they apply in the game
 
