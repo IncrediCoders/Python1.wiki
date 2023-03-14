@@ -1,3 +1,9 @@
+[Avatar image of Grafika Turtle]
+
+_Grafika Turtle added this page on March 14, 2023_
+
+<br/>
+
 Let's begin your second challenge for level 1!
 
 In this challenge, your goal is to go back and forth between Grafika's house and the school, a total of five times.
