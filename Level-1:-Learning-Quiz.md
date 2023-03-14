@@ -1,3 +1,9 @@
+[Avatar image of Grafika Turtle]
+
+_Grafika Turtle added this page on March 14, 2023_
+
+<br/>
+
 I prepared some questions to check what you learned!
 
 # Level 1 Quiz Questions
