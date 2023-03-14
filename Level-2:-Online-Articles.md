@@ -1,3 +1,9 @@
+[Avatar image of Mrs. Scratcher]
+
+_Mrs. Scratcher added this page on March 14, 2023_
+
+<br/>
+
 Here are some more helpful articles about variables, key events, and if statements! You can skip down to these sections on this page:
 
 * [More About Variables](https://github.com/CodaKids/Python1/wiki/Level-2:-Online-Articles#more-about-variables)
