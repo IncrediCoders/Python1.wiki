@@ -1,4 +1,10 @@
-Congratulations! You have finished Level 2!
+[Avatar image of Mrs. Scratcher]
+
+_Mrs. Scratcher added this page on March 14, 2023_
+
+<br/>
+
+Congratulations! You finished Level 2!
 
 Your rewards are:
 
