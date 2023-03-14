@@ -1,3 +1,9 @@
+[Avatar image of Mrs. Scratcher]
+
+_Mrs. Scratcher added this page on March 14, 2023_
+
+<br/>
+
 Hello, class! Welcome to your first day at IncrediCoders Academy! I'm your teacher, Mrs. Scratcher.
 
 Today, we had you introduce yourselves to your classmates. Your first class assignment is to program those introductions into a basic app, so you can get to know your classmates better! 
