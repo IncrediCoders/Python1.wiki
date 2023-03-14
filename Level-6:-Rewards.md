@@ -2,8 +2,6 @@
 
 _Queen Cobra added this page on March 14, 2023_
 
-<br/>
-
 > **IMPORTANT**: Make sure you complete Level 6 before you read this page!
 
 Hi readers! Queen Cobra here. I'm not sure if I have any of you in my classes, but I'm glad you're here! 
