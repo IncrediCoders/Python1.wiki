@@ -1,3 +1,9 @@
+[Avatar image of Mrs. Scratcher]
+
+_Mrs. Scratcher added this page on March 14, 2023_
+
+<br/>
+
 I prepared some questions to check what you learned!
 
 # Level 2 Quiz Questions
