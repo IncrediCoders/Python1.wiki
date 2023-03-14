@@ -1,3 +1,9 @@
+[Avatar image of Mrs. Scratcher]
+
+_Mrs. Scratcher added this page on March 14, 2023_
+
+<br/>
+
 Let's begin your first challenge for Level 2! 
 
 You're going to add two more classmate introductions to your app. One is for the twins, RAM & ROM, and one is for Amphib Ian. That will be a total of 14 introductions (you previously had 12). 
