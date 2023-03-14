@@ -1,10 +1,9 @@
 [Avatar image of Grafika Turtle]
 
 _Queen Cobra added this page on March 14, 2023_
-
 <br/>
-Hi, Paul! It's me, your best friend, Grafika Turtle!
 
+Hi, Paul! It's me, your best friend, Grafika Turtle!
 
 This morning, I helped you write the Turtle Map program, to give your dad directions to IncrediCoders Academy.
 
