@@ -1,3 +1,9 @@
+[Avatar image of Grafika Turtle]
+
+_Grafika Turtle added this page on March 14, 2023_
+
+<br/>
+
 Here are some more helpful Online Articles that will explain and show more examples of Turtle Graphics! You can skip down to these sections on this page:
 
 * [More About Turtle Graphics](https://github.com/CodaKids/Python1/wiki/Level-1:-Online-Articles#more-about-turtle-graphics)
