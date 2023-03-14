@@ -1,6 +1,6 @@
 [Avatar image of Grafika Turtle]
 
-_Queen Cobra added this page on March 14, 2023_
+_Grafika Turtle added this page on March 14, 2023_
 
 <br/>
 
