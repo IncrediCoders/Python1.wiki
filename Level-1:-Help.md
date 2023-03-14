@@ -1,3 +1,9 @@
+[Avatar image of Grafika Turtle]
+
+_Grafika Turtle added this page on March 14, 2023_
+
+<br/>
+
 Hello! This page will help you, in case you get stuck while programming your Turtle Map (that I showed you during our car ride). Here are the different sections on this page, which are all built out to help you become a Turtle Map expert:
 1. **[Opening Your Files in Visual Studio](https://github.com/CodaKids/Python1/wiki/Level-1:-Help#1-opening-your-files-in-visual-studio)** - Learn how to open Turtle Map in Visual Studio Code.
 2. **[Play the Game](https://github.com/CodaKids/Python1/wiki/Level-1:-Help#2-play-the-game)** - Run the complete Turtle Map program, to see what the final version looks like (after you go through the instructions).
