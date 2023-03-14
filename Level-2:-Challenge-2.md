@@ -1,3 +1,9 @@
+[Avatar image of Mrs. Scratcher]
+
+_Mrs. Scratcher added this page on March 14, 2023_
+
+<br/>
+
 Let's begin your second challenge for Level 2!
 
 In this challenge, instead of using an if/else ladder, you'll put the text and images into a Python list!
