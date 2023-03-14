@@ -1,4 +1,12 @@
+[Avatar image of Grafika Turtle]
+
+_Grafika Turtle added this page on March 14, 2023_
+
+<br/>
+
 > **IMPORTANT**: Make sure you complete Level 1 before you read this page!
+
+<br>
 
 Hi, this is Grafika here! I'm going to give you your rewards for completing Level 1. 
 
