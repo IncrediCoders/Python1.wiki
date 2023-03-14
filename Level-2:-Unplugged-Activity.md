@@ -1,3 +1,9 @@
+[Avatar image of Mrs. Scratcher]
+
+_Mrs. Scratcher added this page on March 14, 2023_
+
+<br/>
+
 I'm going to cover more details about the Variable Mad Libs Unplugged Activity that I showed you in the book.
 
 # Unplugged Activity: Variable Mad Libs
