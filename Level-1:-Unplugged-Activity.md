@@ -1,3 +1,9 @@
+[Avatar image of Grafika Turtle]
+
+_Grafika Turtle added this page on March 14, 2023_
+
+<br/>
+
 I'm going to cover more details about the Turtle Graphics Unplugged Activity that I showed you in the book.
 
 # Unplugged Activity: Turtle Graphics
