@@ -1,3 +1,9 @@
+[Avatar image of Annie Conda]
+
+_Annie Conda added this page on March 15, 2023_
+
+<br/>
+
 I prepared some questions to check what you learned!
 
 # Level 3 Quiz Questions
