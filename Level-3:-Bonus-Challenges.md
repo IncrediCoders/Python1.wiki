@@ -1,3 +1,9 @@
+[Avatar image of Annie Conda]
+
+_Annie Conda added this page on March 15, 2023_
+
+<br/>
+
 It's time for some extra challenges. First, you're going to load in a new quiz with more questions! Then, you're going to add in some of your own quiz questions! Finally, you're going to make your own quiz about whatever you want!
 
 To start this bonus challenge, open your completed Level 3 code.
