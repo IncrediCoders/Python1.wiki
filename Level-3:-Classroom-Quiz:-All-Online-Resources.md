@@ -1,3 +1,9 @@
+[Avatar image of Annie Conda]
+
+_Annie Conda added this page on March 15, 2023_
+
+<br/>
+
 Paul,
 
 Hi! This is Annie again. I'm so excited to make this quiz game with you! Like I mentioned, I've made a LOT of quiz games! So I'm happy to help you out and show you how I build them. 
