@@ -1,3 +1,9 @@
+[Avatar image of Annie Conda]
+
+_Annie Conda added this page on March 15, 2023_
+
+<br/>
+
 I'm going to cover more details about the Classroom Quiz Unplugged Activity that I showed you in the book.
 
 # Unplugged Activity: Classroom Quiz
