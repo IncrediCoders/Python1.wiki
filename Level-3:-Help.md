@@ -1,3 +1,9 @@
+[Avatar image of Annie Conda]
+
+_Annie Conda added this page on March 15, 2023_
+
+<br/>
+
 Hello! This page will help you when you get stuck with the instructions I gave you on programming the Classroom Quiz game. Please make sure you go through the notes in the book first.
 
 You'll want to make sure that your Level 3 files are loaded in Visual Studio Code. If you have any problems, please read the instructions at [Load the IncrediCoders Files](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files).
