@@ -1,3 +1,9 @@
+[Avatar image of Annie Conda]
+
+_Annie Conda added this page on March 15, 2023_
+
+<br/>
+
 Let's begin your first challenge for Level 3! 
 
 You're going to add a score to the game, so you can try to get all the questions right. When the game ends, you'll display the score!
