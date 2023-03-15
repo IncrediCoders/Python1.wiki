@@ -12,7 +12,7 @@ This Unplugged Activity helps reinforce the lessons we learned in the Classroom 
 
 ## Requirements
 
-Group of people and a coin, any coin works as long as there is a clear "heads" and "tails."
+You'll need a group of people and a coin. Any coin works, as long as there is a clear "heads" and "tails."
 
 ## Instructions
 
