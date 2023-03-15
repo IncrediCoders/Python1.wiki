@@ -1,3 +1,9 @@
+[Avatar image of Annie Conda]
+
+_Annie Conda added this page on March 15, 2023_
+
+<br/>
+
 Let's begin your second challenge for Level 3!
 
 In this challenge, you are going to add a third fake answer to every question which will total 4 choices!
