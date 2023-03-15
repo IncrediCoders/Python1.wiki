@@ -1,3 +1,9 @@
+[Avatar image of Annie Conda]
+
+_Annie Conda added this page on March 15, 2023_
+
+<br/>
+
 Here are some helpful articles about python lists, if-else ladders, and reading a file! You can skip down to these sections on the page:
 
 * [More About Python Lists](https://github.com/CodaKids/Python1/wiki/Level-3:-Online-Articles#more-about-python-lists)
