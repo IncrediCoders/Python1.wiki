@@ -1,3 +1,9 @@
+[Avatar image of Annie Conda]
+
+_Annie Conda added this page on March 15, 2023_
+
+<br/>
+
 Here is a bonus article that will tell you more about While Loops!
 
 At the most basic level, a counting loop is repeating the code that is indented below it. A coding example of this would be trying to move down the page with a sprite as you did in Level 1! First, you want to figure out what the command is which in this case is "move down 1 pixel." Then, you figure out how many pixels are between the sprite and the bottom of the page, then you write "repeat [number of times]." For example, if it is 50 movements, you would write "repeat [50]" and then on the next line (indented) you would write "move down 1 pixel."
