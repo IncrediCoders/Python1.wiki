@@ -1,7 +1,4 @@
-
 ![GrafikaAvatar_Small](https://user-images.githubusercontent.com/127263132/226741011-e2497d6e-c9f6-43e9-9400-f7234d499a15.png)
-
-
 
 _Grafika Turtle added this page on March 14, 2023_
 
