@@ -1,6 +1,6 @@
-[Avatar image of Grafika Turtle]
-![GrafikaAvatar](https://user-images.githubusercontent.com/127263132/226740227-10471c1e-0990-46f8-9961-43b3f7525911.png)
 
+
+![GrafikaAvatar_Small](https://user-images.githubusercontent.com/127263132/226740647-7aaa6b28-707b-4322-b175-b20b0f18436c.png)
 
 _Grafika Turtle added this page on March 14, 2023_
 
