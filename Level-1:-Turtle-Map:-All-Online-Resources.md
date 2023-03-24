@@ -1,5 +1,5 @@
 
-![GitHubAvatar G_Wave](https://user-images.githubusercontent.com/127263132/227637715-fe119462-3842-401d-b60d-2195dcfff821.png)
+[GitHubAvatar G_Wave](https://user-images.githubusercontent.com/127263132/227637715-fe119462-3842-401d-b60d-2195dcfff821.png)
 
 
 _Grafika Turtle added this page on March 14, 2023_
