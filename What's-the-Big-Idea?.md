@@ -16,7 +16,7 @@ There are so many reasons!
 
 Keep in mind, that's just the starting salary. It can go up from there!
 
-**So? Does money matter that much?** No, not for a lot of people. If you already have some money, you might not need more money. But some people are living very hard lives, and this kind of money could change their lives forever, as well as the lives of everyone around them!
+**So? Does money matter that much?** No, not for a lot of people. If you already have some money, you might not need more money (life might already be comfortable). But some people are living _**very hard lives**_, and this kind of money could change their lives forever, as well as the lives of everyone around them!
 
 # So What Are Those Engineering Roles?
 
