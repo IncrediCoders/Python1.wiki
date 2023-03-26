@@ -33,4 +33,13 @@ Select your chapter to get started. Because we love videogames (and we're making
 
 7. [Level 7 - IncrediCards](https://github.com/CodaKids/Python1/wiki/Level-7:-IncrediCards:-All-Online-Resources)
 
+## More Resources
+
+You can also find online versions of the Table of Contents and Nerdy Notes. And we have more resources that are online only:
+
+* **What's in the Book** - Get an explanation of what's in each chapter (Level) and what you'll learn!
+* **Glossary + Index** - See definitions and explanations of all the terms that are in the Index. And we include the page numbers as well!
+* **Character Glossary + Index** - See information and explanations of all of the characters in the book! And we also include the page numbers where you'll find the characters!
+
+
 If you have any questions, or if any of the online resources are too confusing (or seem inaccurate), then please let us know by creating a [GitHub Issue](https://github.com/CodaKids/Python1/wiki/Create-a-GitHub-Issue).
