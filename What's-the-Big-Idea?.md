@@ -30,7 +30,7 @@ Here are the roles that benefit the most from the Technology Gold Rush...
 
 4. **User Researchers** - This is a smaller group, but User Researchers are very important to the technology industry! Have you wanted to research stuff for a living? User Researchers research customer interactions and behaviors, funneling the feedback into the product.
 
-Then there are several roles that are in technology, that help support the product that the people above are making: Technical Writers (do you love to write?), Data Scientists/Analysts, Operations/IT Management (fixing stuff and ironing out processes), and Technical Field/Sales/Solution Architects (helping customers implement the technologies). Sometimes people start in these roles and move into doing almost the same thing for Engineering teams.
+Then there are several roles that are in technology, that help support the product that the people above are making: **Technical Writers** (do you love to write?), **Data Scientists/Analysts**, **Operations/IT Management** (fixing stuff and ironing out processes), and **Technical Field/Sales/Solution Architects** (helping customers implement the technologies). Sometimes people start in these roles and move into doing almost the same thing for Engineering teams.
 
 # But What If I Don't Want to Work in Technology?
 
