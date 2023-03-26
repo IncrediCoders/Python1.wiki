@@ -40,6 +40,8 @@ But what if you want to be a sous chef, veterinarian, or stay at home to raise a
 
 # Next Steps
 
+Before we go, we want to make it clear that we have a lot of detail about careers and money, but it's not always about the money. You gain a lot of great skills that let you empower people and help people all around the world!
+
 We hope you took all that to heart, and you're ready to learn (or to continue learning)! Let's get back to the book! And you should probably also check  out the rest of our resources, at [IncrediCoders: Python Adventures - All Online Resources](https://github.com/CodaKids/Python1/wiki).
 
 [TBD]
