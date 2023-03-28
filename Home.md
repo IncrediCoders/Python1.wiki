@@ -1,14 +1,14 @@
 # IncrediCoders: Python Adventures - All Online Resources
 
-[Avatar image of Grafika Turtle]
+[Avatar image of Paul Python]
 
-_Grafika Turtle added this page on March 14, 2023_
+_Paul Python added this page on March 14, 2023_
 
 <br/>
 
 Welcome to the Online Resources for our book, "IncrediCoders: Python Adventures: Paul Python's Power Posse Combats the Cryptic Creeper!"
 
-I'm Grafika Turtle, and I'll be one of your guides through this online content! If you're wondering why we made the book, and why IncrediCoders Academy exists, see [What's the Big Idea?](https://github.com/CodaKids/Python1/wiki/What's-the-Big-Idea%3F) - Why we do what we do.
+I'm Paul Python! My friends and teachers are going to help guide you through this online content! If you're wondering why we made the book, and why IncrediCoders Academy exists, see [What's the Big Idea?](https://github.com/CodaKids/Python1/wiki/What's-the-Big-Idea%3F) - Why we do what we do.
 
 Before we help you out with each Level of the book, start with these steps:
 
