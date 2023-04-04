@@ -1,4 +1,5 @@
-[Avatar image of Mrs. Scratcher]
+![GitHubAvatar Unplugged Scratch](https://user-images.githubusercontent.com/127263132/229931839-0038b0cc-b5f1-4ec3-b1ed-641d5c5c5d20.png)
+
 
 _Mrs. Scratcher added this page on March 14, 2023_
 
