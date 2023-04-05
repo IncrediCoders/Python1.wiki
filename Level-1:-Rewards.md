@@ -22,6 +22,7 @@ Congratulations! You have completed **Level 1 - Turtle Map**!
 Your rewards are:
 
 * Grafika's original concept art
+* Level 1 production art
 * The Digital Copy of your Turtle Award
 
 Great Work!
