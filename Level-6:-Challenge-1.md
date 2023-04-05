@@ -77,19 +77,21 @@ On Line 56, the _`check_win()`_ function runs. It checks to see if the player ha
 
 **NEW CODE**: On Lines 59-64, you're going to write your own code that plays a sound when Paul wins or loses. See the next section, "Write Your Own Code", for guidance.
 
-On Line 66, _`check_events()`_, this line will go through each of the seperate coding events, and run them as they apply in the game
+On Line 66, _`check_events()`_, this line will go through each of the separate coding events, and it runs each event when it come up in the game.
 
-On Line 69, _`Manager.register(sys.modules[__name__]) # The current file`_, Line 70, _`Manager.register(GameOver)`_, and Line 71, _`Manager.register(PlayAgain)`_, similar to other levels, these are registering the game states. 
+Lines 69-72 register the game states. Line 69, _`Manager.register(sys.modules[__name__])`_ the current file. Line 70, _`Manager.register(GameOver)`_, registers the game over screen (at the end of the game). Line 71, _`Manager.register(PlayAgain)`_, registers the play again option. Line 72, `_Manager.register(Intro)_`, registers the intro screen. 
 
-On Line 74, _`Manager.run(SCREEN, WINDOW, BLACK, "CHALLENGE1")`_ runs the game and opens a new window for the game.
+On Line 74, _`Manager.run(SCREEN, WINDOW, BLACK, "CHALLENGE1")`_, runs the game and opens a new window for the game.
 
 # Write Your Own Code
 
-On Lines 23-27 you are oging to be writing the code to play a sound when Paul gets hit:
+On Lines 23-27, you're going to write the code to play a sound when Paul gets hit:
 
-* On Line 24, start with an if statment checking to see if Paul has collided with an object (or projectile).
+* On Line 24, start with an `_if_` statement that checks to see if Paul has collided with an object (or projectile).
+    * Use the `_MY.player.collides_with_projectile()_` function.
+    * Be sure to include a colon at the end of the statement.
 
-* On Line 25, (make sure to indent this line) if the above statment is true, you should first start with loading the music for when Paul gets hit using mixer music.
+* On Line 25, make sure you indent this line to the right of Line 24. If the statement from Line 24 is true, then when Paul gets hit by one of Creeper's projectiles, the mixer loads the **"Assets/PaulHit.wav"** music file.
 
 * On Line 26, also using the mixer music, you want to play the sound that you just loaded for Paul getting hit. 
 
