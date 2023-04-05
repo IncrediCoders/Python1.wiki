@@ -87,13 +87,13 @@ On Line 74, _`Manager.run(SCREEN, WINDOW, BLACK, "CHALLENGE1")`_ runs the game a
 
 On Lines 23-27 you are oging to be writing the code to play a sound when Paul gets hit:
 
-On Line 24, start with an if statment checking to see if Paul has collided with an object (or projectile).
+* On Line 24, start with an if statment checking to see if Paul has collided with an object (or projectile).
 
-On Line 25, (make sure to indent this line) if the above statment is true, you should first start with loading the music for when Paul gets hit using mixer music.
+* On Line 25, (make sure to indent this line) if the above statment is true, you should first start with loading the music for when Paul gets hit using mixer music.
 
-On Line 26, also using the mixer music, you want to play the sound that you just loaded for Paul getting hit. 
+* On Line 26, also using the mixer music, you want to play the sound that you just loaded for Paul getting hit. 
 
-On Line 27, there is one more step which is to return true because this information that Paul got hit will be used elsewhere in this level.
+* On Line 27, there is one more step which is to return true because this information that Paul got hit will be used elsewhere in this level.
 
 On Lines 45-48, you are going to be writing the code to play a sound when the Creeper is attacked:
 
