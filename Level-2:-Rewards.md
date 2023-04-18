@@ -18,3 +18,14 @@ Your rewards are:
 * The Digital Copy of your Apple Award
 
 Great Work!
+
+
+----
+top scratcher avatar:
+https://onedrive.live.com/?authkey=%21AN0kWynIZPYRyy0&cid=42D7A9225D16B8B0&id=42D7A9225D16B8B0%2120507&parId=42D7A9225D16B8B0%2119541&o=OneUp
+
+frog painting:
+https://onedrive.live.com/?authkey=%21AN0kWynIZPYRyy0&cid=42D7A9225D16B8B0&id=42D7A9225D16B8B0%2120631&parId=42D7A9225D16B8B0%2119537&o=OneUp
+
+apple award:
+https://onedrive.live.com/?authkey=%21AN0kWynIZPYRyy0&cid=42D7A9225D16B8B0&id=42D7A9225D16B8B0%2119589&parId=42D7A9225D16B8B0%2119588&o=OneUp
