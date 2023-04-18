@@ -14,6 +14,7 @@ Congratulations! You finished Level 2!
 
 Your rewards are:
 
+* Mrs. Scratcher production art
 * Class Introductions production art
 * The Digital Copy of your Apple Award
 
