@@ -26,3 +26,15 @@ Your rewards are:
 * The Digital Copy of your Turtle Award
 
 Great Work!
+
+
+---
+Grafika in motion:
+https://onedrive.live.com/?authkey=%21AN0kWynIZPYRyy0&cid=42D7A9225D16B8B0&id=42D7A9225D16B8B0%2119914&parId=42D7A9225D16B8B0%2119363&o=OneUp
+
+Grafika full body with pen:
+https://onedrive.live.com/?authkey=%21AN0kWynIZPYRyy0&cid=42D7A9225D16B8B0&id=42D7A9225D16B8B0%2119952&parId=42D7A9225D16B8B0%2119949&o=OneUp
+
+Other snake character/art:
+https://onedrive.live.com/?authkey=%21AN0kWynIZPYRyy0&cid=42D7A9225D16B8B0&id=42D7A9225D16B8B0%2119953&parId=42D7A9225D16B8B0%2119370&o=OneUp
+
