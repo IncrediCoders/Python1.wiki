@@ -2,7 +2,13 @@
 
 _Mrs. Scratcher added this page on March 14, 2023_
 
+IMPORTANT: Make sure you complete Level 1 before you read this page!
+
 <br/>
+
+Hello, I'm here to thank you for your hard work! If you're reading this it must mean you finished level 2 without a hitch, right? Because if you haven't completeted level 2, you should go do so now. Refer to [Level 2 Help](https://github.com/CodaKids/Python1/wiki/Level-2:-Help) page if you feel stuck.
+
+Well now, for all those who have passed Level 2...
 
 Congratulations! You finished Level 2!
 
