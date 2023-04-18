@@ -1,4 +1,5 @@
-[Avatar image of Mrs. Scratcher]
+![Scratcher_HandThink](https://user-images.githubusercontent.com/127263132/232902155-99c0e2a4-da37-425d-acf6-939a1be1e1a9.png)
+
 
 _Mrs. Scratcher added this page on March 14, 2023_
 
