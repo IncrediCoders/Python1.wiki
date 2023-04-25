@@ -1,5 +1,4 @@
-![GitHubAvatar copy3](https://user-images.githubusercontent.com/127263132/234411844-352ec6e4-a9f8-4861-9e48-19d42ce3b58d.png)
-
+![GitHubAvatar copy3](https://user-images.githubusercontent.com/127263132/234413657-82a748a8-3106-4d2c-922d-d6b058a3ca25.png)
 
 _Annie Conda added this page on March 15, 2023_
 
