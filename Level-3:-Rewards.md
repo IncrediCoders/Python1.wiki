@@ -5,7 +5,7 @@ _Annie Conda added this page on March 15, 2023_
 
 <br/>
 
-Congratulations! You have finished Level 3!
+**Congratulations!** You have finished Level 3!
 
 Your rewards are:
 
