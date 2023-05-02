@@ -19,8 +19,6 @@ Well then...
 
 Congratulations! You have completed **Level 1 - Turtle Map**!
 
-![Grafika Turtle - Thumbs up](https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_thumbs_up.png)
-
 <img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_thumbs_up.png" alt="Grafika Turtle - Thumbs up" width="200"/>
 
 Your rewards are:
