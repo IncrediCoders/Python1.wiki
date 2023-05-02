@@ -11,13 +11,15 @@ _Grafika Turtle added this page on March 14, 2023_
 
 Hi, this is Grafika here! I'm going to give you your rewards for completing Level 1. 
 
-First, don't cheat! If you haven't finished Level 1 yet, go back and do that! That means that you got all the way through Level 1 in the book. If you get stuck, go get help on the [Level 1 Help](https://github.com/CodaKids/Python1/wiki/Level-1:-Help#5-the-final-code) page.
+**First, don't cheat!** If you haven't finished Level 1 yet, go back and do that! That means that you got all the way through Level 1 in the book. If you get stuck, go get help on the [Level 1 Help](https://github.com/CodaKids/Python1/wiki/Level-1:-Help#5-the-final-code) page.
 
-Did you go back to finish Level 1? So everyone still reading this has actually finished Level 1?
+**Did you go back to finish Level 1?** So everyone still reading this has actually finished Level 1?
 
 Well then...
 
 Congratulations! You have completed **Level 1 - Turtle Map**!
+
+![Grafika Turtle - Thumbs up](https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_thumbs_up.png)
 
 Your rewards are:
 
