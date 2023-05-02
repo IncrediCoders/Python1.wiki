@@ -1,4 +1,5 @@
-[Avatar image of Annie Conda]
+
+![GitHubAvatar copy2](https://user-images.githubusercontent.com/127263132/235793207-73fa9b11-1e58-43ec-9001-2abf883b69b8.png)
 
 _Annie Conda added this page on March 15, 2023_
 
