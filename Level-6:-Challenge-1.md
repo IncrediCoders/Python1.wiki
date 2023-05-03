@@ -91,29 +91,50 @@ On Lines 23-27, you're going to write the code to play a sound when Paul gets hi
     * Use the `_MY.player.collides_with_projectile()_` function.
     * Be sure to include a colon at the end of the statement.
 
-* On Line 25, make sure you indent this line to the right of Line 24. If the statement from Line 24 is true, then when Paul gets hit by one of Creeper's projectiles, the mixer loads the **"Assets/PaulHit.wav"** music file.
+* On Line 25, make sure you indent this line to the right of Line 24. If the statement from Line 24 is true, then when Paul gets hit by one of Creeper's projectiles, the mixer function loads the sound file.
+    * Use the `_mixer.music.load()_` function.
+    * In the function, call the **"Assets/PaulHit.wav"** file. Be sure to include the parentheses.
 
-* On Line 26, also using the mixer music, you want to play the sound that you just loaded for Paul getting hit. 
+* On Line 26, you also use the mixer module. (In the **init.py** file, we imported the `_mixer_` module from `_pygame_`.) You will now play the sound that you just loaded for Paul getting hit. 
+    * Make sure you're at the same indentation level as Line 25.
+    * Type `_mixer_`, a period, `_music_`, `_play_`, and end with the double parentheses (since it's a function). You don't have a parameter to include in the parentheses (so they are empty). 
+    * The final code is `_mixer.music.play()_` on Line 26.
 
-* On Line 27, there is one more step which is to return true because this information that Paul got hit will be used elsewhere in this level.
+* On Line 27, the last step is to return the value `_True_`. We return `_True_` in order to use this information (that Paul got hit) in other places in this level. You should be at the same indentation level as on Lines 25-26. Type `_return True_` on Line 27.
 
-On Lines 45-48, you are going to be writing the code to play a sound when the Creeper is attacked:
+On Lines 46-48, you are going to be writing the code to play a sound when the Creeper is attacked:
 
-On Line 46, since you already have the initial if statment to check if the Creeper was attacked, you can start with loading the sound file using mixer music for the sound.
+* On Line 46, you are already inside an `_if_` block. The initial `_if_` statement (on Line 44) checks if the Creeper was attacked. On this line (Line 46), you'll load another sound file using the mixer module.
+    * Indent four spaces to the right (from the `_if_` statement; this should be at the same indentation level as the comment on Line 45).
+    * Type in the `_mixer.music.load()_` function, like you did on Line 25.
+    * Inside the parentheses, add the `_Assets/BossHit.wav_` file name as the parameter.
+    * Be sure to include quotation marks around the file name, inside the parentheses.
 
-On Line 47, it is important to consider setting the volume, in this case 0.4 works, and use the mixer music once again to set it to this level.
+* On Line 47, you'll set the volume. In this case, `_0.4_` works well. We use the mixer module once again to set the volume of this sound file.
+    * At the same indentation level, type in the `_mixer.music.set_volume()_` function.
+    * Enter `_0.4_` as the parameter in the parentheses, to set the volume of our BossHit.wav file.
 
-On Line 48, you are going use the mixer music to actually play the loaded sound file.
+On Line 48, you're going use the mixer module to play the loaded sound file. This is the same code that you used on Line 26.
 
-On Lines 59-64 is where you are going to be writing the code to play a sound when Paul wins or loses:
+On Lines 59-64, you're going to write the code to play a sound when Paul wins and a different sound when Paul loses:
 
-On Line 59, start with checking to see if the boss health is less than equal to zero.
+* On Line 59, we start by checking to see if the boss health is less than or equal to zero:
+    * Type `_if_` on the line.
+    * In this case, we're going to include the conditional statement in parentheses. This is another way to write an `_if_` statement. Type in the two parentheses right after `_if_`.
+    * Inside the parentheses, type in the `_MY.boss_health_` variable.
+    * After the variable, add a space, then type in the less than or equal operator, which looks like `_<=_` in the code.
+    * Type another space and type in `_0_` while you're still inside the parentheses. As mentioned, this will check if Creeper's health is less than or equal to zero, which means the Creeper lost the battle.
+    * Be sure to include a colon at the end of Line 59, because you're starting your `_if_` block.
+   * The final code on Line 59 is `_if(MY.boss_health <= 0):_`
 
-On Line 60, (make sure that this line is indented) if the above statment is true, you should load (from mixer music) the file that plays the winning music for Paul.
+* On Line 60, make sure you start by indenting four spaces to the right. If the above statement is true (Creeper lost all his life), you will now load the sound file that plays the winning music for Paul:
+    * This line of code is the same as what you wrote on Line 46.
+    * Replace the previous sound file with the `_Assets/Win.wav_` file name.
+    * Be sure to include the file name in quotation marks, inside the parentheses.
 
-On Line 61, using the same mixer music, you need to play that sound once it is loaded.
+* On Line 61, using the same mixer module, you will play the sound, since you loaded the file on Line 60. This is the same line of code that you wrote on Line 48.
 
-On Line 62, you now move on to if Paul loses so use another coding statment to see if the bosses' health is greater than zero.
+* On Line 62, you'll now move on to write the code if Paul loses. You'll use an `_elif_` statement to check if the player's health is less than or equal to zero.
 
 On Line 63, if the statment on Line 62 is true, then you should load (from the mixer music) the sound file for Paul's losing music.
 
