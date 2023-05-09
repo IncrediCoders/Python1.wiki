@@ -25,6 +25,10 @@ In this example of early artwork on Grafika Turtle, Brenna illustrated Grafika s
 
 <img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafica_standing.png" alt="Grafika Turtle - Standing" width="250"/>
 
+Next, we have a more recent illustration of Grafika running to Paul's car:
+
+
+
 Your rewards are:
 
 * Grafika's original concept art
