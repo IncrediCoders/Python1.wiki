@@ -29,7 +29,7 @@ Your rewards are:
 
 Great Work!
 
-
+![GitHubAvatar G_Wave](https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafica_standing.png)
 ---
 Grafika in motion:
 https://onedrive.live.com/?authkey=%21AN0kWynIZPYRyy0&cid=42D7A9225D16B8B0&id=42D7A9225D16B8B0%2119914&parId=42D7A9225D16B8B0%2119363&o=OneUp
