@@ -27,7 +27,7 @@ In this example of early artwork on Grafika Turtle, Brenna illustrated Grafika s
 
 Next, we have a more recent illustration of Grafika running to Paul's car:
 
-<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafica_running_to_car.png" alt="Grafika Turtle - Running to car" width="400"/>
+<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafica_running_to_car.png" alt="Grafika Turtle - Running to car" width="500"/>
 
 
 Your rewards are:
