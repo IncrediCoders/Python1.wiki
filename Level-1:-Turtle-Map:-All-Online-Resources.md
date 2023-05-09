@@ -29,5 +29,3 @@ Here are all our Level 1 online resources:
 * **[Level 1: Rewards](https://github.com/CodaKids/Python1/wiki/Level-1:-Rewards)** - If you completed the Turtle Map project that we talked about in the car, then I set up this page to be your reward. You can see some illustrations of me and learn more about who I am! You'll also find the Turtle Award digital download, to show off your accomplishment!
 
 If you have any questions, ideas, or issues with this level, then please let us know by [creating a GitHub Issue](https://github.com/CodaKids/Python1/wiki/Create-a-GitHub-Issue).
-
-![GitHubAvatar G_Wave](https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafica_standing.png)
