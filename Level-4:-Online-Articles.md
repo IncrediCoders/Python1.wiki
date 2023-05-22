@@ -1,3 +1,6 @@
+
+![SW_avatar8](https://github.com/CodaKids/Python1/assets/127263132/54d0d713-d927-462c-bd6b-97754000d3e6)
+
 Here are some more Online Articles that will help with Elif, Key Events, and Moving/Rotating Sprites. You can skip down to these sections on the page:
 
 * [More About Elif Statements](https://github.com/CodaKids/Python1/wiki/Level-4:-Online-Articles#more-about-elif-statements)
