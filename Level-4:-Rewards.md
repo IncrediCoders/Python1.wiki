@@ -1,3 +1,6 @@
+
+![SW_avatar6](https://github.com/CodaKids/Python1/assets/127263132/3f053fd3-9e0a-441c-9ee2-5bdbea53ec9f)
+
 Level 4: Rewards
 
 Your rewards are:
