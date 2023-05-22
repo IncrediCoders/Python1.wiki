@@ -13,6 +13,8 @@ Well now, for all those who have passed Level 2...
 
 Congratulations! You finished Level 2!
 
+<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_2/Level_2_Rewards/Scratcher%2001.png" alt="Scratcher" />
+
 Your rewards are:
 
 * Mrs. Scratcher production art
