@@ -1,3 +1,6 @@
+
+![SW_avatar1](https://github.com/CodaKids/Python1/assets/127263132/781ae7a9-03f5-4174-b795-2d00c93679ba)
+
 Hey, Paul,
 
 This is SideWinder. You're very lucky to get me as your teacher for this SpaceWars game. I'm pretty much the best at SpaceWars ever! (Don't listen to what Bayo Wolf says!) 
