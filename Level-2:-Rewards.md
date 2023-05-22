@@ -15,7 +15,7 @@ Congratulations! You finished Level 2!
 
 <img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_2/Level_2_Rewards/Scratcher%2001.png" alt="Scratcher" width="250"/>
 
-A lovely painting
+A copy of "Mourning Son" by Edwart Hopper
 
 <img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_2/Level_2_Rewards/frogg.png" alt="Frogg" width="250"/>
 
