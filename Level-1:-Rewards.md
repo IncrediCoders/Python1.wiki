@@ -19,6 +19,8 @@ Well then...
 
 Congratulations! You have completed **Level 1 - Turtle Map**!
 
+### Grafika Turtle Design
+
 <img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_thumbs_up.png" alt="Grafika Turtle - Thumbs up" width="200"/>
 
 In this example of early artwork on Grafika Turtle, Brenna illustrated Grafika standing. This art was orginally used at the end of Level 1 in the book:
@@ -29,10 +31,19 @@ Next, we have a more recent illustration of Grafika running to Paul's car:
 
 <img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafica_running_to_car.png" alt="Grafika Turtle - Running to car" width="500"/>
 
+### The Contents of Paul's Backpack
+
+### Turtle Map - Level 1 Game Art
+
+In the Level 1 program, you command the Python Turtle to travel from Grafika's house to the IncrediCoders Academy.
+
+### The Turtle Award
+
 
 Your rewards are:
 
 * Grafika's original concept art
+* Art from the extra page of what's in Paul's backpack
 * Level 1 production art
 * The Digital Copy of your Turtle Award
 
