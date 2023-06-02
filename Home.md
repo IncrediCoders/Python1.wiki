@@ -40,7 +40,7 @@ You can also find online versions of the Table of Contents, the Big Book Quiz, a
 * **What's in the Book** - Get an explanation of what's in each chapter (Level) and what you'll learn!
 * **Glossary + Index** - See definitions and explanations of all the terms that are in the Index. And we include the page numbers as well!
 * **Character Glossary + Index** - See information and explanations of all of the characters in the book! And we also include the page numbers where you'll find the characters!
-* **Answers to the Big Book Quiz**
+* **[Answers to the Big Book Quiz](https://github.com/CodaKids/Python1/wiki/Answers-to-the-Big-Book-Quiz)** - In the back of the book, we have the Big Book Quiz, with 15 questions that test your knowledge throughout the entire book (including questions from each Level in the book). Here are the answers to those questions!
 
 
 If you have any questions, or if any of the online resources are too confusing (or seem inaccurate), then please let us know by creating a [GitHub Issue](https://github.com/CodaKids/Python1/wiki/Create-a-GitHub-Issue).
