@@ -23,10 +23,14 @@ Congratulations! You have completed **Level 1 - Turtle Map**!
 
 <img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_2_southern.jpg" alt="grafika_2_southern" width="200"/>
 
-<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_3_pilot.jpg" alt="grafika_3_pilot" width="200"/>
+<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_4_emily.jpg" alt="grafika_4_emily" width="200"/>
 
 <img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_1_pilot.png" alt="grafika_1_pilot" width="200"/>
 
+<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_3_pilot.jpg" alt="grafika_3_pilot" width="200"/>
+
+
+<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_5_earmuffs.jpg" alt="grafika_5_earmuffs" width="200"/>
 
 
 
