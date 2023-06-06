@@ -19,7 +19,7 @@ Well then...
 
 <br><br><br><br><br><br><br><br><br><br><br><br>
 
-Congratulations! You have completed **Level 1 - Turtle Map**!
+**Congratulations!** You have completed **Level 1 - Turtle Map**!
 
 Your rewards are:
 
