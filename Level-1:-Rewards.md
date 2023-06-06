@@ -35,9 +35,9 @@ However we needed her speed and aerodynamic self to come through, so we switched
 
 We liked having her clothes telling us the agility and speed she'd portray in the story, but then we realized, her posture and posing could do that too:
 
-<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_5_earmuffs.jpg" alt="grafika_5_earmuffs" width="300"/>
+<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_5_earmuffs.jpg" alt="grafika_5_earmuffs" width="400"/>
 
-<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_5_earmuffs.jpg" alt="grafika_5_earmuffs" width="300"/>
+<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_5_earmuffs.jpg" alt="grafika_5_earmuffs" width="400"/>
 
 This is were we settled on Grafilka's favorite beret! Some more sketches of her wearing it:
 
