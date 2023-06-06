@@ -17,7 +17,7 @@ Hi, this is Grafika here! I'm going to give you your rewards for completing Leve
 
 Well then...
 
-<br><br><br><br>
+<br><br><br><br><br><br><br><br><br><br><br><br>
 
 Congratulations! You have completed **Level 1 - Turtle Map**!
 
