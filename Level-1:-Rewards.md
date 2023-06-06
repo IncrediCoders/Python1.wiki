@@ -29,9 +29,17 @@ Congratulations! You have completed **Level 1 - Turtle Map**!
 
 <img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_3_pilot.jpg" alt="grafika_3_pilot" width="200"/>
 
+<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_5_earmuffs.jpg" alt="grafika_5_earmuffs" width="200"/>
 
 <img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_5_earmuffs.jpg" alt="grafika_5_earmuffs" width="200"/>
 
+<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_6_beret.png" alt="grafika_6_beret" width="200"/>
+
+<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_7_refined.jpg" alt="grafika_7_refined" width="200"/>
+
+<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_8_back_pose.png" alt="grafika_8_back_pose" width="200"/>
+
+<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_9_dynamic_pose.jpg" alt="grafika_9_dynamic_pose" width="200"/>
 
 
 <img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_thumbs_up.png" alt="Grafika Turtle - Thumbs up" width="200"/>
