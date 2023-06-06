@@ -23,7 +23,7 @@ Congratulations! You have completed **Level 1 - Turtle Map**!
 
 Grafika's design started really with figuring out her hat! We wanted to make her personality come through with her sense of style, so we went through many ideas before settling on her beret. For example, here she's wearing a wide brimmed hat that brought out how caring she can be:
 
-<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_2_southern.jpg" alt="grafika_2_southern" width="200"/>
+<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_2_southern.jpg" alt="grafika_2_southern" width="300"/>
 
 However we needed her speed and aerodynamic self to come through, so we switched gears and started really fleshing out a more dynamic sense of clothing:
 
