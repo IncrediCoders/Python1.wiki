@@ -19,6 +19,13 @@ Well then...
 
 Congratulations! You have completed **Level 1 - Turtle Map**!
 
+Your rewards are:
+
+* **[Grafika Turtle Design]()** - See the process in designing her illustrations in the book!
+* Art from the extra page of what's in Paul's backpack
+* Level 1 production art
+* The Digital Copy of your Turtle Award
+
 ### Grafika Turtle Design
 
 Grafika's design started really with figuring out her hat! We wanted to make her personality come through with her sense of style, so we went through many ideas before settling on her beret. For example, here she's wearing a wide brimmed hat that brought out how caring she can be:
@@ -69,13 +76,8 @@ In the Level 1 program, you command the Python Turtle to travel from Grafika's h
 
 ### The Turtle Award
 
+--
 
-Your rewards are:
-
-* Grafika's original concept art
-* Art from the extra page of what's in Paul's backpack
-* Level 1 production art
-* The Digital Copy of your Turtle Award
 
 Great Work!
 
