@@ -21,6 +21,15 @@ Congratulations! You have completed **Level 1 - Turtle Map**!
 
 ### Grafika Turtle Design
 
+<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_2_southern.jpg" alt="grafika_2_southern" width="200"/>
+
+<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_3_pilot.jpg" alt="grafika_3_pilot" width="200"/>
+
+<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_1_pilot.png" alt="grafika_1_pilot" width="200"/>
+
+
+
+
 <img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_thumbs_up.png" alt="Grafika Turtle - Thumbs up" width="200"/>
 
 In this example of early artwork on Grafika Turtle, Brenna illustrated Grafika standing. This art was orginally used at the end of Level 1 in the book:
