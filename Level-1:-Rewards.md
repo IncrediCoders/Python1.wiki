@@ -49,6 +49,7 @@ This is were we settled on Grafilka's favorite beret! Some more sketches of her 
 
 <img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_9_dynamic_pose.jpg" alt="grafika_9_dynamic_pose" width="300"/>
 
+And this is Grafika as you've seen her in the comics!
 
 <img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_thumbs_up.png" alt="Grafika Turtle - Thumbs up" width="200"/>
 
