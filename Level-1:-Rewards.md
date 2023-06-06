@@ -17,11 +17,13 @@ Hi, this is Grafika here! I'm going to give you your rewards for completing Leve
 
 Well then...
 
+<br><br><br><br>
+
 Congratulations! You have completed **Level 1 - Turtle Map**!
 
 Your rewards are:
 
-* **[Grafika Turtle Design]()** - See the process in designing her illustrations in the book!
+* **[Grafika Turtle Design](https://github.com/CodaKids/Python1/wiki/Level-1:-Rewards#grafika-turtle-design)** - See the process in designing her illustrations in the book!
 * Art from the extra page of what's in Paul's backpack
 * Level 1 production art
 * The Digital Copy of your Turtle Award
