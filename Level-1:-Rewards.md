@@ -21,17 +21,25 @@ Congratulations! You have completed **Level 1 - Turtle Map**!
 
 ### Grafika Turtle Design
 
+Grafika's design started really with figuring out her hat! We wanted to make her personality come through with her sense of style, so we went through many ideas before settling on her beret. For example, here she's wearing a wide brimmed hat that brought out how caring she can be:
+
 <img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_2_southern.jpg" alt="grafika_2_southern" width="200"/>
 
-<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_4_emily.jpg" alt="grafika_4_emily" width="200"/>
+However we needed her speed and aerodynamic self to come through, so we switched gears and started really fleshing out a more dynamic sense of clothing:
 
 <img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_1_pilot.png" alt="grafika_1_pilot" width="200"/>
 
+<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_4_emily.jpg" alt="grafika_4_emily" width="200"/>
+
 <img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_3_pilot.jpg" alt="grafika_3_pilot" width="200"/>
 
+We liked having her clothes telling us the agility and speed she'd portray in the story, but then we realized, her posture and posing could do that too:
+
 <img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_5_earmuffs.jpg" alt="grafika_5_earmuffs" width="200"/>
 
 <img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_5_earmuffs.jpg" alt="grafika_5_earmuffs" width="200"/>
+
+This is were we settled on Grafilka's favorite beret! Some more sketches of her wearing it:
 
 <img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_6_beret.png" alt="grafika_6_beret" width="200"/>
 
