@@ -1,3 +1,9 @@
+[Avatar image of Intelli-Scents]
+
+_**Intelli-Scents** added this page on March 14, 2023_
+
+<br/>
+
 Let's begin your second challenge for Level 5!
 
 You are going to write code that will add batteries to the game. Paul collects the batteries to regain his health!
