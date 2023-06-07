@@ -1,3 +1,9 @@
+[Avatar image of Intelli-Scents]
+
+_**Intelli-Scents** added this page on March 14, 2023_
+
+<br/>
+
 It's time for an extra challenge. This time you're going to create your own level designs! 
 
 To start this bonus challenge, open your completed Level 5 code and build your own levels by following along with my instructions below!
