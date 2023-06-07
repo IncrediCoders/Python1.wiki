@@ -1,6 +1,10 @@
 
 ![SW_avatar7](https://github.com/CodaKids/Python1/assets/127263132/2dda4366-a4b7-4c61-8d87-51dd1c3966cc)
 
+_**SideWinder** added this page on June 6, 2023_
+
+<br>
+
 Let's begin your first challenge for Level 4!
 
 You are going to add the sounds of the bullet for both Player 1 and Player 2 in the Space Wars game!
