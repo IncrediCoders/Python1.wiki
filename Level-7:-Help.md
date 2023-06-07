@@ -1,3 +1,9 @@
+[Avatar image of Syntax Turtle]
+
+_**Syntax Turtle** added this page on June 6, 2023_
+
+<br/>
+
 Hello, Posse team! It's us, Grafika and Syntax, to help you make a card game! This page is to help you, in case you get stuck with the instructions that I gave you in the courtyard. First, make sure you read all the texts that I sent you, which are compiled in Level 7 of the book! (You know, the Python Adventures book that chronicles our first week of school and our adventures with Cryptic Creeper? That's the book!)
 
 Next, you'll want to make sure that your Level 7 files are loaded in Replit or in Visual Studio Code. If you have any problems, please read the instructions at [Set up the Replit online editor](https://github.com/CodaKids/Python1/wiki/Set-up-the-Replit-online-editor) or, for Visual Studio Code, see [Load the IncrediCoders Files](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files).
