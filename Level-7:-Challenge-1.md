@@ -1,3 +1,9 @@
+[Avatar image of Grafika Turtle]
+
+_**Grafika Turtle** added this page on June 6, 2023_
+
+<br/>
+
 Let's begin your first challenge for Level 7!
 
 You're going to add two more cards to each player's deck! This way, each player can switch between 5 cards instead of 3!
