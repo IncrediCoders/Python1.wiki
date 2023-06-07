@@ -1,3 +1,9 @@
+[Avatar image of Queen Cobra]
+
+_**Queen Cobra** added this page on June 6, 2023_
+
+<br/>
+
 Here are some more articles that will help you with collisions, character attacks, and character states. You can skip down to these sections on the page:
 
 * [More About Collisions](https://github.com/CodaKids/Python1/wiki/Level-6:-Online-Articles#more-about-collisions)
