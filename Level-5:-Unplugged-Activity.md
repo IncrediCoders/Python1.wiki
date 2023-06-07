@@ -1,3 +1,9 @@
+[Avatar image of Intelli-Scents]
+
+_**Intelli-Scents** added this page on March 14, 2023_
+
+<br/>
+
 I'm going to cover more details about the Creeper Chase Unplugged Activity that I showed you in the book.
 
 # Unplugged Activity: Velocity - Walk, jump, stand still
