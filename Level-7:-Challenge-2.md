@@ -1,3 +1,9 @@
+[Avatar image of Syntax Turtle]
+
+_**Syntax Turtle** added this page on June 6, 2023_
+
+<br/>
+
 It's time for your second challenge for Level 7!
 
 Hopefully, Challenge 1 wasn't too hard. :)
