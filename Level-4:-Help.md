@@ -1,6 +1,10 @@
 
 ![SW_avatar5](https://github.com/CodaKids/Python1/assets/127263132/6a60a599-d4fb-4cf6-bbea-7343d4f8e7ac)
 
+<br>
+
+_**SideWinder** added this page on June 6, 2023_
+
 Alright, Paul. You better be paying attention (and not wasting my time). I wrote this page to help you, in case you get stuck with the instructions that I gave you during Mr. Mutt's class. My text messages I sent you are in the book, so make sure you read that first.
 
 You'll want to make sure that your Level 4 files are loaded in Visual Studio Code. If you have any problems, please read the instructions at [Load the IncrediCoders Files](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files).
