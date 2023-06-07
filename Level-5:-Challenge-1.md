@@ -1,3 +1,9 @@
+[Avatar image of Intelli-Scents]
+
+_**Intelli-Scents** added this page on March 14, 2023_
+
+<br/>
+
 Let's begin your first challenge for Level 5!
 
 You are going to write code that will add a time limit for 45 seconds for each stage of the game!
