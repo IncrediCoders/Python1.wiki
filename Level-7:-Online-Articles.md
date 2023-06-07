@@ -1,3 +1,9 @@
+[Avatar image of Grafika Turtle]
+
+_**Grafika Turtle** added this page on June 6, 2023_
+
+<br/>
+
 This page will give you helpful resources with more information on creating classes, random functions, and state machines! You can skip down to these sections on the page:
 
 * [More About Creating Classes](https://github.com/CodaKids/Python1/wiki/Level-7:-Online-Articles#more-about-creating-classes)
