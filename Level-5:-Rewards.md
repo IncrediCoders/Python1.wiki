@@ -1,4 +1,6 @@
-[Avatar image of Intelli-Scents]
+
+![Intelli_Avatar_6](https://github.com/CodaKids/Python1/assets/127263132/3e9669a8-321e-4560-ae95-8aed704961a3)
+
 
 _**Intelli-Scents** added this page on March 14, 2023_
 
