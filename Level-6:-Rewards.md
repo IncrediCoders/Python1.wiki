@@ -1,6 +1,6 @@
 [Avatar image of Queen Cobra]
 
-_Queen Cobra added this page on March 14, 2023_
+_**Queen Cobra** added this page on March 14, 2023_
 
 <br>
 
