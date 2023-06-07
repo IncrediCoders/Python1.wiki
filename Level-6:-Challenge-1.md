@@ -1,3 +1,9 @@
+[Avatar image of Queen Cobra]
+
+_**Queen Cobra** added this page on June 6, 2023_
+
+<br/>
+
 Let's begin your first challenge for Level 6!
 
 You're going to add in sound files to the game, so that you can hear when Paul and the Cryptic Creeper attack!
