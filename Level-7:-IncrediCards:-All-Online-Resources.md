@@ -1,3 +1,9 @@
+[Avatar image of Grafika Turtle]
+
+_**Grafika Turtle** added this page on June 6, 2023_
+
+<br/>
+
 Listen up, Paul Python Power Posse!
 
 (Yes, I know SideWinder hates that team name.) My brother Syntax Turtle and I have prepared some articles for you. The Help article will get you unstuck, if you run into any trouble making your IncrediCards game. We're going to make a great game for Terrier Ted's assignment, and we'll really impress him! For the challenges, we'll add more features so that you can play the game with more character cards, and so you can do the special Coded Attacks! As usual, you'll also find the Online Articles (so you can learn more), a Learning Quiz (to see what you've learned), and the Rewards (if you finished making the game).
