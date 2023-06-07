@@ -1,3 +1,9 @@
+[Avatar image of Queen Cobra]
+
+_**Queen Cobra** added this page on June 6, 2023_
+
+<br/>
+
 Let's begin your second challenge for Level 6!
 
 In this challenge, you are going to add in another plasma ball projectile for the Cryptic Creeper to attack with!
