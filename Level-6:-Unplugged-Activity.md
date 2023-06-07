@@ -1,3 +1,9 @@
+[Avatar image of Queen Cobra]
+
+_**Queen Cobra** added this page on June 6, 2023_
+
+<br/>
+
 I'm going to cover more details about the Boss Battle Unplugged Activity that I showed you in the book.
 
 # Unplugged Activity: Boss Battle Collision
