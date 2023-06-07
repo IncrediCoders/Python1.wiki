@@ -1,3 +1,9 @@
+[Avatar image of Queen Cobra]
+
+_**Queen Cobra** added this page on June 6, 2023_
+
+<br/>
+
 I prepared some questions to check what you learned!
 
 1. What does the term collision mean?
