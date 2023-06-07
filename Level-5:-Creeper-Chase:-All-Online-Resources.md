@@ -1,3 +1,9 @@
+[Avatar image of Intelli-Scents]
+
+_**Intelli-Scents** added this page on March 14, 2023_
+
+<br/>
+
 Graphica, Annie, SideWinder, and Paul,
 
 This is your friendly class assistant, Intelli-Scents.
