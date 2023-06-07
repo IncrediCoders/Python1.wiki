@@ -362,6 +362,6 @@ After you're completely done with Level 6 (did you do the challenges?), then it'
 
 * [Level 7: IncrediCards - All Online Resources](https://github.com/CodaKids/Python1/wiki/Level-7:-IncrediCards:-All-Online-Resources)
 
-Syntax and I love to make card games like IncrediCards! hope you had fun learning about it too!
+Syntax and I love to make card games like IncrediCards! We hope you had fun learning about it too!
 
 --Grafika and Syntax Turtle
