@@ -1,3 +1,9 @@
+[Avatar image of Queen Cobra]
+
+_**Queen Cobra** added this page on June 6, 2023_
+
+<br/>
+
 Annie and Grafika, 
 
 Hi. Queen Cobra here.
