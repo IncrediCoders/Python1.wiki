@@ -1,6 +1,10 @@
 
 ![SW_avatar4 Unplugged](https://github.com/CodaKids/Python1/assets/127263132/52d98fcd-0753-4a24-8c08-621fdc2f5d54)
 
+_**SideWinder** added this page on June 6, 2023_
+
+<br>
+
 I'm going to cover more details about the Space Wars Unplugged Activity that I showed you in the book.
 
 # Unplugged Activity: SpaceWars
