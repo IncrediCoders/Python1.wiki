@@ -1,3 +1,9 @@
+[Avatar image of Intelli-Scents]
+
+_**Intelli-Scents** added this page on March 14, 2023_
+
+<br/>
+
 Here are some more articles that will help you with level layout, player movement, and data files. You can skip down to these sections on the page:
 
 * [More About Level Layout](https://github.com/CodaKids/Python1/wiki/Level-5:-Online-Articles#more-about-level-layout)
