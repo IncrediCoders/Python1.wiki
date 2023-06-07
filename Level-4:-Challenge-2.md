@@ -1,6 +1,10 @@
 
 ![SW_avatar2](https://github.com/CodaKids/Python1/assets/127263132/2012f23a-876e-485a-9202-915795638335)
 
+_**SideWinder** added this page on June 6, 2023_
+
+<br>
+
 Let's begin your second challenge for Level 4!
 
 You are going to write code that will add asteroids to the game. You can even hide behind the asteroids and use them as a shield!!
