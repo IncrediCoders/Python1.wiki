@@ -1,4 +1,10 @@
+[Avatar image of Paul Python]
 
+_**Paul Python** added this page on June 9, 2023_
+
+On page 87 in the book, we test your knowledge with the Big Book Quiz! Here are the answers to those questions!
+
+## The Answers
 
 1.	The command _`setx`_ adjusts the position of the sprite on the x-axis, or the horizontal line on the program. The command _`sety`_ adjusts the position of the sprite on the y-axis, or the vertical line on the program.
 2.	The part of the code, _`turtle.right(180)`_, that is the method is "right" since it is the built-in method that has code behind it but can be represented by just one code command.
@@ -15,3 +21,6 @@
 13.	A hitbox is the invisible box-like area in front of a character that shows the range they can attack. For example, in one of the Python programs, this represents the range in front of Paul Python, where he can hit the Creeper with a melee attack.
 14.	The _`.append()`_ function adds something to the end of a list, for example in one of the Python programs, DECK.append(annie_conda) appended her information to the end of the character list.
 15.	The _`start()`_ method initiates or executes a certain line of code that is in the parentheses. In Level 7, we use the _`start()`_ method to draw all the elements on the screen.
+
+## Next Steps
+
