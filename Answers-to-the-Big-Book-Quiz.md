@@ -14,4 +14,4 @@
 12.	Collision is the process where your game checks whether an object has collided with another object. For example, in one of the Python programs, we check if Paul Python has collided with the walls.
 13.	A hitbox is the invisible box-like area in front of a character that shows the range they can attack. For example, in one of the Python programs, this represents the range in front of Paul Python, where he can hit the Creeper with a melee attack.
 14.	The _`.append()`_ function adds something to the end of a list, for example in one of the Python programs, DECK.append(annie_conda) appended her information to the end of the character list.
-15.	The _`start()`_ method initiates or executes a certain line of code that is in the parentheses.
+15.	The _`start()`_ method initiates or executes a certain line of code that is in the parentheses. In Level 7, we use the _`start()`_ method to draw all the elements on the screen.
