@@ -154,6 +154,8 @@ On Lines 59-64, you're going to write the code to play a sound when Paul wins an
 
 * On Line 64, at the same indentation level as Line 63, use `_mixer.music.play()_` function. You don't need to add anything into the parentheses. This will play the **Lose.wav** file.
 
+That's it! Run the code and see if it works!
+
 # The Final Code
 
 I included a solution file for Level 6: Boss Battle Challenge 1. This file has all the code filled in, so if you run into any issues with your code (for example, it doesn't compile/run, or something isn't working correctly in your program), then you can take a look at the final code file to see what you did differently:
