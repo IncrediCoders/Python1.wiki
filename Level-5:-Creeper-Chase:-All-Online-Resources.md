@@ -6,9 +6,7 @@ _**Intelli-Scents** added this page on March 14, 2023_
 
 <br/>
 
-Graphica, Annie, SideWinder, and Paul,
-
-This is your friendly class assistant, Intelli-Scents.
+Graphica, Annie, SideWinder, and Paul, this is your friendly class assistant, Intelli-Scents.
 
 I'm so sorry that Bayo Wolf got kidnapped! I hope Paul can catch up to that Cryptic Creeper! Graphica, Annie, and SideWinder, these files will help you create that "Creeper Chase" simulator, to help Paul catch the Creeper! Start with the Help article, if you run into any problems in building your simulator. 
 
