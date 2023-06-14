@@ -128,7 +128,7 @@ On Lines 59-64, you're going to write the code to play a sound when Paul wins an
     * Type `_if_` on the line.
     * In this case, we're going to include the conditional statement in parentheses. This is another way to write an `_if_` statement. Type in the two parentheses right after `_if_`.
     * Inside the parentheses, type in the `_MY.boss_health_` variable.
-    * After the variable, add a space, then type in the less than or equal operator, which looks like `_<=_` in the code.
+    * After the variable, add a space, then type in the "less than or equal to" operator, which looks like `_<=_` in the code.
     * Type another space and type in `_0_` while you're still inside the parentheses. As mentioned, this will check if Creeper's health is less than or equal to zero, which means the Creeper lost the battle.
     * Be sure to include a colon at the end of Line 59, because you're starting your `_if_` block.
    * The final code on Line 59 is `_if(MY.boss_health <= 0):_`
@@ -138,13 +138,21 @@ On Lines 59-64, you're going to write the code to play a sound when Paul wins an
     * Replace the previous sound file with the `_Assets/Win.wav_` file name.
     * Be sure to include the file name in quotation marks, inside the parentheses.
 
-* On Line 61, using the same mixer module, you will play the sound, since you loaded the file on Line 60. This is the same line of code that you wrote on Line 48.
+* On Line 61, using the same mixer module, you'll play the sound, since you loaded the file on Line 60. This is the same line of code that you wrote on Line 48.
 
-* On Line 62, you'll now move on to write the code if Paul loses. You'll use an `_elif_` statement to check if the player's health is less than or equal to zero.
+* On Line 62, now you'll write the code to determine what happens if Paul loses (if he runs out of health). You'll use an `_elif_` statement to check if the player's health is less than or equal to zero:
+    * This line of code is similar to Line 59.
+    * After `_elif_`, add parentheses. 
+    * Inside the `_elif()_` parentheses, add the `_MY.player_health_` variable.
+    * After the variable, add a space, and then add the "less than or equal to" operator: `_<=_`
+    * After the parentheses, end with a colon.
 
-On Line 63, if the statment on Line 62 is true, then you should load (from the mixer music) the sound file for Paul's losing music.
+* If the statement on Line 62 is true (if Paul ran out of health), then Line 63 will use the `_mixer.music_` library to load the sound file for when Paul loses:
+    * Make sure you indented at the same level as Lines 45-50, and Lines 60-91. You should be indented to the right of Line 62.
+    * Use the `_mixer.music.load()_` function.
+    * Inside the parentheses, type `_"Assets/Lose.wav"_` (including the quotation marks). This will load the **Lose.wav** file to play the music for Paul losing. 
 
-On Line 64, using the same mixer music, you need to play that sound once it is loaded.
+* On Line 64, at the same indentation level as Line 63, use `_mixer.music.play()_` function. You don't need to add anything into the parentheses. This will play the **Lose.wav** file.
 
 # The Final Code
 
