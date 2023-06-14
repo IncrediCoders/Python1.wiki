@@ -55,7 +55,7 @@ On Line 6, where it says _`turtle.Screen()`_, _`turtle`_ is the module and _`.Sc
 >   
 > A module (like _`turtle`_), Python file, or class can hold methods, which are lines of code that we can reuse to tell our program what to do. For example, on Line 12, in the code _`turtle.shape("turtle")`_, _`.shape()`_ is the method we are calling from the _`turtle`_ module.
 
-# Moving the Turtle
+## Moving the Turtle
 
 On Line 12, _`turtle.shape("turtle")`_ creates a new turtle shape on the screen, by using the code from the imported turtle class. That turtle shape is going to represent Monty Python's car, showing the path that he needs to drive, in order to get to the IncrediCoders Academy. 
 
