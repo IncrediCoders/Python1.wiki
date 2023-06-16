@@ -24,3 +24,14 @@ On page 87 in the book, we test your knowledge with the Big Book Quiz! Here are 
 
 ## Next Steps
 
+* [Set up the files](https://github.com/CodaKids/Python1/wiki/Set-up-the-files)
+* [Try the IncrediCoders Games](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games)
+
+You can also find online versions of the Table of Contents, the Big Book Quiz, and the Nerdy Notes. And we have more resources that are online only:
+
+* **What's in the Book** - Get an explanation of what's in each chapter (Level) and what you'll learn!
+* **Glossary + Index** - See definitions and explanations of all the terms that are in the Index. And we include the page numbers as well!
+* **Character Glossary + Index** - See information and explanations of all of the characters in the book! And we also include the page numbers where you'll find the characters!
+
+If you have any questions, or if any of the online resources are too confusing (or seem inaccurate), then please let us know by creating a [GitHub Issue](https://github.com/CodaKids/Python1/wiki/Create-a-GitHub-Issue).
+
