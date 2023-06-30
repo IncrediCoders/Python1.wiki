@@ -1,4 +1,4 @@
-This page explains each of the levels: the story summaries and lessons learned.
+This page explains what's in each Levels: the story summaries and what you'll learn!
 
 ### Level 1 - Turtle Map
 
