@@ -6,7 +6,7 @@ Paul Python wins the online Mega Mechs tournament and wins a scholarship to the 
 
 **Lessons Learned**:
 * Importing Modules:
-* Calling Methods:
+* Calling Methods: #comment
 * Running a Program:
 * Turtle Graphics: 
 
