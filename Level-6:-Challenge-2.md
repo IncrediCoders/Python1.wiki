@@ -17,53 +17,55 @@ I broke these instructions down into a few sections:
 
 # Explaining the Code
 
-On Line 2, _`from init import *`_, initializes the program (init). This includes code that sets up the file path for the images and text file, gets the fonts ready for this game, sets the window size, and loads the images. This statement allows you to use all the information in that file, for the rest of your program.
+On Line 2, _`from init import *`_ initializes the program (_`init`_). This runs code that sets up the file path for the images and text file, gets the fonts ready for this game, sets the window size, loads the images, and includes the code that handles collision in the game (when one object touches another). This Line 2 statement allows you to use all the information in that file, for the rest of your program.
 
-On Line 4, _`def update(delta_time)`_ updates each time a key is pressed or a button is clicked (these are called an events). This method will continuously check for these events while the game is running.
+On Line 4, _`def update(delta_time):`_ updates each time a key is pressed or a button is clicked (these are called events). This method will continuously check for these events while the game is running.
 
-On Line 6, _`if MY.player.location.x < MY.wall_height:`_ checks to see if the current location of the player sprite is less than the maximum height from the dimensions of the wall.
+The Line 5 comment, _`# Check if Paul collides with the walls`_, explains that Lines 6-13 are going to check if Paul runs into any of the walls (on the top of the screen, bottom, left, or right). 
 
-On Line 7, _`MY.player.location.x = MY.wall_height`_ is run if the if statment on Line 6 is true, and it sets the player's location to the maximum height set by the dimensions of the wall.
+On Line 6, _`if MY.player.location.x < MY.wall_height:`_ checks to see if the current location of the player sprite is less than the maximum height from the dimensions of the wall. Because this code checks the X-axis, it's looking at the left side of the screen. In other words, Lines 6-7 make sure Paul doesn't run through the left wall.
 
-On Line 8, _`if MY.player.location.x > WINDOW_WIDTH - MY.wall_height:`_ checks to see if the current location of the player sprite is greater than the width of the window subtracted by the maximum height from the dimensions of the wall.
+On Line 7, _`MY.player.location.x = MY.wall_height`_ is run when the _`if`_ statment on Line 6 is true. It sets the player's location to the maximum height set by the dimensions of the wall (again, to make sure Paul doesn't go through the left wall).
 
-On Line 9, _`MY.player.location.x = WINDOW_WIDTH - MY.wall_height`_ is run if the if statment on Line 8 is true, and it sets the player's location to the location that is the width of the window subtracted by the height of the wall.
+On Line 8, _`if MY.player.location.x > WINDOW_WIDTH - MY.wall_height:`_ checks to see if the current location of the player sprite is greater than the width of the screen (minus the height from the dimensions of the wall). This makes sure Paul doesn't run through the right wall.
 
-On Line 10, _`if MY.player.location.y < MY.wall_height:`_ checks to see if the current location of the player sprite is less than the maximum height from the dimensions of the wall.
+On Line 9, _`MY.player.location.x = WINDOW_WIDTH - MY.wall_height`_ is run if the if statment on Line 8 is true, and it sets the player's location to the location that is the width of the window screen, minus the height of the wall.
 
-On Line 11, _`MY.player.location.y = MY.wall_height`_ is run if the if statment on Line 10 is true, and it sets the player's location to the maximum height set by the dimensions of the wall.
+On Line 10, _`if MY.player.location.y < MY.wall_height:`_ checks to see if the current location of the player sprite is less than the maximum height from the dimensions of the wall. This makes sure Paul doesn't run through the top wall (and go off the screen).
 
-On Line 12, _` if MY.player.location.y > WINDOW_LENGTH - (MY.wall_height + 15):`_ checks to see if the current location of the player sprite is greater than the length of the window subtracted by the height of the wall plus 15.
+On Line 11, _`MY.player.location.y = MY.wall_height`_ is run when the _`if`_ statment on Line 10 is true, and it sets the player's location to the maximum height set by the dimensions of the wall.
 
-On Line 13, _`MY.player.location.y = WINDOW_LENGTH - (MY.wall_height + 15)`_ is run if the if statment on Line 12 is true, and it sets the player's location to the the length of the window subtracted by the height of the wall plus 15.
+On Line 12, _` if MY.player.location.y > WINDOW_LENGTH - (MY.wall_height + 15):`_ checks to see if the current location of the player sprite is greater than the length of the window, subtracted by the height of the wall plus 15. The extra amount of space (15 units) is added to make sure that Paul doesn't go through the bottom wall on the screen. The bottom wall pushes up a little higher from the bottom of the screen, because Paul can't overlap over some it, like he can on the top of the screen. (It would look like he's standing on the wall.)
 
-On Line 15, _`handle_pillar_collision`_ this function is run when Paul run into a pillar and there is code in this function that checks to see the location of Paul's sprite.
+On Line 13, _`MY.player.location.y = WINDOW_LENGTH - (MY.wall_height + 15)`_ is run when the _`if`_ statment on Line 12 is true, and it sets the player's location to the length of the window, subtracted by the height of the wall, plus 15. Again, we add the 15 units so that Paul doesn't stand on the bottom wall when he reaches the bottom of the screen.
 
-On Line 18, _`if MY.player.collides_with_boss():`_ checks to see if Paul has collided with the Creeper which is the boss.
+On Line 15, we run the _`handle_pillar_collision()`_ function. When Paul runs into a pillar, the code in this function checks to see the location of Paul's sprite. The code for this function is stored in the **init.py** file.
 
-On Line 19, _`player_pain_anim()`_ if the above statment is true on Line 18, you run this function which displays the player's pain animation.
+On Line 18, _`if MY.player.collides_with_boss():`_ checks to see if Paul has collided with the Creeper, which is the boss. (Afterall, this game is called Boss Battle!) If Paul collides with the Creeper, then we run Lines 19-21.
 
-On Line 20, _`MY.player_health -= 1`_ subtracts one health from the player's current health, so if the player had been hit before, it would go down one more from that value.
+If that statement is true, on Line 19, the _`player_pain_anim()`_ function runs, which displays the player's pain animation. In other words, if Paul runs into the Creeper, he gets hurt!
+
+On Line 20, _`MY.player_health -= 1`_ subtracts one health from the player's current health, so if the player had been hit before, it would go down one more from that value. Paul loses some health!
 
 On Line 21, _`MY.player_hitbox.active = False`_ allows the player time to recover and move away from the boss by removing the active hitbox for a few seconds. 
 
-On Line 24, _`if MY.player_dir == UP:`_ this is checking to see if the direction that the player is going is up.
+On Line 24, _`if MY.player_dir == UP:`_ checks to see if the direction that the player is going is up.
 
-On Lines 25-26,  _`MY.player_hitbox.location = pygame.math.Vector2(MY.player.location.x + 20, MY.player.location.y - 20)`_ if the above statment is true, then it will set the hitbox for when the player goes up.
+On Lines 25-26, the code _`MY.player_hitbox.location = pygame.math.Vector2(MY.player.location.x + 20, MY.player.location.y - 20)`_ runs if the Line 24 statement is true. This code sets the hitbox in front of Paul when he is facing up. The reason why this code is on two lines, is so that it makes more sense when describing it in the book.
 
-On Line 27, _`elif MY.player_dir == DOWN:`_ this is checking to see if the direction that the player is going is down.
+On Line 27, _`elif MY.player_dir == DOWN:`_ checks to see if the direction that the player is going is down. In other words, the player presses the down arrow to move Paul facing down on the screen.
 
-On Lines 28-29, _`MY.player_hitbox.location = pygame.math.Vector2(MY.player.location.x - 10, MY.player.location.y + 25)`_ if the above statment is true, then it will set the hitbox for when the player goes down.
+On Lines 28-29, _`MY.player_hitbox.location = pygame.math.Vector2(MY.player.location.x - 10, MY.player.location.y + 25)`_ runs if the Line 27 statement is true. It sets the hitbox for when the player goes down. Again, we have the code on two lines because it's a long line of code and didn't fit in the book (or in my text messages that were transferred into the book).
 
-On Line 30, _`elif MY.player_dir == LEFT:`_ this is checking to see if the direction that the player is going is to the left.
+On Line 30, _`elif MY.player_dir == LEFT:`_ checks to see if the direction that the player is facing is to the left.
 
-On Lines 31-32, _`MY.player_hitbox.location = pygame.math.Vector2(MY.player.location.x - 20, MY.player.location.y)`_ if the above statment is true, then it will set the hitbox for when the player goes to the left.
+On Lines 31-32, _`MY.player_hitbox.location = pygame.math.Vector2(MY.player.location.x - 20, MY.player.location.y)`_ runs if the Line 30 statement is true. It sets the hitbox for when the player faces or moves to the left.
 
-On Line 33, _`elif MY.player_dir == RIGHT:`_ this is checking to see if the direction that the player is going is to the right.
+On Line 33, _`elif MY.player_dir == RIGHT:`_ checks if the direction that the player is facing is to the right.
 
-On Lines 34-35, _`MY.player_hitbox.location = pygame.math.Vector2(MY.player.location.x + 20, MY.player.location.y)`_ if the above statment is true, then it will set the hitbox for when the player goes to the left.
+On Lines 34-35, _`MY.player_hitbox.location = pygame.math.Vector2(MY.player.location.x + 20, MY.player.location.y)`_ runs if the Line 33 statement is true. It sets the hitbox for when the player goes to the left.
 
-On Line 38, _`if MY.player_hitbox.active and MY.boss.collides_with_hitbox():`_ this is the setup to the code that you write which is checking to see if the Creeper has been attacked. 
+On Line 38, we run _`if MY.player_hitbox.active and MY.boss.collides_with_hitbox():`_ This statement checks to see if the Creeper has been attacked by Paul. It means Paul's melee attack (with his Laser Blade) has hit the Creeper.
 
 On Line 39, _`MY.boss_health -= 1`_, after the boss is attacked and hit, the health of the boss will go down by 1.
 
