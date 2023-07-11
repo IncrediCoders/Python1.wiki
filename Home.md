@@ -1,6 +1,6 @@
 # IncrediCoders: Python Adventures - All Online Resources
 
-[Avatar image of Paul Python]
+<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Ch1_pg8_border_03_flipped_paul.png" alt="paul_ch1_avatar" width="300"/>
 
 _**Paul Python** added this page on March 14, 2023_
 
