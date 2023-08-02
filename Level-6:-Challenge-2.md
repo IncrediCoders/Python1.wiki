@@ -67,9 +67,15 @@ On Lines 34-35, _`MY.player_hitbox.location = pygame.math.Vector2(MY.player.loca
 
 On Line 38, we run _`if MY.player_hitbox.active and MY.boss.collides_with_hitbox():`_ This statement checks to see if the Creeper has been attacked by Paul. It means Paul's melee attack (with his Laser Blade) has hit the Creeper.
 
-On Line 39, _`MY.boss_health -= 1`_, after the boss is attacked and hit, the health of the boss will go down by 1.
+On Line 39, _`MY.boss_health -= 1`_ runs after the Creeper is hit. Creeper's health goes down by 1. The symbol "_`-=`_" reduces the value of the variable (the total number) by the amount on the right (which is _`1`_ in this case). And then it updates the variable with the new value (which is one less). 
 
-On Line 40, _`MY.player_hitbox.active = False`_, gives the boss time to recover/retreat to avoid spamming hitting them and doing a lot of damage at once.
+On Line 40, _`MY.player_hitbox.active = False`_ gives the Creeper time to recover, so that the player doesn't hit the Creeper repeatedly and do a lot of damage at once. Also, the player will want to run away from the Creeper after attacking him, so that the Creeper doesn't hit Paul with a plasma bolt.
+
+**NEW CODE**: On Lines 42-55, you are going to write your own code to change the projectile path of the Creeper's plasma bolts. You'll make them shoot out in a square path instead. See the next section, "Write Your Own Code", for guidance.
+
+
+==== We are here.
+
 
 On Line 57, _`if projectile.collides_with(MY.player):`_, checks to see if Paul was hit by a projectile, and if he is, the following indented coded is run.
 
