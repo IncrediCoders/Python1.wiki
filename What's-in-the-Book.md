@@ -10,14 +10,32 @@ Paul Python wins the online Mega Mechs tournament and wins a scholarship to the 
 * Running a Program:
 * Turtle Graphics: 
 
-Level 2
+### Level 2 - Class Introductions
 
-Level 3
+**Lessons Learned**:
+*
 
-Level 4
+### Level 3 - Classroom Quiz
 
-Level 5
+**Lessons Learned**:
+*
 
-Level 6
+### Level 4 - Space Wars
 
-Level 7
+**Lessons Learned**:
+*
+
+### Level 5 - Creeper Chase
+
+**Lessons Learned**:
+*
+
+### Level 6 - Boss Battle
+
+**Lessons Learned**:
+*
+
+### Level 7 - Incredicards
+
+**Lessons Learned**:
+*
