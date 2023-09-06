@@ -73,31 +73,35 @@ On Line 40, _`MY.player_hitbox.active = False`_ gives the Creeper time to recove
 
 **NEW CODE**: On Lines 42-55, you are going to write your own code to change the projectile path of the Creeper's plasma bolts. You'll make them shoot out in a square path instead. See the next section, "Write Your Own Code", for guidance.
 
+Next, in Lines 57-60 are for when Paul is hit by a projectile.
 
-==== We are here.
+On Line 57, you'll find the code _`if projectile.collides_with(MY.player):`_ It checks to see if Paul is hit by a projectile. If he is, then the program runs Lines 58-60.
 
+On Line 58, the code _`MY.player_health -= MY.proj_damage`_ subtracts health from the player (Paul), after being hit by the projectile. The amount of health is stored in the _`MY.proj_damage`_ variable, so that it's easy to change that amount in one place. (The default amount of damage is set to _`0.1`_ in the **init.py** file.) The minus-equals symbol (_`-=`_) subtracts that amount from the variable on the left (_`MY.player_health`_) and then updates it to the new value. So, after this line runs, _`MY.player_health`_ contains the new value of Paul's health, after the projectile hits him.
 
-On Line 57, _`if projectile.collides_with(MY.player):`_, checks to see if Paul was hit by a projectile, and if he is, the following indented coded is run.
+On Line 59, we run the _`player_pain_anim()`_ function, which displays the animation for when the player (Paul) is hit by a projectile. We define that function in the **init.py** file, which plays the correct animation, depending on which direction Paul is facing.
 
-On Line 58, _`MY.player_health -= MY.proj_damage`_, this is subtracting health from my player (Paul) as a result of being hit by a projectile.
+On Line 60, the code _`MY.player.hit = True`_ makes the player temporarily invincible once hit by the projectile. This code is used in the **init.py** file to run an _`if`_ block, which makes sure Paul has time to run away before he can be attacked again.
 
-On Line 59, _`player_pain_anim()`_, this is a function that runs the animation for when the player (Paul) is hit by a projectile.
+On Line 62, _`player_attack_update()`_ runs a function that's defined in the **init.py** file. The function includes an _`if`_ statement that checks to see if the player presses the spacebar. If so, it turns on the player's hitbox, so that Paul can attack, and it plays the attack animation animations while Paul attacks.
 
-On Line 60, _`MY.player.hit = True`_, this is a timed function that gives the player immunity once hit by the projectile so that they have some time to escape or move away from whatever they hit.
+On Line 64, _`update_assets(delta_time)`_ updates all the animations and other information about the level, using the _`delta_time`_ variable, which keeps all the animations on the level in sync. The function is defined in the **init.py** file.
 
-On Line 62, _`player_attack_update() `_ updates all of the attack animations for both the player and the Creeper. 
+On Line 66, the _`check_win()`_ function checks to see if the player has won. If so, the game ends with the "You Win" overlay. The function is defined in the **init.py** file, and it contains _`if`_ statements that check whether the Creeper ran out of health.
 
-On Line 64, _`update_assets(delta_time) `_ updates all the animations and other information about the level according to delta_time which keeps all the animations on the level in sync.      
+On Line 68, the _`check_events()`_ function checks whether the boss attacks and whether you closed the game window. This function is also in the  **init.py** file, and it contains a _`for`_ loop with embedded _`if`_, _`elif`_, and _`else`_ statements.
 
-On Line 66, _`check_win()`_, this runs and it is a check to see if the player has won, if they have one, it runs the ending code starting on Line 66.
+Lines 71-74 register the different game states:
+* On Line 71, _`Manager.register(sys.modules[__name__])`_ sets up the state machine for the current file, so that the game launches.
+* On Line 72, _`Manager.register(GameOver)`_ moves the game into the Game Over state (NOTE TO PLAY THE GAME AND DESCRIBE)
+* On Line 73, _`Manager.register(PlayAgain)`_ opens the Play Again state, where the player can press the Play Again button. (NOTE TO PLAY THE GAME AND DESCRIBE)
+* On Line 74, _`Manager.register(Intro)`_ opens the Start Screen when the game loads. 
 
-On Line 68, _`check_events()`_, this line will go through each of the seperate coding events, and run them as they apply in the game
-
-On Line 71, _`Manager.register(sys.modules[__name__]) # The current file`_, Line 72, _`Manager.register(GameOver)`_, Line 73, _`Manager.register(PlayAgain)`_, and Line 74, _`Manager.register(Intro)`_, similar to other levels, these are registering the game states. 
-
-On Line 77, _`Manager.run(SCREEN, WINDOW, BLACK, "CHALLENGE1")`_ runs the game and opens a new window for the game.
+On Line 77, _`Manager.run(SCREEN, WINDOW, BLACK, "CHALLENGE1")`_ opens a new window and runs the game.
 
 # Write Your Own Code
+
+==== We are here.
 
 On Line 43, you want to start with _`for`_ since this is going to be a continuous loop that could happen multiple times, not just one instance that the "if" statement accounts for. Next, you want to think about the overall goal that you are checking for with this _`for`_ loop which is the projectiles that are in a square around the creeper. For this, you want to use the general class of _`projectile`_ and the preposition _`in`_ since the check is for this class to be in the player's shield projectiles which can be written _`MY.shield_projectiles:`_ and do not forget that colon at the end.
 
