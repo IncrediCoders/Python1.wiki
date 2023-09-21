@@ -101,9 +101,12 @@ On Line 77, _`Manager.run(SCREEN, WINDOW, BLACK, "CHALLENGE1")`_ opens a new win
 
 # Write Your Own Code
 
+On Lines 43-60, you're going to write code for the projectiles to follow a square path around the Creeper.
+* On Line 43, type _`for`_ to start a _`for`_ loop. This is a continuous loop that could occurs (happens) multiple times, for the number of projectiles on the screen. 
+
 ==== We are here.
 
-On Line 43, you want to start with _`for`_ since this is going to be a continuous loop that could happen multiple times, not just one instance that the "if" statement accounts for. Next, you want to think about the overall goal that you are checking for with this _`for`_ loop which is the projectiles that are in a square around the creeper. For this, you want to use the general class of _`projectile`_ and the preposition _`in`_ since the check is for this class to be in the player's shield projectiles which can be written _`MY.shield_projectiles:`_ and do not forget that colon at the end.
+Not just one instance that the "if" statement accounts for. Next, you want to think about the overall goal that you are checking for with this _`for`_ loop which is the projectiles that are in a square around the creeper. For this, you want to use the general class of _`projectile`_ and the preposition _`in`_ since the check is for this class to be in the player's shield projectiles which can be written _`MY.shield_projectiles:`_ and do not forget that colon at the end.
 
 On Line 45, you are going to start a nested _`if`_ loop that checks if the projectile has moved to the right. First you want to look at the range that the x-axis for the projectile has to be. In this case the projectile needs to be greater than or equal to 320 for the x-position so you would write: _`projectile.location.x >= 320`_ AND the projectile's x-position would also have to be less than 480 so you would write: _`projectile.location.x < 480`_. AND finally for this "if" statement, the y-position needs to be equal to 240 so you would write on the same line: _`projectile.location.y == 240):`_. Note: do not forget to open a parentheses after the _`if`_ and then end it after you write the 240 and then since it is an "if" statement make sure to add a colon at the end as well.
 
