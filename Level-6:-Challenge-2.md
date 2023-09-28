@@ -101,10 +101,16 @@ On Line 77, _`Manager.run(SCREEN, WINDOW, BLACK, "CHALLENGE1")`_ opens a new win
 
 # Write Your Own Code
 
-On Lines 43-60, you're going to write code for the projectiles to follow a square path around the Creeper.
-* On Line 43, type _`for`_ to start a _`for`_ loop. This is a continuous loop that could occurs (happens) multiple times, for the number of projectiles on the screen. 
+Lines 43-60 make the projectiles follow a square path around the Creeper. You're going to write Lines 43-55.
 
-==== We are here.
+Let's start by writing out Line 43:
+* On Line 43, type _`for`_ to start a _`for`_ loop. This is a continuous loop that could occur multiple times, for the number of projectiles on the screen. This means that the _`for`_ loop runs once for every projectile on the screen.
+* Next, enter a space, and then write the variable _`projectile`_ on the same line. This is going to cycle through and access all the elements in the _`MY.shield.projectiles`_ list, one at a time.
+* Type _`in MY.shield_projectiles`_ next. You're looking in the _`MY.shield.projectiles`_ list (also called an array).
+* Since this is a _`for`_ loop, end the line with a _`:`_ symbol (a colon).
+ 
+
+==== We are here (review the section above).
 
 Not just one instance that the "if" statement accounts for. Next, you want to think about the overall goal that you are checking for with this _`for`_ loop which is the projectiles that are in a square around the creeper. For this, you want to use the general class of _`projectile`_ and the preposition _`in`_ since the check is for this class to be in the player's shield projectiles which can be written _`MY.shield_projectiles:`_ and do not forget that colon at the end.
 
