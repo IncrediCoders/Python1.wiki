@@ -149,7 +149,7 @@ On Line 54, you're going to start our final nested _`elif`_ statement, which che
 
 In this case, the projectile needs to be equal to 320 for the x-position. The projectile's y-position would have to be greater than 240. Finally, for this _`elif`_ statement, the y-position will also need to be less than or equal to 400. You end the line with a colon.
 
-Line 55 runs if Line 54 is true. You'll subtract the projectile velocity from the location of the projectile on the y-axis. Type in this code:
+Line 55 runs if Line 54 is true. You'll subtract the projectile velocity from the location of the projectile on the y-axis. On Line 55, indent to the right, and then type in this code:
 * _`projectile.location.y -= MY.projectile_velocity`_
 
 You did it! It's time to run your code, and make sure it works!
