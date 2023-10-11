@@ -106,30 +106,53 @@ Lines 43-60 make the projectiles follow a square path around the Creeper. You're
 Let's start by writing out Line 43:
 * On Line 43, type _`for`_ to start a _`for`_ loop. This is a continuous loop that could occur multiple times, for the number of projectiles on the screen. This means that the _`for`_ loop runs once for every projectile on the screen.
 * Next, enter a space, and then write the variable _`projectile`_ on the same line. This is going to cycle through and access all the elements in the _`MY.shield.projectiles`_ list, one at a time.
-* Type _`in MY.shield_projectiles`_ next. You're looking in the _`MY.shield.projectiles`_ list (also called an array).
+* Type _`in MY.shield_projectiles`_ next. You're looking in the _`MY.shield.projectiles`_ list (also called an array) to process each projectile.
 * Since this is a _`for`_ loop, end the line with a _`:`_ symbol (a colon).
- 
 
-==== We are here (review the section above).
+Under the comment on Line 44, write the _`if`_ statement on Line 45:
+*  _`if(projectile.location.x >= 320 and projectile.location.x < 480 and projectile.location.y == 240):`_
 
-Not just one instance that the "if" statement accounts for. Next, you want to think about the overall goal that you are checking for with this _`for`_ loop which is the projectiles that are in a square around the creeper. For this, you want to use the general class of _`projectile`_ and the preposition _`in`_ since the check is for this class to be in the player's shield projectiles which can be written _`MY.shield_projectiles:`_ and do not forget that colon at the end.
+Line 45 is a nested _`if`_ loop that checks if the projectile is in place to be moved to the right. First, it looks at the range for the x-axis. In this case, the projectile location needs to be greater than or equal to _`320`_ for the x-position. You write _`projectile.location.x >= 320`_ in the parentheses, followed by the _`and`_ operator. The the projectile's x-position would also have to be less than 480, so you write _`projectile.location.x < 480`_ next, followed by the _`and`_ operator. Finally, for this _`if`_ statement, the y-position needs to be equal to 240, so you would write on the same line: _`projectile.location.y == 240):`_ 
 
-On Line 45, you are going to start a nested _`if`_ loop that checks if the projectile has moved to the right. First you want to look at the range that the x-axis for the projectile has to be. In this case the projectile needs to be greater than or equal to 320 for the x-position so you would write: _`projectile.location.x >= 320`_ AND the projectile's x-position would also have to be less than 480 so you would write: _`projectile.location.x < 480`_. AND finally for this "if" statement, the y-position needs to be equal to 240 so you would write on the same line: _`projectile.location.y == 240):`_. Note: do not forget to open a parentheses after the _`if`_ and then end it after you write the 240 and then since it is an "if" statement make sure to add a colon at the end as well.
+**Note**: Do not forget to put your parameters in parentheses, after the _`if`_ statement. Then, make sure to add a colon at the end, after the closing parenthesis.
 
-On Line 46, (remember to indent) if the above statement is true, then add the projectile velocity to the location of the projectile on the x-axis. To do this you first want to take the x-position of the projectile, _`projectile.location.x`_, and using the _`+=`_ which means that it will use the most recent value of the x-position and add that to the velocity of the player's projectile which is _`MY.projectile_velocity`_.
+On Line 46, remember to indent to the right, so the new line begins further to the right than Line 45. if the above statement is true, then type _`projectile.location.x += MY.projectile_velocity`_ to add the projectile velocity to the location of the projectile on the x-axis. 
 
-On Line 48, you are going to start a nested _`elif`_ loop (else-if) that checks if the projectile has moved down. First you want to look at the value that the x-axis for the projectile has to be. In this case the projectile needs to be equal to 480 for the x-position so you would write: _`projectile.location.x == 480`_ AND then, the projectile's y-position would have to be greater than or equal to 240 so you would write: _` projectile.location.y >= 240`_. AND finally for this "elif" statement, the y-position will also need to be less than 400 so you would write on the same line: _`projectile.location.y < 400):`_. Note: do not forget to open a parentheses after the _`if`_ and then end it after you write the 400 and then since it is an "if" statement make sure to add a colon at the end as well.
+You took the velocity of the player's projectile, which is _`MY.projectile_velocity`_., and then you added it to the value of the _`projectile.location.x`_ variable. The _`+=`_ operator takes the most recent value of the velocity variable and adds that to x-position variable.
 
-On Line 49, (remember to indent) if the above statement is true, then add the projectile velocity to the location of the projectile on the y-axis. To do this you first want to take the y-position of the projectile, _`projectile.location.y`_, and using the _`+=`_ which means that it will use the most recent value of the x-position and add that to the velocity of the player's projectile which is _`MY.projectile_velocity`_.
+Below the code comment on Line 47, you're going to write the code for Line 48:
+* _`elif(projectile.location.x == 480 and projectile.location.y >= 240 and projectile.location.y < 400):`_
 
-On Line 51, you are going to start a nested _`if`_ loop that checks if the projectile has moved to the left. First you want to look at the range that the x-axis for the projectile has to be. In this case the projectile needs to be less than or equal to 480 for the x-position so you would write: _`(projectile.location.x <= 480`_ AND the projectile's x-position would also have to be greater than 320 so you would write: _`projectile.location.x > 320`_. AND finally for this "elif" statement, the y-position needs to be equal to 400so you would write on the same line: _`projectile.location.y == 400):`_. Note: do not forget to open a parentheses after the _`if`_ and then end it after you write the 400 and then since it is an "if" statement make sure to add a colon at the end as well.
+On Line 48, you started a nested _`elif`_ loop, which stands for "else-if". It presents an alternative _`if`_ statement, if the first condition (on Line 45) isn't true. This statement checks if the projectile is ready to be moved down. In this case, the projectile's location needs to be equal to 480 for the x-position. The projectile's y-position would have to be greater than or equal to 240. And finally, for this _`elif`_ statement, the y-position will also need to be less than 400. 
 
-On Line 52, (remember to indent) if the above statement is true, then subtract the projectile velocity from the location of the projectile on the x-axis. To do this you first want to take the x-position of the projectile, _`projectile.location.x`_, and using the _`-=`_ which means that it will use the most recent value of the x-position and subtract that from the velocity of the player's projectile which is _`MY.projectile_velocity`_.
+**Note**: Do not forget to use parentheses after the _`elif`_ conditional statement, and be sure to add a colon at the end of the line.
 
-On Line 54, you are going to start a nested _`elif`_ loop (else-if) that checks if the projectile has moved up. First you want to look at the value that the x-axis for the projectile has to be. In this case the projectile needs to be equal to 320 for the x-position so you would write: _`projectile.location.x == 320`_ AND then, the projectile's y-position would have to be greater than 240 so you would write: _`projectile.location.y > 240`_. AND finally for this "elif" statement, the y-position will also need to be less than equal to 400 so you would write on the same line: _`projectile.location.y <= 400):`_. Note: do not forget to open a parentheses after the _`if`_ and then end it after you write the 400 and then since it is an "if" statement make sure to add a colon at the end as well.
+On Line 49 (remember to indent first), type in the code that adds the projectile velocity to the y location of the projectile. Type in the code:
+* _`projectile.location.y += MY.projectile_velocity`_
 
-On Line 55, (remember to indent) if the above statement is true, then subtract the projectile velocity from the location of the projectile on the y-axis. To do this you first want to take the y-position of the projectile, _`projectile.location.y`_, and using the _`-=`_ which means that it will use the most recent value of the x-position and subtract that from the velocity of the player's projectile which is _`MY.projectile_velocity`_.
+This is very similar to Line 46, but you replace the _`x`_ coordinate with the _`y`_ coordinate in the projectile variable name.
 
+If the Line 48 _`elif`_ statement is true, then Line 49 adds the projectile velocity to the location of the projectile on the y-axis.
+
+On Line 51, type in a similar _`elif`_ statement (indented directly under the comment on Line 50):
+* _`elif(projectile.location.x <= 480 and projectile.location.x > 320 and projectile.location.y == 400):`_
+
+This _`elif`_ statement checks if the projectile is ready to be moved to the left. Don't forget to include the colon at the end of this _`elif`_ statement.
+
+On Line 52, indent to the right. If Line 51 is true, then you'll subtract the projectile velocity from the location of the projectile on the x-axis. Type this code:
+* _`projectile.location.x -= MY.projectile_velocity`_
+
+Similarly, the _`-=`_ operator subtracts the value of the _`MY.projectile_velocity`_ variable from the _`projectile.location.x`_ variable and saves it back into the _`projectile.location.x`_ variable.
+
+On Line 54, you're going to start our final nested _`elif`_ statement, which checks if the projectile is ready to be moved up. Type in the code:
+* _`elif(projectile.location.x == 320 and projectile.location.y > 240 and projectile.location.y <= 400):`_
+
+In this case, the projectile needs to be equal to 320 for the x-position. The projectile's y-position would have to be greater than 240. Finally, for this _`elif`_ statement, the y-position will also need to be less than or equal to 400. You end the line with a colon.
+
+Line 55 runs if Line 54 is true. You'll subtract the projectile velocity from the location of the projectile on the y-axis. Type in this code:
+* _`projectile.location.y -= MY.projectile_velocity`_
+
+You did it! It's time to run your code, and make sure it works!
 
 # The Final Code
 
