@@ -22,23 +22,23 @@ On Line 2, _`from init import *`_, initializes the program (init). This includes
 
 On Line 5, _`def update(delta_time):`_ updates each time a key is pressed or a button is clicked (these are called an events). This method will continuously check for these events while the game is running.
 
-On Line 6, `for event in pygame.event.get():` starts a for loop that runs for every event in the pygame file.
+On Line 6, _`for event in pygame.event.get():`_ starts a for loop that runs for every event in the pygame file.
 
-On Line 7, there is the statement `if event.type == pygame.QUIT:` which checks if the player has clicked to close the game window. 
+On Line 7, the statement _`if event.type == pygame.QUIT:`_ checks if the player has clicked to close the game window.
 
-On Line 8, if the if statement above is true, the `stop()` method closes the game window.
+If the _`if`_ statement from Line 7 is true, the _`stop()`_ method (on Line 8) closes the game window.
 
-On Line 9, `elif key_down(event, " ") and (MY.grounded or MY.level_num > 3):` checks three conditions. It checks if the spacebar has been pressed and if the player is on the  ground (`MY.grounded`) or if the current level is 4 or higher (`MY.level_num > 3`). 
+On Line 9, _`elif key_down(event, " ") and (MY.grounded or MY.level_num > 3):`_ checks compound conditions. (A "compound condition" is when there are multiple conditions grouped together nested in a single _`if`_ statement.) It checks if the spacebar has been pressed and if the player is on the ground (_`MY.grounded`_), or if the player is currently on level 4 or higher (_`MY.level_num > 3`_). 
 
-On Line 10, `MY.player.velocity.y = -700` which allows Paul to use his jetpack to jump.
+On Line 10, _`MY.player.velocity.y = -700`_ makes Paul fall until the player presses the spacebar for Paul to fly upward.
 
-On Line 11, the boolean `MY.grounded = False` so that the program knows that Paul is no longer on the ground. This will effect the animations and Paul's velocity later on in the code.
+On Line 11, the statement _`MY.grounded = False`_ sets the _`MY.grounded`_ variable to the Boolean _`False`_, which tells the program that Paul is no longer on the ground. This will affect the animations and Paul's velocity later on in the code.
 
-On Line 12, the method `jetpack_up_animation()` animates Paul's jetpack moving upward.
+On Line 12, we're calling the method _`jetpack_up_animation()`_ to animate Paul flying upward.
 
-On Line 14, `if key_held_down(pygame.K_LEFT):` checks if the left arrow key has been pressed.
+On Line 14, _`if key_held_down(pygame.K_LEFT):`_ checks if the left arrow key has been pressed.
 
-On Line 16, the code `MY.player.velocity.x = max(MY.player.velocity.x - PLAYER_ACCEL, -PLAYER_MAX_SPEED)` sets Paul's velocity when he is moving to the left.
+On Line 16, _`MY.player.velocity.x = max(MY.player.velocity.x - PLAYER_ACCEL, -PLAYER_MAX_SPEED)`_ sets Paul's velocity when he is moving to the left. We're setting the X velocity to the current speed minus the player's max speed. Basically, this slows Paul down for more realistic movement. 
 
 On Line 18, `MY.player.sprite = MY.paul_run_left` sets Paul's sprite to the running to the left animation.
 
