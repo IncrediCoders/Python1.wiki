@@ -38,15 +38,15 @@ On Line 12, we're calling the method _`jetpack_up_animation()`_ to animate Paul 
 
 On Line 14, _`if key_held_down(pygame.K_LEFT):`_ checks if the left arrow key has been pressed.
 
-On Line 16, _`MY.player.velocity.x = max(MY.player.velocity.x - PLAYER_ACCEL, -PLAYER_MAX_SPEED)`_ sets Paul's velocity when he is moving to the left. We're setting the X velocity to the current speed minus the player's max speed. Basically, this slows Paul down for more realistic movement. 
+On Line 16, _`MY.player.velocity.x = max(MY.player.velocity.x - PLAYER_ACCEL, -PLAYER_MAX_SPEED)`_ sets Paul's velocity when he is moving to the left. We're setting the X velocity to the maximum of Paul's current velocity minus his acceleration, or to Paul's max speed. Basically, this sets a limitation so that Paul doesn't run too fast to the left.
 
-On Line 18, `MY.player.sprite = MY.paul_run_left` sets Paul's sprite to the running to the left animation.
+On Line 18, _`MY.player.sprite = MY.paul_run_left`_ sets Paul's sprite to a new animation, which shows Paul running to the left.
 
-On Line 20, key presses are check again, this time to see if it is the right arrow. The statment `elif key_held_down(pygame.K_RIGHT):` does this.
+On Line 20, key presses are checked again. The statement _`elif key_held_down(pygame.K_RIGHT):`_ checks to see if it the player is holding down the right arrow button.
 
-On Line 22, the code `MY.player.velocity.x = max(MY.player.velocity.x - PLAYER_ACCEL, -PLAYER_MAX_SPEED)` sets Paul's velocity when he is moving to the right.
+On Line 22, the code _`MY.player.velocity.x = min(MY.player.velocity.x + PLAYER_ACCEL, PLAYER_MAX_SPEED)`_ sets Paul's velocity when he is moving to the right. This is similar to Line 16, where it limits how fast Paul moves, but this time it's for Paul moving to the right instead of to the left.
 
-On Line 24, `MY.player.sprite = MY.paul_run_right` is almost exactly like line 21, this time setting Paul's sprite to the running to the right animation.
+On Line 24, _`MY.player.sprite = MY.paul_run_right`_ is almost exactly like Line 18, but this time we set Paul's sprite to the animation that shows Paul running to the right.
 
 On Line 25, we have an `else:` statement, which is entered if no keys have been pressed.
 
