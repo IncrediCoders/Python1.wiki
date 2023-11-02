@@ -39,11 +39,11 @@ On this page:
 
 Follow these steps to download the programs and try them out:
 
-1. Download the applications to your computer. (The links are below.)
-2. You will see an application with the level name (such as "Level1_Win_TurtleMap_Solution" for the Windows version of the Level 1 program, "Turtle Map").
+1. Download the applications to your computer. (The links are above.)
+2. You will see an application with the level name (such as "Level1_TurtleMap" for the Windows version of the Level 1 program, "Turtle Map").
 3. Open the application to run/play the game.
 
-> **NOTE:** For Windows, you may see a warning and have to click the option "Keep" and then "Keep anyway", in order to begin downloading the file.
+> **NOTE:** For Windows, you may see a warning and have to click the option "Keep" and then "Show More" > "Keep anyway", in order to begin downloading the file. If a Windows Defender screen appears, click "More info" and "Run Anyway". This is a limitation with PyInstaller.
 
 ## Mac Instructions
 
