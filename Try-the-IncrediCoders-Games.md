@@ -51,7 +51,7 @@ Follow these steps to download the programs and try them out:
 
 Follow these steps to download the programs and try them out:
 
-1. Download the zip files to your computer. (The links are below.)
+1. Download the zip files to your computer. (The links are above.)
 2. Unzip the file, and you will see the folder with the level name (such as "Level1_Mac_TurtleMap_Solution" for the Level 1 program, "Turtle Map").
 3. Open the folder, and scroll down to the bottom. There is an executable APP file among all the other setup files (such as "TurtleMap_Solution").
 4. Open the APP file to run/play the game.
