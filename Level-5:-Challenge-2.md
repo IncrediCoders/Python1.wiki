@@ -48,19 +48,19 @@ On Line 22, the code _`MY.player.velocity.x = min(MY.player.velocity.x + PLAYER_
 
 On Line 24, _`MY.player.sprite = MY.paul_run_right`_ is almost exactly like Line 18, but this time we set Paul's sprite to the animation that shows Paul running to the right.
 
-On Line 25, we have an `else:` statement, which is entered if no keys have been pressed.
+On Line 25, we have an _`else:`_ statement. The _`else:`_ block runs if no keys have been pressed.
 
-On Line 26, we check if Paul is currently on the ground with the `if MY.grounded:` statement.
+On Line 26, we check if Paul is currently on the ground with the `if MY.grounded:` statement. If Paul's on the ground, the program runs Lines 28-33.
 
-On Line 28, `if MY.player.velocity.x > 0:` checks if Paul is idle and facing the right while on the ground.
+On Line 28, _`if MY.player.velocity.x > 0:`_ checks Paul's X-axis speed, to see if he's moving to the right. If so, then Lines 29-30 run, where it slows Paul down and then runs the right-facing idle animation.
 
-On Line 29, the variable `MY.player.velocity.x` is Paul's speed when he is moving to the right, it is set to `max(0, MY.player.velocity.x - PLAYER_DECEL)` which means he is not moving at all.
+On Line 29, the variable `_MY.player.velocity.x`_ is Paul's speed when he is moving to the right. It is set to _`max(0, MY.player.velocity.x - PLAYER_DECEL)`_, which slows Paul down so that he stops moving.
 
-On Line 30, Paul's sprite is set to the right facing idle animation by making `MY.player.sprite = MY.paul_idle_right`.
+On Line 30, Paul's sprite is set to show the right-facing idle animation by making _`MY.player.sprite = MY.paul_idle_right`_.
 
-On Line 31, which is just like line 31 but with a `<` rather than a `>`, we check if Paul is idle and facing the left.
+Line 31 is just like Line 28, but with a `<` rather than a `>`. We check if Paul is moving to the left. Also, note that this is an _`elif`_ statement, which runs if Line 28 isn't true.
 
-One Line 32, we set the velocity of Paul to be idle in a similar way as we did on line 29 but with some key changes. The variable `MY.player.velocity.x` is the same, but this time is set equal to `min(0, MY.player.velocity.x + PLAYER_DECEL)` instead. The key differences between this line and 29 is min rather than max is us, and `PLAYER_DECEL` is added rather that subtracted.
+One Line 32, we set the velocity of Paul to be idle in a similar way as we did on Line 29, but with some key changes. The variable `MY.player.velocity.x` is the same, but this time is set equal to `min(0, MY.player.velocity.x + PLAYER_DECEL)` instead. The key differences between this line and 29 is min rather than max is us, and `PLAYER_DECEL` is added rather that subtracted.
 
 On Line 33, Paul's sprite, `MY.player.sprite`, is set facing the left and idle by equaling it to `MY.paul_idle_left`.
 
