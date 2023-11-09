@@ -74,6 +74,8 @@ This if-else statement from Line 32 to 37 is for the first answer choice. After 
 * `answer_2_rect` - Answer Choice 2
 * `answer_3_rect` - Answer Choice 3
 
+**NOTE**: On Line 43, make sure you indent the _`else:`_ statement to line up with the _`if`_ statement from Line 41 (and not Line 40). The structure should look the exact same as the _`if`_ statement and block from Line 32. If the lines are not indented properly, then the code won't work!
+
 # 4. The Final Code
 
 I included a solution file for Level 3: Classroom Quiz. This file has all the code filled in, so if you run into any issues with your code (for example, if it doesn't compile/run, or if something isn't working correctly in your program), then you can take a look at the final code file to see what you did differently:
