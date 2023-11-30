@@ -115,8 +115,7 @@ Here are the characters (and their keyboard keys) that you'll add in:
 ## Level 3: Classroom Quiz
 
 Download the game:
-* [[Level 3 for Windows|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21127&authkey=AEiv5x8jDuVw1lM]]
-https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21148&authkey=ABMFou9tgqFWBxw
+* [[Level 3 for Windows|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21148&authkey=ABMFou9tgqFWBxw]]
 * [[Level 3 for Mac|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21115&authkey=ANr-HkShmfLz4vQ]]
 
 In this program, you are given several questions that quiz you on different pieces of information on the characters that you learned in Level 2: Class Introductions.
