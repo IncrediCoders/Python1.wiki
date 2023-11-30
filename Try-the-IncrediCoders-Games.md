@@ -133,7 +133,7 @@ As an added Bonus Challenge, you can create your own quiz questions (and answers
 ## Level 4: Space Wars
 
 Download the game:
-* [[Level 4 for Windows|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21127&authkey=AEiv5x8jDuVw1lM]]
+* [[Level 4 for Windows|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21147&authkey=AJAMr3Z77gzDCIU]]
 * [[Level 4 for Mac|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21115&authkey=ANr-HkShmfLz4vQ]]
 
 This is a two-player game with two spaceships battling each other:
@@ -163,7 +163,7 @@ Click **Replay** to start again!
 ## Level 5: Creeper Chase
 
 Download the game:
-* [[Level 5 for Windows|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21127&authkey=AEiv5x8jDuVw1lM]]
+* [[Level 5 for Windows|https://onedrive.live.com/download?resid=81D6E8E81E7CDB2C%21255&authkey=!AB3ayA8Q0rVVcZE]]
 
 In this game, you will be moving throughout each level to try and reach the portal at the end. There are six levels that alternate between our two planets that you'll visit, Lavash and Foodera. The first three levels are on foot, where you can run and jump. The next three levels give you the ability to fly with your jetpack!
 
@@ -183,7 +183,7 @@ Finish all 6 levels, and there will be an animation screen telling you that you 
 ## Level 6: Boss Battle
 
 Download the game:
-* [[Level 6 for Windows|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21127&authkey=AEiv5x8jDuVw1lM]]
+* [[Level 6 for Windows|https://onedrive.live.com/download?resid=81D6E8E81E7CDB2C%21254&authkey=!AJwYBL0W4Y5XjDA]]
 
 In this game, you will be fighting as Paul Python against the Cryptic Creeper, in an ultimate boss battle! 
 
@@ -205,7 +205,7 @@ Keep trying this battle to win the game, and then to see how little health you c
 ## Level 7: IncrediCards
 
 Download the game:
-* [[Level 7 for Windows|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21127&authkey=AEiv5x8jDuVw1lM]]
+* [[Level 7 for Windows|https://onedrive.live.com/download?resid=81D6E8E81E7CDB2C%21253&authkey=!AP-tUUlJQoU38ic]]
 
 In this game, you'll attack your opponent's character cards to defeat them!
 
