@@ -60,15 +60,21 @@ On Line 30, Paul's sprite is set to show the right-facing idle animation by maki
 
 Line 31 is just like Line 28, but with a `<` rather than a `>`. We check if Paul is moving to the left. Also, note that this is an _`elif`_ statement, which runs if Line 28 isn't true.
 
-One Line 32, we set the velocity of Paul to be idle in a similar way as we did on Line 29, but with some key changes. The variable `MY.player.velocity.x` is the same, but this time is set equal to `min(0, MY.player.velocity.x + PLAYER_DECEL)` instead. The key differences between this line and 29 is min rather than max is us, and `PLAYER_DECEL` is added rather that subtracted.
+One Line 32, we set the velocity of Paul to be idle in a similar way as we did on Line 29, but with some key changes. The variable _`MY.player.velocity.x`_ is the same, but this time is set equal to _`min(0, MY.player.velocity.x + PLAYER_DECEL)`_ instead. The key differences between this line and 29 is _`min`_ rather than _`max`_ is us, and _`PLAYER_DECEL`_ is added rather than subtracted. 
 
-On Line 33, Paul's sprite, `MY.player.sprite`, is set facing the left and idle by equaling it to `MY.paul_idle_left`.
+This is to slow Paul down and stop him, when he's facing to the right.
 
-On Line 35, this `else:` statement means Paul is falling and not yet on the ground.
+On Line 33, we set Paul's _`MY.player.sprite`_ variable to the _`MY.paul_idle_left`_ variable, which switches Paul into the idle animation.
 
-On Line 36, `if MY.player.velocity.x > 0:` checks if Paul is facing the right.
+On Line 35, this _`else:`_ statement means Paul is falling and not yet on the ground.
 
-On Line 37, which is almost identical to line 29, `MY.player.velocity.x = max(0, MY.player.velocity.x - PLAYER_AIR_DECEL)`. The only difference between the two lines is that `PLAYER_AIR_DECEL` is used rather than `PLAYER_DECEL`.
+On Line 36, _`if MY.player.velocity.x > 0:`_ checks if Paul is facing the right while he's falling.
+
+On Line 37, which is almost identical to line 29, we have this statement:
+
+> _`MY.player.velocity.x = max(0, MY.player.velocity.x - PLAYER_AIR_DECEL)`_
+
+. The only difference between the two lines is that `PLAYER_AIR_DECEL` is used rather than `PLAYER_DECEL`.
 
 On Line 38, `if MY.player.velocity.x < 0:` checks if Paul is facing the right, like Line 31 does.
 
