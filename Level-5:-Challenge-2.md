@@ -74,41 +74,47 @@ On Line 37, which is almost identical to line 29, we have this statement:
 
 > _`MY.player.velocity.x = max(0, MY.player.velocity.x - PLAYER_AIR_DECEL)`_
 
-. The only difference between the two lines is that `PLAYER_AIR_DECEL` is used rather than `PLAYER_DECEL`.
+The only difference between the two lines is that the _`PLAYER_AIR_DECEL`_ variable is used rather than _`PLAYER_DECEL`_ variable. That's because we're tracking and controlling the velocity of Paul falling while he's in the air!
 
-On Line 38, `if MY.player.velocity.x < 0:` checks if Paul is facing the right, like Line 31 does.
+On Line 38, _`elif MY.player.velocity.x < 0:`_ checks if Paul is facing to the left, like Line 31 does.
 
-On Line 39, is like 32, except it replaces `PLAYER_DECEL` with `PLAYER_AIR_DECEL`, making the statement `MY.player.velocity.x = min(0, MY.player.velocity.x + PLAYER_AIR_DECEL)`.
+Line 39 is like Line 32, except it replaces the _`PLAYER_DECEL`_ variable with the _`PLAYER_AIR_DECEL`_ variable, which makes this statement: 
 
-On Line 42, the `if not MY.grounded:` statement is entered if Paul is not on the ground (so when he is jumping or flying).
+> _`MY.player.velocity.x = min(0, MY.player.velocity.x + PLAYER_AIR_DECEL)`_
 
-On Line 43, `if MY.player.velocity.x > 0:` is used to check if Paul is facing right, exactly like it is on Lines 28 and 36.
+It controls Paul's velocity while he is falling and facing to the left.
 
-On Line 44, Paul's jetpack animation where he is facing the right is set by writing `MY.player.sprite = MY.paul_jetpack_right`.
+On Line 42, the _`if not MY.grounded:`_ statement runs if Paul is not on the ground. This is when he is jumping or flying.
 
-On Line 45, `elif MY.player.velocity.x < 0:` sees if Paul is facing the left, like Lines 31 and 38 do.
+On Line 43, `if MY.player.velocity.x > 0:` is used to check if Paul is facing to the right, exactly like it is on Lines 28 and 36.
 
-On Line 46, the animation for left hand jetpack movement is set with the statement `MY.player.sprite = MY.paul_jetpack_left`.
+On Line 44, Paul's jetpack animation displays, where he is facing the right. This animation is set with the code: `MY.player.sprite = MY.paul_jetpack_right`
 
-On Line 49, the game's gravity is calculated and set using the statement `MY.player.velocity.y = min(MY.player.velocity.y + GRAVITY_ACCEL, PLAYER_TERMINAL_VEL)`. 
+On Line 45, _`elif MY.player.velocity.x < 0:`_ checks if Paul is facing to the left, like on Lines 31 and 38.
 
-On Line 52, there is the first statement that starts the block of code that checks for hazard collision. It is `for hazard in MY.hazards:` which loops through all hazards in the level to see whether Paul has run into them.
+Line 46 displays the jet pack animation where Paul is facing to the left. The animation is set with this statement: _`MY.player.sprite = MY.paul_jetpack_left`_
 
-On Line 53, `if MY.player.collides_with(hazard):` is the specific statement that checks if Paul has touched a hazard tile while moving through the level.
+On Line 49, the game's gravity is calculated and set using this statement: _`MY.player.velocity.y = min(MY.player.velocity.y + GRAVITY_ACCEL, PLAYER_TERMINAL_VEL)`_
 
-On Line 54, if the if statement above is true, Paul's health will be reduced by 1. This is done by `MY.player_health -= 1`.
+Line 52 is the first statement that starts the block of code that checks for hazard collision. The code _`for hazard in MY.hazards:`_  runs a loop that checks through all the hazards in the level to see whether Paul has run into one of them.
 
-On Line 55, checks to see if Paul's health has reached zero with the statement `if MY.player_health == 0:`.
+On Line 53, _`if MY.player.collides_with(hazard):`_ is the statement that checks if Paul has touched a hazard tile while he moves through the level.
 
-On Line 56, restarts the level with the method `restart_level(MY.level_num)` if Paul's health has gone down to 0.
+If Line 53 is true, then Line 54 reduces Paul's health by 2. This is done by the _`MY.player_health -= 2`_ statement.
 
-On Line 57 the `else:` block is entered if Paul's health is greater than 0 after running into a hazard tile.
+Line 55 checks to see if Paul's health has reached zero with the _`if MY.player_health <= 0:`_ statement.
 
-On Line 58, to show that Paul is hurt after running into a hazard tile, his pain animation is played with the code `MY.player.sprite = MY.paul_pain_right`.
+Line 56 restarts the level with the method _`restart_level(MY.level_num)`_ if Paul's health has gone down to _`0`_.
 
-On Line 59, `MY.player.location = MY.player_start_position` moves Paul back to the entrance portal of the current level to try the level again.
+On Line 57, the _`else:`_ block runs if Paul's health is greater than _`0`_ after he collides with a hazard tile.
 
-On Line 60, Paul's velocity is reset with `MY.player.set_velocity(0, 0)`.
+On Line 58, to show that Paul is hurt after running into a hazard tile, this code displays his pain animation:
+
+> _`MY.player.sprite = MY.paul_pain_right`_
+
+On Line 59, _`MY.player.location = MY.player_start_position`_ moves Paul into his start position.
+
+On Line 60, Paul's velocity is reset with the _`MY.player.set_velocity(0, 0)`_ statement. In other words, Paul stops moving!
 
 **NEW CODE:** On Line 63, you will write a loop that checks every battery. See the next section, "Write Your Own Code," for some guidance. 
 
