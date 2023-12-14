@@ -82,6 +82,8 @@ This section provides you hints on how to write your own code!
 
 First, we'll go back over the code that you copied from the book.
 
+**Important:** When you finish adding in your line of code, do not press Enter in your IDE/editor (such as Visual Studio Code and Replit). If you press Enter in the editor, then you will add lines to the template, and the template numbering will be off from the Line number system used in the book and in these help pages!
+
 The code snippet in the book doesn't show Line 30 as far indented as the code will. For Line 30, make sure you fully indent your code: _`MY.player1.add_velocity(MY.player1.rotation, -ship_accel, ship_max_speed)`_ 
 
 On Line 34, you want to write the code for Player 2 to rotate the Nocturn ship counterclockwise (to the left). This line checks if Player 2 presses and holds the left arrow on the keyboard:
