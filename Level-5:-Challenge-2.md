@@ -116,33 +116,27 @@ On Line 59, _`MY.player.location = MY.player_start_position`_ moves Paul into hi
 
 On Line 60, Paul's velocity is reset with the _`MY.player.set_velocity(0, 0)`_ statement. In other words, Paul stops moving!
 
-**NEW CODE:** On Line 63, you will write a loop that checks every battery. See the next section, "Write Your Own Code," for some guidance. 
+**NEW CODE:** On Lines 63-66, you will write a _`for`_ loop that checks each battery. The block of code checks if Paul touches a floating battery (Line 64), removes that battery that he hits (Line 65), and then increases Paul's health (Line 66). For the instructions, see the next section, "Write Your Own Code."
 
-**NEW CODE:** On Line 64, you will write code that checks if Paul has hit one of the floating batteries. See the next section, "Write Your Own Code," for some guidance.
+On Line 69, _`MY.player.update(delta_time)`_ updates the movement and animations of Paul, which uses _`delta_time`_ as a parameter to keep all the updates in sync.
 
-**NEW CODE:** On Line 65, you will write code that removes a battery that Paul has hit from the level. See the next section, "Write Your Own Code," for some guidance.
+On Line 72, we set _`touching = False`_ before we check for wall collisions. Later on, if Paul does collide with a wall, this statement will be set to _`True`_.
 
-**NEW CODE:** On Line 66, you will write code that increase Paul's health points. See the next section, "Write Your Own Code," for some guidance.
+On Line 73, _`for wall in MY.walls:`_ is a loop that checks each wall in the current level.
 
-On Line 69, the movement and animations of Paul are updated with the method `MY.player.update(delta_time)` which uses `delta_time` as a parameter to keep all the updates in sync.
+On Line 74, _`if MY.player.collides_with(wall):`_ checks if a player hits a wall.
 
-On Line 72, the boolean `touching = False ` before checking for wall collisions. Later on, if Paul does collided with a wall, this boolean will be set to True.
+On Line 75, _`if MY.player.collision[DOWN]:`_ checks to see if Paul is moving downward when he collided with the wall. If he has, Line 76-78 will run.
 
-On Line 73, `for wall in MY.walls: `is a loop that checks each wall in the current level.
+On Line 76, _`MY.player.snap_to_object_y(wall, DOWN)`_ shows Paul on top of the ground (which is considered a wall), without going through it.
 
-On Line 74, if a player collides with any wall, it is caught by the statement `if MY.player.collides_with(wall):`.
+On Line 77, we set Paul's vertical speed _`MY.player.velocity.y = 0`_ to stop him from moving.
 
-On Line 75, `if MY.player.collision[DOWN]:` checks to see if Paul is moving downward when he collided with the wall. If he has, Line 73-75 will run.
+On Line 78, the statement _`MY.grounded = touching = True`_ sets Paul to be grounded (and not using his jetpack, which he uses later in the game).
 
-On Line 76, the `snap_to_object_y(wall, DOWN)` method is used on `MY.player`, which makes Paul land on the floor.
+On Line 79, _`if MY.player.collision[LEFT]:`_ checks if Paul has hit a wall on the left.
 
-On Line 77, Paul's vertical speed `MY.player.velocity.y = 0` to stop him from falling further.
-
-On Line 78, to note than Paul is now on the ground and touching a tile, two corresponding booleans are set to true. This makes the statement `MY.grounded = touching = True`.
-
-On Line 79, `if MY.player.collision[LEFT]:` checks if Paul has hit a wall on the left.
-
-On Line 80, `MY.player.snap_to_object_x(wall, LEFT)` put's Paul's sprite to the left of the wall he hit.
+On Line 80, _`MY.player.snap_to_object_x(wall, LEFT)`_ puts Paul's sprite at the position in front of the left wall, which he hit. This prevents Paul from going past the wall.
 
 On Line 81, Paul's speed while moving horizontally is set to 0 to stop him from moving through the wall with the code `MY.player.velocity.x = 0`.
 
