@@ -84,6 +84,11 @@ First, we'll go back over the code that you copied from the book.
 
 **Important:** When you finish adding in your line of code, do not press Enter in your IDE/editor (such as Visual Studio Code and Replit). If you press Enter in the editor, then you will add lines to the template, and the template numbering will be off from the Line number system used in the book and in these help pages!
 
+Line 22 is an _`elif`_ statement that checks if Player 1 presses the D key. Make sure you're aligned at the same indentation level as Line 21. Type in _`elif`_ first. (You use the _`elif`_ statement to skip the rest of the _`elif`_ statements, if there are _`elif`_ statements beneath it, in the same if block. In this case, there aren't any _`elif`_ statement that it skips.) Next, add a space, and then type in the function _`key_held_down(pygame.K_d)`_ from the Pygame library. It checks if you're pressing the D key! Finish the _`elif`_ statement with a colon at the end of line. Your full line of code should look like this:
+_`elif key_held_down(pygame.K_d):`_
+
+NEXT: Write about Line 23 and Line 29.
+
 The code snippet in the book doesn't show Line 30 as far indented as the code will. For Line 30, make sure you fully indent your code: _`MY.player1.add_velocity(MY.player1.rotation, -ship_accel, ship_max_speed)`_ 
 
 On Line 34, you want to write the code for Player 2 to rotate the Nocturn ship counterclockwise (to the left). This line checks if Player 2 presses and holds the left arrow on the keyboard:
