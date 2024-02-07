@@ -138,55 +138,55 @@ On Line 79, _`if MY.player.collision[LEFT]:`_ checks if Paul has hit a wall on t
 
 On Line 80, _`MY.player.snap_to_object_x(wall, LEFT)`_ puts Paul's sprite at the position in front of the left wall, which he hit. This prevents Paul from going past the wall.
 
-On Line 81, Paul's speed while moving horizontally is set to 0 to stop him from moving through the wall with the code `MY.player.velocity.x = 0`.
+On Line 81, _`MY.player.velocity.x = 0`_ sets Paul's speed to _`0`_, to stop him from moving through the wall.
 
-On Line 82, the boolean `touching = True` so that the game knows Paul has hit a wall.
+On Line 82, _`touching = True`_ lets the game know that Paul has hit a wall.
 
-On Line 83, if `MY.player.collision[RIGHT]:` checks if Paul had collided on a wall to his right.
+On Line 83, _`if MY.player.collision[RIGHT]:`_ checks if Paul collides with a wall to his right.
 
-On Line 84, is just like Line 80 but with a different parameter, which is `RIGHT` instead of `LEFT`. `MY.player.snap_to_object_x(wall, RIGHT)` places Paul's sprite to the right of a wall when he runs into it.
+Line 84 is just like Line 80, but with a different parameter. It uses _`RIGHT`_ instead of _`LEFT`_. _`MY.player.snap_to_object_x(wall, RIGHT)`_ places Paul's sprite in front of the left wall, which he hit. This prevents Paul from going past the wall.
 
-On Line 85, `MY.player.velocity.x = 0` sets his horizontal movement speed to 0 so that he does not move through the wall that he just collided with.
+On Line 85, _`MY.player.velocity.x = 0`_ sets his horizontal movement speed to 0 so that he does not move through the wall that he just collided with.
 
-On Line 86, since Paul has now touched a wall, the boolean `touching = True` so that the game knows what' just happened.
+On Line 86, _`touching = True`_ captures the information that Paul has now touched a wall.
 
-On Line 87, `if MY.player.collision[UP]:` checks if Paul has hit a tile above him. 
+On Line 87, _`if MY.player.collision[UP]:`_ checks if Paul has hit a tile above him. This might be if Paul jumps and hits his head on the ceiling.
 
-On Line 88, like with the other collisions, it Paul has hit the wall above the function `MY.player.snap_to_object_y(wall, UP)` is used to snap him into place on the ceiling.
+On Line 88, like with the other collisions, if Paul has hit a ceiling tile above him, then the function _`MY.player.snap_to_object_y(wall, UP)`_ is used to make sure Paul is positioned right below the ceiling tile and doesn't go through the ceiling.
 
-On Line 89, `MY.player.velocity.y = 0` makes sure Paul is no longer moving and doesn't go through the wall above him.
+On Line 89, _`MY.player.velocity.y = 0`_ makes sure Paul is no longer moving and doesn't go through the ceiling above him. Lines 88 and 89 work together to keep Paul from going through the ceiling.
 
-On Line 90, like when Paul collides with any other wall, `touching = True` so that the program can handle his movement and animations accordingly.
+On Line 90, like when Paul collides with any other wall, _`touching = True`_ tells the program that Paul has hit a tile, so that it can handle his movement and animations accordingly.
 
-On Line 91, if the `touching` boolean is `False` it will enter the `if not touching:` code block.
+On Line 91, if the _`touching`_ variable is _`False`_ (Paul isn't touching a tile), then the program will run the _`if not touching:`_ code block.
 
-On Line 92, `MY.grounded = False` is set if he has not collided with anything, meaning he is in the air and not touching the ground.
+On Line 92, _`MY.grounded = False`_ is set if Paul hasn't collided with anything. In other words, Paul is in the air and not touching the ground, a wall, or the ceiling.
 
-On Line 95, `if MY.player.collides_with(MY.exit_portal):` checks if Paul has collided with the exit portal to move to the next level or win the game.
+On Line 95, _`if MY.player.collides_with(MY.exit_portal):`_ checks if Paul has collided with the exit portal to move to the next level or win the game.
 
-On Line 96, the if statement `if MY.level_num >= 1 and MY.level_num < 6:` check if the current level is between 1 and 5. If the level is 1-5, then Paul will move to the next level.
+On Line 96, the _`if`_ statement _`if MY.level_num >= 1 and MY.level_num < 6:`_ checks if the current level is between 1 and 5. If the level is 1-5, then Paul will move to the next level.
 
-On Line 98, To move to the next level, first the variable `MY.level_num` is increased by one by setting it `= MY.level_num + 1`.
+On Line 98, to move to the next level, the variable _`MY.level_num`_ is increased by one by setting it to _`= MY.level_num + 1`_. For example, if Paul is on level 2 and enters the portal, then he would start level 3.
 
-On Line 99, Then the level name is increased by one as well, by writing `level_name_as_string = 'Level' + str(MY.level_num)`.
+On Line 99, _`level_name_as_string = 'Level' + str(MY.level_num)`_ increases the level name by one as well.
 
-On Line 100, the variable `tilemap` is the layout of the level and is loaded by using the `read_file()` function. This function has the file location as its parameter to load and read a file. In this case the parameter is `"Assets/" + level_name_as_string + ".txt"`.
+On Line 100, the variable _`tilemap`_ contains the layout of the level and is loaded by using the _`read_file()`_ function. This function has the file location as its parameter to load and read a file. In this case, the parameter _`"Assets/" + level_name_as_string + ".txt"`_ is inside the function's parentheses.
 
-On Line 101, the function `load_level(tilemap)` takes the level information stored in `tilemap` and updates the game to show this new level.
+On Line 101, the function _`load_level(tilemap)`_ takes the level information stored in _`tilemap`_ and updates the game to show the new level.
 
-On Line 102, if Paul is currently on the last level, number 6, and has collided with the exit portal he has won the game. We check the level number is 6 with the statement `elif MY.level_num == 6:`.
+If Paul is currently on the last level, level #6, and he enters (collided with) the exit portal, then he has won the game! On Line 102, the statement _`elif MY.level_num == 6:`_ checks if the level number is 6.
 
-On Line 104, the function `change(2)` shows the Win screen.
+On Line 104, the function _`change(2)`_ shows the Win screen.
 
-On Line 107, the function `update_level(delta_time)` updates all the animations and other information about the level according to `delta_time` which keeps all the animations on the level in sync.
+On Line 107, the function _`update_level(delta_time)`_ updates all the animations and other information about the level, according to the _`delta_time`_ variable. This keeps all the animations on the level in sync.
 
-On Line 110, `Manager.register(sys.modules[__name__])` registers the name of the current file and stores that in the manager module. This file runs the main game.
+On Line 110, _`Manager.register(sys.modules[__name__])`_ registers the name of the current file and stores that in the manager module. This file runs the main game.
 
-On Line 111, `Manager.register(Lose)` registers the game state when the player loses the game.
+On Line 111, _`Manager.register(Lose)`_ registers the game state when the player loses the game.
 
-On Line 112, `Manager.register(Win)` registers the game state when the player wins the game.
+On Line 112, _`Manager.register(Win)`_ registers the game state when the player wins the game.
 
-On Line 115, `Manager.run(SCREEN, WINDOW, BLUE, "CHALLENGE2")` runs the game, with "CHALLENGE2" as one of the parameters so that it knows which challenge of Level 5 to run.
+On Line 115, _`Manager.run(SCREEN, WINDOW, BLUE, "CHALLENGE2")`_ runs the game, with _`CHALLENGE2`_ set as one of the parameters, so that it knows which challenge of Level 5 you're building.
 
 # Write Your Own Code
 
