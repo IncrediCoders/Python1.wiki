@@ -186,7 +186,7 @@ On Line 111, _`Manager.register(Lose)`_ registers the game state when the player
 
 On Line 112, _`Manager.register(Win)`_ registers the game state when the player wins the game.
 
-On Line 115, _`Manager.run(SCREEN, WINDOW, BLUE, "CHALLENGE2")`_ runs the game, with _`CHALLENGE2`_ set as one of the parameters, so that it knows which challenge of Level 5 you're building.
+On Line 115, _`Manager.run(SCREEN, WINDOW, BLUE, "CHALLENGE2")`_ runs the game, with _`CHALLENGE2`_ set as one of the parameters, so that it knows which challenge of Level 5 you're building. This helps the **init.py** file know what code to run.
 
 # Write Your Own Code
 
