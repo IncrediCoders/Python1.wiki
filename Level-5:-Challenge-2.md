@@ -190,11 +190,27 @@ On Line 115, _`Manager.run(SCREEN, WINDOW, BLUE, "CHALLENGE2")`_ runs the game, 
 
 # Write Your Own Code
 
-On Line 63, you want to see if the general class of batteries is in the player's batteries (batteries are what increase Paul's health points). Since this is a continuous loop while this is true, you want to make it a _`for`_ loop. Then, using the general class _`battery`_ and the preposition of _`in`_, you will want to connect that to the player's batteries which is represented by _`MY.batteries:`_. Do not forget the colon at the end since it is a "for" loop.
+On Line 63, make sure you are indented at the same spot as the Line 62 comment. You want to create a for loop that checks each _`battery`_ object in your _`MY.batteries`_ list, so that you can see if Paul collides with it. (Batteries are what increase Paul's health points.) 
+* Start by typing the _`for`_ keyword.
+* Add a space and then type _`battery`_ on the line, which is the variable that will be assigned to the object in the _`MY.batteries`_ list.
+* Add a space and type the word _`in`_ on the line. This keyword is used to check for the assigned objects within a list.
+* Add a space and type in the _`MY.batteries`_ list. This list is like an array, and it holds each of the batteries' locations in variables that are saved in each spot or object within the list.
+* End the line with a colon, because it's a _`for`_ loop!
 
-On Line 64, you will write write a nested _`if`_ statement that checks to see if the player has collided with the battery. You will want to use the _`MY.player`_ function and connect that to the function that represents the collision with the battery _`collides_with(battery):`_ by using a _`.`_ between those two parts. Do not forget the colon at the end since it is an "if" statement.
+The final line of code is: _`for battery in MY.batteries:`_
 
-On Line 65, if Paul has hit a battery then it will be removed from _`MY.batteries`_ with the function _`remove()`_. Like Line 64, _`battery`_ will be the parameter in this function. So in this case, you will want to use the _`.`_ to once again combine the two parts which is the _`MY.batteries`_ and the _`remove(battery)`_ since it one continuous path to see if this statement is true. 
+On Line 64, you will write an _`if`_ statement that checks to see if the player has collided with the battery. Here's how to write this statement:
+* Make sure Line 64 is indented to the right of Line 63.
+* Type in the _`if`_ keyword to build out an if statement. These kind of statements ask if something is true or not, and if it is, the code under it runs!
+* Add a space, and then type in the _`MY.player.collides_with()`_ function.
+* In the parentheses, type in the _`battery`_ variable as the argument for the function. This takes the variable and checks whether the player collided with that specific battery.
+* End the line of code with a colon, because it's an _`if`_ statement.
+
+Here's what that line of code is going to look like: _`if MY.player.collides_with(battery):`_
+
+On Line 65, if Paul touches a battery, then it will be removed from the _`MY.batteries`_ list, with the function _`remove()`_. Like Line 64, _`battery`_ will be the argument in this function. In this case, you will use the _`.`_ to once again combine _`MY.batteries`_ and _`remove(battery)`_ to form the full function code. This line of code removes the battery from the screen, because Paul just collected it!
+
+The full line of code is: _`MY.batteries.remove(battery)`_
 
 On Line 66, you will write code to increase Paul's health by 1. Paul's health is the variable _`MY.player_health`_ and you can add to his health by using _`+=`_ and then _`1`_ since you are increasing his health by 1.
 
