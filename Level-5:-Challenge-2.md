@@ -212,7 +212,12 @@ On Line 65, if Paul touches a battery, then it will be removed from the _`MY.bat
 
 The full line of code is: _`MY.batteries.remove(battery)`_
 
-On Line 66, you will write code to increase Paul's health by 1. Paul's health is the variable _`MY.player_health`_ and you can add to his health by using _`+=`_ and then _`1`_ since you are increasing his health by 1.
+On Line 66, you will write code to increase Paul's health by 1. Paul's health value is being held in the _`MY.player_health`_ variable, and you can add to his health by using _`+=`_ and then _`1`_ since you are increasing his health by 1.
+* Type in the _`My.player_health`_ variable. Make sure your code on Line 66 is aligned with the code on Line 65.
+* Add a space, and then add in the _`+=`_ operator. That's a special operator that adds the number to the existing variable's number and then sets the variable to the new number. This line of code is the same as if your code was _`MY.player_health = MY.player_health + 1`_.
+* Add another space, and then type in the number _`1`_ at the end of the line. 
+
+You're done! Run it, and make sure it works!
 
 # The Final Code
 
