@@ -180,13 +180,15 @@ On Line 104, the function _`change(2)`_ shows the Win screen.
 
 On Line 107, the function _`update_level(delta_time)`_ updates all the animations and other information about the level, according to the _`delta_time`_ variable. This keeps all the animations on the level in sync.
 
-On Line 110, _`Manager.register(sys.modules[__name__])`_ registers the name of the current file and stores that in the manager module. This file runs the main game.
+On Line 110, _`Manager.register(Intro)`_ registers the introduction of the game. This file shows the introduction screen when you start the game.
 
-On Line 111, _`Manager.register(Lose)`_ registers the game state when the player loses the game.
+On Line 111, _`Manager.register(sys.modules[__name__])`_ registers the name of the current file and stores that in the manager module. This file runs the main game.
 
-On Line 112, _`Manager.register(Win)`_ registers the game state when the player wins the game.
+On Line 112, _`Manager.register(Lose)`_ registers the game state when the player loses the game.
 
-On Line 115, _`Manager.run(SCREEN, WINDOW, BLUE, "CHALLENGE2")`_ runs the game, with _`CHALLENGE2`_ set as one of the parameters, so that it knows which challenge of Level 5 you're building. This helps the **init.py** file know what code to run.
+On Line 113, _`Manager.register(Win)`_ registers the game state when the player wins the game.
+
+On Line 116, _`Manager.run(SCREEN, WINDOW, BLUE, "CHALLENGE2")`_ runs the game, with _`CHALLENGE2`_ set as one of the parameters, so that it knows which challenge of Level 5 you're building. This helps the **init.py** file know what code to run.
 
 # Write Your Own Code
 
@@ -208,11 +210,11 @@ On Line 64, you will write an _`if`_ statement that checks to see if the player 
 
 Here's what that line of code is going to look like: _`if MY.player.collides_with(battery):`_
 
-On Line 65, if Paul touches a battery, then it will be removed from the _`MY.batteries`_ list, with the function _`remove()`_. Like Line 64, _`battery`_ will be the argument in this function. In this case, you will use the _`.`_ to once again combine _`MY.batteries`_ and _`remove(battery)`_ to form the full function code. This line of code removes the battery from the screen, because Paul just collected it!
+On Line 65, if Paul touches a battery, then it will be removed from the _`MY.batteries`_ list, with the function _`remove()`_. Like Line 64, _`battery`_ is the argument in this function. In this case, you use the _`.`_ to once again combine _`MY.batteries`_ and _`remove(battery)`_ to form the full function code. This line of code removes the battery from the screen, because Paul just collected it!
 
 The full line of code is: _`MY.batteries.remove(battery)`_
 
-On Line 66, you will write code to increase Paul's health by 1. Paul's health value is being held in the _`MY.player_health`_ variable, and you can add to his health by using _`+=`_ and then _`1`_ since you are increasing his health by 1.
+On Line 66, you will write code to increase Paul's health by 1. Paul's health value is being held in the _`MY.player_health`_ variable, and you can add to his health by using the _`+=`_ operator and then typing the number _`1`_ since you are increasing his health by 1.
 * Type in the _`My.player_health`_ variable. Make sure your code on Line 66 is aligned with the code on Line 65.
 * Add a space, and then add in the _`+=`_ operator. That's a special operator that adds the number to the existing variable's number and then sets the variable to the new number. This line of code is the same as if your code was _`MY.player_health = MY.player_health + 1`_.
 * Add another space, and then type in the number _`1`_ at the end of the line. 
