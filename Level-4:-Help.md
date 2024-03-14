@@ -92,7 +92,11 @@ Line 22 is an _`elif`_ statement that checks if Player 1 presses the D key:
 * Your full line of code should look like this:
 _`elif key_held_down(pygame.K_d):`_
 
-NEXT: Write about Line 23 and Line 29.
+On Line 23, make sure your cursor is indented to the right of Line 22 (the _`elif`_ statement). While you're still on Line 23, type in the _`MY.player1.add_rotation()`_ function. In the parentheses, add _`-ship_rotate * delta_time`_ as the argument formula. This rotates the Player 1 ship clockwise. Back on Lines 19-20, you assigned the A key to rotate the Player 1 ship counterclockwise, so Lines 22-23 are similar. 
+
+Here's your final code on Line 23: _`MY.player1.add_rotation(-ship_rotate * delta_time)`_ 
+
+NEXT: Write about Line 29.
 
 The code snippet in the book doesn't show Line 30 as far indented as the code will. For Line 30, make sure you fully indent your code: _`MY.player1.add_velocity(MY.player1.rotation, -ship_accel, ship_max_speed)`_ 
 
