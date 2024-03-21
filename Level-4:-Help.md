@@ -96,7 +96,17 @@ On Line 23, make sure your cursor is indented to the right of Line 22 (the _`eli
 
 Here's your final code on Line 23: _`MY.player1.add_rotation(-ship_rotate * delta_time)`_ 
 
-NEXT: Write about Line 29.
+The next line of code that you need to add to the **SpaceWars.py** file is on Line 29. Keep same indentation that Line 28 has (the code comment, _`#TODO: Copy the code here for the Player 1 ship to move backward`_). Copy this code onto Line 29: 
+* _`elif key_held_down(pygame.K_s):`_
+
+The line starts of with an _`elif`_ statement, which runs if the _`if`_ statement on Line 26 isn't true (if the player doesn't press the W key). This time (on Line 29), the program checks if the player presses the S key on the keyboard. If that happens (the conditional statement is true), then Line 30 runs.
+
+On Line 30, make sure you're indented to the right of Line 29, and then enter this code:
+* _`MY.player1.add_velocity(MY.player1.rotation, -ship_accel, ship_max_speed)`_
+
+What you just entered is this function with arguments added into the parentheses: _`MY.player1.add_velocity()`_
+
+That function moves the Player 1 ship (the Monarch ship). The first argument added into the parentheses is _`My.player1.rotation`_, which tells the program what direction (or degree/angle) that the ship is facing. The second argument is _`-ship_accel`_, which can either slow down the acceleration of the ship or make you move backwards. The third argument is _`ship_max_speed`_, which is the limit of the speed you can reach when flying backwards.
 
 The code snippet in the book doesn't show Line 30 as far indented as the code will. For Line 30, make sure you fully indent your code: _`MY.player1.add_velocity(MY.player1.rotation, -ship_accel, ship_max_speed)`_ 
 
