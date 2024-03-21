@@ -97,12 +97,14 @@ On Line 23, make sure your cursor is indented to the right of Line 22 (the _`eli
 Here's your final code on Line 23: _`MY.player1.add_rotation(-ship_rotate * delta_time)`_ 
 
 The next line of code that you need to add to the **SpaceWars.py** file is on Line 29. Keep same indentation that Line 28 has (the code comment, _`#TODO: Copy the code here for the Player 1 ship to move backward`_). Copy this code onto Line 29: 
-* _`elif key_held_down(pygame.K_s):`_
+
+_`elif key_held_down(pygame.K_s):`_
 
 The line starts of with an _`elif`_ statement, which runs if the _`if`_ statement on Line 26 isn't true (if the player doesn't press the W key). This time (on Line 29), the program checks if the player presses the S key on the keyboard. If that happens (the conditional statement is true), then Line 30 runs.
 
 On Line 30, make sure you're indented to the right of Line 29, and then enter this code:
-* _`MY.player1.add_velocity(MY.player1.rotation, -ship_accel, ship_max_speed)`_
+
+_`MY.player1.add_velocity(MY.player1.rotation, -ship_accel, ship_max_speed)`_
 
 What you just entered is this function with arguments added into the parentheses: _`MY.player1.add_velocity()`_
 
@@ -110,29 +112,37 @@ That function moves the Player 1 ship (the Monarch ship). The first argument add
 
 The code snippet in the book doesn't show Line 30 as far indented as the code will. For Line 30, make sure you fully indent your code: _`MY.player1.add_velocity(MY.player1.rotation, -ship_accel, ship_max_speed)`_ 
 
-On Line 34, you want to write the code for Player 2 to rotate the Nocturn ship counterclockwise (to the left). This line checks if Player 2 presses and holds the left arrow on the keyboard:
+On Line 34, you want to write the code for Player 2 to rotate the Nocturn ship counterclockwise (to the left). This line checks if Player 2 presses and holds the left arrow on the keyboard. Enter this code on Line 34:
 
-`if key_held_down(pygame.K_LEFT):`
+_`if key_held_down(pygame.K_LEFT):`_
 
-Be sure to include the colon at the end of the line!
+Be sure to include the colon at the end of the line! This _`if`_ statement uses the _`key_held_down()`_ function to check if the player presses the Left arrow on the keyboard. 
 
 On Line 35, indent to the right (so that the line is part of the `if` block). Then, copy this line of code, which rotates the ship: 
 
-`MY.player2.add_rotation(ship_rotate * delta_time)`
+_`MY.player2.add_rotation(ship_rotate * delta_time)`_
 
-On Line 36, match the indentation from Line 34 to exit the first `if` block. This line is similar to Line 34 where you want to write the code for Player 2 to rotate the Nocturn ship, except this time, you want to rotate it clockwise (to the right). Also, different from Line 34, you want to use an `elif` statement since there is already an "if" statement on Line 34. This line checks if Player 2 presses and holds the right arrow on the keyboard:
+The function uses the _`ship_rotate`_ variable to rotate the Player 2 Nocturn ship counterclockwise (to the left). The argument in this function is the product of the _`ship_rotate`_ variable multiplied by the _`delta_time`_ variable, which is what gives us the ship's rotation speed.
 
-`elif key_held_down(pygame.K_RIGHT):`
+On Line 36, make sure you're indented at the same level as Line 34. If Line 34 isn't true (you didn't press the Left Arrow key), then the _`elif`_ statement on Line 36 runs to see if you pressed the Right Arrow key. This line is similar to Line 34, where the Player 2 Nocturn ship rotates, but this time the ship rotates clockwise (to the right). 
 
-Once again, do not forget the colon!
+Enter this code on Line 36, to check if Player 2 presses and holds the Right Arrow key on the keyboard:
 
-On Line 37, indent to the right so that this line lines up with Line 35. Then, the code for this line is almost the same as Line 35, except since the ship is being rotated the opposite way, there needs to be a `-` next to the `ship_rotate` variable (to make it negative):
+_`elif key_held_down(pygame.K_RIGHT):`_
 
-`MY.player2.add_rotation(-ship_rotate * delta_time)`
+Once again, do not forget the colon, at the end of the line (since it's an _`elif`_ statement).
+
+On Line 37, indent to the right so that this line lines up with Line 35. Then, the code for this line is almost the same as Line 35, except since the ship is being rotated the opposite way (clockwise), there needs to be a _`-`_ in front of the `ship_rotate` variable (to make it negative and to rotate in the opposite direction). Enter this code:
+
+_`MY.player2.add_rotation(-ship_rotate * delta_time)`_
+
+Just like on Line 35, the argument is the product of multiplying these two variables together to give us the ship's rotation speed.
 
 On Line 38, leave the line blank so it separates the code for rotating the ship, and moving the ship.
 
-On Line 39, a comment explains the goal of the next few lines which is to move the ship forwards and backwards:
+On Line 39, the code comment, _`#TODO: Write the code here to move the Player 2 ship`_, introduces what you're going to do in the next few lines of code. Next, you're going to add the code that moves the Nocturn ship forward and backward.
+
+NOTE: We are here.
 
 `#Moves the Player 2 ship forward and backward`
 
