@@ -163,6 +163,6 @@ After you're completely done with Level 5 (did you do Challenge 2?), then it's t
 
 * [Level 5: Creeper Chase: All Online Resources](https://github.com/CodaKids/Python1/wiki/Level-5:-Creeper-Chase:-All-Online-Resources)
 
-I hope you had fun making this Space Wars program!
+I'm sure you're an expert now at building a Space Wars game. After all, I taught you!
 
--- Mr. Mutt
+-- SideWinder
