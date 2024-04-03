@@ -253,6 +253,6 @@ After you're completely done with Level 5 (did you do the challenges?), then it'
 
 * [Level 6: Boss Battle - All Online Resources](https://github.com/CodaKids/Python1/wiki/Level-6:-Boss-Battle:-All-Online-Resources)
 
-I hope you had fun learning about the Creeper Chase!
+I hope you had fun learning about the Creeper Chase game!
 
--- 
+-- Intelli-Scents
