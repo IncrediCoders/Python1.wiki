@@ -140,36 +140,33 @@ Just like on Line 35, the argument is the product of multiplying these two varia
 
 On Line 38, leave the line blank so it separates the code for rotating the ship, and moving the ship.
 
-On Line 39, the code comment, _`#TODO: Write the code here to move the Player 2 ship`_, introduces what you're going to do in the next few lines of code. Next, you're going to add the code that moves the Nocturn ship forward and backward.
-
-NOTE: We are here.
-
-`#Moves the Player 2 ship forward and backward`
-
-On Line 40, a comment shows you where to write the code for moving the ship which is on the next four lines (Lines 41-44):
-
-`#TODO: Write the code here to move the Player 2 ship`
+See Line 40, the code comment, _`#TODO: Write the code here to move the Player 2 ship`_.  Under that comment, on Lines 41-44, you're going to add the code that moves the Nocturn ship forward and backward.
 
 On Line 41, you start writing the code to move the Nocturn ship forward. This line checks to see if Player 2 pressed the up arrow on the keyboard:
 
-`if key_held_down(pygame.K_UP):`
+_`if key_held_down(pygame.K_UP):`_
 
 Once again, do not forget the colon at the end of the line!
 
-On Line 42, indent this code to the right, so that it lines up with Line 37. Using the ship's acceleration and maximum speed, this is how you write the code to move the ship forward:
+On Line 42, indent code to the right so that it lines up with Line 37. Type in this code:
 
-`MY.player2.add_velocity(MY.player2.rotation, ship_accel, ship_max_speed)`
+_`MY.player2.add_velocity(MY.player2.rotation, ship_accel, ship_max_speed)`_
 
-On Line 43, this is where you write the code to move the Nocturn ship backward. This line checks to see if Player 2 pressed the down arrow on the keyboard: 
+Here's what the code does:
+* _`MY.player2.add_velocity()`_ is the function that moves the Player 2 ship forward.
+* _`MY.player2.rotation`_ is the direction that your ship is currently facing.
+* _`ship_accel`_ determines the acceleration rate of the ship.
+* _`ship_max_speed`_ determines the maximum speed that the ship can reach when accelerating.
 
-`elif key_held_down(pygame.K_DOWN):`
+Starting on Line 43, you write the code to move the Nocturn ship backward. This line checks to see if Player 2 pressed the down arrow on the keyboard: 
 
-Remember to include the colon!
+_`elif key_held_down(pygame.K_DOWN):`_
 
-On Line 44, indent this code to the right, so that it lines up with Line 42. The difference between moving the ship forward (Line 42) and moving it backward is the ship's acceleration, so to represent the opposite (negative acceleration), put a `-` next to the  `ship_accel` variable. Using the ship's acceleration and maximum speed, this is how you write the code to move the ship backward:
+Remember to include the colon! An _`elif`_ statement runs if the _`if`_ statement isn't true. 
 
-`MY.player2.add_velocity(MY.player2.rotation, -ship_accel, ship_max_speed)`
+On Line 44, indent this code to the right, so that it lines up with Line 42. The difference between moving the ship forward (Line 42) and moving it backward is the ship's acceleration. To represent the opposite (negative acceleration), put a _`-`_ next to the  _`ship_accel`_ variable. Using the ship's acceleration and maximum speed, this is how to write the code that moves the ship backward:
 
+_`MY.player2.add_velocity(MY.player2.rotation, -ship_accel, ship_max_speed)`_
 
 # 4. The Final Code
 
