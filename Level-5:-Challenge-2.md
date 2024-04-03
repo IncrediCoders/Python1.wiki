@@ -229,12 +229,11 @@ I included a solution file for Level 5: Creeper Chase Challenge 2. This file has
  
 > **IMPORTANT:** Please don't cheat yourself! Finish the game first!
 
-
 # Next Steps
 
 Next, you can take on the other challenge to chase the Creeper and learn more! When you're done, you can move on to Level 6, the Boss Battle!
 
-## Take the other Challenge!
+## Take the other Challenges!
 
 **[Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-5:-Challenge-1):** If you haven't taken this challenge yet, in this one, you're going to write code that will add a time limit for 45 seconds for each stage of the game.
 
