@@ -17,12 +17,12 @@ On this page:
 ## For Windows
 
 * [[Level 1 download link|https://onedrive.live.com/download?resid=81D6E8E81E7CDB2C%21315&authkey=!AFrBFhODtpUK63o]]
-* [[Level 2 download link|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21143&authkey=ACogyOiV_wTVf0E]]
-* [[Level 3 download link|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21148&authkey=ABMFou9tgqFWBxw]]
-* [[Level 4 download link|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21147&authkey=AJAMr3Z77gzDCIU]]
-* [[Level 5 download link|https://onedrive.live.com/download?resid=81D6E8E81E7CDB2C%21255&authkey=!AB3ayA8Q0rVVcZE]]
-* [[Level 6 download link|https://onedrive.live.com/download?resid=81D6E8E81E7CDB2C%21254&authkey=!AJwYBL0W4Y5XjDA]]
-* [[Level 7 download link|https://onedrive.live.com/download?resid=81D6E8E81E7CDB2C%21253&authkey=!AP-tUUlJQoU38ic]]
+* [[Level 2 download link|https://onedrive.live.com/download?resid=81D6E8E81E7CDB2C%21320&authkey=!ABFEWcLPugTYDGE]]
+* [[Level 3 download link|https://onedrive.live.com/download?resid=81D6E8E81E7CDB2C%21324&authkey=!AGRSqcCf9LIW178]]
+* [[Level 4 download link|https://onedrive.live.com/download?resid=81D6E8E81E7CDB2C%21326&authkey=!AFOO5jQ_5qzHUqg]]
+* [[Level 5 download link|https://onedrive.live.com/download?resid=81D6E8E81E7CDB2C%21330&authkey=!AEYLszmwMP6TEls]]
+* [[Level 6 download link|https://onedrive.live.com/download?resid=81D6E8E81E7CDB2C%21334&authkey=!AK3UAmmu3sg-ejQ]]
+* [[Level 7 download link|https://onedrive.live.com/download?resid=81D6E8E81E7CDB2C%21338&authkey=!AGOnWU_8KJcl694]]
 
 
 
