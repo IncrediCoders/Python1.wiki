@@ -71,40 +71,48 @@ To review, here are Lines 12-19 that edit and move the sprite:
 
 > `turtle.pendown()`
 
+# Write Your Own Code
 
-# Making the Loop
+On Line 21, you'll see the code _`#TODO: Write a loop to go back and forth 5 times`_. You're going to add a loop that runs the same code five times. This line does not need to be uncommented because it is the instructions, not a part of the code. So, what's this loop I'm talking about?
 
-On Line 21, you'll see the code _`#TODO: Write a loop to go back and forth 5 times`_. This comment tells you the goal of the challenge. This line does not need to be uncommented because it is the instructions, not a part of the code. So, what's this loop I'm talking about?
-
-> ### Loop
+> ### For Loop
 >   
-> A loop is a group of code that will repeat as many times as possible before the condition that started the loop is no longer true. For example, if the condition is that your variable equals 10, and you're adding one to your variable each time, then your loop runs 10 times. This saves you from writing those lines of code more than one time.
+> A For loop is a group of code that will repeat as many times as possible as long as the condition is true. For example, let's say your condition is that the loop will run until your variable equals 10. If your variable is initially set to equal zero, and you add one to your variable each time the loop runs, then your loop runs 10 times. This saves you from writing those lines of code more than one time.
 
-On Lines 22, _`#To learn more about loops, follow the instructions on the wiki page`_, Line 24, _`#TODO: In your loop, write the code to go to the school and then to get back`_, and Line 25, _`#(You can use your code you wrote from the instructions in the book!)`_, you are given more instructions on what code to write, including a suggestion to read this wiki page, to help you understand more about loops and the goal of this challenge. These lines do not need to be uncommented, as they are also not a part of the code that is being run.
+On Line 22, you'll see _`#To learn more about loops, follow the instructions on the wiki page`_. You're here! To learn more about Python For Loops, see this online articles:
+* [Python For Loops - W3 Schools](https://www.w3schools.com/python/python_for_loops.asp)
+* [Python For Loops - Geeks for Geeks](https://www.geeksforgeeks.org/python-for-loops/)
+* [For loops in Python documentation](https://wiki.python.org/moin/ForLoop)
 
-On Line 23, this is where you should start your code. Since you are making a loop, you want to set the conditional statement first. Let me describe what a conditional statement is:
+On Line 23, you're writing your first line of code! Since you are making a loop, you want to set the conditional statement first. Let me describe what a conditional statement is:
 
 > ### Conditional Statement
 >   
-> Conditional statements check to see if your condition is true, such as _`for jellybean in range(5)`_, which assigns the number 1 to the _`jellybean`_ variable the first time, and then it adds 1 to the variable each time the loop runs. You exit the loop when _`jellybean`_ equals 5.
+> Conditional statements check to see if your condition is true, such as _`for jellybean in range(5)`_, which assigns the number 0 to the _`jellybean`_ variable the first time, and then it adds 1 to the variable each time the loop runs. You exit the loop when _`jellybean`_ equals 5.
 
-Inside of each conditional statement, there has to be a condition that has the ability to evaluate to true or false (such as whether _`jellybean`_ is equal to 5). I'll explain what a condition is.
+Inside of each conditional statement, there has to be a condition that can be either true or false (such as whether _`jellybean`_ is equal to 5). I'll explain what a condition is.
 
 > ### Condition
 >   
-> A condition is a statement that is created by the programmer which evaluates whether an action is true or false. For example, when we run an _``if``_ condition, we might check _`if tacos > 5`_.
+> A condition is a statement that is created by the programmer, which evaluates whether an action is true or false. For example, when we run an _``if``_ condition, we might check _`if tacos > 5`_.
 
-You'll want to start your conditional statement (on line 23), by typing the word _`for`_. Then add a space (stay on the same line of code).
+You'll want to start your conditional statement (on Line 23), by typing the word _`for`_. This is a For loop. Then add a space (stay on the same line of code).
 
-Next, you'll want to create a new variable, like I described earlier. It is helpful to name a variable based on its purpose. In this case, a good name would be "trip_number".
+Next, you'll want to create a new variable, like I described earlier. It is helpful to name a variable based on its purpose. In this case, type in _`trip_number`_ as your variable name. 
 
-Next, let me describe what "in range" means, so you can use it for this challenge:
+Then add a space and type _`in range (5):`_
+
+The number _`5`_ is for how many times you're running your loop. In this case, the turtle is going back and forth, to and from school, five times. Make sure you end your For loop statement with a colon!
+
+Next, let me describe what the _`in`_ and _`range`_ functions mean, so you can use it for this challenge:
 
 > ### In Range
 >   
-> A variable that you create, such as "trip_number" will always start at 0. Then, for each set of movements, it will increase by one. In this case, you want to make 5 trips, so the way you would write this in code would be, _`in range(5)`_.
+> A variable that you create, such as "trip_number" assumes that you start at 0 and are incrementing by one. This is because there is only one argument. Then, each time the loop runs, your variable will increase by one. In this case, you want to make 5 trips, so the way we write this in code is _`in range(5)`_.
 
-Make sure you end the line with a colon. When you put all of these together, you should write _`for trip_number in range(5):`_ on Line 23.
+Again, make sure you end the line with a colon. When you put all of these together, you will write _`for trip_number in range(5):`_ on Line 23.
+
+Line 24, _`#TODO: In your loop, write the code to go to the school and then to get back`_, and Line 25, _`#(You can use your code you wrote from the instructions in the book!)`_, you are given more instructions on what code to write, including a suggestion to read this wiki page, to help you understand more about loops and the goal of this challenge. These lines do not need to be uncommented, as they are also not a part of the code that is being run.
 
 For the code on lines 26-47, there are three important things to remember:
 
