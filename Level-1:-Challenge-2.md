@@ -112,33 +112,33 @@ Next, let me describe what the _`in`_ and _`range`_ functions mean, so you can u
 
 Again, make sure you end the line with a colon. When you put all of these together, you will write _`for trip_number in range(5):`_ on Line 23.
 
-Line 24, _`#TODO: In your loop, write the code to go to the school and then to get back`_, and Line 25, _`#(You can use your code you wrote from the instructions in the book!)`_, you are given more instructions on what code to write, including a suggestion to read this wiki page, to help you understand more about loops and the goal of this challenge. These lines do not need to be uncommented, as they are also not a part of the code that is being run.
+Line 24 says, _`#TODO: In your loop, write the code to go to the school and then to get back`_, and Line 25 says, _`#(You can use your code you wrote from the instructions in the book!)`_. 
+
+Next, you're going to write the code for Lines 26-34. This code will take the turtle from Grafika's turtle house (on the lower right corner of the background map) to IncrediCoders Academy, in the upper left corner of the map. As the comment says, you can use the instructions or code from the book to fill in this section.
 
 For the code on lines 26-47, there are three important things to remember:
 
-1. Always hit tab before writing your code.
-2. There are two commands for each movement, one to turn the turtle character and one to move them forward.
-3. When you get to a location on the map, start the next movement on another line leaving a blank line in between your last line of code and your next line of code. 
+1. Make sure you're properly indented, before writing your code.
+2. There are two commands for each movement, one to turn the turtle and one to move it forward.
+3. We'll leave blank lines on Lines 30, 35, and 41. This helps make it easier to understand what the code is doing.
 
-On Line 26, you want to start the first movement by giving the first command to the turtle character. Looking at the map, you see that the turtle character needs to turn left at a 180 degree angle. As a result, you would write, _`turtle.left(180)`_.
+On Line 26, start the first movement by giving your first command to the turtle. Looking at the map, you see that the turtle needs to turn left 180 degrees, to face to your left. As a result, write _`turtle.left(180)`_ on Line 26.
 
-On Line 27, you want to continue the first movement by giving the second command to the turtle character. Looking at the map to get to the next location, the turtle character needs to move forward 510 pixels. As a result, you would write, _`turtle.forward(510)`_.
+On Line 27, continue the first movement by giving the second command to the turtle. Looking at the map to get to the next turn in the road, the turtle needs to move forward 510 pixels. Write _`turtle.forward(510)`_  on Line 27.
 
-On Line 28, you leave it blank with no code as you have reached a location, completed a movement and are moving on to the second movement.
+On Line 28, you will turn the turtle again. When you look at the map, you'll see that the turtle character needs to turn 90 degrees to the right. Write _`turtle.right(90)`_ on Line 28.
 
-On Line 29, you want to start the second movement by looking at the map for the next location and giving the first command to the turtle character. When you look at the map, you see that the turtle character needs to first turn 90 degrees to the right. As a result, you would write, _`turtle.right(90)`_.
+On Line 29, you'll you move the turtle forward 220 pixels to the next turn in the road. Write _`turtle.forward(220)`_ on Line 29.
 
-On Line 30, you want to continue the second movement by giving the second command to the turtle character. When you look at the map, you see that the turtle character needs to move forward 220 pixels. As a result, you would write, _`turtle.forward(220)`_.
+You'll leave Line 30 blank.
 
-On Line 31, you leave it blank with no code as you have reached a location, completed a movement and are moving on to the third movement.
+On Line 31, you'll turn the turtle to the left 90 degrees. Write _`turtle.left(90)`_ on Line 31.
 
-On Line 32, you want to start the third movement by giving the turtle character its first command. Looking at the map, you will see that the character first needs to turn to the left 90 degrees. As a result, you would write, _`turtle.left(90)`_.
+On Line 32, you'll move the turtle forward 490 pixels. Write _`turtle.forward(490)`_ on Line 32.
 
-On Line 33, you want to continue the third movement by giving the turtle character its second command. Looking at the map, you will see that the character is facing the correct direction, but now needs to move forward 490 pixels. As a result, you would write, _`turtle.forward(490)`_.
+On Line 33, to point the turtle so that it's heading towards the school, you'll turn it to the right 90 degrees. Write _`turtle.right(90)`_ on Line 33.
 
-On Line 34, since you are not at a location yet, you do not leave this line blank, you continue writing commands for this movement until you get to the next location which in this case is the school. The next command for the third movement as you are heading towards the school is to turn to the right 90 degrees. As a result, you would write, _`turtle.right(90)`_.
-
-On Line 35, you continue the third movement, and now that you are facing the correct direction of the school, you just need to write the command that will make the turtle character move forward 250 pixels. As a result, you would write, _`turtle.forward(250)`_.
+And then on Line 34, now that the turtle is facing the direction of the school, you'll move the turtle forward 250 pixels. Write _`turtle.forward(250)`_ on Line 34.
 
 On Line 36, you leave it blank with no code as you have reached the school, completed a movement and are moving on to the fourth movement.
 
