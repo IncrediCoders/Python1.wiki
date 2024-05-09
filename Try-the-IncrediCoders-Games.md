@@ -18,25 +18,25 @@ On this page:
 
 * [[Level 1: Turtle Map - download link|https://onedrive.live.com/download?resid=81D6E8E81E7CDB2C%21315&authkey=!AFrBFhODtpUK63o]]
     * [[Level 1, Challenge 1|https://onedrive.live.com/download?resid=81D6E8E81E7CDB2C%21316&authkey=!AJGAJm2BQRSO8As]]
-    * Level 1, Challenge 2
+    * [[Level 1, Challenge 2|https://onedrive.live.com/download?resid=81D6E8E81E7CDB2C%21314&authkey=!AKRYPrFFF9rDSqI]]
 * [[Level 2: Class Introductions - download link|https://onedrive.live.com/download?resid=81D6E8E81E7CDB2C%21320&authkey=!ABFEWcLPugTYDGE]]
-    * Level 2, Challenge 1
-    * Level 2, Challenge 2
+    * [[Level 2, Challenge 1|https://onedrive.live.com/download?resid=81D6E8E81E7CDB2C%21319&authkey=!AI3gNU4q3odjteI]]
+    * [[Level 2, Challenge 2|https://onedrive.live.com/download?resid=81D6E8E81E7CDB2C%21318&authkey=!ABK6uEZQSrIW7Sk]]
 * [[Level 3: Classroom Quiz - download link|https://onedrive.live.com/download?resid=81D6E8E81E7CDB2C%21324&authkey=!AGRSqcCf9LIW178]]
-    * Level 3, Challenge 1
-    * Level 3, Challenge 2
+    * [[Level 3, Challenge 1|https://onedrive.live.com/download?resid=81D6E8E81E7CDB2C%21322&authkey=!AEA0Ngrsz6e-uZI]]
+    * [[Level 3, Challenge 2|https://onedrive.live.com/download?resid=81D6E8E81E7CDB2C%21323&authkey=!ADWRcMDgGFbTZQA]]
 * [[Level 4: SpaceWars - download link|https://onedrive.live.com/download?resid=81D6E8E81E7CDB2C%21326&authkey=!AFOO5jQ_5qzHUqg]]
-    * Level 4, Challenge 1
-    * Level 4, Challenge 2
+    * [[Level 4, Challenge 1|https://onedrive.live.com/download?resid=81D6E8E81E7CDB2C%21328&authkey=!AJ6cgyT3T9Zemvg]]
+    * [[Level 4, Challenge 2|https://onedrive.live.com/download?resid=81D6E8E81E7CDB2C%21327&authkey=!AIva_iKMLrDAWmE]]
 * [[Level 5: Creeper Chase - download link|https://onedrive.live.com/download?resid=81D6E8E81E7CDB2C%21330&authkey=!AEYLszmwMP6TEls]]
-    * Level 5, Challenge 1
-    * Level 5, Challenge 2
+    * [[Level 5, Challenge 1|https://onedrive.live.com/download?resid=81D6E8E81E7CDB2C%21331&authkey=!AO7NPhsFBWqrzLA]]
+    * [[Level 5, Challenge 2|https://onedrive.live.com/download?resid=81D6E8E81E7CDB2C%21332&authkey=!AIVbkLJCnYyrdnk ]]
 * [[Level 6: Boss Battle - download link|https://onedrive.live.com/download?resid=81D6E8E81E7CDB2C%21334&authkey=!AK3UAmmu3sg-ejQ]]
-    * Level 6, Challenge 1
-    * Level 6, Challenge 2
+    * [[Level 6, Challenge 1|https://onedrive.live.com/download?resid=81D6E8E81E7CDB2C%21335&authkey=!AEXln1h2e12PIkk]]
+    * [[Level 6, Challenge 2|https://onedrive.live.com/download?resid=81D6E8E81E7CDB2C%21336&authkey=!AD10DIarFE6kC44]]
 * [[Level 7: IncrediCards - download link|https://onedrive.live.com/download?resid=81D6E8E81E7CDB2C%21338&authkey=!AGOnWU_8KJcl694]]
-    * Level 7, Challenge 1
-    * Level 7, Challenge 2
+    * [[Level 7, Challenge 1|https://onedrive.live.com/download?resid=81D6E8E81E7CDB2C%21339&authkey=!AKi8LspRU1dXcGc]]
+    * [[Level 7, Challenge 2|https://onedrive.live.com/download?resid=81D6E8E81E7CDB2C%21340&authkey=!AFBLX_Q2l2ndi10 ]]
 
 
 
