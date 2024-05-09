@@ -17,7 +17,7 @@ On this page:
 ## For Windows
 
 * [[Level 1: Turtle Map - download link|https://onedrive.live.com/download?resid=81D6E8E81E7CDB2C%21315&authkey=!AFrBFhODtpUK63o]]
-    * Level 1, Challenge 1
+    * [[Level 1, Challenge 1|https://onedrive.live.com/download?resid=81D6E8E81E7CDB2C%21316&authkey=!AJGAJm2BQRSO8As]]
     * Level 1, Challenge 2
 * [[Level 2: Class Introductions - download link|https://onedrive.live.com/download?resid=81D6E8E81E7CDB2C%21320&authkey=!ABFEWcLPugTYDGE]]
     * Level 2, Challenge 1
