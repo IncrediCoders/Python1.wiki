@@ -110,7 +110,7 @@ Next, let me describe what the _`in`_ and _`range`_ functions mean, so you can u
 >   
 > A variable that you create, such as "trip_number" assumes that you start at 0 and are incrementing by one. This is because there is only one argument. Then, each time the loop runs, your variable will increase by one. In this case, you want to make 5 trips, so the way we write this in code is _`in range(5)`_.
 
-Again, make sure you end the line with a colon. When you put all of these together, you will write _`for trip_number in range(5):`_ on Line 23.
+Again, make sure you end the line with a colon. When you put all of these together, you'll have written _`for trip_number in range(5):`_ on Line 23.
 
 Line 24 says, _`#TODO: In your loop, write the code to go to the school and then to get back`_, and Line 25 says, _`#(You can use your code you wrote from the instructions in the book!)`_. 
 
@@ -122,57 +122,55 @@ For the code on lines 26-47, there are three important things to remember:
 2. There are two commands for each movement, one to turn the turtle and one to move it forward.
 3. We'll leave blank lines on Lines 30, 35, and 41. This helps make it easier to understand what the code is doing.
 
-On Line 26, start the first movement by giving your first command to the turtle. Looking at the map, you see that the turtle needs to turn left 180 degrees, to face to your left. As a result, write _`turtle.left(180)`_ on Line 26.
+On Line 26, start the first movement by giving your first command to the turtle. Looking at the map, you see that the turtle needs to turn left 180 degrees, to face to your left. As a result, type _`turtle.left(180)`_ on Line 26.
 
-On Line 27, continue the first movement by giving the second command to the turtle. Looking at the map to get to the next turn in the road, the turtle needs to move forward 510 pixels. Write _`turtle.forward(510)`_  on Line 27.
+On Line 27, continue the first movement by giving the second command to the turtle. Looking at the map to get to the next turn in the road, the turtle needs to move forward 510 pixels. Type _`turtle.forward(510)`_  on Line 27.
 
-On Line 28, you will turn the turtle again. When you look at the map, you'll see that the turtle character needs to turn 90 degrees to the right. Write _`turtle.right(90)`_ on Line 28.
+On Line 28, you will turn the turtle again. When you look at the map, you'll see that the turtle character needs to turn 90 degrees to the right. Type _`turtle.right(90)`_ on Line 28.
 
-On Line 29, you'll you move the turtle forward 220 pixels to the next turn in the road. Write _`turtle.forward(220)`_ on Line 29.
+On Line 29, you'll you move the turtle forward 220 pixels to the next turn in the road. Type _`turtle.forward(220)`_ on Line 29.
 
 You'll leave Line 30 blank.
 
-On Line 31, you'll turn the turtle to the left 90 degrees. Write _`turtle.left(90)`_ on Line 31.
+On Line 31, you'll turn the turtle to the left 90 degrees. Type _`turtle.left(90)`_ on Line 31.
 
-On Line 32, you'll move the turtle forward 490 pixels. Write _`turtle.forward(490)`_ on Line 32.
+On Line 32, you'll move the turtle forward 490 pixels. Type _`turtle.forward(490)`_ on Line 32.
 
-On Line 33, to point the turtle so that it's heading towards the school, you'll turn it to the right 90 degrees. Write _`turtle.right(90)`_ on Line 33.
+On Line 33, to point the turtle so that it's heading towards the school, you'll turn it to the right 90 degrees. Type _`turtle.right(90)`_ on Line 33.
 
-And then on Line 34, now that the turtle is facing the direction of the school, you'll move the turtle forward 250 pixels. Write _`turtle.forward(250)`_ on Line 34.
+And then on Line 34, now that the turtle is facing the direction of the school, you'll move the turtle forward 250 pixels. Type _`turtle.forward(250)`_ on Line 34.
 
-On Line 36, you leave it blank with no code as you have reached the school, completed a movement and are moving on to the fourth movement.
+Leave Line 35 blank, so that it's easier to understand what the code is doing. You've completed the turtle's trip to the school!
 
-On Line 37, since you have reached the school, you want to write a commented note to make it clear at what point you have reached the school. Therefore, you would want to write _`#Reached the school, and then go back to the house`_ making sure the "#" is included before the line to make sure that it is not run in the code. This line should also be the same alignment (tab) as the previous lines.
+Since you have reached the school! The comment on Line 36 line lets you know that now you need to write the code to go back to Syntax's and my turtle house in the lower-right corner of the map.
 
-On Line 38, you start the fourth movement which is moving the turtle character from the school back to the house. This movement will have six commands before reaching a location, so you can write Lines 38-42 with no blank spaces in between. The first command that you want to do is to turn the turtle character 180 degrees to the left. As a result, you would write, _`turtle.left(180)`_.
+Next, you'll start the code for the turtle's journey from the school back to the turtle house. This movement will have eight commands before reaching the turtle house, which you'll write on Lines 37-45 with a blank space on Line 41. 
 
-On Line 39, you want to continue the fourth movement, and write out the second command for the turtle character on its journey back to the house. You want to move the turtle character forward 250 pixels. As a result, you would write, _`turtle.forward(250)`_.
+On Line 37, the first command that you'll write is to turn the turtle 180 degrees to the left. This turns the turtle around, so that it's facing down on the map. Type _`turtle.left(180)`_ on Line 37. You should be indented at the same level as the comment on Line 36.
 
-On Line 40, you want to continue the fourth movement, and write out the third command for the turtle character that is continuing its journey back to the house. It is facing in the wrong direction, so you want to turn the turtle character to the left 90 degrees. As a result, you would write, _`turtle.left(90)`_.
+On Line 38, you'll move the turtle forward 250 pixels, as it leaves the school. Type _`turtle.forward(250)`_ on Line 38.
 
-On Line 41, you want to continue the fourth movement, and write out the fourth command for the turtle character on its journey back to the house. It is now facing the correct direction, but it needs to move forward 490 pixels. As a result, you would write, _`turtle.forward(490)`_. 
+On Line 39, you'll turn the turtle to the left 90 degrees. Type _`turtle.left(90)`_ on Line 39.
 
-On Line 42, you want to end the fourth movement with a fifth command that sets up the fifth movement. After the previous movement, the turtle character is now facing the incorrect direction, and so you want to turn it to the right 90 degrees.  As a result, you would write, _`turtle.right(90)`_.
+On Line 40, you'll move the turtle forward 490 pixels. Type _`turtle.forward(490)`_ on Line 40.
 
-On Line 43, you leave it blank with no code as you have reached a location, completed a movement and are moving on to the fifth movement.
+Leave Line 41 blank.
 
-On Line 44, you want to start the fifth movement with the first command for the turtle character. From Line 42, the turtle character is facing the correct direction, so it just needs to be moved forward 220 pixels. As a result, you would write, _`turtle.forward(220)`_.
+On Line 42, you'll turn the turtle to the right 90 degrees.  Type _`turtle.right(90)`_ on Line 42. Again, you'll want to make sure you're indented at the same level as Lines 24-40.
 
-On Line 45, you want to end the fifth movement with a second command that sets up the sixth movement. After the previous movement, the turtle character is now facing the incorrect direction, and so in order to get it to face the correct direction, you need to turn the turtle character to the left 90 degrees. As a result, you would write, _`turtle.left(90)`_.
+On Line 43, you'll move the turtle forward 220 pixels. Type _`turtle.forward(220)`_ on Line 43.
 
-On Line 46, you leave it blank with no code as you have reached a location, completed a movement and are moving on to the sixth movement.
+On Line 44, you'll turn the turtle to the left 90 degrees, to face my turtle house! Type _`turtle.left(90)`_ on Line 44.
 
-On Line 47, you want to start the sixth, and final movement which has only one command. This command is to move the turtle character forward 510 pixels so it can get back to the house! As a result, you would write, _`turtle.forward`_(510).
+On Line 45, you'll move the turtle forward 510 pixels so it can get back to the turtle house! Type _`turtle.forward`_(510) on Line 45.
 
-On Line 48, _`#End the loop here`_, is not tabbed which means that the loop has ended and you are finished with the main part of the challenge! However, there is still one step left to do.
+On Line 46, you'll see the comment _`#End the loop here`_. The loop has ended, and you're finished writing the code for this challenge! You should see Lines 24-45 all indented to the right one level from the _`for`_ loop on Line 23. Since Lines 26-45 take the turtle to the school and back, that repeats five times in the loop! 
 
-On Line 49, you leave it blank with no code to separate Line 48 from the end of the code. 
+I left Line 47 blank to visually separate the loop from the last few lines of code. 
 
-On Line 50, _`#This line stops the window from closing once we make it to the end`_, you are told what the final step of this challenge is, which is to stop the window from closing.
+The comment on Line 48, _`#This line stops the window from closing once we make it to the end`_, explains that the function on Line 49 makes sure the window doesn't close. That code is _`turtle.done()`_ on Line 49.
 
-On Line 51, you write the code that accomplishes this goal. As a result, you would write, _`turtle.done()`_.
-
-If you are running into issues, make sure that Lines 24-47 are all tabbed (indented to the right)!
+Run the code and see if it works. If you are running into issues, make sure that Lines 26-45 are all tabbed (indented to the right of Line 23)! 
 
 Congratulations! You have made it to the house and back five times!
 
