@@ -53,9 +53,11 @@ On Line 15, _`sidewinder = load_file("Assets/SideWinder.png")`_, loads the pictu
 
 On Line 16, _`syntax_turtle = load_file("Assets/SyntaxTurtle.png")`_, loads the picture of your classmate Syntax Turtle into the project.
 
-# Write the Code: Add New Images
+# Write Your Own Code: Add New Images
 
-On Line 17, _`#TODO: Add the images for RAM & ROM and Amphib Ian here`_, directs you to add the images (like the previous lines) for RAM and ROM and Amphib Ian.
+The first code that you're going to write is after Line 17.
+
+The code comment on Line 17, _`#TODO: Add the images for RAM & ROM and Amphib Ian here`_, directs you to add the images (like the previous lines) for RAM and ROM and Amphib Ian.
 
 On Line 18, copy the following code:
 
@@ -65,7 +67,7 @@ On Line 18, copy the following code:
 
 That loaded in the RAM & ROM image. (They presented to our class together.)
 
-On Line 19, type in _`amphib_ian`_. That's the variable that you'll use to load in Amphib Ian's image. Press the Spacebar, and then type the equals symbol (=). Add another space, and then type in the _`load_file()`_ function. Inside the parentheses, include the image path, _`"Assets/AmphibIan.png"`_. Make sure the path is in quotes and there's a closing parenthesis after the end quote.
+On Line 19, type in _`amphib_ian`_ on the line. That's the variable that you'll use to load in Amphib Ian's image. Press the Spacebar, and then type the equals symbol (_`=`_). Add another space, and then type in the _`load_file()`_ function. Next, type in the image path, _`"Assets/AmphibIan.png"`_ inside the parentheses. Make sure the path is in quotes and there's a closing parenthesis after the end quote.
 
 # Explaining the Code: Set the Introduction Text
 
@@ -118,9 +120,9 @@ On Line 43, you can see _`display(background, current_text, current_character)`_
 
 On Line 44, _`EVENTS = pygame.event.get()`_ sets the variable "EVENTS" to the pygame.event that was downloaded earlier.
 
-On Line 45, _`for event in EVENTS:`_ is a nested loop inside of the while loop that will run when there is an event in the variable "EVENTS".
+On Line 45, _`for event in EVENTS:`_ is a nested loop inside of the while loop that will run when there is an event in the "EVENTS" variable. 
 
-HERE IS WHAT A NESTED LOOP IS
+A nested loop is when you have a loop (such as a _`for`_ loop) inside of another loop. Each time the outer loop runs, then the inner loop starts over and runs however many times it is set for.
 
 On Line 46, the if statement _`if event.type == pygame.QUIT:`_, will evaluate to true or false. When the condition is false, then the code will skip on Line 47 and move to Line 48. Otherwise Line 47 will run.
 
