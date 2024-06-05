@@ -65,14 +65,16 @@ Let's start with some definitions so that you know what all the words mean, that
 
 My instructions get a little trickier as we go through Level 2 in the book. Eventually, I ask you to write your own code. This section gives you some hints on how to write your code!
 
-After Line 51, in your [template file](https://github.com/CodaKids/Python1/blob/IncrediCoders/Level2/ClassIntroductions.py), I have you copy three lines of code. I included them in my message. Here they are again:
+After Line 51, in your [template file](https://github.com/CodaKids/Python1/blob/IncrediCoders/Level2/ClassIntroductions.py), I have you copy three lines of code. I included them in my message. Here they are again. Type these lines of code on Lines 52-54 in your file:
 
 ```python
 if event.key == pygame.K_3:
     current_character = grafika_turtle
     current_text = text_grafika_turtle
 ```
-This section assigns Key 3 to Grafika Turtle. It means if pressed key is equal to 3, then sets *`current_character`* variable to *`grafika_turtle`* and sets *`current_text`* variable to *`text_grafika_turtle`*.
+This section checks to see if the player presses the **3** key. It means if the player presses the **3** key, then your code sets the *`current_character`* variable to *`grafika_turtle`* and sets the *`current_text`* variable to *`text_grafika_turtle`*. The result is that your program displays Grafika.
+
+Make sure Lines 53 and 54 are indented under the **if** statement on Line 52. Note that Line 52 needs to have a colon at the end of it, to run the contents of the **if** statement. 
 
 After Line 56, your goal is to write code to add instructions for other students in the class. You should look at how I assigned key 1 for *`annie_conda`* and key 2 for *`bayo_wolf`*, then follow the same pattern by writing the keys for the following students:
 
@@ -87,8 +89,10 @@ After Line 56, your goal is to write code to add instructions for other students
 * Syntax Turtle - assign key w
 
 
-For each student you have to write a piece of code similar to the code you already pasted in for Grafika Turtle. Let's call this piece of code the "if block".
-Each if block has three lines: an if condition to check the value of the key that's pressed down, and two other lines to assign appropriate values to the *`current_character`* and *`current_text`* variables.
+For each student you have to write a piece of code similar to the code you already pasted in for Grafika Turtle. Let's call this piece of code the **if** block.
+Each **if** block has three lines: 
+1. An **`if`** condition to check if the value of the key that's pressed down is a specific key. 
+2. One line in the **if** block that assigns a value to the *`current_character`* variable. and *`current_text`* variables.
 
 Make sure you indent the lines. It's very important to indent all lines under the if condition, inside an if block.
 
