@@ -88,13 +88,25 @@ After Line 56, your goal is to write code to add instructions for other students
 * Side Winder - assign key q
 * Syntax Turtle - assign key w
 
+For each student you have to write a piece of code similar to the code you already pasted in for Grafika Turtle. Let's call this piece of code the _`if`_ block.
+Each _`if`_ block has three lines: 
+1. An _`if`_ condition to check if the value of the key that's pressed down is a specific key. 
+2. The first line in the _`if`_ block assigns the character's image variable to the _`current_character`_ variable. 
+3. The second line in the _`if`_ block assigns the character's text variable to the *`current_text`* variable.
 
-For each student you have to write a piece of code similar to the code you already pasted in for Grafika Turtle. Let's call this piece of code the **if** block.
-Each **if** block has three lines: 
-1. An **`if`** condition to check if the value of the key that's pressed down is a specific key. 
-2. One line in the **if** block that assigns a value to the *`current_character`* variable. and *`current_text`* variables.
+For example, Lines 57-59 look like this:
+
+```python
+if event.key == pygame.K_4:
+    current_character = intelli_scents
+    current_text = text_intelli_scents
+```
 
 Make sure you indent the lines. It's very important to indent all lines under the if condition, inside an if block.
+
+You'll find the character variables back up in your file, on Lines 5-16.
+
+The keys use the same syntax for the Pygame key variable, so the 9 key is represented by the pygame.K_9 object, and the w key is represented by the pygame.K_w object. 
 
 # 4. The Final Code
 
