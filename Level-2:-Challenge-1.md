@@ -59,7 +59,7 @@ The first code that you're going to write is after Line 17.
 
 The code comment on Line 17, _`#TODO: Add the images for RAM & ROM and Amphib Ian here`_, directs you to add the images (like the previous lines) for RAM and ROM and Amphib Ian.
 
-On Line 18, copy the following code:
+On Line 18, **_copy the following code_**:
 
 > ```python
 > ram_rom = load_file("Assets/RAMROM.png")
@@ -67,7 +67,7 @@ On Line 18, copy the following code:
 
 That loaded in the RAM & ROM image. (They presented to our class together.)
 
-On Line 19, type in _`amphib_ian`_ on the line. That's the variable that you'll use to load in Amphib Ian's image. Press the Spacebar, and then type the equals symbol (_`=`_). Add another space, and then type in the _`load_file()`_ function. Next, type in the image path, _`"Assets/AmphibIan.png"`_ inside the parentheses. Make sure the path is in quotes and there's a closing parenthesis after the end quote.
+On Line 19, _**type in**_ _`amphib_ian`_ on the line. That's the variable that you'll use to load in Amphib Ian's image. **_Press the Spacebar_**, and then **_type the equals symbol_** (_`=`_). **_Add another space_**, and then **_type in the_** _`load_file()`_ **_function_**. Next, **_type in the image path_**, _`"Assets/AmphibIan.png"`_ inside the parentheses. Make sure the path is in quotes and there's a closing parenthesis after the end quote!
 
 # Explaining the Code: Set the Introduction Text
 
@@ -100,11 +100,11 @@ On Line 33, you'll find the code, _`text_syntax_turtle = "What's up? Syntax Turt
 
 # Uncomment the Code: Add More Introduction Text
 
-On Line 34, you'll find the code, _`#TODO: Uncomment the introduction for RAM & ROM and Amphib Ian below`_ means that when you uncomment Lines 36 and 37, they will run as code just like the text in Line 33.
+On Line 34, you'll find the comment, _`#TODO: Uncomment the introduction for RAM & ROM and Amphib Ian below`_. After you uncomment Lines 35 and 36, they will run as code just like the text in Line 33.
 
-On Line 35, you'll find the code, _`##text_ram_rom = "Heya! We're RAM and ROM. We came from the other side of the country, Woolshington DC. We like Meryl Sheep, Dustin Hoofman, and Eva Longhornia. Our favorite musician is Lady Baa-Baa, and our sensei is the Dali Llama. We're working on a top-secret project! "`_, you need to uncomment this as this is a description of the text said by RAM and ROM.
+On Line 35, you'll find the code, _`#text_ram_rom = "Heya! We're RAM and ROM. We came from the other side of the country, Woolshington DC. We like Meryl Sheep, Dustin Hoofman, and Eva Longhornia. Our favorite musician is Lady Baa-Baa, and our sensei is the Dali Llama. We're working on a top-secret project! "`_ **_Delete the hash tag at the beginning of this line_**, to uncomment this line of code. This line stores the text into the _`text_ram-rom`_ variable. You'll use this variable later, to show the text on the screen.
 
-On Line 36, you'll find the code, _`##text_amphib_ian  = "Yo, yo. What's hopping, peeps? Name's Amphib Ian. My launchpad is Croaklahoma City. My choice singer is Demi Lovatoad. And my fave artwork is \"Mourning Son\" by Edwart Hopper. My go-to game to code is Froggy Road. That's it. I'll catch you on the flip flop! "`_, this is the second line you need to uncomment and this is the text that is said by Amphib Ian.
+On Line 36, you'll find the code, _`#text_amphib_ian  = "Yo, yo. What's hopping, peeps? Name's Amphib Ian. My launchpad is Croaklahoma City. My choice singer is Demi Lovatoad. And my fave artwork is \"Mourning Son\" by Edwart Hopper. My go-to game to code is Froggy Road. That's it. I'll catch you on the flip flop! "`_. **_Remove the hash tag at the beginning of this line of code as well_**. This is the second line you need to uncomment. This is the text that is said by Amphib Ian.
 
 # Explaining the Code: Set the Key Events
 
