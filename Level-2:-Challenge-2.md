@@ -79,33 +79,35 @@ On Line 34, _`text_amphib_ian  = "Yo, yo. What's hopping, peeps? Name's Amphib I
 
 # Uncomment the Code
 
-On Line 37, _`#Initializes the lists`_, this is a comment that shows what the following lines do which is initializing the two list variables for characters and texts.
+You're just going to uncomment (remove the hashtag) for Lines 40, 47, and 48.
 
-On Line 38, _`CHARACTERS = []`_, initializes a list variable. A list variable is a kind of variable that stores a list of items. Here items in the CHARACTER list are the different characters introduced in the previous lines. The name of the list variable is _`CHARACTERS `_.
+On Line 37, the comment _`#Initializes the lists`_ explains that Lines 38 and 40 initialize the two list variables to contain the characters and their introduction text.
 
-On Line 39, _`#TODO: Uncomment the line below to initialize the TEXT list`_, this comment instructs you to uncomment the next line, so Line 40 will be included when you run the code.
+On Line 38, _`CHARACTERS = []`_ initializes the list variable. A list variable is a kind of variable that stores a list of items. Currently, the list is empty, but we'll add the characters' variables into this list. 
 
-On Line 40, _`#TEXT = []`_, uncomment this line, then it will initialize the a list called _`TEXT`_ for storing all the texts that were said by the characters.
+On Line 39, _`#TODO: Uncomment the line below to initialize the TEXT list`_ instructs you to uncomment the next line, Line 40, so that it will be included when you run the code.
 
-On Line 42, _`#Adds the characters and text to the lists`_, is a comment that explains what the code will do on the next lines. As the comment says, in next lines add the characters and their texts to their associate lists.
+On Line 40, **_uncomment_** the _`#TEXT = []`_ code. This line initializes the _`TEXT`_ list, for storing all the introduction text that was said by the characters. This list is also empty at this point.
 
-On Line 43, _`CHARACTERS.append(annie_conda)`_, this code adds the _`annie_conda`_  variable which stores the character Annie Conda image to the _`CHARACTERS`_ list. The word append you see in this code is a function in python that used for adding new items into a list.
+On Line 42, the comment _`#Adds the characters and text to the lists`_ explains that Lines 43-44 add the characters and their text messages to the two lists.
 
-On Line 44, _`TEXT.append(text_annie_conda)`_, this adds the introduction text from Annie Conda to the text list.
+On Line 43, the  code _`CHARACTERS.append(annie_conda)`_ adds the _`annie_conda`_  variable, which adds Annie Conda's image variable in the end of the _`CHARACTERS`_ list. The _`append()`_ function is used in Python for adding new items into the end of a list.
 
-On Line 46, _`#TODO: Uncomment the two lines below`_, you are instructed to uncomment the next two lines so that they are included when you run your code.
+On Line 44, _`TEXT.append(text_annie_conda)`_ adds the text from Annie Conda's introduction, which is stored in the _`text_annie_conda`_ variable, to the end of the _`TEXT`_ list.
 
-On Line 47, _`#CHARACTERS.append(bayo_wolf)`_, after you uncomment this line, this adds the character Bayo Wolf to the character list.
+On Line 46, the comment _`#TODO: Uncomment the two lines below`_ instructs you to remove the hash tags on Lines 47-48, so that they are included when you run your code.
 
-On Line 48, _`#TEXT.append(text_bayo_wolf)`_, after you uncomment this line, this adds the introduction text from Bayo Wolf to the text list.
+On Line 47, **_uncomment_** _`#CHARACTERS.append(bayo_wolf)`_ by removing the hash tag at the beginning of the line. After you uncomment this line, this code adds the character Bayo Wolf's image variable to the end of the _`CHARACTERS`_ list.
+
+On Line 48, **_uncomment_** _`#TEXT.append(text_bayo_wolf)`_ to add Bayo Wolf's introduction text to the end of the **_TEXT_** list.
 
 # Copy the Code: Add Grafika and Intelli-Scents
 
-On Line 50, _`#TODO: Add the rest of the characters to the lists`_, you are instructed to add the the rest of characters to the character list and the text to the text list just like in Lines 44 and 45 and 47 and 48.
+On Line 50, the comment _`#TODO: Add the rest of the characters to the lists`_ instructs you to add the rest of characters to the _`CHARACTERS`_ list and the introduction text messages to the TEXT list, just like you did in Lines 43, 44, 47, and 48.
 
-On Line 51, you first want to add Grafika Turtle to the character list, what will you change from line 47 so that you add Grafika Turtle into the characters list, and not Bayo Wolf?
+On Line 51, you first want to add Grafika Turtle to the character list. **_Type in the following code_**: _`CHARACTERS.append(grafika_turtle)`_
 
-On Line 52, you first want to add Grafika Turtle's class introduction to the text list, what will you change from Line 48 so that you add Grafika Turtle's class introduction into the text list, and not Bayo Wolf's class introduction? 
+On Line 52, you first want to add Grafika Turtle's class introduction to the _`TEXT`_ list. Copy Line 48. You'll use the TEXT.append() function to add the variable of Grafika's text to the end of the list. Type _`text_grafika_turtle`_ in the parentheses.
 
 On Line 53, you want to add Intelli Scents to the character list, what will you change from line 47 so that you add Intelli Scents into the characters list, and not Bayo Wolf?
 
