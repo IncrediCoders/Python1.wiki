@@ -222,11 +222,13 @@ On Line 88, _**type in the**_ _`current_text`_ _**variable**_, which contains th
 
 # Write Your Own Code: Add Amphib Ian
 
-On Line 89, _**create an**_ _`if`_ _**statement to add Amphib Ian to your program**_. Look back to see how we wrote it out for the other characters and how you wrote it for RAM and ROM. Think about what you need to change. For example, you just wrote the statement (for RAM and ROM) on Line 86. Pygame uses the keyword _`K_r`_ to represent the R key.
+On Line 89, _**write an**_ _`if`_ _**statement to add Amphib Ian to your program**_. Look back to see how we wrote it out for the other characters (Lines 49-84) and how you wrote it for RAM and ROM (Lines 86-88). Decide what you need to change. For example, you just wrote the _`if`_ statement (for RAM and ROM) on Line 86. Pygame uses the keyword _`K_r`_ to represent the R key. In other words, copy Line 86 here as well. Change the key name to _`K_r`_ instead of _`K_e`_.
 
-On Line 90, set the variable of the character to the character that you are adding in which in this case is Amphib Ian. This is the same process that you did for adding in RAM and ROM.
+On Line 90, **_set the variable of the character_** to the character that you are adding, which is Amphib Ian, in this case. This is the same process that you did for adding in RAM and ROM on Line 87. You can copy Line 87 and use Amphib Ian's _`amphib_ian`_ variable instead. Line 90 should be indented at the same level as Lines 83-84 and 87-88. The final Line of code is: _`current_character = amphib_ian`_
 
-On Line 91, you want to set the variable of the text to the character that you are adding in which like in Line 90 is Amphib Ian. 
+On Line 91, **_set the variable of the text to the character that you are adding_**, which is Amphib Ian still. You can copy Line 88 and replace _`text_ram_rom`_ with _`amphib_ian`_ instead. Make sure this line is indented at the same level as Line 90.
+
+And then Line 92 is already written: _`pygame.quit()`_ It ends the game.
 
 You did it! You created the 14 class introductions!
 
