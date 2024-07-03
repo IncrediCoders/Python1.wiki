@@ -103,57 +103,57 @@ On Line 48, **_uncomment_** _`#TEXT.append(text_bayo_wolf)`_ to add Bayo Wolf's 
 
 # Copy the Code: Add Grafika and Intelli-Scents
 
-On Line 50, the comment _`#TODO: Add the rest of the characters to the lists`_ instructs you to add the rest of characters to the _`CHARACTERS`_ list and the introduction text messages to the TEXT list, just like you did in Lines 43, 44, 47, and 48.
+On Line 50, the comment _`#TODO: Add the rest of the characters to the lists`_ instructs you to add the rest of characters to the _`CHARACTERS`_ list and the introduction text messages to the _`TEXT`_ list, just like you did in Lines 43, 44, 47, and 48.
 
-On Line 51, you first want to add Grafika Turtle to the character list. **_Type in the following code_**: _`CHARACTERS.append(grafika_turtle)`_
+On Line 51, you'll need to add Grafika Turtle to the character list. **_Type in the following code_**: _`CHARACTERS.append(grafika_turtle)`_
 
-On Line 52, you first want to add Grafika Turtle's class introduction to the _`TEXT`_ list. Copy Line 48. You'll use the TEXT.append() function to add the variable of Grafika's text to the end of the list. Type _`text_grafika_turtle`_ in the parentheses.
+On Line 52, you'll add Grafika Turtle's class introduction to the _`TEXT`_ list. You'll use the _`TEXT.append()`_ function from Line 48. The difference is that you'll include the _`text_grafika_turtle`_ variable to make sure it's Grafika's text that gets displayed on the background. **_Type in the code_**: _`TEXT.append(text_grafika_turtle)`_
 
-On Line 53, you want to add Intelli Scents to the character list, what will you change from line 47 so that you add Intelli Scents into the characters list, and not Bayo Wolf?
+On Line 53, you're going to add IntelliScents to the character list. This is similar to Lines 47 and 51. You'll use the _`CHARACTERS.append()`_ function, and you'll send the _`intelli_scents`_ image variable to the function. This will be used to show the IntelliScents background image on the screen. **_Type in the code_**: _`CHARACTERS.append(intelli_scents)`_
 
-On Line 54, you want to add Intelli Scents' class introduction to the text list, what will you change from Line 48 so that you add Intelli Scents' class introduction into the text list, and not Bayo Wolf's class introduction? 
+On Line 54, you'll add IntelliScents' class introduction to the text list. This is similar to Line 52, where you set up Grafika's text to display it on the screen. **_Type in the code_**: _`TEXT.append(text_intelli_scents)`_
 
 # Write Your Own Code: Adding the Other Characters
 
-On Line 55, you want to add Java Lynn to the character list, what will you change from line 47 so that you add Java Lynn into the characters list, and not Bayo Wolf?
+On Line 55, you're going to add Java Lynn to the character list. This is like the code you wrote on Line 53, for IntelliScents' background image. _**Type in the**_ _`CHARACTERS.append()`_ _**function**_. Inside the parentheses, _**type in the**_ _`java_lynn`_ _**variable**_.
 
-On Line 56, you want to add Java Lynn's class introduction to the text list, what will you change from Line 48 so that you add Java Lynn's class introduction into the text list, and not Bayo Wolf's class introduction? 
+On Line 56, you'll add Java Lynn's class introduction to the text list. This is similar to the code you wrote on Line 54. _**Type in the**_ _`TEXT.append()`_ _**function**_. Inside the parentheses, _**type in the**_ _`text_java_lynn`_ _**variable**_. This sets up Java Lynn's introduction text to show on her background image.
 
-On Line 57, you want to add Captain Javo to the character list, what will you change from line 47 so that you add Captain Javo into the characters list, and not Bayo Wolf?
+On Line 57, you want to add Captain Javo to the character list. This is like the code you wrote on Lines 53 and 55. _**Type in the**_ _`CHARACTERS.append()`_ _**function**_. Inside the parentheses, _**type in the**_ _`captain_javo`_ _**variable**_.
 
-On Line 58, you want to add Captain Javo's class introduction to the text list, what will you change from Line 48 so that you add Captain Javo's class introduction into the text list, and not Bayo Wolf's class introduction? 
+On Line 58, you want to add Captain Javo's class introduction to the text list. This is similar to the code you wrote on Lines 54 and 56. _**Type in the**_ _`TEXT.append()`_ _**function**_. Inside the parentheses, _**type in the**_ _`text_captain_javo`_ _**variable**_.
 
-On Line 59, you want to add Jitter Bug to the character list, what will you change from line 47 so that you add Jitter Bug into the characters list, and not Bayo Wolf?
+On Line 59, you're going to add Jitter Bug to the character list. _**Use the same function that you did on Line 57**_. This time, _**type in the**_ _`jitter_bug`_ _**variable**_, which acts as the function's argument. This sets up the Jitter Bug background image to be displayed.
 
-On Line 60, you want to add Jitter Bug's class introduction to the text list, what will you change from Line 48 so that you add Jitter Bug's class introduction into the text list, and not Bayo Wolf's class introduction? 
+On Line 60, you're going to add Jitter Bug's class introduction to the text list. _**Use the same function that you did on Line 58**_ for Captain Javo. This time, _**type in the**_ _`text_jitter_bug`_ _**variable**_, which acts as the function's argument. This sets up the Jitter Bug introduction text to be displayed over her background image.
 
-On Line 61, you want to add Paul Python to the character list, what will you change from line 47 so that you add Paul Python into the characters list, and not Bayo Wolf?
+On Line 61, you'll add Paul Python to the character list. _**Use the same function that you did on Line 59**_. This time, _**type in the**_ _`paul_python`_ _**variable**_.
 
-On Line 62, you want to add Paul Python's class introduction to the text list, what will you change from Line 48 so that you add Paul Python's class introduction into the text list, and not Bayo Wolf's class introduction? 
+On Line 62, you'll add Paul Python's class introduction to the text list. _**Use the same function that you did on Line 60**_. This time, _**type in the**_ _`text_paul_python`_ _**variable**_.
 
-On Line 63, you want to add Quackintosh to the character list, what will you change from line 47 so that you add Quackintosh into the characters list, and not Bayo Wolf?
+On Line 63, you'll add Quackintosh to the character list. _**Copy Line 61**_ and _**use the**_ _`quackintosh`_ _**variable**_.
 
-On Line 64, you want to add Quackintosh's class introduction to the text list, what will you change from Line 48 so that you add Quackintosh's class introduction into the text list, and not Bayo Wolf's class introduction? 
+On Line 64, you'll add Quackintosh's class introduction to the text list. _**Copy Line 62**_ and _**use the**_ _`text_quackintosh`_ _**variable**_.
 
-On Line 65, you want to add SB Turtle to the character list, what will you change from line 47 so that you add SB Turtle into the characters list, and not Bayo Wolf?
+On Line 65, you'll add SB Turtle to the character list. _**Copy Line 63**_ and _**use the**_ _`sb_turtle`_ _**variable**_.
 
-On Line 66, you want to add SB Turtle's class introduction to the text list, what will you change from Line 48 so that you add SB Turtle's class introduction into the text list, and not Bayo Wolf's class introduction? 
+On Line 66, you'll add SB Turtle's class introduction to the text list. _**Copy Line 64**_ and _**use the**_ _`text_sb_turtle`_ _**variable**_. 
 
-On Line 67, you want to add Sidewinder to the character list, what will you change from line 47 so that you add Sidewinder into the characters list, and not Bayo Wolf?
+On Line 67, you'll add Sidewinder to the character list. _**Copy Line 65**_ and _**use the**_ _`sidewinder`_ _**variable**_.
 
-On Line 68, you want to add Sidewinder's class introduction to the text list, what will you change from Line 48 so that you add Sidewinder's class introduction into the text list, and not Bayo Wolf's class introduction? 
+On Line 68, you'll add Sidewinder's class introduction to the text list. _**Copy Line 66**_ and _**use the**_ _`text_sb_turtle`_ _**variable**_. 
 
-On Line 69, you want to add Syntax Turtle to the character list, what will you change from line 47 so that you add Syntax Turtle into the characters list, and not Bayo Wolf?
+On Line 69, you'll add Syntax Turtle to the character list. _**Copy Line 67**_ and _**use the**_ _`syntax_turtle`_ _**variable**_.
 
-On Line 70, you want to add Syntax Turtle's class introduction to the text list, what will you change from Line 48 so that you add Syntax Turtle's class introduction into the text list, and not Bayo Wolf's class introduction? 
+On Line 70, you'll add Syntax Turtle's class introduction to the text list. _**Copy Line 68**_ and _**use the**_ _`text_sytax_turtle`_ _**variable**_. 
 
-On Line 71, you want to add RAM and ROM to the character list, what will you change from line 47 so that you add RAM and ROM into the characters list, and not Bayo Wolf?
+On Line 71, you'll add RAM and ROM to the character list. _**Use the function from Line 69**_ and _**use the RAM and ROM image variable back from Line 17**_.
 
-On Line 72, you want to add RAM and ROM's class introduction to the text list, what will you change from Line 48 so that you add thier class introduction into the text list, and not Bayo Wolf's class introduction? 
+On Line 72, you'll add RAM and ROM's class introduction to the text list. _**Use the function from Line 70**_ and _**use the RAM and ROM text variable back from Line 33**_.
 
-On Line 73, you want to add Amphib Ian to the character list, what will you change from line 47 so that you add Amphib into the characters list, and not Bayo Wolf?
+On Line 73, you'll add Amphib Ian to the character list. _**Use the function from Line 71**_ and _**use the Amphib Ian image variable back from Line 18**_.
 
-On Line 74, you want to add Amphib Ian's class introduction to the text list, what will you change from Line 48 so that you add Amphib Ian's class introduction into the text list, and not Bayo Wolf's class introduction? 
+On Line 74, you'll add Amphib Ian's class introduction to the text list. _**Use the function from Line 72**_ and _**use the Amphib Ian text variable back from Line 34**_.
 
 # Explaining the Code: Set the Key Events
 
