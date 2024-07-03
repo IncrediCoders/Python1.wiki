@@ -169,17 +169,17 @@ On Line 80, _`current_character = CHARACTERS[index_number]`_ sets the current ch
 
 On Line 81, _`current_text = TEXT[index_number]`_ sets the current text or class introduction that you wrote out earlier equal to the current index or place in the text list.
 
-On Line 82, _`display(background, current_text, current_character)`_, this displays the image of the current character with them saying their class introudction.
+On Line 82, _`display(background, current_text, current_character)`_ displays the image of the current character while showing the character's introduction text on the background.
 
-On Line 83, _`EVENTS = pygame.event.get()`_, this sets the events variable to the pygame folder where all the characters and class introductions are stored.
+On Line 83, _`EVENTS = pygame.event.get()`_ sets the _`EVENTS`_ variable to the _`pygame`_ folder, where all the characters and class introductions are stored.
 
-On Line 84, _`for event in EVENTS:`_, this creates a new loop, saying "for every character in the pygame folder".
+On Line 84, _`for event in EVENTS:`_ creates a new loop, saying "for every character in the _`pygame`_ folder, do the following."
 
 On Line 85, _`if event.type == pygame.QUIT:`_, this will quit out of the folder, and end the program if their are no characters or class introductions left.
 
-On Line 86, _`running = False`_, this sets the previously created "running" variable to false.
+On Line 86, _`running = False`_ sets the previously created _`running`_ variable to false.
 
-On Line 87, _`if event.type == pygame.KEYDOWN: #Checks if the player presses a key`_, this line checks if the player playing this game pressed a key and if so, it runs the indented code below. 
+On Line 87, you'll find _`if event.type == pygame.KEYDOWN: #Checks if the player presses a key`_. As the comment suggests, this line checks if the player playing this game pressed a key. If so, it runs the indented code below the _`if`_ statement. 
 
 # Copy the Code: Switch Between Pages
 
