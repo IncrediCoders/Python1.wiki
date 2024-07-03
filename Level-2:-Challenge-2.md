@@ -157,17 +157,17 @@ On Line 74, you'll add Amphib Ian's class introduction to the text list. _**Use 
 
 # Explaining the Code: Set the Key Events
 
-On Line 76, _`running = True`_, this creates a new variable "running" and sets its value to true.
+On Line 76, _`running = True`_ creates a new variable, _`running`_, and sets its value to _`True`_. This sets up the loop on Line 79 to always run, until the _`running`_ variable is set to _`False`_ instead (see Line 86).
 
-On Line 77, _`#Starts at the first character in the list`_, this is a comment that states that the loop will start at the first character.
+On Line 77, _`#Starts at the first character in the list`_ is a comment that states that the _`while running`_ loop will start with the first character (the first item in the list).
 
-On Line 78, _`index_number = 0`_, this creates a new variable to keep track of where you are at in the list, and as the comment in Line 77 stated, it starts at the first character which is the 0th item in the list.
+On Line 78, _`index_number = 0`_ creates a new variable to keep track of where you're at in the list, and as the comment in Line 77 stated, it starts at the first character, which is the 0th item in the list.
 
-On Line 79, _`while running:`_, this starts the loop, and since you set the variable, "running", to true, then it is also saying "while true."
+On Line 79, _`while running:`_ starts the loop, and since you set the variable, _`running`_, to _`True`_, so it is basically saying "while true." Note that the _`while`_ loop statement always has a colon at the end of the line.
 
-On Line 80, _`current_character = CHARACTERS[index_number]`_, this sets the current character that you wrote out earlier equal to current index or place in the character list.
+On Line 80, _`current_character = CHARACTERS[index_number]`_ sets the current character that you wrote out earlier equal to the current index or place in the character list.
 
-On Line 81, _`current_text = TEXT[index_number]`_, this sets the current text or class introduction that you wrote out earlier equal to current index or place in the text list.
+On Line 81, _`current_text = TEXT[index_number]`_ sets the current text or class introduction that you wrote out earlier equal to the current index or place in the text list.
 
 On Line 82, _`display(background, current_text, current_character)`_, this displays the image of the current character with them saying their class introudction.
 
