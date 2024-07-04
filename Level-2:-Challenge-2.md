@@ -175,9 +175,9 @@ On Line 83, _`EVENTS = pygame.event.get()`_ sets the _`EVENTS`_ variable to the 
 
 On Line 84, _`for event in EVENTS:`_ creates a new loop, saying "for every character in the _`pygame`_ folder, do the following."
 
-On Line 85, _`if event.type == pygame.QUIT:`_, this will quit out of the folder, and end the program if their are no characters or class introductions left.
+On Line 85, _`if event.type == pygame.QUIT:`_ will quit out of the folder, and end the program if their are no characters or class introductions left.
 
-On Line 86, _`running = False`_ sets the previously created _`running`_ variable to false.
+On Line 86, _`running = False`_ sets the previously created _`running`_ variable to _`False`_.
 
 On Line 87, you'll find _`if event.type == pygame.KEYDOWN: #Checks if the player presses a key`_. As the comment suggests, this line checks if the player playing this game pressed a key. If so, it runs the indented code below the _`if`_ statement. 
 
