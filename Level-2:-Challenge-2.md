@@ -187,9 +187,13 @@ Next, you're going to add an event for the Right key, in order to switch between
 
 On Line 89, you'll find the comment _`#TODO: Write two lines that check if the player presses the RIGHT key, to go to the next character`_. This is something that you're going to do, but keep the goal in mind of checking if the player presses the RIGHT key (Line 90 checks this) and if so, your program displays the next character in the list (Line 91 does this by changing the value of the _`index_number`_ variable).
 
-On Line 90, you're going to create the code for the first part of the "#TODO" comment on Line 89: you'll check if the player uses the RIGHT key. While aligned with the same indentation level as the comment on Line 89, _**type the code**_: if event.key == pygame.K_RIGHT:
+On Line 90, you're going to create the code for the first part of the "#TODO" comment on Line 89: you'll check if the player uses the RIGHT key. Keep the same indentation level as the comment on Line 89. 
 
-On Line 91, you'll accomplish the second part of the "#TODO" comment on Line 89: you'll update the _`index_number`_ variable to show the next character in the list. Remember to indent (tab) this line, so that it is indented to the right of Line 90. It should be the same indentation level as Line 86. _**Type the code**_: _`index_number = index_number + 1`_
+Then, _**type the code**_: _`if event.key == pygame.K_RIGHT:`_
+
+On Line 91, you'll complete the second part of the "#TODO" comment that's on Line 89: you'll update the _`index_number`_ variable to show the next character in the list. Remember to indent (tab) this line, so that it is indented to the right of Line 90. It should be the same indentation level as Line 86. 
+
+_**Type the code**_: _`index_number = index_number + 1`_
             
 On Line 93, you should see the comment, _`#TODO: Write two lines that check if the player presses the LEFT key, to go to the previous character`_. You're going to check if the player presses the LEFT key (in Line 94) and if so, you're going to display the previous character (in Line 95).
 
