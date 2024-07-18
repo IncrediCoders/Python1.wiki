@@ -185,19 +185,21 @@ On Line 87, you'll find _`if event.type == pygame.KEYDOWN: #Checks if the player
 
 Next, you're going to add an event for the Right key, in order to switch between pages.
 
-On Line 89, you'll find the comment _`#TODO: Write two lines that check if the player presses the RIGHT key, to go to the next character`_. This is something that you're going to do, but keep the goal in mind of checking if the player presses the RIGHT key (Line 90 checks this) and if so, your program displays the next character in the list (Line 91 does this by changing the value of the _`index_number`_ variable).
+On Line 89, you'll find the comment _`#TODO: Write two lines that check if the player presses the RIGHT key, to go to the next character`_. This is something that you're going to do, but keep the goal in mind of checking if the player presses the Right key (Line 90 checks this) and if so, your program displays the next character in the list (Line 91 does this by changing the value of the _`index_number`_ variable).
 
-On Line 90, you're going to create the code for the first part of the "#TODO" comment on Line 89: you'll check if the player uses the RIGHT key. Keep the same indentation level as the comment on Line 89. 
+On Line 90, you're going to create the code for the first part of the "#TODO" comment on Line 89: you'll check if the player uses the Right key. Keep the same indentation level as the comment on Line 89. 
 
 Then, _**type the code**_: _`if event.key == pygame.K_RIGHT:`_
 
 On Line 91, you'll complete the second part of the "#TODO" comment that's on Line 89: you'll update the _`index_number`_ variable to show the next character in the list. Remember to indent (tab) this line, so that it is indented to the right of Line 90. It should be the same indentation level as Line 86. 
 
-_**Type the code**_: _`index_number = index_number + 1`_
+    _**Type the code**_: _`index_number = index_number + 1`_
             
 On Line 93, you should see the comment, _`#TODO: Write two lines that check if the player presses the LEFT key, to go to the previous character`_. You're going to check if the player presses the LEFT key (in Line 94) and if so, you're going to display the previous character (in Line 95).
 
-On Line 94, you want to do the first part of the "#TODO" comment on Line 93, check IF the player uses the LEFT key. Look back on the program for other checks to see if a button was pressed or if a mouse was clicked and use that to write out this situation of a player pressing the LEFT key.
+On Line 94, you're going to check if the player presses the Left key. This line should be at the same indentation level as Line 90.
+
+    _**Type the code**_: _`if event.key == pygame.K_LEFT:`_
 
 On Line 95, you want to accomplish the second part of the "#TODO" comment on Line 93, remember to indent (tab) this line! Using the variable "index_number" what can you change its value to so that it is equal to the previous number in the list? Look back in the program for incrementing variables up and down and use that to write a solution for this situation. 
 
