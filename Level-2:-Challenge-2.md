@@ -193,13 +193,13 @@ Then, _**type the code**_: _`if event.key == pygame.K_RIGHT:`_
 
 On Line 91, you'll complete the second part of the "#TODO" comment that's on Line 89: you'll update the _`index_number`_ variable to show the next character in the list. Remember to indent (tab) this line, so that it is indented to the right of Line 90. It should be the same indentation level as Line 86. 
 
-    _**Type the code**_: _`index_number = index_number + 1`_
+_**Type the code**_: _`index_number = index_number + 1`_
             
 On Line 93, you should see the comment, _`#TODO: Write two lines that check if the player presses the LEFT key, to go to the previous character`_. You're going to check if the player presses the LEFT key (in Line 94) and if so, you're going to display the previous character (in Line 95).
 
 On Line 94, you're going to check if the player presses the Left key. This line should be at the same indentation level as Line 90.
 
-    _**Type the code**_: _`if event.key == pygame.K_LEFT:`_
+_**Type the code**_: _`if event.key == pygame.K_LEFT:`_
 
 On Line 95, you want to accomplish the second part of the "#TODO" comment on Line 93, remember to indent (tab) this line! Using the variable "index_number" what can you change its value to so that it is equal to the previous number in the list? Look back in the program for incrementing variables up and down and use that to write a solution for this situation. 
 
