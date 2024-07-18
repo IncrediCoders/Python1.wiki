@@ -201,7 +201,9 @@ On Line 94, you're going to check if the player presses the Left key. This line 
 
 _**Type the code**_: _`if event.key == pygame.K_LEFT:`_
 
-On Line 95, you want to accomplish the second part of the "#TODO" comment on Line 93, remember to indent (tab) this line! Using the variable "index_number" what can you change its value to so that it is equal to the previous number in the list? Look back in the program for incrementing variables up and down and use that to write a solution for this situation. 
+On Line 95, you're going to display the previous character. Remember to indent (tab) this line, so you're one indentation level to the right of Line 94. You should be at the same indentation level as Line 91. The code is the same as Line 91, but you're going to subtract one number from the _`index_number`_ variable to move back to the previous character in the list.
+
+_**Type the code**_: _`index_number = index_number - 1`_
 
 # Write Your Own Code: Cycle Through Introductions           
 
