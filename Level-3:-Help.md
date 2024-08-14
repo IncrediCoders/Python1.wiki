@@ -63,12 +63,17 @@ else:
 
 This section provides some hints on how to write your code!
 
-After Line 35, in your [template file](https://github.com/CodaKids/Python1/blob/IncrediCoders/Level3/ClassroomQuiz.py), you are asked to uncomment these two lines below, to make the `else` statement for checking when it is an incorrect answer.
+After Line 37, in your [template file](https://github.com/CodaKids/Python1/blob/IncrediCoders/Level3/ClassroomQuiz.py), **uncomment Lines 38-39**, to make the _`else`_ statement that run when the answer is incorrect. Line 39 displays Mrs. Codala's reaction and the text for an incorrect answer.
+
+To uncomment code, you delete/remove the hashtag symbols at the front (or left side) of the code on the line.
+
+Here are what Lines 38-39 look like without the hashtags at the front of the lines:
 
 ```python
 else: 
     display_codala(incorrect_a, "incorrect_text") 
 ```
+
 This if-else statement from Line 32 to 37 is for the first answer choice. After Line 39, there are two "TODO"s for you to copy the first statement for the second and third answer choices. Don't forget to change the answer number to the according one for the variable names.
 
 * `answer_1_rect` - Answer Choice 1
