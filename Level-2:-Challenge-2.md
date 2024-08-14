@@ -189,39 +189,53 @@ On Line 89, you'll find the comment _`#TODO: Write two lines that check if the p
 
 On Line 90, you're going to create the code for the first part of the "#TODO" comment on Line 89: you'll check if the player uses the Right key. Keep the same indentation level as the comment on Line 89. 
 
-Then, _**type the code**_: _`if event.key == pygame.K_RIGHT:`_
+On Line 90, _**type the code**_: _`if event.key == pygame.K_RIGHT:`_
 
 On Line 91, you'll complete the second part of the "#TODO" comment that's on Line 89: you'll update the _`index_number`_ variable to show the next character in the list. Remember to indent (tab) this line, so that it is indented to the right of Line 90. It should be the same indentation level as Line 86. 
 
-_**Type the code**_: _`index_number = index_number + 1`_
+On Line 91, _**type the code**_: _`index_number = index_number + 1`_
             
-On Line 93, you should see the comment, _`#TODO: Write two lines that check if the player presses the LEFT key, to go to the previous character`_. You're going to check if the player presses the LEFT key (in Line 94) and if so, you're going to display the previous character (in Line 95).
+On Line 93, you should see the comment, _`#TODO: Write two lines that check if the player presses the LEFT key, to go to the previous character`_. You're going to check if the player presses the LEFT key (in Line 94) and if so, you're going to display the previous student/character (in Line 95).
 
-On Line 94, you're going to check if the player presses the Left key. This line should be at the same indentation level as Line 90.
+On Line 94, you're going to check if the player presses the LEFT key. This line should be at the same indentation level as Line 90.
 
-_**Type the code**_: _`if event.key == pygame.K_LEFT:`_
+On Line 94, _**type the code**_: _`if event.key == pygame.K_LEFT:`_
 
-On Line 95, you're going to display the previous character. Remember to indent (tab) this line, so you're one indentation level to the right of Line 94. You should be at the same indentation level as Line 91. The code is the same as Line 91, but you're going to subtract one number from the _`index_number`_ variable to move back to the previous character in the list.
+On Line 95, you're going to display the previous character. Remember to indent (tab) this line, so you're one indentation level to the right of Line 94. You should be at the same indentation level as Line 91. The code is the same as Line 91, but you're going to subtract one number from the _`index_number`_ variable to move back to the previous character in the list. (On Line 91 you added one to the _`index_number`_ variable to show the next character in the list.)
 
-_**Type the code**_: _`index_number = index_number - 1`_
+On Line 95, _**type the code**_: _`index_number = index_number - 1`_
 
 # Write Your Own Code: Cycle Through Introductions           
 
-These next lines of code help you cycle through the introductions, meaning that when you get to the last student in our list, Amphib Ian, and you press Right again, then you cycle back to the first person, Annie. 
+Next, on Lines 98-101, you're going to cycle through the list so that if you reach end of the list of characters, you start back over from the beginning of the list. And if the users press LEFT at the beginning of the list, then they cycle to the end of the list. For example, when the user gets to the last student in our list, Amphib Ian, and they press Right again, then they start the list over and cycle back to the first person, Annie. 
 
-On Line 97, _`#If we reach the end of the list, we start from the beginning again`_, this tells you what the next lines are going to check for which is the end of the list, follow the instructions on the next lines for what information you fill in on your own. 
+On Line 97, you'll see the comment, _`#If we reach the end of the list, we start from the beginning again`_. Line 98 is going to check if the user presses the Right key, after they got to the end of the list of students. If so, Line 99 sets the _`index_number`_ variable back to the first character in the list. Line 100 checks if the user presses the Left key when the first character is displayed. If so, Line 101 sets the _`index_number`_ variable to the last character in the list. Let's get to the code!
 
-On Line 98, _`if index_number == #TODO: Finish this if-statement to check if "index_number" equals the last character in the list`_, in place of the "#TODO" at the end of the if statement, you want to write check to see if you have gone through all the characters, all 14 of them. What number can you put in this spot to check to see if that is true?
+On Line 98, the line says _`if index_number == #TODO: Finish this if-statement to check if "index_number" equals the last character in the list`_. You're going to replace the _`#TODO`_ comment at the end of the if statement (after the _`==`_ symbol), with the number _`14`_. This checks if the user was displaying the last character, #13 (Amphib Ian), and then pressed the Right arrow key one more time, to increment the _`index_number`_ list to equal 14. 
 
-On Line 99, _`#TODO: Add a statement to set "index_number" back to the first character in the list`_, for lists, the first value is stored in the "0" spot, so since there have been no modifications, what number should you set the variable "index_number" to be to equal the first value in the list? Write that code in front of the comment on the same line.
+On Line 98, after the _`==`_ symbol, **type** `_14:_` at the end of the line. Be sure to include a colon at the end of the _`if`_ statement.
 
-Next, you'll add an if statement that moves cycles from the first student (Annie) to the last one (Amphib Ian), when you press the Left arrow.
+On Line 99, you'll see the placeholder comment, _`#TODO: Add a statement to set "index_number" back to the first character in the list`_. In Python lists, the first value is stored in the "0" place. You're going to cycle the character list over, so that the user sees the first character again, at the beginning of the list. 
 
-On Line 100, _`if index_number == #TODO: Finish this if-statement to check if "index_number" equals the first character in the list`_, your goal is to finish this statement. If you want the index to be the first character in the list, what number does the variable "inedx_number" have to be remembering that you set it back in Line 99? Write that in place of "#TODO".
+On Line 99, **set the _`index_number`_ variable to _`0`_**:
+* **Type** _`index_number`_ at the beginning of the line.
+* **Add a space**, and then **type the _`=`_ symbol**.
+* **Add a space**, and then **type** _`0`_ at the end of the line.
 
-On Line 101, _`#TODO: Add a statement to set "index_number" to the last character in the list`_, this is something that you will write on this line next to this comment. Look back at the rest of the program and see how you can set or change a variable to something else. In this case you want to change it to equal the last character in the list (13).
+Next, you'll add an _`if`_ statement that cycles from the first student (Annie) to the last one (Amphib Ian), when you press the Left arrow.
 
-On Line 103, _`pygame.quit()`_, this ends the program and quits out of all the resources used to run the program.
+On Line 100, you'll see _`if index_number == #TODO: Finish this if-statement to check if "index_number" equals the first character in the list`_. Your goal is to finish this statement. You're going to replace the entire comment, at the end of the line, with _`-1:`_ instead. We are checking for the value _`-1`_, because this shows that the user pressed the Left arrow when displaying the first character, Annie, who is set to the 0 place in the _`index_number`_ list.
+
+On Line 100, after the _`==`_ symbol, **type** `_-1:_` at the end of the line. Be sure to include a colon at the end of the _`if`_ statement.
+
+On Line 101, you'll see the placeholder comment, _`#TODO: Add a statement to set "index_number" to the last character in the list`_. We're going to set the _`index_number`_ variable to _`13`_.
+
+On Line 101, **set the _`index_number`_ variable to _`13`_**:
+* **Type** _`index_number`_ at the beginning of the line.
+* **Add a space**, and then **type the _`=`_ symbol**.
+* **Add a space**, and then **type** _`13`_ at the end of the line.
+
+On Line 103, _`pygame.quit()`_ ends the program and releases all the resources used to run the program.
 
 Congratulations! You have completed the second challenge of Level 2!
 
