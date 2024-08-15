@@ -63,7 +63,11 @@ else:
 
 This section provides some hints on how to write your code!
 
-After Line 37, in your [template file](https://github.com/CodaKids/Python1/blob/IncrediCoders/Level3/ClassroomQuiz.py), **uncomment Lines 38-39**, to make the _`else`_ statement that run when the answer is incorrect. Line 39 displays Mrs. Codala's reaction and the text for an incorrect answer.
+The _`if`_ statement on Line 31 checks if the player clicks anywhere on the screen. Line 33 checks if the player clicks one of the three potential answers. Line 34 checks if the player clicks the first answer on the top. Line 35 checks if the first answer is the correct answer. If it is correct, Line 36 displays Mrs. Codala and the text that affirms the answer is correct. 
+
+And now you're ready to write some code! But we're going to start with an easy step: You're going to uncomment two lines of code.
+
+After Line 37, in your [template file](https://github.com/CodaKids/Python1/blob/IncrediCoders/Level3/ClassroomQuiz.py), **uncomment Lines 38-39**, to make the _`else`_ statement run when the answer is incorrect. Line 39 displays Mrs. Codala's reaction and the text for an incorrect answer.
 
 To uncomment code, you delete/remove the hashtag symbols at the front (or left side) of the code on the line.
 
@@ -74,7 +78,79 @@ else:
     display_codala(incorrect_a, "incorrect_text") 
 ```
 
-This if-else statement from Line 32 to 37 is for the first answer choice. After Line 39, there are two "TODO"s for you to copy the first statement for the second and third answer choices. Don't forget to change the answer number to the according one for the variable names.
+Next you'll see this comment on Line 41: _`#TODO: Copy the code here for the second answer`_. To keep it simple, you're just going to copy the code!
+
+**Copy in this code for Line 42**, which checks if the player clicks the second answer:
+
+```python
+if answer_2_rect.collidepoint(mouse_position):
+```
+
+Make sure your code is indented to the right of Line 33, which is at the same level as Line 34.
+
+**Copy in this code for Line 43**, which checks if answer 2 is the correct answer:
+
+```python
+if ANSWER_CHOICES[1] == answer: 
+```
+
+Note that answer 2 is stored in the #1 position in the _`ANSWER_CHOICES[]`_ list, because the first answer is stored in the #0 position in the list (which is also called an _array_). Make sure your code is indented to the right of Line 42, which is at the same level as Line 35.
+
+**Copy in this code for Line 44**, which displays Mrs. Codala and the corresponding text if the answer is correct:
+
+```python
+display_codala(correct_b, "correct_text")
+```
+
+Make sure your code is indented to the right of Line 43, which is at the same level as Line 39.
+
+**Copy in this code for Line 45**, which runs if the second answer is incorrect:
+
+```python
+else:
+```
+
+Make sure your code is indented at the same level as Line 43.
+
+**Copy in this code for Line 46**, which displays Mrs. Codala and the corresponding text if the answer is incorrect:
+
+```python
+display_codala(incorrect_b, "incorrect_text")
+```
+
+Make sure your code is indented at the same level as Line 44. Note how Line 46 is similar to Line 44. The only differences are the arguments in the _`display_codala()`_ function, so that this time you display the image of Mrs. Codala and the text that tells the player that they got the answer wrong.
+
+Next, you'll see the comment on Line 48: _`#TODO: Write the code here for the third answer`_. You're going to write out the code that checks if the third answer is correct or not, and then you'll display the corresponding image and text for Mrs. Codala.
+
+On Line 49, make sure you're indented at the same level as Line 42. **Type out each part of the code**:
+1. **Type** _`if`_ at the beginning of the line. 
+2. **Add a space** and then **type in** the _`answer_3_rect.collidepoint()`_ function. This Pygame function retrieves the position on the screen where the player clicks the mouse.
+3. **Type** _`mouse_position`_ into the parentheses. don't include any spaces before or after the variable. This _`mouse_position`_ variable contains the information about where the player clicked.
+4. **Add a colon** (_`:`_) at the end of the line. This symbol tells Python that we have an indented block of code that corresponds to the _`if`_ statement.
+
+Here's how Line 49 should look:
+
+```python
+if answer_3_rect.collidepoint(mouse_position):
+```
+
+Make sure your code is indented at the same level as Line 42.
+
+On Line 50, make sure you're indented at the same level as Lines 43 and 45. **Type out each part of the code**:
+1. **Type** _`if`_ at the beginning of the line. 
+2. **Add a space** and then **type in** the _`ANSWER_CHOICES[]`_ list. This list or array contains the information for the three answers of the current question. The _`0`_ place in the list is for answer #1. The _`1`_ place in the list is for answer #2. And the _`2`_ place in the list is for answer #3.
+3. **Type** _`mouse_position`_ into the parentheses. don't include any spaces before or after the variable. This _`mouse_position`_ variable contains the information about where the player clicked.
+4. **Add a colon** (_`:`_) at the end of the line. This symbol tells Python that we have an indented block of code that corresponds to the _`if`_ statement.
+
+Here's how Line 49 should look:
+
+```python
+if answer_3_rect.collidepoint(mouse_position):
+```
+
+Make sure your code is indented at the same level as Line 42.
+
+After Line 39, there are two "TODO"s for you to copy the first statement for the second and third answer choices. Don't forget to change the answer number to the according one for the variable names.
 
 * `answer_1_rect` - Answer Choice 1
 * `answer_2_rect` - Answer Choice 2
