@@ -125,7 +125,7 @@ Next, you'll see the comment on Line 48: _`#TODO: Write the code here for the th
 On Line 49, make sure you're indented at the same level as Line 42. **Type out each part of the code**:
 1. **Type** _`if`_ at the beginning of the line. 
 2. **Add a space** and then **type in** the _`answer_3_rect.collidepoint()`_ function. This Pygame function retrieves the position on the screen where the player clicks the mouse.
-3. **Type** _`mouse_position`_ into the parentheses. don't include any spaces before or after the variable. This _`mouse_position`_ variable contains the information about where the player clicked.
+3. **Type** _`mouse_position`_ into the parentheses. Don't include any spaces before or after the variable. This _`mouse_position`_ variable contains the information about where the player clicked.
 4. **Add a colon** (_`:`_) at the end of the line. This symbol tells Python that we have an indented block of code that corresponds to the _`if`_ statement.
 
 Here's how Line 49 should look:
@@ -139,24 +139,16 @@ Make sure your code is indented at the same level as Line 42.
 On Line 50, make sure you're indented at the same level as Lines 43 and 45. **Type out each part of the code**:
 1. **Type** _`if`_ at the beginning of the line. 
 2. **Add a space** and then **type in** the _`ANSWER_CHOICES[]`_ list. This list or array contains the information for the three answers of the current question. The _`0`_ place in the list is for answer #1. The _`1`_ place in the list is for answer #2. And the _`2`_ place in the list is for answer #3.
-3. **Type** _`mouse_position`_ into the parentheses. don't include any spaces before or after the variable. This _`mouse_position`_ variable contains the information about where the player clicked.
-4. **Add a colon** (_`:`_) at the end of the line. This symbol tells Python that we have an indented block of code that corresponds to the _`if`_ statement.
+3. **Type** _`2`_ into the brackets. Don't include any spaces before or after the number. The number _`2`_ tells Python that we're checking the third answer in the list.
+4. **Add a space**, and then **type in the "is equal to" comparison operator** (_`==`_). We call it a comparison operator because the operator symbol checks whether the two values are the same (the value in the list and the variable after it).
+5. **Add a space**, and then **type in the** _`answer`_ variable. This variable contains the correct answer. So, if the correct answer is the same as the third answer choice (which the player clicked, based on Line 49), then Python will run the code on Line 51.
+6. **Add a colon** (_`:`_) at the end of the line. This symbol tells Python that we have an indented block of code that corresponds to the _`if`_ statement. In this case, it's just Line 51.
 
-Here's how Line 49 should look:
+Once you're done, Line 50 should look almost the same as Line 43. Instead of the number _`1`_ in the _`ANSWER_CHOICES[]`_ list, Line 50 should show the number _`2`_.
 
-```python
-if answer_3_rect.collidepoint(mouse_position):
-```
 
-Make sure your code is indented at the same level as Line 42.
 
-After Line 39, there are two "TODO"s for you to copy the first statement for the second and third answer choices. Don't forget to change the answer number to the according one for the variable names.
 
-* `answer_1_rect` - Answer Choice 1
-* `answer_2_rect` - Answer Choice 2
-* `answer_3_rect` - Answer Choice 3
-
-**NOTE**: On Line 43, make sure you indent the _`else:`_ statement to line up with the _`if`_ statement from Line 41 (and not Line 40). The structure should look the exact same as the _`if`_ statement and block from Line 32. If the lines are not indented properly, then the code won't work!
 
 # 4. The Final Code
 
