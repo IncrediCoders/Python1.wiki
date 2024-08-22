@@ -7,6 +7,12 @@ Once logged into your account, you're going to fork the replit we set up:
   2. Click the green **Fork** button on the upper right.
   3. Click the blue **Fork Repl** button on the lower-right corner of the pane. It will say it's forking. Welcome to your new Replit workspace!
 
+The forked replit includes the Pygame template (with all the library modules loaded).
+
+## How to run the games
+
+**** To do this next *****
+
 Scroll down until you see the GitHub repos title and click the **Connect GitHub** button. This will take you to the Install & Authorize page, where you agree to their terms.
 
 Once you're connected to GitHub, click on the **'My repls'** option in the left-hand sidebar. On this new page click the **New Repl** button. A pop-up will appear with an **Import from GitHub** button in the top right hand corner. Click this and paste `https://github.com/CodaKids/Python1` into the URL section, and then click **Import from GitHub**.
