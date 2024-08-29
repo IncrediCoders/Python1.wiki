@@ -23,7 +23,7 @@ It should look like:
 
 Press enter and you should now see:
 
-![image](https://github.com/user-attachments/assets/c2b83690-1473-4469-bc12-ee6734155b0d)
+![image](https://github.com/user-attachments/assets/bc7faa0c-dd00-450b-8cea-71976bc2784d)
 
 You are now operating in the Level 3 folder! To run the file, type:
 
@@ -33,6 +33,14 @@ Press enter and you should see the game running in the output tab. If you do not
 by pressing the "+" symbol and selecting the Output tab in the list. It is also possible that the Output tab does not load when you run the game, make sure to press the refresh connection button OR close the Output tab and reopen.
 
 Congratulations! You should be able to run the game now!
+
+
+
+
+
+
+
+
 
 
 
