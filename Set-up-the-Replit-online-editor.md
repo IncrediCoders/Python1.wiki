@@ -11,17 +11,20 @@ The forked replit includes the Pygame template (with all the library modules loa
 
 ## How to run the games
 
-**** To do this next *****
-## Run a level file
+If you're a Windows user, we have the EXE files ready for you to download and run at [link to the Run the games page]. 
 
-Navigate to the level you would like to run and find the file ending with Solution.py (e.g. ClassroomQuiz_Solution.py for Level 3).
+**If you're using Mac or Linux**, you can run the games from Replit (or if you're a Windows user who wants to use Replit instead of Visual Studio Code or don't want to download the EXE files).
 
-Click on the Shell tab on the top of the screen and navigate to the folder that you just found your solution file in. To navigate to the folder of the level, type "cd (levelnumber)" without the parentheses. We're running level 3 in this example.
-It should look like:
+In Replit, navigate to the level you would like to run, and find the file ending with "**_Solution.py**" (for example, **ClassroomQuiz_Solution.py** for Level 3).
+
+[Image of the folders and the solution file highlighted or pointed to with an arrow.]
+
+Click the **Shell** tab on the top of the screen, and then navigate to the folder that your solution file is in. To navigate to the folder of the level, type "cd (Level#)" without the parentheses. (For example, type **`cd Level3`** in the Shell.) We're running level 3 in this example.
+It should look like this:
 
 ![image](https://github.com/user-attachments/assets/7ee91447-ef11-4604-b3d2-6a8441985379)
 
-Press enter and you should now see:
+Press Enter, and you should now see that the Shell directory changes to Level 3:
 
 ![image](https://github.com/user-attachments/assets/c49df15e-7dc8-4ebd-b73a-feff21c3941d)
 
