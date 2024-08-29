@@ -30,7 +30,7 @@ You are now operating in the Level 3 folder! To run the file, type:
 ![image](https://github.com/user-attachments/assets/01c8f147-6ebb-466c-96d7-6ec9a5a9467b)
 
 Press enter and you should see the game running in the output tab. If you do not see an output tab next to your Shell tab, you can create an output tab
-by pressing the "+" symbol and selecting the Output tab in the list. It is also possible that the Output tab does not load when you run the game, make sure to press the refresh connection button OR close the Output tab and reopen.
+by pressing the "+" symbol and selecting the Output tab in the list. It is also possible that the Output tab does not load when you run the game, make sure to press the refresh connection button OR close the Output tab and reopen, then rerun the command above.
 
 ![image](https://github.com/user-attachments/assets/bb683364-448c-4741-879e-2d0976760c84)
 
