@@ -19,7 +19,8 @@ In Replit, navigate to the level you would like to run, and find the file ending
 
 [Image of the folders and the solution file highlighted or pointed to with an arrow.]
 
-Click the **Shell** tab on the top of the screen, and then navigate to the folder that your solution file is in. To navigate to the folder of the level, type "cd (Level#)" without the parentheses. (For example, type **`cd Level3`** in the Shell.) We're running level 3 in this example.
+Click the **Shell** tab on the top of the screen, and then navigate to the folder that your solution file is in. To navigate to the folder of the level, type "cd (Level#)" without the parentheses. (For example, type **`cd Level3`** in the Shell.) The commands are case sensitive, so "_`cd`_" is lowercase "_`Level3`_" is uppercase with no space in "_`Level3`_". We're running level 3 in this example.
+
 It should look like this:
 
 ![image](https://github.com/user-attachments/assets/7ee91447-ef11-4604-b3d2-6a8441985379)
@@ -28,11 +29,13 @@ Press Enter, and you should now see that the Shell directory changes to Level 3:
 
 ![image](https://github.com/user-attachments/assets/c49df15e-7dc8-4ebd-b73a-feff21c3941d)
 
-You are now operating in the Level 3 folder! To run the file, type:
+You are now operating in the Level 3 folder! To run the file, type **python ClassroomQuiz_Solution.py** in the Shell. It's also case sensitive, so make sure the capitalization is accurate.
+
+It looks like this:
 
 ![image](https://github.com/user-attachments/assets/01c8f147-6ebb-466c-96d7-6ec9a5a9467b)
 
-Press enter and you should see the game running in the output tab. If you do not see an output tab next to your Shell tab, you can create an output tab
+Press Enter, and you should see the game running in the output tab. If you do not see an output tab next to your Shell tab, you can create an output tab
 by pressing the "+" symbol and selecting the Output tab in the list. It is also possible that the Output tab does not load when you run the game, make sure to press the refresh connection button OR close the Output tab and reopen, then rerun the command above.
 
 ![image](https://github.com/user-attachments/assets/bb683364-448c-4741-879e-2d0976760c84)
