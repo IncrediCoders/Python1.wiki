@@ -23,7 +23,7 @@ It should look like:
 
 Press enter and you should now see:
 
-![image](https://github.com/user-attachments/assets/bc7faa0c-dd00-450b-8cea-71976bc2784d)
+![image](https://github.com/user-attachments/assets/c49df15e-7dc8-4ebd-b73a-feff21c3941d)
 
 You are now operating in the Level 3 folder! To run the file, type:
 
