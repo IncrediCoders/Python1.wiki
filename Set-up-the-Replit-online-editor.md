@@ -12,6 +12,17 @@ The forked replit includes the Pygame template (with all the library modules loa
 ## How to run the games
 
 **** To do this next *****
+## Run a level file
+
+Navigate to the level you would like to run and find the file ending with Solution.py (e.g. ClassroomQuiz_Solution.py for Level 3).
+
+Click on the Shell tab on the top of the screen and navigate to the folder that you just found your solution file in. To navigate to the folder of the level, type "cd (levelnumber)" without the parentheses. It should look like:
+![image](https://github.com/user-attachments/assets/7ee91447-ef11-4604-b3d2-6a8441985379)
+
+
+
+
+
 
 Scroll down until you see the GitHub repos title and click the **Connect GitHub** button. This will take you to the Install & Authorize page, where you agree to their terms.
 
