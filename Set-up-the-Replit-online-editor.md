@@ -16,10 +16,23 @@ The forked replit includes the Pygame template (with all the library modules loa
 
 Navigate to the level you would like to run and find the file ending with Solution.py (e.g. ClassroomQuiz_Solution.py for Level 3).
 
-Click on the Shell tab on the top of the screen and navigate to the folder that you just found your solution file in. To navigate to the folder of the level, type "cd (levelnumber)" without the parentheses. It should look like:
+Click on the Shell tab on the top of the screen and navigate to the folder that you just found your solution file in. To navigate to the folder of the level, type "cd (levelnumber)" without the parentheses. We're running level 3 in this example.
+It should look like:
+
 ![image](https://github.com/user-attachments/assets/7ee91447-ef11-4604-b3d2-6a8441985379)
 
+Press enter and you should now see:
 
+![image](https://github.com/user-attachments/assets/c2b83690-1473-4469-bc12-ee6734155b0d)
+
+You are now operating in the Level 3 folder! To run the file, type:
+
+![image](https://github.com/user-attachments/assets/01c8f147-6ebb-466c-96d7-6ec9a5a9467b)
+
+Press enter and you should see the game running in the output tab. If you do not see an output tab next to your Shell tab, you can create an output tab
+by pressing the "+" symbol and selecting the Output tab in the list. It is also possible that the Output tab does not load when you run the game, make sure to press the refresh connection button OR close the Output tab and reopen.
+
+Congratulations! You should be able to run the game now!
 
 
 
