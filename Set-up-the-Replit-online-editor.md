@@ -29,30 +29,21 @@ Press Enter, and you should now see that the Shell directory changes to Level 3:
 
 ![image](https://github.com/user-attachments/assets/c49df15e-7dc8-4ebd-b73a-feff21c3941d)
 
-You are now operating in the Level 3 folder! To run the file, type **python ClassroomQuiz_Solution.py** in the Shell. It's also case sensitive, so make sure the capitalization is accurate.
+You are now operating in the Level 3 folder! To run the file, type **`python ClassroomQuiz_Solution.py`** in the Shell. It's also case sensitive, so make sure the capitalization is accurate.
 
 It looks like this:
 
 ![image](https://github.com/user-attachments/assets/01c8f147-6ebb-466c-96d7-6ec9a5a9467b)
 
-Press Enter, and you should see the game running in the output tab. If you do not see an output tab next to your Shell tab, you can create an output tab
-by pressing the "+" symbol and selecting the Output tab in the list. It is also possible that the Output tab does not load when you run the game, make sure to press the refresh connection button OR close the Output tab and reopen, then rerun the command above.
+Press Enter, and you should see the game running in the Output tab. If you do not see the Output tab next to your Shell tab, you can create an output tab by clicking the "**+**" symbol and selecting the **Output** tab in the list. It is also possible that the Output tab might not load when you run the game. If this is the case, press the **Refresh Connection** button, refresh the page in your browser, OR close the Output tab and reopen it, and then rerun the command above.
+
+Here's an example of what the game looks like when you run it:
 
 ![image](https://github.com/user-attachments/assets/bb683364-448c-4741-879e-2d0976760c84)
 
-
 Congratulations! You should be able to run the game now!
 
-
-
-
-
-
-
-
-
-
-
+============ I think we can delete below this marker?
 
 Scroll down until you see the GitHub repos title and click the **Connect GitHub** button. This will take you to the Install & Authorize page, where you agree to their terms.
 
@@ -67,6 +58,8 @@ To run a level's file, go to the .replit file and replace the file path in the q
 Then click the Run button at the top of the page. The program will start. The game visuals will appear on the right-hand side of the code.
 
 ![replit repo page](https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Installation/Downloading_Files/replit.jpg)
+
+================= I think we can delete above this marker?
 
 ## Navigate the folders
 
