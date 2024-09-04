@@ -78,7 +78,7 @@ else:
     display_codala(incorrect_a, "incorrect_text") 
 ```
 
-Next you'll see this comment on Line 41: _`#TODO: Copy the code here for the second answer`_. To keep it simple, you're just going to copy the code!
+Next you'll see this comment on Line 41: _`#TODO: Copy the code here for the second answer`_. To keep it simple, you're just going to copy the code on the next few lines, under this comment!
 
 **Copy in this code for Line 42**, which checks if the player clicks the second answer:
 
@@ -86,7 +86,7 @@ Next you'll see this comment on Line 41: _`#TODO: Copy the code here for the sec
 if answer_2_rect.collidepoint(mouse_position):
 ```
 
-Make sure your code is indented to the right of Line 33, which is at the same level as Line 34.
+Make sure your code is indented to the right of Line 33, so your indentation level should be at the same level as Line 34.
 
 **Copy in this code for Line 43**, which checks if answer 2 is the correct answer:
 
@@ -94,7 +94,7 @@ Make sure your code is indented to the right of Line 33, which is at the same le
 if ANSWER_CHOICES[1] == answer: 
 ```
 
-Note that answer 2 is stored in the #1 position in the _`ANSWER_CHOICES[]`_ list, because the first answer is stored in the #0 position in the list (which is also called an _array_). Make sure your code is indented to the right of Line 42, which is at the same level as Line 35.
+Note that answer 2 is stored in the #1 index position in the _`ANSWER_CHOICES[]`_ list, because the first answer is stored in the #0 position in the list (which is also called an _array_). Make sure your code is indented to the right of Line 42, which means it should be at the same level as Line 35.
 
 **Copy in this code for Line 44**, which displays Mrs. Codala and the corresponding text if the answer is correct:
 
@@ -102,7 +102,7 @@ Note that answer 2 is stored in the #1 position in the _`ANSWER_CHOICES[]`_ list
 display_codala(correct_b, "correct_text")
 ```
 
-Make sure your code is indented to the right of Line 43, which is at the same level as Line 39.
+Make sure your code is indented to the right of Line 43, which means it should be at the same level as Line 39.
 
 **Copy in this code for Line 45**, which runs if the second answer is incorrect:
 
@@ -112,7 +112,7 @@ else:
 
 Make sure your code is indented at the same level as Line 43.
 
-**Copy in this code for Line 46**, which displays Mrs. Codala and the corresponding text if the answer is incorrect:
+**Copy in this code for Line 46**, which displays Mrs. Codala and the corresponding text, if the answer is incorrect:
 
 ```python
 display_codala(incorrect_b, "incorrect_text")
@@ -124,7 +124,7 @@ Next, you'll see the comment on Line 48: _`#TODO: Write the code here for the th
 
 On Line 49, make sure you're indented at the same level as Line 42. **Type out each part of the code**:
 1. **Type** _`if`_ at the beginning of the line. 
-2. **Add a space** and then **type in** the _`answer_3_rect.collidepoint()`_ function. This Pygame function retrieves the position on the screen where the player clicks the mouse.
+2. **Add a space**, and then **type in** the _`answer_3_rect.collidepoint()`_ function. This Pygame function retrieves the position on the screen where the player clicks the mouse.
 3. **Type** _`mouse_position`_ into the parentheses. Don't include any spaces before or after the variable. This _`mouse_position`_ variable contains the information about where the player clicked.
 4. **Add a colon** (_`:`_) at the end of the line. This symbol tells Python that we have an indented block of code that corresponds to the _`if`_ statement.
 
@@ -136,10 +136,10 @@ if answer_3_rect.collidepoint(mouse_position):
 
 Make sure your code is indented at the same level as Line 42.
 
-On Line 50, make sure you're indented at the same level as Lines 43 and 45. **Type out each part of the code**:
+On Line 50, make sure you indent to the right of Line 49, so you should now be indented at the same level as Lines 43 and 45. **Type out each part of the code**:
 1. **Type** _`if`_ at the beginning of the line. 
-2. **Add a space** and then **type in** the _`ANSWER_CHOICES[]`_ list. This list or array contains the information for the three answers of the current question. The _`0`_ place in the list is for answer #1. The _`1`_ place in the list is for answer #2. And the _`2`_ place in the list is for answer #3.
-3. **Type** _`2`_ into the brackets. Don't include any spaces before or after the number. The number _`2`_ tells Python that we're checking the third answer in the list.
+2. **Add a space** and then **type in** the _`ANSWER_CHOICES[]`_ list. This list or array contains the information for the three answers of the current question. The _`0`_ index position in the list is for answer #1. The _`1`_ position in the list is for answer #2. And the _`2`_ position in the list is for answer #3.
+3. **Type** _`2`_ into the brackets of the _`ANSWER_CHOICES[]`_ list. Don't include any spaces before or after the number. The number _`2`_ tells Python that we're checking the third answer in the list.
 4. **Add a space**, and then **type in the "is equal to" comparison operator** (_`==`_). We call it a comparison operator because the operator symbol checks whether the two values are the same (the value in the list and the variable after it).
 5. **Add a space**, and then **type in the** _`answer`_ variable. This variable contains the correct answer. So, if the correct answer is the same as the third answer choice (which the player clicked, based on Line 49), then Python will run the code on Line 51.
 6. **Add a colon** (_`:`_) at the end of the line. This symbol tells Python that we have an indented block of code that corresponds to the _`if`_ statement. In this case, it's just Line 51.
@@ -147,6 +147,7 @@ On Line 50, make sure you're indented at the same level as Lines 43 and 45. **Ty
 Once you're done, Line 50 should look almost the same as Line 43. Instead of the number _`1`_ in the _`ANSWER_CHOICES[]`_ list, Line 50 should show the number _`2`_.
 
 
+We still need to write Lines 51-53.
 
 
 
