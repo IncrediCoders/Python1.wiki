@@ -146,10 +146,15 @@ On Line 50, make sure you indent to the right of Line 49, so you should now be i
 
 Once you're done, Line 50 should look almost the same as Line 43. Instead of the number _`1`_ in the _`ANSWER_CHOICES[]`_ list, Line 50 should show the number _`2`_.
 
+Next, is Line 51. This is the exact same as Line 36! It's also indented at the same level as Lines 46, 44, 39, and 36. If you're wondering why Line 36 (for answer #1 being correct) uses the _`correct_a`_ variable, Line 44 (for answer #2 being correct) uses the _`correct_b`_ variable, and then Line 51 uses the _`correct_a`_ variable again, it's because the variables are alternating between two different images of Mrs. Codala that we display to the user. 
 
-We still need to write Lines 51-53.
+Line 52 is the else statement again. You should be indented at the same level as Lines 50, 45, and 43. Don't forget to include the colon at the end of the line! This line should look the exact same as Line 45.
 
+The last line that you're going to write is Line 53. This is the exact same as Line 39! It's also indented at the same level as Lines 51, 46, 44, and 39. Note that you don't have to include the comment after the code, which we wrote on Line 39.
 
+That's it! Run the code, because you just completed the game!
+
+Is it still not working? Then you can get more help...
 
 # 4. The Final Code
 
