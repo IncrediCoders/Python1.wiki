@@ -112,7 +112,7 @@ On Line 54, _`display_codala(incorrect_a, "incorrect_text")`_, since this was th
 
 Now we're going to tackle the parts where you wrote your own code!
 
-First, let's go all the way back to Line 19. If you haven't yet, remove the _`#`_ hashtag so that the line runs. Without the _`#`_ symbol at the front of the line, the line should now look like this:
+First, let's go all the way back to Line 19. If you haven't yet, **remove the** _`#`_ hashtag so that the line runs. Without the _`#`_ symbol at the front of the line, the line should now look like this:
 
 ```python
 score = 0 #Records the correct answering
