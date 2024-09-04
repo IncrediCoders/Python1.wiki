@@ -38,7 +38,7 @@ Here are the instructions on how to play the Level 3 game: [Level 3 Instructions
 3. **`Trivia.txt`**: This is the file that contains multiple sets of questions and their three answer choices. Every four lines contain a question, its correct answer, and two wrong answers.
 4. **List**: This is a Python data structure that stores a collection of values, like numbers, words or variables. For example, the `TRIVIA` list below is storing the text (strings).
 5. **`TRIVIA` list**: This is the list we create for storing the questions and answers from the `Trivia.txt` file, line by line.
-6. **`TRIVIA[0]`**: This is how we get the first value from the `TRIVIA` list. `0` is an index, and the index of every list starts from number 0.
+6. **`TRIVIA[0]`**: This is how we get the first value from the `TRIVIA` list. `0` is an index number, and the index of every list starts from number 0.
 7. **`wrong_choice_1`**: This is the variable for the first wrong answer choice of the current question.
 8. **`wrong_choice_2`**: This is the variable for the second wrong answer choice of the current question.
 9. **`question = TRIVIA[0]`**: This is an assignment that copies the first value from the `TRIVIA` list to the variable for the current question.
