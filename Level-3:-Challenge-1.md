@@ -12,35 +12,41 @@ To find the Level 3 Challenge 1 code template, open the **Level 3** folder, the 
 
 # Explaining the Code
 
-On Line 1, _`from init import *`_ initializes the program (init). This includes code that sets up the file path for the images and text file, gets the fonts ready for this game, sets the window size, and loads the images. This statement allows you to use all the information in that file, for the rest of your program.
+On Line 1, _`from init import *`_ initializes the program by running the **init.py** file. This file includes code that sets up the file path for the images and text file, gets the fonts ready for this game, sets the window size, and loads the images. This statement allows you to use all the information in that file, for the rest of your program.
 
-On Line 3, you'll see the comment, _`#We pull each line of text from the file into a list`_. As usual, comments don't do anything when you run the code (they just tell you information when you're looking at your files). This comment tells you what you will be doing for the next line (for Line 4). In this case, you will put the text from the file into a list.
+On Line 3, you'll see the comment, _`#We pull each line of text from the file into a list`_. As usual, comments don't do anything when you run the code (they just tell you information when you're looking at your files, so that you can remember what code does or explain what it does to someone else who is looking at the file). This comment tells you what you will be doing for the next line (for Line 4). In this case, you'll pull the text out of a file and put it into a list.
 
-On Line 4, the code _`TRIVIA = read_file('Assets/Trivia.txt')`_ takes the trivia text from the file and puts it in the "TRIVIA" list variable.
+On Line 4, the code _`TRIVIA = read_file('Assets/Trivia.txt')`_ takes the trivia text from the file and puts it in the _`TRIVIA`_ list.
 
-On Line 6, you'll see the comment, _`#We now have a list of variables that holds our current question, correct answer, and the two wrong choices, in that order`_. This comment continues onto another comment on Line 7.
+On Line 6, you'll see the comment, _`#We now have a list that holds our current question, correct answer, and the two wrong choices, in that order`_. This comment is explaining what Line 4 just did.
 
-On Line 7, we have the comment, _`#We use these variables to display text on the screen`_. and including the information from Line 6, saying that you will create a list variable that has the text from the file for the current question, the correct answer (Line 9), and the two wrong choices (Lines 10-11). It has to be in that order.
+On Line 7, we also have another comment, _`#We use these variables to display text on the screen`_. 
 
-On Line 8 (_`question = TRIVIA[0]`_), you create the _`question`_ variable for the first quiz question. You're going to update the _`question`_ variable, each time that you ask a different trivia question. The code on Line 8 assigns the _`0`_ spot/index in the _`TRIVIA`_ list, to the question _`variable`_. Back on Line 4, you assigned every line from the **Trivia.txt** file into the `TRIVIA` list, where each line from the TXT file is assigned to a different index number (such as _`TRIVIA[0]`_ and _`TRIVIA[1]`_). This means that the first line in the text file gets placed into the _`TRIVIA[0]`_ index.
+On Line 8, _`question = TRIVIA[0]`_ creates the _`question`_ variable for the first quiz question. This game updates the _`question`_ variable each time that it asks a different trivia question. The code on Line 8 assigns the question text in the _`0`_ index position of the _`TRIVIA`_ list, to the _`question`_ variable. 
 
-On Line 9 (_`answer = TRIVIA[1]`_), you create the ``answer`` variable and assign it the _`TRIVIA[1]`_ index in the _`TRIVIA`_ list. The second line of text from the **Trivia.txt** file, was assigned to the number _`1`_ spot/index in the _`TRIVIA`_ list. It's the correct answer to the first question.
+Remember, back on Line 4, you assigned every line from the **Trivia.txt** file into the _`TRIVIA`_ list, where each line from the TXT file is assigned to a different index number (such as _`TRIVIA[0]`_ and _`TRIVIA[1]`_). This means that the first line in the text file gets placed into the _`TRIVIA[0]`_ index position.
 
-On Line 10 (_`wrong_choice_1 = TRIVIA[2]`_), you create the _`wrong_choice_1`_ variable. The _`TRIVIA[2]`_ index is assigned to the _`wrong_choice_1`_ variable. That's the third line of text from the **Trivia.txt** file. It's the first incorrect answer.
+On Line 9, _`answer = TRIVIA[1]`_ creates the _`answer`_ variable and assigns text from the _`TRIVIA[1]`_ index position into the _`answer`_ variable. 
 
-On Line 11, the code _`wrong_choice_2 = TRIVIA[3]`_ creates a variable for the second wrong choice (_`wrong_choice_2`_). The _`TRIVIA[3]`_ index is assigned to this variable. That's the fourth line of text from the **Trivia.txt** file. It's the second incorrect answer. There is no code on Line 12 (just a space to divide the sections).
+Note that the second line of text from the **Trivia.txt** file was assigned to the number _`1`_ index position in the _`TRIVIA`_ list. It's the correct answer to the first question.
 
-On Line 13, _`ANSWER_CHOICES = [answer, wrong_choice_1, wrong_choice_2]`_, you are creating a new variable called "ANSWER_CHOICES" where the first place in this list is the correct answer, the second place is the first wrong choice, and the third place is the second wrong choice, all from the variables you created on Lines 9-11.
+On Line 10, _`wrong_choice_1 = TRIVIA[2]`_ creates the _`wrong_choice_1`_ variable. The text from the _`TRIVIA[2]`_ index position is assigned to the _`wrong_choice_1`_ variable. That's the third line of text from the **Trivia.txt** file and the first incorrect answer.
 
-On Line 14, _`randomize_answers(ANSWER_CHOICES) #Shuffles the first set of answer choices`_, this randomizes where the answer, and the wrong choices are when displayed making it unknown to the user where the correct answer is.
+On Line 11, the code _`wrong_choice_2 = TRIVIA[3]`_ creates a variable for the second wrong choice (_`wrong_choice_2`_). The text from the _`TRIVIA[3]`_ index position is assigned to this _`wrong_choice_2`_ variable. That's the fourth line of text from the **Trivia.txt** file and the second incorrect answer. 
 
-On Line 16, _`line_number = 0`_, this creates a new variable "line_number" and sets it to ), which is the starting place for later when you go through each of the different lines.
+There is no code on Line 12 (just a space to divide the sections).
 
-On Line 17, _`number_of_questions = 12`_, this creates a new variable "number_of_questions" which is the amount of questions that there are going to be, in this case, the number of questions is set to 12.
+On Line 13, _`ANSWER_CHOICES = [answer, wrong_choice_1, wrong_choice_2]`_ creates a new list called _`ANSWER_CHOICES`_, using the variables that we just made on Lines 9-11. The first place in this _`ANSWER_CHOICES`_ list is the correct answer, the second place is the first wrong choice, and the third place is the second wrong choice.
 
-On Line 18, _`#TODO: Uncomment this line to add the variable of score`_, you want to uncomment this line and add the "score" variable. Look back at Line 17 and the key parts to making a variable (variable name and what it set to)
+On Line 14, you'll see the code, _`randomize_answers(ANSWER_CHOICES) #Shuffles the first set of answer choices`_. This randomizes where the answer and the wrong choices are when displaying the three choices to the user. This way, the user doesn't know where the correct answer is, and each time you play the game, the answers might be in a different order, so you can't memorize which position the correct answer was in, and also this way, the correct answer isn't always in the same position (such as at the top).
 
-On Line 19, _`#score = 0 #Records the correct answering`_, in continuation of Line 18, you want to set the score variable to 0.
+On Line 16, _`line_number = 0`_ creates the new variable _`line_number`_ and sets it to _`0`_. This variable is used to count the line number that the code is currently processing in the **Trivia.txt** file. The variable is used to know when you complete the trivia questions and then ends the game.
+
+On Line 17, _`number_of_questions = 12`_ creates a new variable _`number_of_questions`_, which is the amount of questions that there are going to be in the game. In this case, the number of questions is set to 12.
+
+On Line 18, you'll see the code comment, _`#TODO: Uncomment this line to add the variable of score`_. You'll uncomment the next line, Line 19, to add the "score" variable.
+
+On Line 19, you'll see the code, _`#score = 0 #Records the correct answering`_. As the comment on Line 18 mentioned, make sure you remove the # hashtag at the front/left of the line. This allows the code to run. This line creates the _`score`_ variable and sets it to _`0`_.
 
 On Line 21, _`display_intro_screen() #Displays the intro screen`_, the first part does what the second part (a comment) describes which is to display the intro screen which is the screen before the questions.
 
@@ -103,6 +109,16 @@ On Line 53, _`else:`_, implies that the answer choice selected was incorrect, an
 On Line 54, _`display_codala(incorrect_a, "incorrect_text")`_, since this was the incorrect answer choice, Codala will be displayed with her text bubble saying that the player got the incorrect answer.
 
 # Write Your Own Code
+
+Now we're going to tackle the parts where you wrote your own code!
+
+First, let's go all the way back to Line 19. If you haven't yet, remove the _`#`_ hashtag so that the line runs. Without the _`#`_ symbol at the front of the line, the line should now look like this:
+
+```python
+score = 0 #Records the correct answering
+```
+
+That line creates the variable _`score`_ and assigns _`0`_ to it. It will later increment by one (the number one is added to it) each time the player gets an answer right!
 
 On Line 56, _`#TODO: Check if it's the last question and display end screen with scores`_, instructs you to write the code for the case that the last answer from the top is the correct answer. 
 
