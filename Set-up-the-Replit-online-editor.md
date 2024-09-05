@@ -43,24 +43,6 @@ Here's an example of what the game looks like when you run it:
 
 Congratulations! You should be able to run the game now!
 
-============ I think we can delete below this marker?
-
-Scroll down until you see the GitHub repos title and click the **Connect GitHub** button. This will take you to the Install & Authorize page, where you agree to their terms.
-
-Once you're connected to GitHub, click on the **'My repls'** option in the left-hand sidebar. On this new page click the **New Repl** button. A pop-up will appear with an **Import from GitHub** button in the top right hand corner. Click this and paste `https://github.com/CodaKids/Python1` into the URL section, and then click **Import from GitHub**.
-
-## Run a level file
-
-To run a level's file, go to the .replit file and replace the file path in the quotes with the path to the file you want to run. For example, if you wanted to run Level 1 you would write: `run = "python3 Level1/TurtleMap.py"`
-
-**NOTE**: You need to use this "run" command because we have multiple files in our folder. This helps Replit know which file to run.
-
-Then click the Run button at the top of the page. The program will start. The game visuals will appear on the right-hand side of the code.
-
-![replit repo page](https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Installation/Downloading_Files/replit.jpg)
-
-================= I think we can delete above this marker?
-
 ## Navigate the folders
 
 Replit makes it very easy to move between folders. You'll find the GitHub repo's folder structure on the left pane of the Replit interface.
