@@ -53,6 +53,6 @@ After you're completely done with Level 1 (did you do the challenges?), then it'
 
 * [Level 2: Class Introductions: All Online Resources](https://github.com/CodaKids/Python1/wiki/Level-2:-Class-Introductions:-All-Online-Resources)
 
-I hope this quiz wasn't too challenging. I'm glad you learned about Turtle Graphics! That's my favorite subject!!
+I hope this quiz wasn't too challenging. I'm glad you learned about Turtle Graphics! That's my favorite subject!! The answers to the quiz are in the main Solutions folder in this GitHub repo.
 
 -- Grafika Turtle  
