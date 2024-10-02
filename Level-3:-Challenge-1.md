@@ -48,25 +48,25 @@ On Line 18, you'll see the code comment, _`#TODO: Uncomment this line to add the
 
 On Line 19, you'll see the code, _`#score = 0 #Records the correct answering`_. As the comment on Line 18 mentioned, make sure you remove the # hashtag at the front/left of the line. This allows the code to run. This line creates the _`score`_ variable and sets it to _`0`_.
 
-On Line 21, _`display_intro_screen() #Displays the intro screen`_, the first part does what the second part (a comment) describes which is to display the intro screen which is the screen before the questions.
+On Line 21, you'll see _`display_intro_screen() #Displays the intro screen`_. This is a function that opens the introduction screen at the beginning of the game. This screen just says, "Welcome to the Trivia Game!" This is to let the player know a little bit of context about the game. Under that, it says, "Click here to start." It's often valuable to have this kind of introduction screen so that the player can prepare themselves before starting the game. They know that the game starts as soon they click the text to start the game. (It would suprise the player if the game started right away.) The code comment (_`#Displays the intro screen`_) describes what the code does. Comments like these are helpful for when someone else sees your code, and it might not be as obvious to them what your code does.
 
-On Line 23, _`running = True`_, this creates a new variable, "running", setting it to "True" which means that the program is running.
+On Line 23, _`running = True`_ creates the new _`running`_ variable and sets the variable to the _`True`_ value. This sets up the _`running`_ variable for the _`while`_ loop on Line 26, so that the game will run as long as the variable _`running`_ is set to _`True`_. When it's time for the game to stop running, you will just set the variable to _`False`_ instead, which we do on Line 31, and later you'll also do this on Line 73.
 
-On Line 25, _`#This displays the question screen until the last question or until the player closes the window`_, this is a commented line that will not run in the code but tells you what will happen in the next lines of code which is displaying the question screen until the last question or the player closes the window.
+On Line 25, you'll see the comment, _`#This displays the question screen until the last question or until the player closes the window`_. This is a commented line that will not run in the code, but it tells you that the next lines of code (in the _`while`_ statement that starts on Line 26) will show you the question screen. This is the screen that displays each question and the possible answers. After the player gets the question right or wrong, then an image of Mrs. Codala appears over the screen. So the player stays on this screen througout the entire game. The player stays on the question screen until the last question or until the player closes the window.
 
-On Line 26, _`while running:`_, starts the while loop, and looking back to Line 23, which sets the variable "running" to true, this line means that the following code will run as long as running is true.
+On Line 26, _`while running:`_ starts the _`while`_ loop. The code in this _`while`_ loop (Lines 27-78) will keep running as long as the _`running`_ variable is still set to the _`True`_ value, which the code sets up back on Line 23. As long as the value is _`True`_, once Line 78 runs, then the code starts again on Line 27 and runs again.
 
-On Line 27, _`display_question(question, ANSWER_CHOICES) #Displays the new question and the three answer choices`_, as the comment describes, displays the new question and the three answer choices which is the starting screen for this game.
+On Line 27, you'll find the code _`display_question(question, ANSWER_CHOICES) #Displays the new question and the three answer choices`_. As the comment describes, this function displays the new question and the three answer choices, which it pulls from the _`question`_ variable and the _`ANSWER_CHOICES[]`_ list.
 
-On Line 28, _`EVENTS = pygame.event.get()`_, sets the variable "EVENTS" to the list that came from pygame.
+On Line 28, _`EVENTS = pygame.event.get()`_ creates the _`EVENTS`_ list and sets the list to the values that come from the _`pygame.event.get()`_ function. These events are mouse clicks that come from the player, either on the window's **close** button or on one of the answers.
 
-On Line 29, _`for event in EVENTS:`_, is a nested "for loop" which means it is a "for" loop within another loop, in this case within a "while" loop. The following code will run until there are no more events in the list "EVENTS".
+On Line 29, _`for event in EVENTS:`_ is a nested loop, which means it is a loop within another loop. In this case, it's nested within the _`while`_ loop that starts on Line 26. The following code (Lines 30-78) will run until there are no more events in the _`EVENTS`_ list.
 
-On Line 30, _`if event.type == pygame.QUIT: #If the player clicks the Close button, it exits the game`_, is a nested "if" loop which means it is an "if loop" within another loop which similar to Line 29, it is within the "while" loop. This checks to see if the "type" of command in this list is "pygame.QUIT", if it is, then the program will quit out.
+On Line 30, you'll see _`if event.type == pygame.QUIT: #If the player clicks the Close button, it exits the game`_. This is an _`if`_ statement that checks to see if the player clicked the **close** button or not. If the player clicks the **close** button on the window, then it is recorded as a _`pygame.QUIT`_ event. The program will then run the next line.
 
-On Line 31, _`running = False`_, sets the variable "running" to False, originally it had been set to True.
+On Line 31, _`running = False`_ sets the variable _`running`_ to _`False`_, which exits the _`while`_ loop and closes the program.
 
-On Line 32, _`mouse_position = pygame.mouse.get_pos()`_, sets the variable "mouse_position" to a function on pygame which tracks where your mouse is on the screen.
+On Line 32, _`mouse_position = pygame.mouse.get_pos()`_ sets the variable _`mouse_position`_ to the coordinates of where your mouse is on the screen. This value is set by the _`pygame.mouse.get_pos()`_ function.
 
 On Line 33, _`if event.type == pygame.MOUSEBUTTONDOWN: #If the player clicks the mouse`_, is another nested if loop which I described on Line 30, and this will be true whenever you click your mouse button down which be helpful for determining which answer is selected.
 
