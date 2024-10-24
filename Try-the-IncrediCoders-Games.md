@@ -14,6 +14,8 @@ On this page:
 
 # Download the IncrediCoders Games and Programs
 
+We recommend you open the download pages in a new window. Because the file is an EXE file, when you download it, you'll need to choose **Options > Keep** and **Show more > Keep anyway**.
+
 ## For Windows
 
 * [[Level 1: Turtle Map - download link|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIE7AQAAAAABD7COhmkiwp2dZ9DbIE00vg?e=pnDHvv]]
