@@ -6,7 +6,7 @@ _**Paul Python** added this page on March 14, 2023_
 
 <br/>
 
-Welcome to the Online Resources for our book, "IncrediCoders: Python Adventures: Paul Python's Power Posse Combats the Cryptic Creeper!"
+Welcome to the Online Resources for our book, "IncrediCoders: Python Adventures - Paul Python's Power Posse Combats the Cryptic Creeper!"
 
 I'm Paul Python! My friends and teachers are going to help guide you through this online content! If you're wondering why we made the book, and why IncrediCoders Academy exists, see [What's the Big Idea?](https://github.com/CodaKids/Python1/wiki/What's-the-Big-Idea%3F) - Why we do what we do.
 
