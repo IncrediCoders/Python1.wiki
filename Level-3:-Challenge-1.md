@@ -68,45 +68,49 @@ On Line 31, _`running = False`_ sets the variable _`running`_ to _`False`_, whic
 
 On Line 32, _`mouse_position = pygame.mouse.get_pos()`_ sets the variable _`mouse_position`_ to the coordinates of where your mouse is on the screen. This value is set by the _`pygame.mouse.get_pos()`_ function.
 
-On Line 33, _`if event.type == pygame.MOUSEBUTTONDOWN: #If the player clicks the mouse`_, is another nested if loop which I described on Line 30, and this will be true whenever you click your mouse button down which be helpful for determining which answer is selected.
+On Line 33, you'll see the code and comment, _`if event.type == pygame.MOUSEBUTTONDOWN: #If the player clicks the mouse`_. This is another nested _`if`_ loop like Line 30, and this line will run whenever the player clicks the mouse button.
 
-On Line 34, _`if answer_1_rect.collidepoint(mouse_position): #If the player clicks the 1st answer on the top`_, is another nested if loop which checks to see if the answer selected was the first answer on the top, if so it will run the code below it that is indented.
+On Line 34, you'll see the comment, _`# Check to see if player has clicked on one of the possible answers`_. This comment describes what the next line, Line 35, is about to do.
 
-On Line 35, _` if ANSWER_CHOICES[0] == answer: #If it's the correct answer`_, is telling you that if the answer that you chose is correct, it will run the code below it that is indented.
+On Line 35, we've got a longer _`if`_ statement: _`if answer_1_rect.collidepoint(mouse_position) or answer_2_rect.collidepoint(mouse_position) or answer_3_rect.collidepoint(mouse_position):`_ This statement is checking whether the player clicks any of the three answers. If so, then the rest of the code runs, moving on to Line 36, to check if the player clicked the first answer. If the player didn't click any of the three possible answers, then the game is essentially waiting for the player to click the mouse again (see Line 33), to progress the game forward. 
 
-On Line 36, _`#TODO: Uncomment this line to add 1 score`_, is a comment that instructs you to uncomment the "#score += 1" part on the next line.
+On Line 36, you'll see the code, _`if answer_1_rect.collidepoint(mouse_position): #If the player clicks the 1st answer on the top`_. This is another nested _`if`_ loop that checks to see if the answer selected was the first answer on the top. If so, the program then runs the indented code below Line 36, which is Lines 37-42. It's going to check whether the answer is correct or not.
 
-On Line 37, _`#score += 1 #The player gets one score`_, uncomment the part "#score += 1" and it will give the player one score or one point.
+On Line 37, you'll see the code _` if ANSWER_CHOICES[0] == answer: #If it's the correct answer`_. This is checking if the answer variable (with the correct answer in it) is equal to the _`0`_ placement in the _`ANSWER_CHOICES[]`_ list. If so, the answer is correct! The program then runs the indented code below it, which is Lines 38-40.
 
-On Line 38, _`display_codala(correct_a, "correct_text") #Displays codala and text for correct answer`_, this will display Codala with her text bubble saying that you got the correct answer.
+On Line 38, you'll find the comment, _`#TODO: Uncomment this line to add 1 score`_. This is a comment that doesn't run in the program. It is helping show that you'll need to uncomment (remove the hashtag) of the next line of code, in order to run it.
 
-On Line 39, _`else: #If it's an incorrect answer`_, the only part that is code is "else:" which implies that the answer first selected was incorrect.
+On Line 39, uncomment _`#score += 1 #The player gets one score`_, by deleting the first hashtag, at the beginning of the line of code. The program will then run the code (_`score += 1`_), which will add one point to the player's score.
 
-On Line 40, _` display_codala(incorrect_a, "incorrect_text") #Display codala and text for incorrect answer`_, if the answer is incorrect, Codala will be displayed with a text bubble saying that you got the incorrect answer.
+On Line 40, _`display_codala(correct_a, "correct_text") #Displays codala and text for correct answer`_, this will display Codala with her text bubble saying that you got the correct answer.
 
-On Line 41, _`if answer_2_rect.collidepoint(mouse_position): #If the player clicks the 2nd answer`_, similar to Line 34, the program will read if the player selected the second answer from the top.
+On Line 41, _`else: #If it's an incorrect answer`_, the only part that is code is "else:" which implies that the answer first selected was incorrect.
 
-On Line 42, _` if ANSWER_CHOICES[1] == answer:`_, means that if that selection from Line 41 is correct, then the following indented code will run.
+On Line 42, _` display_codala(incorrect_a, "incorrect_text") #Display codala and text for incorrect answer`_, if the answer is incorrect, Codala will be displayed with a text bubble saying that you got the incorrect answer.
 
-On Line 43, _`#TODO: Add 1 score`_, this is something for you to do! Look back to Line 37 for information on how to add one score.
+On Line 43, _`if answer_2_rect.collidepoint(mouse_position): #If the player clicks the 2nd answer`_, similar to Line 34, the program will read if the player selected the second answer from the top.
 
-On Line 45, _`display_codala(correct_b, "correct_text")`_, since this was the correct answer, Codala will be displayed with her text bubble saying that the player got the correct answer.
+On Line 44, _` if ANSWER_CHOICES[1] == answer:`_, means that if that selection from Line 41 is correct, then the following indented code will run.
 
-On Line 46, _`else:`_, implies that you got the wrong answer, and the following indented text will be run.
+On Line 45, _`#TODO: Add 1 score`_, this is something for you to do! Look back to Line 37 for information on how to add one score.
 
-On Line 47, _`display_codala(incorrect_b, "incorrect_text")`_, since this was the incorrect answer, Codala will be displayed with her text bubble saying that the player got the incorrect answer.
+On Line 47, _`display_codala(correct_b, "correct_text")`_, since this was the correct answer, Codala will be displayed with her text bubble saying that the player got the correct answer.
 
-On Line 48, _`if answer_3_rect.collidepoint(mouse_position): #If the player clicks the 3rd answer`_, checks to see if the player selected the third option from the top, and if they did, the program will run the following indented code.
+On Line 48, _`else:`_, implies that you got the wrong answer, and the following indented text will be run.
 
-On Line 49, _`if ANSWER_CHOICES[2] == answer:`_, if the answer that the player selected was correct, the following indented code will be run.
+On Line 49, _`display_codala(incorrect_b, "incorrect_text")`_, since this was the incorrect answer, Codala will be displayed with her text bubble saying that the player got the incorrect answer.
 
-On Line 50, _`#TODO: Add 1 score`_, like in Line 34, what code should you write to add one score?
+On Line 50, _`if answer_3_rect.collidepoint(mouse_position): #If the player clicks the 3rd answer`_, checks to see if the player selected the third option from the top, and if they did, the program will run the following indented code.
 
-On Line 52, _` display_codala(correct_a, "correct_text")`_, since this was the correct answer choice, Codala will be displayed with her text bubble saying that the player got the correct answer.
+On Line 51, _`if ANSWER_CHOICES[2] == answer:`_, if the answer that the player selected was correct, the following indented code will be run.
 
-On Line 53, _`else:`_, implies that the answer choice selected was incorrect, and will run the following indented code.
+On Line 52, _`#TODO: Add 1 score`_, like in Line 34, what code should you write to add one score?
 
-On Line 54, _`display_codala(incorrect_a, "incorrect_text")`_, since this was the incorrect answer choice, Codala will be displayed with her text bubble saying that the player got the incorrect answer.
+On Line 54, _` display_codala(correct_a, "correct_text")`_, since this was the correct answer choice, Codala will be displayed with her text bubble saying that the player got the correct answer.
+
+On Line 55, _`else:`_, implies that the answer choice selected was incorrect, and will run the following indented code.
+
+On Line 56, _`display_codala(incorrect_a, "incorrect_text")`_, since this was the incorrect answer choice, Codala will be displayed with her text bubble saying that the player got the incorrect answer.
 
 # Write Your Own Code
 
