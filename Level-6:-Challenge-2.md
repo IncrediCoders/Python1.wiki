@@ -1,4 +1,4 @@
-[Avatar image of Queen Cobra]
+<img src="https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Wiki%20Assets/Level_6/level6_chall-2_avatar.png" width="200"/>
 
 _**Queen Cobra** added this page on June 6, 2023_
 
