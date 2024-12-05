@@ -82,17 +82,17 @@ On Line 38, you'll find the comment, _`#TODO: Uncomment this line to add 1 score
 
 On Line 39, uncomment _`#score += 1 #The player gets one score`_, by deleting the first hashtag, at the beginning of the line of code. The program will then run the code (_`score += 1`_), which will add one point to the player's score.
 
-On Line 40, _`display_codala(correct_a, "correct_text") #Displays codala and text for correct answer`_, this will display Codala with her text bubble saying that you got the correct answer.
+On Line 40, you'll find the code, _`display_codala(correct_a, "correct_text") #Displays codala and text for correct answer`_. This line displays the image of Mrs. Codala with her text bubble saying that the player got the answer right.
 
-On Line 41, _`else: #If it's an incorrect answer`_, the only part that is code is "else:" which implies that the answer first selected was incorrect.
+On Line 41, you'll see _`else: #If it's an incorrect answer`_. The only part of this line that is code is "else:". The code indented under this line (Line 42) runs only if Line 37 isn't true. That means that Line 42 is going to run if the first answer is not correct. (Line 37 checks to see if the first answer is correct, after the player clicks on the first answer, which is what Line 36 checked for.)
 
-On Line 42, _` display_codala(incorrect_a, "incorrect_text") #Display codala and text for incorrect answer`_, if the answer is incorrect, Codala will be displayed with a text bubble saying that you got the incorrect answer.
+On Line 42, you'll see the code, _` display_codala(incorrect_a, "incorrect_text") #Display codala and text for incorrect ans,wer`_.  If the answer is incorrect, the image of Mrs. Codala will be displayed with a text bubble saying that the player got the answer wrong.
 
-On Line 43, _`if answer_2_rect.collidepoint(mouse_position): #If the player clicks the 2nd answer`_, similar to Line 34, the program will read if the player selected the second answer from the top.
+On Line 43, you'll find the code, _`if answer_2_rect.collidepoint(mouse_position): #If the player clicks the 2nd answer`_. Similar to Line 36, the program will run the next line if the player selects the second answer from the top (the middle answer).
 
-On Line 44, _` if ANSWER_CHOICES[1] == answer:`_, means that if that selection from Line 41 is correct, then the following indented code will run.
+On Line 44, see the code, _` if ANSWER_CHOICES[1] == answer:`_. If the second answer is correct, then the indented code below this line will run (Lines 45-47).
 
-On Line 45, _`#TODO: Add 1 score`_, this is something for you to do! Look back to Line 37 for information on how to add one score.
+On Line 45, you'll find the comment, _`#TODO: Add 1 score`_. This is something for you to do! You'll add the code on Line 46, which we'll cover in the next section, "Write Your Own Code." Here's an early hint for Line 46: Look back to Line 39 for an example of how to add one point to the score.
 
 On Line 47, _`display_codala(correct_b, "correct_text")`_, since this was the correct answer, Codala will be displayed with her text bubble saying that the player got the correct answer.
 
