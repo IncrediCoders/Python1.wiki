@@ -14,7 +14,7 @@ On this page:
 
 # Download the IncrediCoders Games and Programs
 
-We recommend you open the download pages in a new window. Because the file is an EXE file, when you download it, you'll need to choose **Options > Keep** and **Show more > Keep anyway**. If the download page says, "The resource cannot be found," then click the **Download** button in the upper-left corner.
+We recommend you open the download pages in a new window pr tab (right-click the link and then click "Open link in new tab"). Because the file is an EXE file, when you download it, you'll need to choose **Options > Keep** and **Show more > Keep anyway**. If the download page says, "The resource cannot be found," then click the **Download** button in the upper-left corner.
 
 ## For Windows
 
