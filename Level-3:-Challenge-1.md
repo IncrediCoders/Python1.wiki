@@ -160,11 +160,11 @@ if line_number >= (number_of_questions * 4)-4:
 
 This checks if you ran out of questions in your text file!
 
-On Line 59, you want to display the end screen, what functions have you seen that will help you do that?
+On Line 61, you want to display the end screen, what functions have you seen that will help you do that?
 
-On Line 60, write _`# Display the final score on the end screen`_ to organize what you are doing and help you to know what the next lines of code will be.
+On Line 62, you'll find the code comment, _`# Display the final score on the end screen`_. The code under this line displays your final score!
 
-On Line 61, what code should you write if your goal is to check if the score is equal to the number of questions? Think about the variables that have been used previously.
+On Line 63, what code should you write if your goal is to check if the score is equal to the number of questions? Think about the variables that have been used previously.
 
 On Line 62, from Line 61 it is implied that the player got all the questions right! What variable should you set equal to the text that displays that the player got all of their answers right.
 
