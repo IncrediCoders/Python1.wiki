@@ -84,55 +84,85 @@ On Line 39, uncomment _`#score += 1 #The player gets one score`_, by deleting th
 
 On Line 40, you'll find the code, _`display_codala(correct_a, "correct_text") #Displays codala and text for correct answer`_. This line displays the image of Mrs. Codala with her text bubble saying that the player got the answer right.
 
-On Line 41, you'll see _`else: #If it's an incorrect answer`_. The only part of this line that is code is "else:". The code indented under this line (Line 42) runs only if Line 37 isn't true. That means that Line 42 is going to run if the first answer is not correct. (Line 37 checks to see if the first answer is correct, after the player clicks on the first answer, which is what Line 36 checked for.)
+On Line 41, you'll see _`else: # If it's an incorrect answer`_. The only part of this line that is code is "else:". The code indented under this line (Line 42) runs only if Line 37 isn't true. That means that Line 42 is going to run if the first answer is not correct. (Line 37 checks to see if the first answer is correct, after the player clicks on the first answer, which is what Line 36 checked for.)
 
-On Line 42, you'll see the code, _` display_codala(incorrect_a, "incorrect_text") #Display codala and text for incorrect ans,wer`_.  If the answer is incorrect, the image of Mrs. Codala will be displayed with a text bubble saying that the player got the answer wrong.
+On Line 42, you'll see the code, _` display_codala(incorrect_a, "incorrect_text") # Display codala and text for incorrect ans,wer`_.  If the answer is incorrect, the image of Mrs. Codala will be displayed with a text bubble saying that the player got the answer wrong.
 
-On Line 43, you'll find the code, _`if answer_2_rect.collidepoint(mouse_position): #If the player clicks the 2nd answer`_. Similar to Line 36, the program will run the next line if the player selects the second answer from the top (the middle answer).
+On Line 43, you'll find the code, _`if answer_2_rect.collidepoint(mouse_position): # If the player clicks the 2nd answer`_. Similar to Line 36, the program will run the next line if the player selects the second answer from the top (the middle answer).
 
-On Line 44, see the code, _` if ANSWER_CHOICES[1] == answer:`_. If the second answer is correct, then the indented code below this line will run (Lines 45-47).
+On Line 44, _` if ANSWER_CHOICES[1] == answer:`_ checks if the second answer is correct. If it's correct, then the indented code below this line will run (Lines 45-47).
 
-On Line 45, you'll find the comment, _`#TODO: Add 1 score`_. This is something for you to do! You'll add the code on Line 46, which we'll cover in the next section, "Write Your Own Code." Here's an early hint for Line 46: Look back to Line 39 for an example of how to add one point to the score.
+On Line 45, you'll find the comment, _`#TODO: Add 1 score`_. This is something for you to do on Line 46. 
 
-On Line 47, _`display_codala(correct_b, "correct_text")`_, since this was the correct answer, Codala will be displayed with her text bubble saying that the player got the correct answer.
+**NEW CODE**: On Line 46, you are going to write your own code to add one point to your score. See the next section, "Write Your Own Code", for guidance.
 
-On Line 48, _`else:`_, implies that you got the wrong answer, and the following indented text will be run.
+On Line 47, the code _`display_codala(correct_b, "correct_text")`_ runs if the second answer is correct. The image of Mrs. Codala is then displayed with her text bubble that says that the player got the answer right.
 
-On Line 49, _`display_codala(incorrect_b, "incorrect_text")`_, since this was the incorrect answer, Codala will be displayed with her text bubble saying that the player got the incorrect answer.
+On Line 48, _`else:`_ runs if Line 44 isn't true, which means the second answer is incorrect. Then Python runs the indented code on Line 49.
 
-On Line 50, _`if answer_3_rect.collidepoint(mouse_position): #If the player clicks the 3rd answer`_, checks to see if the player selected the third option from the top, and if they did, the program will run the following indented code.
+On Line 49, _`display_codala(incorrect_b, "incorrect_text")`_ shows that the second answer was incorrect. The image of Mrs. Codala is displayed with her text bubble saying that the player got the wrong answer.
 
-On Line 51, _`if ANSWER_CHOICES[2] == answer:`_, if the answer that the player selected was correct, the following indented code will be run.
+On Line 50, you'll see _`if answer_3_rect.collidepoint(mouse_position): # If the player clicks the 3rd answer`_. This line checks to see if the player selected the third answer. If so, then program runs Lines 51-56.
 
-On Line 52, _`#TODO: Add 1 score`_, like in Line 34, what code should you write to add one score?
+On Line 51, _`if ANSWER_CHOICES[2] == answer:`_ checks if the third answer is correct. If it is correct, the program runs Lines 52-54.
 
-On Line 54, _` display_codala(correct_a, "correct_text")`_, since this was the correct answer choice, Codala will be displayed with her text bubble saying that the player got the correct answer.
+On Line 52, you'll find the comment, _`#TODO: Add 1 score`_. This is similar to Line 39, but this time you're going to write the line of code.
 
-On Line 55, _`else:`_, implies that the answer choice selected was incorrect, and will run the following indented code.
+**NEW CODE**: On Line 53, you are going to write your own code to add one point to your score. For instructions, see the next section, "Write Your Own Code."
 
-On Line 56, _`display_codala(incorrect_a, "incorrect_text")`_, since this was the incorrect answer choice, Codala will be displayed with her text bubble saying that the player got the incorrect answer.
+On Line 54, _`display_codala(correct_a, "correct_text")`_ shows the image of Mrs. Codala, with her text bubble saying that the player got the correct answer.
+
+On Line 55, the _`else:`_ statement runs if the third answer is incorrect. If the answer is wrong, then the program runs Line 56.
+
+On Line 56, _`display_codala(incorrect_a, "incorrect_text")`_ shows the image of Mrs. Codala, with her text bubble saying that the player got the answer wrong.
 
 # Write Your Own Code
 
-Now we're going to tackle the parts where you wrote your own code!
+Now you're going to write some code!
 
-First, let's go all the way back to Line 19. If you haven't yet, **remove the** _`#`_ hashtag so that the line runs. Without the _`#`_ symbol at the front of the line, the line should now look like this:
+First, let's go all the way back to Line 19. If you haven't yet, **_remove the_** _`#`_ hashtag so that the line runs. Without the _`#`_ symbol at the front of the line, the line should now look like this:
 
 ```python
-score = 0 #Records the correct answering
+score = 0 #Starts the score at zero
 ```
 
 That line creates the variable _`score`_ and assigns _`0`_ to it. It will later increment by one (the number one is added to it) each time the player gets an answer right!
 
-On Line 56, _`#TODO: Check if it's the last question and display end screen with scores`_, instructs you to write the code for the case that the last answer from the top is the correct answer. 
+Next is Line 46. First, look back to Line 39 for an example of how to add one point to the score. It's the same line of code! On Line 46, _**type in**_ the _`score`_ variable. Then include a space and add the _`+=`_ symbol. This assigns an incremented value to the score. Then add another space and **_type the number_** `_1_`.
 
-On Line 57,_` #Modified from the check_if_last_question function in init.py`_, tells you that you can use the "check_if_last_question" function from init.py.
+Just like Line 39, the final line of code for Line 46 should look like this:
 
-On Line 58, you first want to check to see if the number of questions is greater than or equal to that number times four (the number of questions) and the minus the number of questions (4). What functions from the past lines of code have you seen that can help you achieve this goal?
+```python
+score += 1
+```
+
+Now you'll write that line of code again on Line 53! On Line 53, make sure your indentation lines up with the code comment on Line 52. Type the _`score`_ variable, the _`+=`_ symbol, and then the number _`1`_. Your line of code should look the same as Lines 39 and 46. This time you're adding a point to the player's score if they selected the third answer and it was the right answer!
+
+On Line 58, you'll find the comment, _`#TODO: Check if it's the last question and display end screen with scores`_. Next, you'll write the code that ends the game when you run out of questions. This is going to be on Lines 60-73.
+
+On Line 59, you'll see the code comment, _`# Modified from the check_if_last_question function in init.py`_. This is an example of a developer writing a note so that a future developer can understand where they got the code from.
+
+On Line 60, you're going to write an _`if`_ statement that checks if the _`line_number`_ variable is greater or equal to the number of lines in the text file. Make sure Line 60 is indented at the same level as Lines 58-59, and then add your code to Line 60:
+1. _**Type**_ _`if`_ to get the if statement started!
+2. After a space, **_type in_** the _`line_number`_ variable.
+3. After a space, **_type in_** the _`>=`_ symbol. This symbol means that the value to the right of the symbol needs to be more or the same as the value to the left of it, or else this _`if`_ block of code won't run.
+4. After a space, _**add the**_ _`()`_ parentheses, which groups together the logic of the math that's about to be done.
+5. In the parentheses, type in the _`number_of_questions`_ variable.
+6. After a space, _**add the**_ _`*`_ symbol, and then add the number _`4`_. This is all still in the parentheses. This equation multiples the value of the number of questions in the file by four, since there are four lines text in the file for each question.
+7. _**Add**_ _`-4`_ at the end of the line.
+8. _**Add the**_ _`:`_ colon at the end of the line.
+
+Once you're done, Line 60 should look like this:
+
+```python
+if line_number >= (number_of_questions * 4)-4:
+```
+
+This checks if you ran out of questions in your text file!
 
 On Line 59, you want to display the end screen, what functions have you seen that will help you do that?
 
-On Line 60, write _`#Display the final score on the end screen`_ to organize what you are doing and help you to know what the next lines of code will be.
+On Line 60, write _`# Display the final score on the end screen`_ to organize what you are doing and help you to know what the next lines of code will be.
 
 On Line 61, what code should you write if your goal is to check if the score is equal to the number of questions? Think about the variables that have been used previously.
 
