@@ -14,7 +14,10 @@ On this page:
 
 # Download the IncrediCoders Games and Programs
 
-We recommend you open the download pages in a new window pr tab (right-click the link and then click "Open link in new tab"). Because the file is an EXE file, when you download it, you'll need to choose **Options > Keep** and **Show more > Keep anyway**. If the download page says, "The resource cannot be found," then click the **Download** button in the upper-left corner.
+We recommend you open the files using the following steps:
+1. Open the download pages in a new window or tab (right-click the link and then click "Open link in new tab"). 
+2. When the OneDrive page opens, click the **Download** button in the upper-left corner of the screen. This page may say something in the middle, like "Unauthenticated."
+3. Because the file is an EXE file, when you download it, you might need to choose **Options > Keep** and **Show more > Keep anyway**.
 
 ## For Windows
 
