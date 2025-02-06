@@ -160,19 +160,42 @@ if line_number >= (number_of_questions * 4)-4:
 
 This checks if you ran out of questions in your text file!
 
-On Line 61, you want to display the end screen, what functions have you seen that will help you do that?
+Line 61 displays the end screen. Make sure you're lined up with the code comment on Line 62, and then _**type in this code on Line 61**_ to call the function that displays the end screen:
 
-On Line 62, you'll find the code comment, _`# Display the final score on the end screen`_. The code under this line displays your final score!
+```python
+display_challenge1_end_screen()
+```
+
+When the game runs out of quiz questions, the end screen opens up and shows the players their scores. If they want to play the game again, they'll need to close the game and reopen it, to try to beat their scores.
+
+On Line 62, you'll find the code comment, _`# Display the final score on the end screen`_. You'll write the code under this line to show the player's final score. You'll often see comments like this in code. When someone reads your code, comments like this will tell them what each section of code does.
 
 On Line 63, what code should you write if your goal is to check if the score is equal to the number of questions? Think about the variables that have been used previously.
 
 On Line 62, from Line 61 it is implied that the player got all the questions right! What variable should you set equal to the text that displays that the player got all of their answers right.
 
-On Line 63, what function combines else and if? You want to start this line with this function and do the same thing as Line 61, except if the player got all of the answers wrong.
+On Line 63, you're going to write an _`if`_ statement with conditional logic. _Conditional logic_ is a fancy way of saying that the code in this block (the code that's indented under it, which will be just Line 64) only runs if this _`if`_ statement is correct (if it's true).
 
-On Line 64, from Line 63 it is implied that the player got all the questions wrong. Looking back at Line 62, what can you change to make it reflect getting all the answers wrong as opposed to getting them all right?
+Make sure you're indented at the same level as Line 62, and then on Line 63:
+1. _**Type**_ _`if`_ and then _**add a space**_.
+2. _**Type in**_ the _`score`_ variable, and then _**add a space**_.
+3. _**Type in**_ the _`==`_ (equals to) symbol of two equals symbols. _**Add a space**_.
+4. _**Type in**_ the _`number_of_questions`_ variable, and then _**add a colon**_ at the end of the line.
 
-On Line 65, since this is last statement, you can just write _`else:`_ which will be for any other case where the player got more than 0 and less than 12 answers correct.
+In case you were wondering, you use the "equals to" symbol (_`==`_) in an if statement like this, when you're comparing two values. In this case, we're comparing whether the numbers in two variables are the same.
+
+There you go! You just wrote the _`if`_ statement that will check if the player's score is the same as the number of questions they answered. If so, then next we're going to write up a message that tells the player that they got all the answers right! We check to see if the variables are the same (if the _`score`_ variable is equal to the _`number_of_questions`_ variable), and we don't check to see if the score is a specific number (for example, if the _`score`_ variable is equal to 12). The reason is so that we can change the value of that variable in one place. Also, now we can just add questions to the text file. The code will still work the same, even if there are more questions! Here's what the final line of code looks like:
+
+```python
+if score == number_of_questions:
+```
+
+On Line 64, _**indent to the right**_ (at the same level as Line 56), and _**type in**_ the _`score_text`_ variable. _**Add a space**_, and then _**type in**_ the _`=`_ equal symbol. _**Add another space**_, and then _**type in**_ the _`my_font.render() `_function. Here's where it gets a little challenging. What? You thought we called this thing a Challenge for fun? Okay, inside the function's parentheses, you're going to type in the first part of the string:
+> "Congratulations! You got all questions right! " 
+
+On Line 66, from Line 63 it is implied that the player got all the questions wrong. Looking back at Line 62, what can you change to make it reflect getting all the answers wrong as opposed to getting them all right?
+
+On Line 67, since this is last statement, you can just write _`else:`_ which will be for any other case where the player got more than 0 and less than 12 answers correct.
 
 On Line 66, you want to write out the code that will display the text that they got a certain amount of questions correct, and think about what can you change from Line 64 so it achieves this goal?
 
