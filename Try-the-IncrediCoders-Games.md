@@ -14,6 +14,8 @@ On this page:
 
 # Download the IncrediCoders Games and Programs
 
+Packaging and opening a Python EXE file is weird! They aren't built for that purpose (yet). Python typically has you compile your code and run it to see your game. Because of that, there are a few unusual steps to take to try out the games from our book.
+
 We recommend you open the files using the following steps:
 1. Open the download pages in a new window or tab (right-click the link and then click "Open link in new tab"). 
 2. When the OneDrive page opens, click the **Download** button in the upper-left corner of the screen. This page may say something in the middle, like "Unauthenticated."
