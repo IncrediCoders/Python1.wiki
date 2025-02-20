@@ -18,7 +18,7 @@ More Resources:
 
 [Try the IncrediCoders Games](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games)
 
-[Set-up the Files](https://github.com/CodaKids/Python1/wiki/Set-up-the-files)
+[Set up the Files](https://github.com/CodaKids/Python1/wiki/Set-up-the-files)
 
 [File a GitHub Issue](https://github.com/CodaKids/Python1/wiki/Create-a-GitHub-Issue)
 
