@@ -1,4 +1,4 @@
-## Set up your Replit and GitHub accounts
+## Set up your Replit account
 
 To create a Replit account, go to [Replit.com](https://replit.com) and click the sign-up button. It will ask you for your email and a unique username and password for the site.
 
