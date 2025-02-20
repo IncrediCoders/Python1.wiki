@@ -18,7 +18,7 @@ The process of creating and opening Python EXE files includes a lot of unexpecte
 
 **We recommend you open the files using the following steps:**
 1. Open the download pages in a new window or tab (right-click the link and then click "Open link in new tab"). 
-2. When the OneDrive page opens, click the **Download** button in the upper-left corner of the screen (sometimes it's in the center of the screen). This page may say something in the middle, like "Unauthenticated."
+2. When the OneDrive page opens, click the **Download** button in the upper-left corner of the screen (sometimes it's in the center of the screen). This page may say something in the middle, like "The resource can't be found." You can find the button in the upper left.
 3. Because the file is an EXE file, when you download it, you might need to choose **Options > Keep** and **Show more > Keep anyway** from your browser's control menu.
 
 **NOTE**: While we ensure the EXE files here are safe to download and run, EXE files often might contain security risks. You should not download and run EXE files from websites or emails without first verifying their safety.
