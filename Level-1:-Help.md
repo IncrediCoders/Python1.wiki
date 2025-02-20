@@ -14,7 +14,7 @@ Hello! This page will help you, in case you get stuck while programming your Tur
 
 # 1. Opening Your Files in Visual Studio
 
-You should already have all your **Level1** files loaded into Visual Studio Code. For the full instructions on how to do this, please read [Load the IncrediCoders Files](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files).
+You should already have all your **Level1** files loaded into Visual Studio Code. For the full instructions on how to do this, please read [Load the IncrediCoders Files](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files). If you're using Replit, then we already loaded the files into the replit. You just need to fork our replit. Read [Set up the Replit online editor](https://github.com/IncrediCoders/Python1/wiki/Set-up-the-Replit-online-editor).
 
 # 2. Play the Game
 
