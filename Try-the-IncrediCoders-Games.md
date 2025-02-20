@@ -89,7 +89,7 @@ Follow these steps to download the programs and try them out:
 
 # Game Instructions
 
-Now we'll show you how to play all the games that you'll build in the book.
+Now we'll show you how to play all the games that you'll build in the book. We also have instructions for when you build the versions with the Challenges!
 
 ## Level 1: Turtle Map
 
