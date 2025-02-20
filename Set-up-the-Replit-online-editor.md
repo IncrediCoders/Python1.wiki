@@ -11,7 +11,7 @@ The forked replit includes the Pygame template (with all the library modules loa
 
 ## How to run the games
 
-If you're a Windows user, we have the EXE files ready for you to download and run at [link to the Run the games page]. 
+If you're a Windows user, we have the EXE files ready for you to download and run at [Try the IncrediCoders Games](https://github.com/IncrediCoders/Python1/wiki/Try-the-IncrediCoders-Games). 
 
 **If you're using Mac or Linux**, you can run the games from Replit (or if you're a Windows user who wants to use Replit instead of Visual Studio Code or don't want to download the EXE files).
 
