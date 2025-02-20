@@ -18,7 +18,7 @@ You should already have all your **Level1** files loaded into Visual Studio Code
 
 # 2. Play the Game
 
-Well, **Turtle Map** is a program, not a game. But you can run the program to see what the finished program looks like, before you build it (or while you're building it). You can see the full instructions on how to download and run the program at [Try the IncrediCoders Games](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games). 
+Well, **Turtle Map** is a program, not a game. But you can run the program to see what the finished program looks like, before you build it (or while you're building it). When you run it, you'll just see the turtle move on the map. The interactions (of how to get the turtle to move) happen in the code itself! You can see the full instructions on how to download and run the program at [Try the IncrediCoders Games](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games). 
 
 Here are the downloads to run the Level 1 program - Turtle Map:
 * [[Turtle Map for Windows |https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21127&authkey=AEiv5x8jDuVw1lM]]
