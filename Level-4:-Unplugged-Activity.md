@@ -7,7 +7,7 @@ _**SideWinder** added this page on June 6, 2023_
 
 I'm going to cover more details about the Space Wars Unplugged Activity that I showed you in the book.
 
-# Unplugged Activity: SpaceWars
+# Unplugged Activity: SpaceWars Battle
 
 This Unplugged Activity helps reinforce the lessons we learned in the SpaceWars section. You'll get a chance to review and practice key events and how they work with spaceships.
 
