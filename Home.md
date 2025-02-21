@@ -38,14 +38,17 @@ When you write your code, here are three things to watch out for:
 2. **Make sure you indent lines of code in the code blocks**, such as an _`if`_ code block or _`while`_ loop code block. Indentations are the only way that Python knows which code belongs to which block. 
 3. **Make sure you include a colon at the end of the first statement or line in a code block**, such as an _`if`_ statement or a _`for`_ loop statement.
 
-## More Resources
+## Big Book Buddies
 
-You can also find online versions of the Table of Contents, the Big Book Quiz, and the Nerdy Notes. And we have more resources that are online only:
+What we call the Big Book Buddies are the extra pages that are resources, acting as the buddies of the book! These are the pages that help expand on what you'll find in the book! This includes a lot of extra resources and information. Check out all our Big Book Buddies:
 
-* **[What's in the Book](https://github.com/CodaKids/Python1/wiki/What's-in-the-Book)** - Get an explanation of what's in each chapter (which we call Levels) and what you'll learn!
+* **[What's the Big Idea?](https://github.com/CodaKids/Python1/wiki/What's-the-Big-Idea%3F)** - Why did we make this book?
+* **The Prestigious Praise Page**: The beginning of the book includes some of our top testimonials... and here are the rest!
+* **Formidable FAQ** - We've gotten all sorts of questions that range from genuinely inquisitive to shocked and confused (from very smart and successful people). We definitely broke down the barriers on this one! Here are all the answers to your questions!
+* **[What's in the Book: Super TOC](https://github.com/CodaKids/Python1/wiki/What's-in-the-Book)** - Get a table of contents (TOC) that includes an explanation of what's in each chapter (which we call Levels) and what you'll learn!
 * **Glossary + Index** - See definitions and explanations of all the terms that are in the Index. And we include the page numbers as well!
-* **Character Glossary + Index** - See information and explanations of all of the characters in the book! And we also include the page numbers where you'll find the characters!
-* **The Big Learning Checklist** - Each level in the book ends with a Learning Checklist to check your knowledge (or your student's knowledge). This page is one big checklist of all the levels in the book! Head here to make sure you learned from the book (or to make sure your student did)!
+* **Character Glossary + Index** - See information and explanations of all of the heroes and villains in the book! And we also include the page numbers where you'll find the characters!
+* **Total Learning Checklist** - Each level in the book ends with a Learning Checklist to check your knowledge (or your student's knowledge). This page is one big checklist of all the levels in the book! Head here to make sure you learned from the book (or to make sure your student did)!
 * **[Answers to the Big Book Quiz](https://github.com/CodaKids/Python1/wiki/Answers-to-the-Big-Book-Quiz)** - In the back of the book, we have the Big Book Quiz, with 15 questions that test your knowledge throughout the entire book (including questions from each Level in the book). Here are the answers to those questions!
 * **Giant-Sized Nerdy Notes** - The book has a unique page called the Nerdy Notes! On this page, you get all the inside jokes and references hidden on every page in the book! And on the Giant-Sized Nerdy Notes page, the nerdy notes are nerdier (and more detailed) than ever!
 
