@@ -10,7 +10,7 @@ I'm going to cover more details about the Variable Mad Libs Unplugged Activity t
 
 # Unplugged Activity: Variable Mad Libs
 
-This Unplugged Activity helps reinforce the lessons we learned about Variables. 
+This Unplugged Activity helps reinforce the lessons we learned about Variables in Level 2: Class Introductions. 
 
 ## Instructions
 
