@@ -7,20 +7,20 @@ _**Mrs. Scratcher** added this page on March 14, 2023_
 
 Hello, class! This page is to help you, in case you get stuck with the instructions that I gave you during class. My class notes are in the book, so please refer to that first.
 
-You'll want to make sure that your Level 2 files are loaded in Visual Studio Code. If you have any problems, please read the instructions at [Load the IncrediCoders Files](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files).
+You'll want to make sure that your Level 2 files are loaded in Visual Studio Code. If you have any problems, please read the instructions at [Load the IncrediCoders Files](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files). Or see [Set up the Replit online editor](https://github.com/IncrediCoders/Python1/wiki/Set-up-the-Replit-online-editor).
 
 Here are the different sections on this page to help you out with your Class Introductions:
 
 1. **[Play the Game](https://github.com/CodaKids/Python1/wiki/Level-2:-Help#1-play-the-game)** - To see how the final version of class introductions program looks like (after you go through the instructions), run the [Class Introduction](https://github.com/CodaKids/Python1/blob/IncrediCoders/Level2/ClassIntroductions.py) program.
 1. **[Glossary of Terms](https://github.com/CodaKids/Python1/wiki/Level-2:-Help#2-glossary-of-terms)** - This list goes through the my instructions I sent you, and it explains every term and idea in depth, one topic at a time, as I bring it up in the book!
 1. **[Advice on Writing the Code](https://github.com/CodaKids/Python1/wiki/Level-2:-Help#3-advice-on-writing-the-code)** - Eventually, in the book, I ask you to write your own code. Still stuck? Well, here are some hints on how to write the code!
-1. **[The Final Code](https://github.com/CodaKids/Python1/wiki/Level-2:-Help#4-the-final-code)** - After you're done, it might not work the way you expected, or it might not work the same as our version (see Play the Game). Check out my code to see what you missed! IMPORTANT: Please don't cheat yourself! Finish the game first!
+1. **[The Final Code](https://github.com/CodaKids/Python1/wiki/Level-2:-Help#4-the-final-code)** - After you're done, it might not work the way you expected, or it might not work the same as our version (see Play the Game). Check out my code to see what you missed! IMPORTANT: Please don't cheat yourself! Finish coding the program first!
 
 # 1. Play the Game
 
-In this Class Introductions game, you can run the game to see what the finished game looks like before you build it (or while you're building it). You can see the full instructions on how to download and run the game at [Try the IncrediCoders Games](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games). 
+In our assignment, we'll be building the Class Introductions program. This is more of a program than a game, as you'll build an interactive application that lets you review and cycle through the introductions from your classmates. You can run the Class Introductions program to see what the finished application looks like before you build it (or while you're building it). You can see the full instructions on how to download and run the program at [Try the IncrediCoders Games](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games). 
 
-In this game we will create an introduction program for our class (called class introductions). The class introductions include an image of our characters and a piece of text next to it to describe the character. Characters are your classmates and we introduce each character in one page. Our class introductions will have 12 pages, one for each student. In Challenge 1, you'll add two more students (total 14 introduction pages).
+In this program, we'll create an introduction project for our class (where we review our class introductions). The class introductions include an image of each classmate and a piece of text next to it to describe the student. We introduce each classmate in one page. Our class introductions will have 12 pages, one for each student. In Challenge 1, you'll add two more students (total 14 introduction pages).
 
 You can run the program to see what the finished program looks like, before you build it (or while you're building it). You can see the full instructions on how to download and run the program at [Try the IncrediCoders Games](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games).
 
@@ -114,7 +114,7 @@ I included a solution file for Level 2: Class Introductions. This file has all t
 
 * [Class Introductions Solution file](https://github.com/CodaKids/Python1/blob/IncrediCoders/Solutions/Level2/ClassIntroductions_Solution.py)
  
-> **IMPORTANT:** Please don't cheat yourself! Finish making the game first!
+> **IMPORTANT:** Please don't cheat yourself! Finish making this program first!
 
 # Next Steps
 
