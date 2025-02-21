@@ -27,6 +27,9 @@ Make sure that everyone gets a chance to act out both their favorite character, 
 
 The goal of this activity is to practice if else statements, so you can have a person take multiple turns, because if else statements do not always end after one go through. For example, you could have someone go until they get tails if they get multiple heads in a row or vice versa. 
 
+# Improve the Activity
+
+Got ideas or suggestions of how we can improve this Unplugged Activity? Please submit them through the Issues tab, as an [Idea](https://github.com/CodaKids/Python1/issues/new?assignees=&labels=&template=IDEA.yml&title=%5BIDEA%5D%3A+).
 
 # Next Steps
 
