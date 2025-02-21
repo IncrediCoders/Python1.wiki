@@ -22,7 +22,6 @@ This unplugged activity teaches the game's logic used, because it has to think a
 - You need some dice for each person (or shared dice)
 - You need a large space, like a gym, outdoor area, or large room. It needs to be wide enough for students to stand next to each other, and long enough for them to travel across to the other side of the area.
 
-
 ## Instructions
 
 Put some random obstacles around the room (things that are knee height or a little shorter). The students will need to go around or over the obstacles.
@@ -36,6 +35,10 @@ Roll the dice…
 - 6 you can walk for 5 steps and jump. (You can jump at any point during those 5 steps.)
 
 The first person to the other side of the room/area is the winner!
+
+# Improve the Activity
+
+Got ideas or suggestions of how we can improve this Unplugged Activity? Please submit them through the Issues tab, as an [Idea](https://github.com/CodaKids/Python1/issues/new?assignees=&labels=&template=IDEA.yml&title=%5BIDEA%5D%3A+).
 
 # Next Steps
 
