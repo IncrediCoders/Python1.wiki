@@ -90,6 +90,10 @@ Here are ideas for some words that you can assign to your Variables (words that 
 * Taco
 * Cave
 
+# Improve the Activity
+
+Got ideas or suggestions of how we can improve this Unplugged Activity? Please submit them through the Issues tab, as an [Idea](https://github.com/CodaKids/Python1/issues/new?assignees=&labels=&template=IDEA.yml&title=%5BIDEA%5D%3A+).
+
 # Next Steps
 
 Next, you can take on the two extra challenges to add to your Class Introductions program and learn more! When you're done, you can move on to Level 3, the Classroom Quiz!
