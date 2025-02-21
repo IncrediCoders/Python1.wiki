@@ -19,6 +19,10 @@ Group of 4 people, feel free to dress as an asteroid if their are more people, o
 
 You need at least four people. Two people will be the Players and two people will be the ships. Assign one person to be Player 1, one person to be Nocturn (the ship controlled by Player 1), one person to be Player 2, and one person to be Monarch (the ship controlled by Player 2). Player 1 and Player 2 make sounds to move the ships around and attack the other ship. One hit will destroy the other ship. Each time one ship wins, the ships reset back to their starting point, and that team gets one point. The first team to five points will win. 
 
+# Improve the Activity
+
+Got ideas or suggestions of how we can improve this Unplugged Activity? Please submit them through the Issues tab, as an [Idea](https://github.com/CodaKids/Python1/issues/new?assignees=&labels=&template=IDEA.yml&title=%5BIDEA%5D%3A+).
+
 # Next Steps
 
 Next, you can take on the two extra challenges to add to your SpaceWars program and learn more! When you're done, you can move on to Level 5, the Creeper Chase!
