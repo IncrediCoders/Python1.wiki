@@ -47,6 +47,10 @@ Congratulations! You should be able to run the game now!
 
 Replit makes it very easy to move between folders. You'll find the GitHub repo's folder structure on the left pane of the Replit interface.
 
+## The Final Code
+
+You can browse and run the final code files here, on GitHub, in the Solutions folder. You can also find the final code in a Solutions replit that you'll also need to fork: [https://replit.com/@Incredicoders/IncrediCoders-Solutions](https://replit.com/@Incredicoders/IncrediCoders-Solutions)
+
 ## Next Steps
 
 If you have any questions, ideas, or issues with this level, then please let us know by [creating a GitHub Issue](https://github.com/CodaKids/Python1/wiki/Create-a-GitHub-Issue).
