@@ -106,6 +106,10 @@ Pick your card, using the same process as the Intermediate Version. There are tw
 
 When using the printed cards, you don't need to pick a Coded Attack. The Coded Attack capabilities are also included on the cards!
 
+# Improve the Activity
+
+Got ideas or suggestions of how we can improve this Unplugged Activity? Please submit them through the Issues tab, as an [Idea](https://github.com/CodaKids/Python1/issues/new?assignees=&labels=&template=IDEA.yml&title=%5BIDEA%5D%3A+).
+
 # Next Steps
 
 Next, you can take on the two extra challenges to add more features to the IncrediCards game and to learn more about programming in Python! 
