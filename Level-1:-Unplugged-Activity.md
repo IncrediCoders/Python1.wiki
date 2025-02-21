@@ -33,6 +33,10 @@ If you have a lot of people, break into sets of two people. Have them all play a
 
 If there are many groups of two playing at the same time, you should make the starting point and ending points different for some, so they don't all end up bumping into each other too often. However, you need to make sure the distances are very similar (from the starting point to the ending point, for each pair), so that it's fair!
 
+# Improve the Activity
+
+Got ideas or suggestions of how we can improve this Unplugged Activity? Please submit them through the Issues tab, as an [Idea](https://github.com/CodaKids/Python1/issues/new?assignees=&labels=&template=IDEA.yml&title=%5BIDEA%5D%3A+).
+
 # Next Steps
 
 Next, you can take on the two extra challenges to add to your Turtle Map program and learn more! When you're done, you can move on to Level 2, the Class Introductions program!
