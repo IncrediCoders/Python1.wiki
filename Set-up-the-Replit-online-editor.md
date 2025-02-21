@@ -1,4 +1,4 @@
-## Set up your Replit account
+## Set Up Your Replit Account
 
 To create a Replit account, go to [Replit.com](https://replit.com) and click the **Sign up** button on the upper right. It will ask you for your email and a unique username and password for the site.
 
@@ -9,7 +9,7 @@ Once logged into your account, you're going to fork the replit we set up:
 
 Welcome to your new Replit workspace! The forked replit includes the Pygame template (with all the library modules loaded).
 
-## How to run the games
+## How to Run the Games
 
 If you're a Windows user, we have the EXE files ready for you to download and run at [Try the IncrediCoders Games](https://github.com/IncrediCoders/Python1/wiki/Try-the-IncrediCoders-Games). 
 
@@ -43,7 +43,11 @@ Here's an example of what the game looks like when you run it:
 
 Congratulations! You should be able to run the game now!
 
-## Navigate the folders
+## The WAV Files
+
+Currently, Replit can't run WAV and sound files. As a result, Replit will run the IncrediCoders games with those files. However, it will largely ignore that code, and it won't play any sounds.
+
+## Navigate the Folders
 
 Replit makes it very easy to move between folders. You'll find the GitHub repo's folder structure on the left pane of the Replit interface.
 
