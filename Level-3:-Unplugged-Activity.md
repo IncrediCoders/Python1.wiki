@@ -7,7 +7,7 @@ _**Annie Conda** added this page on March 15, 2023_
 
 I'm going to cover more details about the Classroom Quiz Unplugged Activity that I showed you in the book.
 
-# Unplugged Activity: Classroom Quiz
+# Unplugged Activity: If/Then Logic
 
 This Unplugged Activity helps reinforce the lessons we learned in the Classroom Quiz section. You'll get a chance to review and practice if else statements and how they work.
 
