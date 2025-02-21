@@ -124,7 +124,7 @@ Next, you can take on the two extra challenges to add to your Class Introduction
 
 1. **[Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-2:-Challenge-1):** Add the introduction for RAM and ROM and one for Amphib Ian, totaling 14 introductions!
 
-2. **[Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-2:-Challenge-2):** Instead of using an if/else ladder, you will put the text and images into a python list (it is a list of variables).
+2. **[Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-2:-Challenge-2):** Instead of using an if/else ladder, you will put the text and images into a Python list (it's a list of variables).
 
 
 ## More Level 2 Resources
