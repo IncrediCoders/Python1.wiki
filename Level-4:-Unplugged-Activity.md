@@ -13,7 +13,7 @@ This Unplugged Activity helps reinforce the lessons we learned in the SpaceWars 
 
 ## Requirements
 
-Group of 4 people, feel free to dress as an asteroid if their are more people, or for the 4 people feel free to build spaceships to be inside of.
+You'll need a group of 4 people. Feel free to dress like an asteroid if there are more people. Or the four people can make cardboard spaceships to move around in (embrace your inner Calvin).
 
 ## Instructions
 
