@@ -5,9 +5,9 @@ To create a Replit account, go to [Replit.com](https://replit.com) and click the
 Once logged into your account, you're going to fork the replit we set up:
   1. Click the replit link: [https://replit.com/@Incredicoders/IncrediCoders-Template](https://replit.com/@Incredicoders/IncrediCoders-Template).
   2. Click the green **Fork** button on the upper right.
-  3. Click the blue **Fork Repl** button on the lower-right corner of the pane. It will say it's forking. Welcome to your new Replit workspace!
+  3. Click the blue **Fork Repl** button on the lower-right corner of the pane. It will say it's forking. 
 
-The forked replit includes the Pygame template (with all the library modules loaded).
+Welcome to your new Replit workspace! The forked replit includes the Pygame template (with all the library modules loaded).
 
 ## How to run the games
 
@@ -52,7 +52,11 @@ Replit makes it very easy to move between folders. You'll find the GitHub repo's
 You can browse and run the final code files here, on GitHub, in the [Solutions](https://github.com/IncrediCoders/Python1/tree/IncrediCoders/Solutions) folder. You can also find the final code in a Solutions replit that you'll also need to fork: [https://replit.com/@Incredicoders/IncrediCoders-Solutions](https://replit.com/@Incredicoders/IncrediCoders-Solutions)
 
 * Click the green **Fork** button on the upper right.
-* Click the blue **Fork Repl** button on the lower-right corner of the pane. It will say it's forking. Welcome to your new Replit workspace!
+* Click the blue **Fork Repl** button on the lower-right corner of the pane. It will say it's forking. 
+
+You now have access to Solutions replit, where you can view and run the final code.
+
+> **IMPORTANT:** Please don't cheat yourself! Finish coding the games first!
 
 ## Next Steps
 
