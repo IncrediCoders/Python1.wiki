@@ -9,7 +9,7 @@ I'm going to cover more details about the Classroom Quiz Unplugged Activity that
 
 # Unplugged Activity: If/Then Logic
 
-This Unplugged Activity helps reinforce the lessons we learned in the Classroom Quiz section. You'll get a chance to review and practice if else statements and how they work.
+This Unplugged Activity helps reinforce the lessons we learned in Level 3: Classroom Quiz. You'll get a chance to review and practice if else statements and how they work.
 
 ## Requirements
 
