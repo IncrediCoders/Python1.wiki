@@ -20,6 +20,10 @@ One person is the Creeper and can't move. Then have someone play Paul, starting 
 
 When they bump into each other, they have to turn left or right, just like if they bumped into a piece of furniture. If you have five or more people, have one person play Virobotica. She starts at another spot and moves around the room, just like the players (Paul Python's Power Posse). Except, when someone bumps into Virobotica, they have to go back to the beginning. She has the same rules as the Posse (walk forward, and turn when you bump into something), but her goal is to stop everyone from getting to the Creeper, and she never has to start over! 
 
+# Improve the Activity
+
+Got ideas or suggestions of how we can improve this Unplugged Activity? Please submit them through the Issues tab, as an [Idea](https://github.com/CodaKids/Python1/issues/new?assignees=&labels=&template=IDEA.yml&title=%5BIDEA%5D%3A+).
+
 # Next Steps
 
 Next, you can take on the two extra challenges to chase the Creeper and learn more! When you're done, you can move on to Level 6, the Boss Battle!
