@@ -41,6 +41,12 @@ Now, all the files should appear in VSC's Explorer pane.
 
 Alternatively, you can drag and drop the folder into VSC (from a file explorer browser).
 
+## Download GitHub Files Directly Through VSC
+
+Visual Studio Code also allows you to download the GitHub files directly into the editor. You'll need to install [Git](https://git-scm.com/download), [create a GitHub account](https://docs.github.com/get-started/signing-up-for-github/signing-up-for-a-new-github-account) and install the [GitHub Pull Requests and Issues](https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-pull-request-github) extension. Because there are a few steps to that, we instead included the process above, where you download the files and load them into Visual Studio Code. 
+
+See more details about downloading GitHub files directly in VSC at [Working with GitHub in VS Code](https://code.visualstudio.com/docs/sourcecontrol/github). 
+
 ## **Next Steps**
 
 We have some additional resources for you to check out:
