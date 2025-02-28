@@ -1,4 +1,6 @@
-All the files for IncrediCoders are on GitHub. It's free, and you do not need a GitHub account in order to download them. There are only two steps to get your IncrediCoders files into Visual Studio Code:
+After you install Visual Studio Code VSC, you'll need to load the IncrediCoders files into VSC. First, complete the steps at [Install Visual Studio Code, Python, and Pygame](https://github.com/CodaKids/Python1/wiki/IncrediCoders:-Install-Visual-Studio-Code,-Python,-and-Pygame).
+
+All the files for IncrediCoders are on GitHub. It's free, and you don't need a GitHub account in order to download them. There are only two steps to get your IncrediCoders files into Visual Studio Code:
 1. [Download the IncrediCoders Files](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files#1-downloading-the-incredicoders-files)
 2. [Open the IncrediCoders Files in VSC](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files#2-opening-the-incredicoders-files-in-vsc)
 
