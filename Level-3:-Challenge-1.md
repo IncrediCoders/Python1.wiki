@@ -166,11 +166,16 @@ Line 61 displays the end screen. Make sure you're lined up with the code comment
 display_challenge1_end_screen()
 ```
 
-When the game runs out of quiz questions, the end screen opens up and shows the players their scores. If they want to play the game again, they'll need to close the game and reopen it, to try to beat their scores.
+When the game runs out of quiz questions, the end screen opens up and shows the players their scores. If they want to play the game again, they'll need to close the game and run the game again, to try to beat their scores.
 
 On Line 62, you'll find the code comment, _`# Display the final score on the end screen`_. You'll write the code under this line to show the player's final score. You'll often see comments like this in code. When someone reads your code, comments like this will tell them what each section of code does.
 
-On Line 63, what code should you write if your goal is to check if the score is equal to the number of questions? Think about the variables that have been used previously.
+On Line 63, you're going to check if the player got all the questions correct (where their score of questions that they got right is equal to the total number of questions). _**Add the line of code**_:
+* Make sure the indentation is lined up with the comment on Line 62, and then _**type**_ _`if`_ to start the _`if`_ statement.
+* _**Add a space**_, and then _**type in**_ the _`score`_ variable.
+* Add a space, and then type in the _`==`_ symbol to check if the variable on the left is equal to the variable on the right.
+
+what code should you write if your goal is to check if the score is equal to the number of questions? Think about the variables that have been used previously.
 
 On Line 62, from Line 61 it is implied that the player got all the questions right! What variable should you set equal to the text that displays that the player got all of their answers right.
 
