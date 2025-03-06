@@ -56,12 +56,12 @@ Replit makes it very easy to move between folders. You'll find the GitHub repo's
 
 ## The Final Code
 
-You can browse and run the final code files here, on GitHub, in the [Solutions](https://github.com/IncrediCoders/Python1/tree/IncrediCoders/Solutions) folder. You can also find the final code in a Solutions replit that you'll also need to fork: [https://replit.com/@Incredicoders/IncrediCoders-Solutions](https://replit.com/@Incredicoders/IncrediCoders-Solutions)
+You can browse and run the final code files here, on GitHub, in the [Solutions](https://github.com/IncrediCoders/Python1/tree/IncrediCoders/Solutions) folder. You can also find the final code in a Solutions app on Replit that you'll also need to fork/remix: [https://replit.com/@Incredicoders/IncrediCoders-Solutions](https://replit.com/@Incredicoders/IncrediCoders-Solutions)
 
-* Click the green **Fork** button on the upper right.
-* Click the blue **Fork Repl** button on the lower-right corner of the pane. It will say it's forking. 
+* Click the blue **Remix this app** button below the name of the app, IncrediCoders Solutions.
+* Click the blue **Remix App** button on the lower-right corner of the pane. It will say it's Remixing. 
 
-You now have access to Solutions replit, where you can view and run the final code.
+You now have access to the Solutions app on Replit, where you can view and run the final code.
 
 > **IMPORTANT:** Please don't cheat yourself! Finish coding the games first!
 
