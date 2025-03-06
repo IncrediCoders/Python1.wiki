@@ -2,12 +2,12 @@
 
 To create a Replit account, go to [Replit.com](https://replit.com) and click the **Sign up** button on the upper right. It will ask you to create a Replit account, by using an existing Google, GitHub, or X account, or by entering your email and a unique username and password for the site.
 
-Once logged into your account, you're going to fork the replit we set up:
-  1. Click the replit link: [https://replit.com/@Incredicoders/IncrediCoders-Template](https://replit.com/@Incredicoders/IncrediCoders-Template).
-  2. Click the green **Fork** button on the upper right.
-  3. Click the blue **Fork Repl** button on the lower-right corner of the pane. It will say it's forking. 
+Once you've logged into your account, you're going to fork the app that we set up. Replit calls a repo an _app_. Follow these steps:
+  1. Click the app link: [https://replit.com/@Incredicoders/IncrediCoders-Template](https://replit.com/@Incredicoders/IncrediCoders-Template).
+  2. Click the blue **Remix this app** button below the name of the replit, IncrediCoders Template.
+  3. Click the blue **Remix App** button on the lower-right corner of the pane. It will say it's Remixing. 
 
-Welcome to your new Replit workspace! The forked replit includes the Pygame template (with all the library modules loaded).
+Welcome to your new Replit workspace! The forked replit includes the Pygame template folders for each level (with all the library modules loaded). Replit makes it easy to move between folders.
 
 ## How to Run the Games
 
