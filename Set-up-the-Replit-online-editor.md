@@ -1,6 +1,6 @@
 ## Set Up Your Replit Account
 
-To create a Replit account, go to [Replit.com](https://replit.com) and click the **Sign up** button on the upper right. It will ask you for your email and a unique username and password for the site.
+To create a Replit account, go to [Replit.com](https://replit.com) and click the **Sign up** button on the upper right. It will ask you to create a Replit account, by using an existing Google, GitHub, or X account, or by entering your email and a unique username and password for the site.
 
 Once logged into your account, you're going to fork the replit we set up:
   1. Click the replit link: [https://replit.com/@Incredicoders/IncrediCoders-Template](https://replit.com/@Incredicoders/IncrediCoders-Template).
