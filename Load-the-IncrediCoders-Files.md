@@ -37,6 +37,8 @@ You are now ready to open the files in Visual Studio Code (VSC).
 2. A file explorer window will appear. Navigate to the *Python1-IncrediCoders* folder and click **Select Folder**. 
 ![](https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/file_explorer.png)
 
+**NOTE**: If you get a popup window that asks you if you trust the authors, click Yes. the reason likely is that the folder includes EXE files, which could potentially be harmful, if you open an EXE file from a non-trusted source.
+
 Now, all the files should appear in VSC's Explorer pane. 
 
 <img src=https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/vsc_explorer.png width=250>
