@@ -8,7 +8,7 @@ All the files for IncrediCoders are on GitHub. It's free, and you don't need a G
 
 1. Head to the main page of the [Python1 repository](https://github.com/CodaKids/Python1). 
 2. Locate the green **Code** button (in the upper right) and click it. A drop down will appear. Click the **Download ZIP** option to download it. It will likely be downloaded into a default systems folder, such as your Downloads folder.
-3. Once the file has been downloaded, extract it using your operating system's software. The name of the folder will be *Python1-IncrediCoders*.
+3. Once the file has been downloaded, extract it using your operating system's software. The name of the new, extracted folder will be *Python1-IncrediCoders*.
 
 ### To Open a Zipped File
 
@@ -34,7 +34,7 @@ You are now ready to open the files in Visual Studio Code (VSC).
 
    ![](https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/file_drop_down.png)
 
-2. A file explorer window will appear. Navigate to the *Python1-master* folder and click **Select Folder**. 
+2. A file explorer window will appear. Navigate to the *Python1-IncrediCoders* folder and click **Select Folder**. 
 ![](https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/file_explorer.png)
 
 Now, all the files should appear in VSC's Explorer pane. 
