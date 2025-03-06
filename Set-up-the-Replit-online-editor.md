@@ -4,10 +4,10 @@ To create a Replit account, go to [Replit.com](https://replit.com) and click the
 
 Once you've logged into your account, you're going to fork the app that we set up. Replit calls a repo an _app_. Follow these steps:
   1. Click the app link: [https://replit.com/@Incredicoders/IncrediCoders-Template](https://replit.com/@Incredicoders/IncrediCoders-Template).
-  2. Click the blue **Remix this app** button below the name of the replit, IncrediCoders Template.
+  2. Click the blue **Remix this app** button below the name of the app, IncrediCoders Template.
   3. Click the blue **Remix App** button on the lower-right corner of the pane. It will say it's Remixing. 
 
-Welcome to your new Replit workspace! The forked replit includes the Pygame template folders for each level (with all the library modules loaded). Replit makes it easy to move between folders.
+Welcome to your new Replit workspace! The forked (_remixed_) app includes the Pygame template folders for each level (with all the library modules loaded). Replit makes it easy to move between folders.
 
 ## How to Run the Games
 
@@ -45,7 +45,10 @@ Congratulations! You should be able to run the game now!
 
 ## The WAV Files
 
-Currently, Replit can't run WAV and sound files. As a result, Replit will run the IncrediCoders games with those files. However, it will largely ignore that code, and it won't play any sounds.
+Currently, Replit can't run WAV and sound files. As a result, Replit will run the IncrediCoders games with those files. However, it will largely ignore that code, and it won't play any sounds. This means that the following games won't run with sound:
+* Level 4, SpaceWars: Challenge 1
+* Level 4, SpaceWars: Challenge 2
+* Level 6, Boss Battle: Challenge 1
 
 ## Navigate the Folders
 
