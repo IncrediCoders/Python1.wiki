@@ -170,18 +170,9 @@ When the game runs out of quiz questions, the end screen opens up and shows the 
 
 On Line 62, you'll find the code comment, _`# Display the final score on the end screen`_. You'll write the code under this line to show the player's final score. You'll often see comments like this in code. When someone reads your code, comments like this will tell them what each section of code does.
 
-On Line 63, you're going to check if the player got all the questions correct (where their score of questions that they got right is equal to the total number of questions). _**Add the line of code**_:
-* Make sure the indentation is lined up with the comment on Line 62, and then _**type**_ _`if`_ to start the _`if`_ statement.
-* _**Add a space**_, and then _**type in**_ the _`score`_ variable.
-* Add a space, and then type in the _`==`_ symbol to check if the variable on the left is equal to the variable on the right.
+On Line 63, you're going to write an _`if`_ statement with conditional logic. _Conditional logic_ is a fancy way of saying that the code in this block (the code that's indented under it, which will be just Line 64) only runs if this _`if`_ statement is correct (if it's true). Specifically, you're going to check if the player got all the questions correct (where their score of questions that they got right is equal to the total number of questions). 
 
-what code should you write if your goal is to check if the score is equal to the number of questions? Think about the variables that have been used previously.
-
-On Line 62, from Line 61 it is implied that the player got all the questions right! What variable should you set equal to the text that displays that the player got all of their answers right.
-
-On Line 63, you're going to write an _`if`_ statement with conditional logic. _Conditional logic_ is a fancy way of saying that the code in this block (the code that's indented under it, which will be just Line 64) only runs if this _`if`_ statement is correct (if it's true).
-
-Make sure you're indented at the same level as Line 62, and then on Line 63:
+Make sure you're indented at the same level as the code comment on Line 62, and then on Line 63:
 1. _**Type**_ _`if`_ and then _**add a space**_.
 2. _**Type in**_ the _`score`_ variable, and then _**add a space**_.
 3. _**Type in**_ the _`==`_ (equals to) symbol of two equals symbols. _**Add a space**_.
@@ -189,16 +180,45 @@ Make sure you're indented at the same level as Line 62, and then on Line 63:
 
 In case you were wondering, you use the "equals to" symbol (_`==`_) in an if statement like this, when you're comparing two values. In this case, we're comparing whether the numbers in two variables are the same.
 
-There you go! You just wrote the _`if`_ statement that will check if the player's score is the same as the number of questions they answered. If so, then next we're going to write up a message that tells the player that they got all the answers right! We check to see if the variables are the same (if the _`score`_ variable is equal to the _`number_of_questions`_ variable), and we don't check to see if the score is a specific number (for example, if the _`score`_ variable is equal to 12). The reason is so that we can change the value of that variable in one place. Also, now we can just add questions to the text file. The code will still work the same, even if there are more questions! Here's what the final line of code looks like:
+You just wrote the _`if`_ statement that will check if the player's score is the same as the number of questions they answered. If that's the case, then next we'll write up a message that tells the player that they got all the answers right! 
+
+Note that we checked to see if the variables have the same value (if the _`score`_ variable is equal to the _`number_of_questions`_ variable), and we didn't check to see if the score is a specific number (for example, if the _`score`_ variable is equal to 12). The reason is so that we can change the value of that variable in one place. For example, if we added a question, and there were now 13 questions instead of 12. Now we can just add questions to the text file. The code will still work the same, even if there are more questions! 
+
+Here's what the final line of code looks like:
 
 ```python
 if score == number_of_questions:
 ```
 
-On Line 64, _**indent to the right**_ (at the same level as Line 56), and _**type in**_ the _`score_text`_ variable. _**Add a space**_, and then _**type in**_ the _`=`_ equal symbol. _**Add another space**_, and then _**type in**_ the _`my_font.render() `_function. Here's where it gets a little challenging. What? You thought we called this thing a Challenge for fun? Okay, inside the function's parentheses, you're going to type in the first part of the string:
-> "Congratulations! You got all questions right! " 
+On Line 64, _**indent to the right**_ (at the same level as Line 56), and _**type in**_ the _`score_text`_ variable. _**Add a space**_, and then _**type in**_ the _`=`_ equal symbol. _**Add another space**_, and then _**type in**_ the _`my_font.render()`_ function. 
 
-On Line 66, from Line 63 it is implied that the player got all the questions wrong. Looking back at Line 62, what can you change to make it reflect getting all the answers wrong as opposed to getting them all right?
+Here's where it gets a little challenging. What? You thought we called this thing a Challenge for fun? Okay, inside the function's parentheses, _**type in the first part of the string**_:
+> "You got a perfect score! " 
+
+Notice that there's an extra space before the end parenthesis. That's on purpose, so that you can add in a variable next, and it will show up with a space before it. 
+
+Next:
+* _**Add a space**_, _**type in**_ a _`+`_ plus symbol, _**add another space**_, and then _**type in**_ _`str(score)`_ to show the score variable as a string. 
+    * The _`str()`_ code is casting the variable as a string, so that the score number displays on the screen with the rest of the text.
+    * The _`+`_ operator is gluing the strings together so that it acts like one long string (or set of characters) that displays on the screen. In programming, we call this process _concatenation_.
+* _**Add a space**_, _**type in**_ a _`+`_ plus symbol, _**add another space**_, and then _**type in**_  " / " with the spaces. This is another short string that shows the slash symbol on the screen, so that the player sees how many questions they got right, such as "9 / 12" for example.
+* _**Add a space**_, _**type in**_ _`str(number_of_questions)`_ and then type in a comma (_`,`_).
+    * The code _`str(number_of_questions)`_ will convert (or _cast_) the value of the _`number_of_questions`_ variable as a string. In other words, if the value of the variable is 12, then "12" appears on the screen.
+    * You added the comma because that's the end of the string or characters that you're going to display on the screen! You're going to pass two more arguments into the _`my_font.render()`_ function.
+* _**Add a space**_, _**type in**_ __`True`__, and then _**type in**_ a comma (_`,`_).
+    * The _`True`_ argument makes the text appear better on the screen. Pygame gives the text _antialiasing_, which means that it smooths out the edges of the text.
+* Finally, _**type in**_ _`(0,128,0)`_ and make sure your function ends with a _`)`_ end parenthesis.
+    * This sequence of numbers is an argument (information passed to the function) that tells Python the color of the font. These numbers are codes that represent the RGB (Red, Green, Blue) color values.
+
+That's a long line of code! Here's what it looks like when it's done:
+
+```python
+score_text = my_font.render("You got a perfect score! " + str(score) + " / " + str(number_of_questions), True, (0,128,0))
+```
+
+
+
+
 
 On Line 67, since this is last statement, you can just write _`else:`_ which will be for any other case where the player got more than 0 and less than 12 answers correct.
 
