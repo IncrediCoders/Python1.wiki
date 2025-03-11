@@ -8,7 +8,7 @@ When filling out an issue, make sure to add a short summarizing title in the fir
 
 We've also directly linked the templates below for each type of issue so you can start writing right away:
 
-* [Change Requests](https://github.com/CodaKids/Python1/issues/new?assignees=&labels=&template=CHANGE_REQUEST.yml&title=%5BChange%5D%3A+): Call out inaccurate or incorrect statements, code, or instructions.
+* [Change Requests](https://github.com/CodaKids/Python1/issues/new?assignees=&labels=&template=CHANGE_REQUEST.yml&title=%5BChange%5D%3A+): Call out inaccurate or incorrect statements, code, or instructions. This includes any issues with the book.
 * [Suggestions and Ideas](https://github.com/CodaKids/Python1/issues/new?assignees=&labels=&template=IDEA.yml&title=%5BIDEA%5D%3A+): Bring up ideas to improve the book, the online resources, or any part of the process.
 * [Questions](https://github.com/CodaKids/Python1/issues/new?assignees=&labels=&template=QUESTION.yml&title=%5BQuestion%5D%3A+): Ask general questions about the technology or even about the creative aspects of the book.
 
