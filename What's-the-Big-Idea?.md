@@ -4,7 +4,7 @@ NOTE: This is a work in progress.
 
 There are so many reasons! 
 
-**First, there's always been a Gold Rush!** By "Gold Rush," we mean an industry that drives the economy, so you can gain wealth in that industry. First, Gold was, well, Gold. Then they called Cotton the White Gold. And Oil was called Black Gold. Manufacturing was key in the Industrial Age (not to mention Steel and Railroads). Later, the Automotive industry thrived, and Electronics was #1 in the 1980s. Well, now we live in the Information Age, where Technology is the new Gold Rush! Like those other examples of "gold rushes", this Technology industry provides more money than the other industries (on average, most consistently, when you work for the large technology companies). Read more about how much money you could make below, at [Make $100,000 a Year](https://github.com/CodaKids/Python1/wiki/What's-the-Big-Idea%3F#whats-the-big-idea-why-do-we-do-what-we-do).
+**First, there's always been a Gold Rush!** By "Gold Rush," we mean an industry that drives the economy, so you can gain wealth in that industry. First, Gold was, well, Gold. Then they called Cotton the White Gold. And Oil was called Black Gold. Manufacturing was key in the Industrial Age (not to mention Steel and Railroads). Later, the Automotive industry thrived, and Electronics was #1 in the 1980s. Well, now we live in the Information Age, where Technology is the new Gold Rush! Like those other examples of "gold rushes", this Technology industry provides more money than the other industries (on average, most consistently, when you work for the large technology companies). Read more about how much money you could make below, at [Make $100,000 a Year](https://github.com/CodaKids/Python1/wiki/What's-the-Big-Idea%3F#whats-the-big-idea-why-do-we-do-what-we-do). We also discuss the obvious topic of how this sounds really selfish and the wrong thing to focus on (to care so much about money).
 
 **Second, you can change the world!** If you learn how to code and how to lead other coders, you could create apps and technologies that prevent starvation and help people succeed who might be underprivileged in some way.
 
@@ -17,6 +17,10 @@ There are so many reasons!
 Keep in mind, that's just the starting salary. It can go up from there!
 
 **So? Does money matter that much?** No, not for a lot of people. If you already have some money, you might not need more money (life might already be comfortable). But some people are living _**very hard lives**_, and this kind of money could change their lives forever, as well as the lives of everyone around them!
+
+# Change the World!!!
+
+Let's take a break from the financial or career-advancement aspects of benefits of programming and technology.
 
 # So What Are Those Engineering Roles?
 
@@ -31,6 +35,8 @@ Here are the roles that benefit the most from the Technology Gold Rush...
 4. **User Researchers** - This is a smaller group, but User Researchers are very important to the technology industry! Have you wanted to research stuff for a living? User Researchers research customer interactions and behaviors, funneling the feedback into the product.
 
 Then there are several roles that are in technology, that help support the product that the people above are making: **Technical Writers** (do you love to write?), **Data Scientists/Analysts**, **Operations/IT Management** (fixing stuff and ironing out processes), and **Technical Field/Sales/Solution Architects** (helping customers implement the technologies). Sometimes people start in these roles and move into doing almost the same thing for Engineering teams.
+
+Again, you might ask, **Why the focus on money? Why is money so important?** Because that single mom out there who's struggling to pay her bills has an opportunity to change her life. And the more of us who can come alongside her to help her, the better our society becomes. Who knows where her journey will start. It can start with a friend or simply a comic book.
 
 # But Has the Technology Job Market Dried Up?
 
@@ -59,6 +65,8 @@ So, we recommend that you embrace AI! Use it as a student, developer, technologi
 Once you're comfortable with it, you can see how to take AI to the next level! See if you can get into prompt engineering. See if you can build AI features for your app or site. (Microsoft Copilot Studio makes it easy(ish) to create an Agent to host on your website, and their AI Builder is a low/no code way to build some AI tasks, like document retrieval and comparison.) Maybe as a Business Administrator you can play with building a tool that uses Microsoft AI Builder and Power Automate to make your job easier (and focus on higher-impact tasks). Even as a student, you can see how AI can impact your work or your faculty's and administration's work! Maybe you graduate with a degree and leave behind an AI-impact (with a lasting legacy) at your school!
 
 The more you leverage AI to impact your business/job and the more you are a necessary part of the future of AI, **then AI is more likely to have a positive impact on your future than a negative one**!
+
+And... **Can you guess what the #1 programming language to learn is for AI?** Yes, you've got it. [It's Python](https://www.geeksforgeeks.org/top-programming-languages-for-artificial-intelligence/). It's the book you've got right now. So, give it a shot, and see what you can do! 
 
 # Next Steps
 
