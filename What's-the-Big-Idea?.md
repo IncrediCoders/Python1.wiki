@@ -20,7 +20,13 @@ Keep in mind, that's just the starting salary. It can go up from there!
 
 # Change the World!!!
 
-Let's take a break from the financial or career-advancement aspects of benefits of programming and technology.
+Let's take a break from the financial or career-advancement aspects of benefits of programming and technology. We'll get back to that.
+
+Programming and technology can help you change the world in two ways:
+1. Create apps, sites, and tools that make lives better and that save lives! 
+2. A technology career (or similar careers; see the sections below) can help you achieve financial freedom! That means you can use your money to help organizations impact the world (improve and save lives), or to start or help with your own non-profit organization.
+
+I've known multiple people who made money in the technology industry and then taken time off to fly around the world and help save lives! If you want to change the world, there are several ways that a career in technology can help you do that!
 
 # So What Are Those Engineering Roles?
 
@@ -64,9 +70,11 @@ So, we recommend that you embrace AI! Use it as a student, developer, technologi
 
 Once you're comfortable with it, you can see how to take AI to the next level! See if you can get into prompt engineering. See if you can build AI features for your app or site. (Microsoft Copilot Studio makes it easy(ish) to create an Agent to host on your website, and their AI Builder is a low/no code way to build some AI tasks, like document retrieval and comparison.) Maybe as a Business Administrator you can play with building a tool that uses Microsoft AI Builder and Power Automate to make your job easier (and focus on higher-impact tasks). Even as a student, you can see how AI can impact your work or your faculty's and administration's work! Maybe you graduate with a degree and leave behind an AI-impact (with a lasting legacy) at your school!
 
+It's true that the Gold Rush of Technology is now leaning more towards the Gold Rush of AI. However, AI is built on all these lessons in programming and technology development. So, this is how you get started.
+
 The more you leverage AI to impact your business/job and the more you are a necessary part of the future of AI, **then AI is more likely to have a positive impact on your future than a negative one**!
 
-And... **Can you guess what the #1 programming language to learn is for AI?** Yes, you've got it. [It's Python](https://www.geeksforgeeks.org/top-programming-languages-for-artificial-intelligence/). It's the book you've got right now. So, give it a shot, and see what you can do! 
+And... **Can you guess what the #1 programming language to learn is for AI?** Yes, you've got it. [It's Python](https://www.geeksforgeeks.org/top-programming-languages-for-artificial-intelligence/). That was intentional on our part (and obviously Python's part). It's the book you've got right now. So, give it a shot, and see what you can do! 
 
 # Next Steps
 
