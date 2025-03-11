@@ -40,7 +40,7 @@ However we needed her speed and aerodynamic self to come through, so we switched
 
 <img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_4_emily.jpg" alt="grafika_4_emily" width="500"/>
 
-<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_3_pilot.jpg" alt="grafika_3_pilot" width="300"/>
+<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_3_pilot.jpg" alt="grafika_3_pilot" width="500"/>
 
 We liked having her clothes telling us the agility and speed she'd portray in the story, but then we realized, her posture and posing could do that too:
 
