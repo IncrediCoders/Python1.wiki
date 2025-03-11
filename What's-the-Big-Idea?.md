@@ -1,5 +1,3 @@
-NOTE: This is a work in progress.
-
 # What's the Big Idea? Why do we do what we do?
 
 There are so many reasons! 
@@ -36,9 +34,11 @@ Here are the roles that benefit the most from the Technology Gold Rush...
 
 2. **Program Managers** - You could get a CS degree (or even a Business Degree, although you might have to fight harder for the first job) and then not code for your job! You put together the plan and schedule, lead people to get things done, and you do everything in your power to make the technology great (and ship it). You can learn coding, only to get the job and never code again! But, it's still valuable. What you learned shapes who you are, your decisions, and your understanding of what your teammates are doing. This role is also called Technical Product Managers.
 
-3. **UX Designers** - Let's not say the word "STEM" again. Instead, let's use "STEAM!" Art gets an equal seat at the compensation table (with User Experience Designers), as you design how the software/hardware is going to work (what the interactions are going to be like), and you lead efforts to get those art assets implemented! For this role, you'll want to look for education that specializes in Interaction Design (especially around technology). 
+3. **Technical Writers** - These are people who write the online articles, technical whitepapers, and more! 
 
-4. **User Researchers** - This is a smaller group, but User Researchers are very important to the technology industry! Have you wanted to research stuff for a living? User Researchers research customer interactions and behaviors, funneling the feedback into the product.
+4. **UX Designers** - Let's not say the word "STEM" again. Instead, let's use "STEAM!" Art gets an equal seat at the compensation table (with User Experience Designers), as you design how the software/hardware is going to work (what the interactions are going to be like), and you lead efforts to get those art assets implemented! For this role, you'll want to look for education that specializes in Interaction Design (especially around technology). 
+
+5. **User Researchers** - This is a smaller group, but User Researchers are very important to the technology industry! Have you wanted to research stuff for a living? User Researchers research customer interactions and behaviors, funneling the feedback into the product.
 
 Then there are several roles that are in technology, that help support the product that the people above are making: **Technical Writers** (do you love to write?), **Data Scientists/Analysts**, **Operations/IT Management** (fixing stuff and ironing out processes), and **Technical Field/Sales/Solution Architects** (helping customers implement the technologies). Sometimes people start in these roles and move into doing almost the same thing for Engineering teams.
 
@@ -51,6 +51,8 @@ No, but it certainly has changed. It's constantly changing (so that's not differ
 In 2020-2023, large tech companies grew and over-hired during COVID, and when people returned to work, the companies didn't have as high usage on a lot of the virtual technology that they ramped up on (video meetings, support infrastructure, and so on). Various other factors led to a recession in technology (and some other markets). And then AI advancements have also contributed to layoffs and slowdowns in hiring (more on AI later). It's true, and this has resulted in a lot of senior and talented developers and technologists getting laid off or moving on to find new work. That makes it harder (and different) to get into the industry, if a bunch of senior people are also looking for jobs.
 
 However, everything above is also true. There are a lot more opportunities to make money and be successful in technology (or learn technology if you're in another job, which we'll cover next). This changes things, but it doesn't stop the value of learning programming and technology. For example, if there's a time when many engineers are laid off and a new college graduate with a CS degree can't find a job that one could find five years prior, there are other steps to take. All those companies are still hiring and growing, and that includes a lot of vendor companies that support them. Finding a smaller or vendor-related role is still an option (like it has been for decades, and it has been a great way to build experience and get a career started). For example, starting with a vendor/contract job is the way the book author (Ed) got started decades ago, and he's moved into and from vendor/contract jobs a few times since then, over the years. 
+
+Likewise, you can put eggs in lots of baskets. For example, one year it might be hard to get a full-time technical writing job for a big tech company, but a lot of vendor/contract companies are still hiring. And maybe you build out other skills (like development or product/program management). Then you get the full-time job a year or two later. The more skills and experience you have, the more opportunities you have! As another example, some people specialize (like test engineering). Maybe you also build out your skills and resume in other areas, like software development and technical project management. The more tools you have in your toolbelt, the more opportunities you have!
 
 Also, keep in mind that the technology industry is constantly changing (it's very consistent in the lack of consistency, because technology is growing and improving and opening new opportunities). So, if and when the layoffs change or slow down, then that's going to make this aspect very different.
 
