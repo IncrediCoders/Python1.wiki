@@ -32,11 +32,33 @@ Here are the roles that benefit the most from the Technology Gold Rush...
 
 Then there are several roles that are in technology, that help support the product that the people above are making: **Technical Writers** (do you love to write?), **Data Scientists/Analysts**, **Operations/IT Management** (fixing stuff and ironing out processes), and **Technical Field/Sales/Solution Architects** (helping customers implement the technologies). Sometimes people start in these roles and move into doing almost the same thing for Engineering teams.
 
+# But Has the Technology Job Market Dried Up?
+
+No, but it certainly has changed. It's constantly changing (so that's not different than before). Obviously, if it's constantly change, the technology industry is going to change in different ways. 
+
+In 2020-2023, large tech companies grew and over-hired during COVID, and when people returned to work, the companies didn't have as high usage on a lot of the virtual technology that they ramped up on (video meetings, support infrastructure, and so on). Various other factors led to a recession in technology (and some other markets). And then AI advancements have also contributed to layoffs and slowdowns in hiring (more on AI later). It's true, and this has resulted in a lot of senior and talented developers and technologists getting laid off or moving on to find new work. That makes it harder (and different) to get into the industry.
+
+However, everything above is also true. There are a lot more opportunities to make money and be successful in technology (or learn technology if you're in another job, which we'll cover next). This changes things, but it doesn't stop the value of learning programming and technology. For example, if there's a time when many engineers are laid off and a new college graduate with a CS degree can't find a job that one could find five years prior, there are other steps to take. All those companies are still hiring and growing, and that includes a lot of vendor companies that support them. Finding a smaller or vendor-related role is still an option (like it has been for decades, and it has been a great way to build experience and get a career started). For example, starting with a vendor/contract job is the way the book author (Ed) got started decades ago, and he's moved into and from vendor/contract jobs a few times since then, over the years. 
+
 # But What If I Don't Want to Work in Technology?
 
 Well, it would still be valuable to learn computer science (and Python, via our book). Because chances are your ideal job might exist for a technology company. For example, **Marketing Managers**, **Finance Managers/Analysts/Accountants**, **Business Managers**, **HR Managers**, **Corporate Lawyers**, and even **Business Administrators/Secretaries** can make over three times more (plus the added benefits), working for a Big Technology Company. (I've even see custodial businesses seek out contracts with big tech companies because they pay better.) By taking computer science classes and learning technologies, you set yourself to get internships doing a non-technical discipline at the technology companies, doing startups or class assignments for technology-related projects, and you basically build out your experience and knowledge in your discipline of choice, but for the technology industry!
 
 But what if you want to be a sous chef, veterinarian, or stay at home to raise a family? True, a technology education can't help you there. But having a technical background is a great safety net, in case you want to join the Technology industry later on. You never know what life's going to throw your way!
+
+# But What about AI?
+
+Isn't AI going to take over these jobs? (So, is attempting to get a job even worth it?) And why did we wait to put this section near the bottom??? :)
+
+Well, the reason that this section is last(ish) is because it affects all the topics above it. 
+
+Think of it this way... **You can be on one of two sides of AI when working with technology**... **It can be your job, or it can replace your job** (or future job). Obviously, you'll want the first one. 
+
+So, we recommend that you embrace AI! Use it as a student, developer, technologist, and maybe even as an artist. That's the first step. If you're a developer, use the Microsoft/GitHub Copilot, OpenAI, and other developer AI features! When doing project management, social media, content writing, or most anything, use OpenAI ChatGPT, Microsoft Copilot, Google Gemini, or any of the others! Be sure to use it ethically and don't cheat, but you should still make use of AI.
+
+Once you're comfortable with it, you can see how to take AI to the next level! See if you can get into prompt engineering. See if you can build AI features for your app or site. (Microsoft Copilot Studio makes it easy(ish) to create an Agent to host on your website, and their AI Builder is a low/no code way to build some AI tasks, like document retrieval and comparison.) Maybe as a Business Administrator you can play with building a tool that uses Microsoft AI Builder and Power Automate to make your job easier (and focus on higher-impact tasks). Even as a student, you can see how AI can impact your work or your faculty's and administration's work! Maybe you graduate with a degree and leave behind an AI-impact (with a lasting legacy) at your school!
+
+The more you leverage AI to impact your business/job and the more you are a necessary part of the future of AI, **then AI is more likely to have a positive impact on your future than a negative one**!
 
 # Next Steps
 
