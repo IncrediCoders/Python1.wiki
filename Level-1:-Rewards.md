@@ -26,17 +26,17 @@ Are you sure? You finished Level 1? Well then...
 Your rewards are:
 
 * **[Grafika Turtle Design](https://github.com/CodaKids/Python1/wiki/Level-1:-Rewards#grafika-turtle-design)** - See the process in designing her illustrations in the book!
-* Art from the extra page of what's in Paul's backpack
-* Level 1 production art
-* The Digital Copy of your Turtle Award
+* **Paul's Backpack** - Art from the extra page of what's in Paul's backpack
+* **Level 1 Production Art**
+* **Turtle Award** - The Digital Copy of your Turtle Award!
 
 ### Grafika Turtle Design
 
-Grafika's design started really with figuring out her hat! We wanted to make her personality come through with her sense of style, so we went through many ideas before settling on her beret. For example, here she's wearing a wide brimmed hat that brought out how caring she can be:
+Originally, the illustrators tried different designs to make their art look like me. They started out by giving me different hats! These kinds of hats don't really represent my adventurous personality as much as my beret does! In this example, the drew me wearing a wide brimmed hat:
 
 <img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_2_southern.jpg" alt="grafika_2_southern" width="400"/>
 
-However we needed her speed and aerodynamic self to come through, so we switched gears and started really fleshing out a more dynamic sense of clothing:
+But this design doesn't show my speed and aerodynamic self. It also doesn't show my adventurous nature.  The artists switched gears and started showing more of my dynamic sense of clothing and style:
 
 <img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_1_pilot.png" alt="grafika_1_pilot" width="300"/>
 
