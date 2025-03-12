@@ -36,7 +36,7 @@ Originally, the illustrators tried different designs to make their art look like
 
 <img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_2_southern.jpg" alt="grafika_2_southern" width="400"/>
 
-But this design doesn't show my speed and aerodynamic self. It also doesn't show my adventurous nature.  The artists switched gears and started showing more of my dynamic sense of clothing and style:
+Next they drew me more like an adventurous pilot, but this looked a little more like my friend, Emily Airheart (she's also a turtle):
 
 <img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_1_pilot.png" alt="grafika_1_pilot" width="300"/>
 
@@ -44,23 +44,23 @@ But this design doesn't show my speed and aerodynamic self. It also doesn't show
 
 <img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_3_pilot.jpg" alt="grafika_3_pilot" width="500"/>
 
-We liked having her clothes telling us the agility and speed she'd portray in the story, but then we realized, her posture and posing could do that too:
+But this design doesn't show my speed and aerodynamic self. It also doesn't show my adventurous nature.  The artists switched gears and started showing more of my dynamic sense of clothing and style:
 
-<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_5_earmuffs.jpg" alt="grafika_5_earmuffs" width="400"/>
+<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_5_earmuffs.jpg" alt="grafika_5_earmuffs" width="500"/>
 
-<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_5_earmuffs.jpg" alt="grafika_5_earmuffs" width="400"/>
+<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_5_earmuffs.jpg" alt="grafika_5_earmuffs" width="500"/>
 
-This is were we settled on Grafilka's favorite beret! Some more sketches of her wearing it:
+This is were the artists really portrayed my favorite beret! Here are some more sketches of me in my awesome beret:
 
 <img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_6_beret.png" alt="grafika_6_beret" width="300"/>
 
-<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_7_refined.jpg" alt="grafika_7_refined" width="300"/>
+<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_7_refined.jpg" alt="grafika_7_refined" width="500"/>
 
-<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_8_back_pose.png" alt="grafika_8_back_pose" width="300"/>
+<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_8_back_pose.png" alt="grafika_8_back_pose" width="500"/>
 
-<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_9_dynamic_pose.jpg" alt="grafika_9_dynamic_pose" width="300"/>
+<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_9_dynamic_pose.jpg" alt="grafika_9_dynamic_pose" width="500"/>
 
-And this is Grafika as you've seen her in the comics!
+And then this is how I look in the comics!
 
 <img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_thumbs_up.png" alt="Grafika Turtle - Thumbs up" width="200"/>
 
