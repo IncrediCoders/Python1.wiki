@@ -15,7 +15,9 @@ Hi, this is Grafika here! I'm going to give you your rewards for completing Leve
 
 **Did you go back to finish Level 1?** So everyone still reading this has actually finished Level 1?
 
-Well then...
+<br><br><br><br><br>
+
+Are you sure? You finished Level 1? Well then...
 
 <br><br><br><br><br><br><br><br><br><br><br><br>
 
