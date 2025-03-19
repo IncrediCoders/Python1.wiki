@@ -25,7 +25,7 @@ Are you sure? You finished Level 1? Well then...
 
 Your rewards are:
 
-* **[Grafika Turtle Designs](https://github.com/CodaKids/Python1/wiki/Level-1:-Rewards#grafika-turtle-design)** - See the process in designing her illustrations in the book!
+* **[Grafika Turtle Designs](https://github.com/CodaKids/Python1/wiki/Level-1:-Rewards#grafika-turtle-designs)** - See the process in designing her illustrations in the book!
 * **Paul's Backpack** - Art from the extra page of what's in Paul's backpack
 * **Level 1 Production Art**
 * **Turtle Award** - The Digital Copy of your Turtle Award!
