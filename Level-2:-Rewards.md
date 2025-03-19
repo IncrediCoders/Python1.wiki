@@ -21,8 +21,9 @@ A copy of "Mourning Son" by Edwart Hopper
 
 Your rewards are:
 
-* Mrs. Scratcher production art
-* Class Introductions production art
+* Mrs. Scratcher Designs
+* Class Introductions Art
+* Level 2 Production Art
 * The Digital Copy of your Apple Award
 
 Great Work!
