@@ -20,8 +20,9 @@ Well then...
 
 Your rewards are:
 
-* Queen Cobra's original concept art
-* Level 6 game art
+* Queen Cobra Designs
+* Boss Battle Game Art
+* Level 6 Production Art
 * The Digital Copy of your Mega Mechs Award
 
 Great Work!
