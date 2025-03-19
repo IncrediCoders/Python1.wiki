@@ -6,4 +6,8 @@ _**Intelli-Scents** added this page on March 14, 2023_
 
 <br/>
 
-Level 5: Rewards
+Level 5 rewards:
+* Intelli-Scents Designs
+* Creeper Chase Game Art
+* Level 5 Production Art
+* Steampunk Award
