@@ -69,7 +69,7 @@ See more details about downloading GitHub files directly in VSC at [Working with
 1. Download Git Bash from this URL (make sure you choose the correct operating system):
 [https://git-scm.com/downloads](https://git-scm.com/downloads).
 
-    ![](https://github.com/IncrediCoders/Python1/blob/master/Wiki%20Assets/VSC/Git%20Bash/git_download.png)
+    ![](https://github.com/IncrediCoders/Python1/blob/def05c55c2cbe8e19a6aeb045db78dd6a71f02ea/Wiki%20Assets/VSC/Git%20Bash/git_download.png)
 
     ![](https://github.com/IncrediCoders/Python1/blob/master/Wiki%20Assets/VSC/file_drop_down.png)
 
