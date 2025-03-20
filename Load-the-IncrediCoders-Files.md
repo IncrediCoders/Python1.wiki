@@ -58,13 +58,13 @@ See more details about downloading GitHub files directly in VSC at [Working with
 
 ## Clone a GitHub Repository Via Git Bash
 
-**Advantages for using Gitbash:**
+**Advantages for using Git Bash:**
 * It works universally on all operating systems, including Mac and Linux.
 * Once you’re comfortable with scripting (typing in the command lines), it’s very fast and easy to do.
 * Using a command-line is another important skill to learn and get comfortable with!
 * You can host your own repository (local on your computer, and online on GitHub or other Git websites).
 
-**Cloning a Github repository via Gitbash:**
+**Cloning a Github repository via Git Bash:**
 
 1. Download Git Bash from this URL (make sure you choose the correct operating system):
 [https://git-scm.com/downloads](https://git-scm.com/downloads).
@@ -76,24 +76,42 @@ See more details about downloading GitHub files directly in VSC at [Working with
     ![](https://github.com/IncrediCoders/Python1/blob/ef97233a21b59a7ff9ff8ab2ddbb2108473d4457/Wiki%20Assets/VSC/Git%20Bash/git_for_windows.png)
 
 2. Find your download in your folders and run the .exe file. The setup looks like this:
+    
+    ![](https://github.com/IncrediCoders/Python1/blob/ef97233a21b59a7ff9ff8ab2ddbb2108473d4457/Wiki%20Assets/VSC/Git%20Bash/git_setup.png)
+    
+    Click **Next**.
+
+    ![](https://github.com/IncrediCoders/Python1/blob/ef97233a21b59a7ff9ff8ab2ddbb2108473d4457/Wiki%20Assets/VSC/Git%20Bash/git_setup.png)
 
     Click **Next**.
 
-    Click **Next**.
+    ![](https://github.com/IncrediCoders/Python1/blob/ef97233a21b59a7ff9ff8ab2ddbb2108473d4457/Wiki%20Assets/VSC/Git%20Bash/git_setup.png)
 
     Click **Next**.
+
+    ![](https://github.com/IncrediCoders/Python1/blob/ef97233a21b59a7ff9ff8ab2ddbb2108473d4457/Wiki%20Assets/VSC/Git%20Bash/git_setup.png)
 
     Click **Install**.
 
+    ![](https://github.com/IncrediCoders/Python1/blob/ef97233a21b59a7ff9ff8ab2ddbb2108473d4457/Wiki%20Assets/VSC/Git%20Bash/git_setup.png)
+
     Click **Install**.
+
+    ![](https://github.com/IncrediCoders/Python1/blob/ef97233a21b59a7ff9ff8ab2ddbb2108473d4457/Wiki%20Assets/VSC/Git%20Bash/git_setup.png)
 
     After the progress bar has finished, this screen appears, and you can click **Finish**.
 
 3. Create a folder where you want the Incredicoders code to reside. In this case, I’ve created and named a folder on my Desktop called “IncredicodersGitDemo”.
 
+    ![](https://github.com/IncrediCoders/Python1/blob/ef97233a21b59a7ff9ff8ab2ddbb2108473d4457/Wiki%20Assets/VSC/Git%20Bash/git_setup.png)
+
     Right click the folder and click **Open Git Bash here** to see the app below:
 
+    ![](https://github.com/IncrediCoders/Python1/blob/ef97233a21b59a7ff9ff8ab2ddbb2108473d4457/Wiki%20Assets/VSC/Git%20Bash/git_setup.png)
+
     Find our code from the [main Incredicoders Github page](https://github.com/IncrediCoders/Python1), click the green **Code** dropdown and click the **Copy the url to clipboard** button to the right of the URL (https://github.com/IncrediCoders/Python1.git).
+
+    ![](https://github.com/IncrediCoders/Python1/blob/ef97233a21b59a7ff9ff8ab2ddbb2108473d4457/Wiki%20Assets/VSC/Git%20Bash/git_setup.png)
 
     In our Git Bash app, type “git clone” and the URL of what you just copied. In this case, our full text looks like this:
 
