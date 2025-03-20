@@ -4,6 +4,11 @@ All the files for IncrediCoders are on GitHub. It's free, and you don't need a G
 1. [Download the IncrediCoders Files](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files#1-downloading-the-incredicoders-files)
 2. [Open the IncrediCoders Files in VSC](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files#2-opening-the-incredicoders-files-in-vsc)
 
+We also provided two alternatives to load your files into Visual Studio Code:
+
+* Download GitHub Files Directly Through VSC
+* Clone a GitHub Repository via Git Bash
+
 ## **1. Download the IncrediCoders Files**
 
 1. Head to the main page of the [Python1 repository](https://github.com/CodaKids/Python1). 
@@ -50,6 +55,47 @@ Alternatively, you can drag and drop the folder into VSC (from a file explorer b
 Visual Studio Code also allows you to download the GitHub files directly into the editor. You'll need to install [Git](https://git-scm.com/download), [create a GitHub account](https://docs.github.com/get-started/signing-up-for-github/signing-up-for-a-new-github-account) and install the [GitHub Pull Requests and Issues](https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-pull-request-github) extension. Because there are a few steps to that, we instead included the process above, where you download the files and load them into Visual Studio Code. 
 
 See more details about downloading GitHub files directly in VSC at [Working with GitHub in VS Code](https://code.visualstudio.com/docs/sourcecontrol/github). 
+
+## Clone a GitHub Repository via Git Bash
+
+Advantages for using Gitbash:
+* It works universally on all operating systems, including Mac and Linux.
+* Once you’re comfortable with scripting (typing in the command lines), it’s very fast and easy to do.
+* Using a command-line is another important skill to learn and get comfortable with!
+* You can host your own repository (local on your computer, and online on GitHub or other Git websites).
+
+Cloning a Github Repository via Gitbash:
+
+1. Download Gitbash from this URL (make sure you choose the correct operating system):
+[https://git-scm.com/downloads](https://git-scm.com/downloads).
+
+This is for the current version of Git Bash for Windows:
+
+2. Find your download in your folders and run the .exe file. The setup looks like this:
+
+Click **Next**.
+
+Click **Next**.
+
+Click **Next**.
+
+Click **Install**.
+
+Click **Install**.
+
+After the progress bar has finished, this screen appears, and you can click **Finish**.
+
+3. Create a folder where you want the Incredicoders code to reside. In this case, I’ve created and named a folder on my Desktop called “IncredicodersGitDemo”.
+
+Right click the folder and click **Open Git Bash here** to see the app below:
+
+Find our code from the [main Incredicoders Github page](https://github.com/IncrediCoders/Python1), click the green **Code** dropdown and click the **Copy the url to clipboard** button to the right of the URL (https://github.com/IncrediCoders/Python1.git).
+
+In our Git Bash app, type “git clone” and the URL of what you just copied. In this case, our full text looks like
+
+```
+git clone https://github.com/IncrediCoders/Python1.git
+```
 
 ## **Next Steps**
 
