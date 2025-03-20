@@ -27,7 +27,7 @@ Select your chapter to get started. Because we love videogames (and we're making
 
 4. [Level 4 - Space Wars](https://github.com/CodaKids/Python1/wiki/Level-4:-Space-Wars:-All-Online-Resources)
 
-5. [Level 5 - Creeper Chase](https://github.com/CodaKids/Python1/wiki/Level-5:-CreeperChase:-All-Online-Resources)
+5. [Level 5 - Creeper Chase](https://github.com/IncrediCoders/Python1/wiki/Level-5:-Creeper-Chase:-All-Online-Resources)
 
 6. [Level 6 - Boss Battle](https://github.com/CodaKids/Python1/wiki/Level-6:-Boss-Battle:-All-Online-Resources)
 
