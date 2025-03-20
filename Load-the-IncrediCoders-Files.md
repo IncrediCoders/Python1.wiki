@@ -40,7 +40,7 @@ You are now ready to open the files in Visual Studio Code (VSC).
    ![](https://github.com/IncrediCoders/Python1/blob/master/Wiki%20Assets/VSC/file_drop_down.png)
 
 2. A file explorer window will appear. Navigate to the *Python1-IncrediCoders* folder and click **Select Folder**. 
-![](https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/file_explorer.png)
+![](https://github.com/IncrediCoders/Python1/blob/master/Wiki%20Assets/VSC/file_explorer.png)
 
 **NOTE**: If you get a popup window that asks you if you trust the authors, click **Yes**. The reason likely is that the folder includes EXE files, which could potentially be harmful, if you open an EXE file from a non-trusted source.
 
@@ -70,6 +70,8 @@ See more details about downloading GitHub files directly in VSC at [Working with
 [https://git-scm.com/downloads](https://git-scm.com/downloads).
 
     ![](https://github.com/IncrediCoders/Python1/blob/master/Wiki%20Assets/VSC/Git%20Bash/git_download.png)
+
+    ![](https://github.com/IncrediCoders/Python1/blob/master/Wiki%20Assets/VSC/file_drop_down.png)
 
     <img src=https://github.com/IncrediCoders/Python1/blob/master/Wiki%20Assets/VSC/Git%20Bash/git_download.png width=250>
 
