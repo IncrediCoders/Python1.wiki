@@ -13,7 +13,12 @@ To start this bonus challenge, open your completed Level 5 code and build your o
 
 Folder setup:
 1. First, copy the **Assets** folder and rename it **Assets1**. This will save all the original level designs in the **Assets 1** folder (in case you need to switch back to use those levels). 
-2. In your new **Assets** folder (named **Assets**), open **Level1.txt**. You will see a file that includes 0's, 1's, 2's, two 3's and one 4. Each of these numbers represents a different part of a level. The 0's are the air tiles (open space where the player can run, jump, or fly), the 1's are the ground tiles (regular tiles to run on), the 2's are the pain tiles (that kill or cause damage to the player), the 3's are the exit portals (you need two 3 tiles), and the 4 is the entrance portal (you need just one 4 tile).
+2. In your new **Assets** folder (named **Assets**), open **Level1.txt**. You will see a file that includes 0's, 1's, 2's, two 3's and one 4. Each of these numbers represents a different part of a level: 
+    * **0**: The 0's are the air tiles (open space where the player can run, jump, or fly).
+    * **1**: The 1's are the ground tiles (regular tiles to run on).
+    * **2**: The 2's are the pain tiles (that kill or cause damage to the player).
+    * **3**: The 3's are the exit portals (you need two 3 tiles).
+    * **4**: The 4 is the entrance portal (you need just one 4 tile).
 
 You will use these numbers to design your own custom level:
 1. Delete numbers in the original file and replace them with the numbers (tiles) of your choosing. 
