@@ -46,7 +46,7 @@ You are now ready to open the files in Visual Studio Code (VSC).
 
 Now, all the files should appear in VSC's Explorer pane. 
 
-<img src=https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/vsc_explorer.png width=250>
+<img src=https://github.com/IncrediCoders/Python1/blob/master/Wiki%20Assets/VSC/vsc_explorer.png width=250>
 
 Alternatively, you can drag and drop the folder into VSC (from a file explorer browser).
 
@@ -70,6 +70,8 @@ See more details about downloading GitHub files directly in VSC at [Working with
 [https://git-scm.com/downloads](https://git-scm.com/downloads).
 
     ![](https://github.com/IncrediCoders/Python1/blob/master/Wiki%20Assets/VSC/Git%20Bash/Git%20Download.png)
+
+    <img src=https://github.com/IncrediCoders/Python1/blob/master/Wiki%20Assets/VSC/Git%20Bash/Git%20Download.png width=250>
 
     This is for the current version of Git Bash for Windows:
 
