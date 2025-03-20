@@ -119,9 +119,9 @@ Here is more information about setup topics:
 
 If you are experiencing setup issues, it might be due to existing software on your computer. See [Updating Your Software](https://github.com/CodaKids/Python1/wiki/Updating-Your-Software).
 
-Next, you're going to download all the code files and images that you're going to use to create your programs and games! It's all free and available on GitHub. 
+Next, you're going to download all the code files and images that you're going to use to create your programs and games! It's all free and available on GitHub:
 
-[Click here](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files) to load the IncrediCoders files into Visual Studio Code.
+* [Load the IncrediCoders files into Visual Studio Code](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files).
 
 If you have any questions, ideas, or issues with this level, then please let us know by [creating a GitHub Issue](https://github.com/CodaKids/Python1/wiki/Create-a-GitHub-Issue).
 
