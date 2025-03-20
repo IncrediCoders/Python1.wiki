@@ -37,7 +37,7 @@ You are now ready to open the files in Visual Studio Code (VSC).
 
 1. Open up VSC. On the top left corner, select the **File** tab. A drop-down menu will appear. Click the **Open Folder...** option. 
 
-   ![](https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/file_drop_down.png)
+   ![](https://github.com/IncrediCoders/Python1/blob/master/Wiki%20Assets/VSC/file_drop_down.png)
 
 2. A file explorer window will appear. Navigate to the *Python1-IncrediCoders* folder and click **Select Folder**. 
 ![](https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/file_explorer.png)
@@ -69,7 +69,7 @@ See more details about downloading GitHub files directly in VSC at [Working with
 1. Download Git Bash from this URL (make sure you choose the correct operating system):
 [https://git-scm.com/downloads](https://git-scm.com/downloads).
 
-    ![](https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/Git%20Bash/Git%20Download.png)
+    ![](https://github.com/IncrediCoders/Python1/blob/master/Wiki%20Assets/VSC/Git%20Bash/Git%20Download.png)
 
     This is for the current version of Git Bash for Windows:
 
