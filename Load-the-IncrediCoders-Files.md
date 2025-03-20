@@ -71,11 +71,9 @@ See more details about downloading GitHub files directly in VSC at [Working with
 
     ![](https://github.com/IncrediCoders/Python1/blob/def05c55c2cbe8e19a6aeb045db78dd6a71f02ea/Wiki%20Assets/VSC/Git%20Bash/git_download.png)
 
-    ![](https://github.com/IncrediCoders/Python1/blob/master/Wiki%20Assets/VSC/file_drop_down.png)
-
-    <img src=https://github.com/IncrediCoders/Python1/blob/master/Wiki%20Assets/VSC/Git%20Bash/git_download.png width=250>
-
     This is for the current version of Git Bash for Windows:
+
+    ![](https://github.com/IncrediCoders/Python1/blob/ef97233a21b59a7ff9ff8ab2ddbb2108473d4457/Wiki%20Assets/VSC/Git%20Bash/git_for_windows.png)
 
 2. Find your download in your folders and run the .exe file. The setup looks like this:
 
