@@ -113,7 +113,7 @@ See more details about downloading GitHub files directly in VSC at [Working with
 
     ![](https://github.com/IncrediCoders/Python1/blob/ef97233a21b59a7ff9ff8ab2ddbb2108473d4457/Wiki%20Assets/VSC/Git%20Bash/github_copy_code.png)
 
-    In our Git Bash app, type “git clone” and the URL of what you just copied. In this case, our full text looks like this:
+    In the Git Bash app, type “git clone” and the URL of what you just copied. In this case, our full text looks like this:
 
     ```
     git clone https://github.com/IncrediCoders/Python1.git
