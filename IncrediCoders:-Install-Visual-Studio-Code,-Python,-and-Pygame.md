@@ -7,7 +7,9 @@ On this page, we have three steps:
 1. [Install Python (and the Python Extensions)](https://github.com/CodaKids/Python1/wiki/IncrediCoders:-Install-Visual-Studio-Code,-Python,-and-Pygame#2-install-python-and-python-extension-in-vsc). 
 1. [Install Pygame](https://github.com/CodaKids/Python1/wiki/IncrediCoders:-Install-Visual-Studio-Code,-Python,-and-Pygame#3-install-pygame). 
 
-We also have the [Other Info](https://github.com/CodaKids/Python1/wiki/IncrediCoders:-Install-Visual-Studio-Code,-Python,-and-Pygame#other-info) section, which explains why we're using this software (VSC, Python, Pygame, and so on).
+Once you install Visual Studio Code (VSC), Python, and Pygame, you'll need to load in the files. See [Load the IncrediCoders files into Visual Studio Code](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files).
+
+We also have the [Other Info](https://github.com/CodaKids/Python1/wiki/IncrediCoders:-Install-Visual-Studio-Code,-Python,-and-Pygame#other-info) section at the bottom of this page, which explains why we're using this software (VSC, Python, Pygame, and so on).
 
 If you already have Visual Studio Code, Python, and/or Pygame installed, these steps might help you update your software to the current version. But if you're experiencing any issues (including complications due to previous software versions), see [Updating Your Software](https://github.com/CodaKids/Python1/wiki/Updating-Your-Software).
 
