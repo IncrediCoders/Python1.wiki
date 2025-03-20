@@ -69,7 +69,7 @@ See more details about downloading GitHub files directly in VSC at [Working with
 1. Download Git Bash from this URL (make sure you choose the correct operating system):
 [https://git-scm.com/downloads](https://git-scm.com/downloads).
 
-    ![](https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/Git Download.png)
+    ![](https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/VSC/Git%20Download.png)
 
     This is for the current version of Git Bash for Windows:
 
