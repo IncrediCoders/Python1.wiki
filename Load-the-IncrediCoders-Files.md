@@ -69,11 +69,11 @@ Cloning a Github Repository via Gitbash:
 1. Download Gitbash from this URL (make sure you choose the correct operating system):
 [https://git-scm.com/downloads](https://git-scm.com/downloads).
 
-This is for the current version of Git Bash for Windows:
+    This is for the current version of Git Bash for Windows:
 
 2. Find your download in your folders and run the .exe file. The setup looks like this:
 
-Click **Next**.
+     Click **Next**.
 
 Click **Next**.
 
