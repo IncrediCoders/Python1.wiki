@@ -75,7 +75,7 @@ See more details about downloading GitHub files directly in VSC at [Working with
 
     ![](https://github.com/IncrediCoders/Python1/blob/ef97233a21b59a7ff9ff8ab2ddbb2108473d4457/Wiki%20Assets/VSC/Git%20Bash/git_for_windows.png)
 
-2. Find your download in your folders and run the .exe file. The setup looks like this:
+2. Find your download in your folders and run the EXE file. The setup looks like this:
     
     ![](https://github.com/IncrediCoders/Python1/blob/ef97233a21b59a7ff9ff8ab2ddbb2108473d4457/Wiki%20Assets/VSC/Git%20Bash/git_setup.png)
     
