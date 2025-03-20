@@ -4,7 +4,7 @@ All the files for IncrediCoders are on GitHub. It's free, and you don't need a G
 1. [Download the IncrediCoders Files](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files#1-downloading-the-incredicoders-files)
 2. [Open the IncrediCoders Files in VSC](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files#2-opening-the-incredicoders-files-in-vsc)
 
-We also provided two alternatives to load your files into Visual Studio Code:
+We also provide two alternatives to load your files into Visual Studio Code:
 
 * [Download GitHub Files Directly Through VSC](https://github.com/IncrediCoders/Python1/wiki/Load-the-IncrediCoders-Files#download-github-files-directly-through-vsc)
 * [Clone a GitHub Repository Via Git Bash](https://github.com/IncrediCoders/Python1/wiki/Load-the-IncrediCoders-Files#clone-a-github-repository-via-git-bash)
