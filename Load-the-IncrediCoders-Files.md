@@ -73,29 +73,29 @@ Cloning a Github Repository via Gitbash:
 
 2. Find your download in your folders and run the .exe file. The setup looks like this:
 
-     Click **Next**.
+    Click **Next**.
 
-Click **Next**.
+    Click **Next**.
 
-Click **Next**.
+    Click **Next**.
 
-Click **Install**.
+    Click **Install**.
 
-Click **Install**.
+    Click **Install**.
 
-After the progress bar has finished, this screen appears, and you can click **Finish**.
+    After the progress bar has finished, this screen appears, and you can click **Finish**.
 
 3. Create a folder where you want the Incredicoders code to reside. In this case, I’ve created and named a folder on my Desktop called “IncredicodersGitDemo”.
 
-Right click the folder and click **Open Git Bash here** to see the app below:
+    Right click the folder and click **Open Git Bash here** to see the app below:
 
-Find our code from the [main Incredicoders Github page](https://github.com/IncrediCoders/Python1), click the green **Code** dropdown and click the **Copy the url to clipboard** button to the right of the URL (https://github.com/IncrediCoders/Python1.git).
+    Find our code from the [main Incredicoders Github page](https://github.com/IncrediCoders/Python1), click the green **Code** dropdown and click the **Copy the url to clipboard** button to the right of the URL (https://github.com/IncrediCoders/Python1.git).
 
-In our Git Bash app, type “git clone” and the URL of what you just copied. In this case, our full text looks like
+    In our Git Bash app, type “git clone” and the URL of what you just copied. In this case, our full text looks like
 
-```
-git clone https://github.com/IncrediCoders/Python1.git
-```
+    ```
+    git clone https://github.com/IncrediCoders/Python1.git
+    ```
 
 4. Done! You now have a copy of the IncrediCoders code!
 
