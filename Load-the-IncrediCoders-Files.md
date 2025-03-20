@@ -97,6 +97,10 @@ In our Git Bash app, type “git clone” and the URL of what you just copied. I
 git clone https://github.com/IncrediCoders/Python1.git
 ```
 
+4. Done! You now have a copy of the IncrediCoders code!
+
+
+
 ## **Next Steps**
 
 We have some additional resources for you to check out:
