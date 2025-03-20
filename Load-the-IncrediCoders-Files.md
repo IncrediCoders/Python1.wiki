@@ -6,8 +6,8 @@ All the files for IncrediCoders are on GitHub. It's free, and you don't need a G
 
 We also provided two alternatives to load your files into Visual Studio Code:
 
-* Download GitHub Files Directly Through VSC
-* Clone a GitHub Repository via Git Bash
+* [Download GitHub Files Directly Through VSC](https://github.com/IncrediCoders/Python1/wiki/Load-the-IncrediCoders-Files#download-github-files-directly-through-vsc)
+* [Clone a GitHub Repository via Git Bash](https://github.com/IncrediCoders/Python1/wiki/Load-the-IncrediCoders-Files#clone-a-github-repository-via-git-bash)
 
 ## **1. Download the IncrediCoders Files**
 
