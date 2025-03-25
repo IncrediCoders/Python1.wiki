@@ -94,7 +94,9 @@ In the Terminal window of VSC, enter the following command (for help with the VS
 
 > **Notes:** Like when we downloaded Python, you will need admin access (in your OS) to download Pygame. For later versions of Python (such as Python 4), your pip command should specify the later version instead (such as `python4` instead of `python3`). If you're using Linux, make sure you installed Pip first (you run `sudo apt-get install pip3` in the Terminal).
 
-You can also install Pygame by downloading the package from [this website](https://pypi.org/project/pygame/#history) (you would select the most recent version), but we don't recommend it for the newer users (it's a little complicated).
+#### Installing Pygame from Pypi.org
+
+You can also install Pygame by downloading the package from [this website](https://pypi.org/project/pygame/#history) (you would select the most recent version), but we don't recommend it for the newer users. The reason is because you'd need to make sure you're installing the latest version and then install it from your operating system's terminal. You'd also need to check to make sure Python and Pip are installed first. In contrast, Visual Studio Code allows you to install Pygame with just the one command.
 
 #### Verifying Pygame Installation
 * In the VSC Terminal, enter the command `pip show pygame` (for Windows computers). 
