@@ -5,9 +5,6 @@ _**Grafika Turtle** added this page on March 14, 2023_
 
 <br/>
 
-![image](https://github.com/user-attachments/assets/af663e89-677d-41ef-8de9-38386f609b91)
-
-
 
 > **IMPORTANT**: Make sure you complete Level 1 before you read this page!
 
