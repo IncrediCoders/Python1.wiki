@@ -5,6 +5,8 @@ _**Grafika Turtle** added this page on March 14, 2023_
 
 <br/>
 
+<img src="https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafica_standing.png" alt="grafika_2_southern" width="400"/>
+
 > **IMPORTANT**: Make sure you complete Level 1 before you read this page!
 
 <br>
