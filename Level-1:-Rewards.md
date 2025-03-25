@@ -27,7 +27,7 @@ Your rewards are:
 
 * **[Grafika Turtle Designs](https://github.com/CodaKids/Python1/wiki/Level-1:-Rewards#grafika-turtle-designs)** - See the process in designing her illustrations in the book!
 * **Paul's Backpack** - Art from the extra page of what's in Paul's backpack
-* **Turtle Map - Level 1 Game Art** - See the design process of the Turtle Map art.
+* **Turtle Map Game Art** - See the design process of the Turtle Map art.
 * **Level 1 Production Art** - See some early storyboards of Level 1.
 * **Turtle Award** - The Digital Copy of your Turtle Award!
 
@@ -75,7 +75,7 @@ Next, we have a more recent illustration of Grafika running to Paul's car:
 
 ### Paul's Backpack
 
-### Turtle Map - Level 1 Game Art
+### Turtle Map Game Art
 
 In the Level 1 program, you command the Python Turtle to travel from Grafika's house to the IncrediCoders Academy.
 
