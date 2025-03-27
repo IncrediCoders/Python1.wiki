@@ -119,9 +119,7 @@ See more details about downloading GitHub files directly in VSC at [Working with
     git clone https://github.com/IncrediCoders/Python1.git
     ```
 
-4. Done! You now have a copy of the IncrediCoders code!
-
-
+You're done! You now have a copy of the IncrediCoders code!
 
 ## **Next Steps**
 
