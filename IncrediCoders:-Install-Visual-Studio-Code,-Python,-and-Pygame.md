@@ -96,7 +96,7 @@ In the Terminal window of VSC, enter the following command (for help with the VS
 
 #### Installing Pygame from Pypi.org
 
-You can also install Pygame by downloading the package from [this website](https://pypi.org/project/pygame/#history) (you would select the most recent version), but we don't recommend it for the newer users. The reason is because you'd need to make sure you're installing the latest version and then install it from your operating system's terminal. You'd also need to check to make sure Python and Pip are installed first. In contrast, Visual Studio Code allows you to install Pygame with just the one command.
+You can also install Pygame by downloading the package from [this website](https://pypi.org/project/pygame/#history) (you would select the most recent version), but we don't recommend it for the newer users. The reason is because you would need to make sure you install the latest version, and then install it from your operating system's terminal. You would also need to check to make sure Python and Pip are installed first. In contrast, Visual Studio Code allows you to install Pygame with just the one command.
 
 #### Verifying Pygame Installation
 * In the VSC Terminal, enter the command `pip show pygame` (for Windows computers). 
