@@ -35,7 +35,7 @@ Your rewards are:
 
 Originally, the illustrators tried different designs to make their art look like me. They started out by giving me different hats! These kinds of hats don't really represent my adventurous personality as much as my beret does! In this example, the drew me wearing a wide brimmed hat:
 
-<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_2_southern.jpg" alt="grafika_2_southern" width="400"/>
+<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_concept_sheets_v1_01.jpg" alt="grafika_concept_sheets_v1_01" width="800"/>
 
 Next they drew me more like an adventurous pilot, but this looked a little more like my friend, Emily Airheart (she's also a turtle):
 
