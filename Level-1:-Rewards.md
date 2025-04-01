@@ -85,7 +85,13 @@ In the Level 1 program, you command the Python Turtle to travel from Grafika's h
 
 ### The Turtle Award
 
+Well, that's it! You did it! I hope you enjoyed the designs that our wonderful artists made of me (I'm quite an artist myself), as well as the illustrations of what Paul put in his backpack (I love looking through Paul's backpack... it's okay; he knows that I do this), and the Turtle Map art (I love that art style), the Level 1 storyboards, and well, the only thing left is to present you with your very first badge... the Turtle Award!
+
+Here you go! Display it with pride!
+
 --
 
 
-Great Work!
+Great Work! It's been a pleasure hosting Level 1 for you (or maybe with you). I will leave you with a spoiler though! You haven't seen the last of me! Mwahahaha!!!
+
+- Grafika Turtle
