@@ -92,6 +92,6 @@ Here you go! Display it with pride!
 --
 
 
-Great Work! It's been a pleasure hosting Level 1 for you (or maybe with you). I will leave you with a spoiler though! You haven't seen the last of me! Mwahahaha!!!
+Great Work! It's been a pleasure hosting Level 1 for you (or maybe with you). I will leave you with a spoiler though. You haven't seen the last of me! Mwahahaha!!!
 
 -- Grafika Turtle
