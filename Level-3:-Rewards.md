@@ -10,6 +10,7 @@ _**Annie Conda** added this page on March 15, 2023_
 Your rewards are:
 
 * Annie Conda Designs
+* Power Posse Lockers
 * Classroom Quiz Game Art
 * Level 3 Production Art
 * The Digital Copy of your Bow Award
