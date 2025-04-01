@@ -10,6 +10,7 @@ Level 4: Rewards
 Your rewards are:
 
 * SideWinder Designs
+* Bayo Wolf Designs
 * SpaceWars Game Art
 * Level 4 Production Art
 * The Digital Copy of your Goth Award
