@@ -23,6 +23,8 @@ Here are all our Level 1 online resources:
 * **Bonus Articles** - Check out these bonus articles to learn about these core programming concepts:
     * **[Level 1: Syntax](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Syntax)** - Learn more about what syntax means in programming. 
     * **[Level 1: Object‐Oriented Programming](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Object%E2%80%90Oriented-Programming)** - Learn more about what object-oriented programming is and what the differences are.
+    * **[Leve 1: Troubleshooting & Error Handling](https://github.com/IncrediCoders/Python1/wiki/Leve-1:-Troubleshooting-&-Error-Handling)** 
+    * **[Level 1: Comments](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Comments)** 
 
 * **[Level 1: Online Articles](https://github.com/CodaKids/Python1/wiki/Level-1:-Online-Articles)** - I made you a list of different web pages I found, which will help you learn more about making Turtle Maps. 
 
