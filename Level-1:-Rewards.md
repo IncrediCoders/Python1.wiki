@@ -11,7 +11,9 @@ _**Grafika Turtle** added this page on March 14, 2023_
 
 Hi, this is Grafika talking! Or, um, writing I guess... I'm going to give you your rewards for completing Level 1. 
 
-**First, don't cheat!** If you haven't finished Level 1 yet, go back and do that! That means that you got all the way through Level 1 in the book. If you get stuck, go get help on the [Level 1 Help](https://github.com/CodaKids/Python1/wiki/Level-1:-Help#5-the-final-code) page.
+**First, don't cheat!** If you haven't finished Level 1 yet, go back and do that! That means that you got all the way through Level 1 in the book. That means you completed the route from my Turtle House (named after my last name, Grafika Turtle... also because my house is on a giant turtle)... all the way to our school, the IncrediCoders Academy!
+
+If you get stuck, go get help on the [Level 1 Help](https://github.com/CodaKids/Python1/wiki/Level-1:-Help#5-the-final-code) page.
 
 **Did you go back to finish Level 1?** So everyone still reading this has actually finished Level 1?
 
