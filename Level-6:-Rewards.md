@@ -21,9 +21,10 @@ Well then...
 Your rewards are:
 
 * Queen Cobra Designs
+* Virobots Designs
 * Boss Battle Game Art
 * Level 6 Production Art
-* The Digital Copy of your Mega Mechs Award
+* **Mega Mechs Award**: Here's the Digital Copy of your Mega Mechs Award
 
 Great Work!
 
