@@ -252,7 +252,7 @@ On Line 75, you'll see the commented line, _`# We display the next question afte
 
 Line 76 checks to make sure the game is still running. If so, Line 77 runs to move to the next question in the TXT file. 
 
-On Line 79, the else: statement runs if the game is not running (if it's the last question in the game). Then Line 80 switches over to the end screen with Mrs. Codala, to tell you your final score.
+On Line 79, the _`else:`_ statement runs if the game is not running (if it's the last question in the game). Then Line 80 switches over to the end screen with Mrs. Codala, to tell you your final score.
 
 That's it! You did it!
 
