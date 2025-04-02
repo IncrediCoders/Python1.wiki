@@ -250,10 +250,11 @@ On Line 73, set the _`running`_ variable to _`False`_ so that the program closes
 
 On Line 75, you'll see the commented line, _`# We display the next question after an incorrect or correct answer has been chosen`_. 
 
-On Line 74, _`line_number, question, answer, ANSWER_CHOICES = move_to_next_question(TRIVIA, question, line_number, ANSWER_CHOICES)`_, displays the text for if there is more than twelve lines of code.
+Line 76 checks to make sure the game is still running. If so, Line 77 runs to move to the next question in the TXT file. 
 
-On Line 75, _`pygame.quit()`_, is the pygame function that quits out of the program.
+On Line 79, the else: statement runs if the game is not running (if it's the last question in the game). Then Line 80 switches over to the end screen with Mrs. Codala, to tell you your final score.
 
+That's it! You did it!
 
 # The Final Code
 
