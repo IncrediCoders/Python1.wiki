@@ -197,7 +197,7 @@ Here's where it gets a little challenging. What? You thought we called this thin
 
 Notice that there's an extra space before the end parenthesis. That's on purpose, so that you can add in a variable next, and it will show up with a space before it. 
 
-Next:
+Next, still on Line 64:
 * _**Add a space**_, _**type in**_ a _`+`_ plus symbol, _**add another space**_, and then _**type in**_ _`str(score)`_ to show the score variable as a string. 
     * The _`str()`_ code is casting the variable as a string, so that the score number displays on the screen with the rest of the text.
     * The _`+`_ operator is gluing the strings together so that it acts like one long string (or set of characters) that displays on the screen. In programming, we call this process _concatenation_.
@@ -210,13 +210,13 @@ Next:
 * Finally, _**type in**_ _`(0,128,0)`_ and make sure your function ends with a _`)`_ end parenthesis.
     * This sequence of numbers is an argument (information passed to the function) that tells Python the color of the font. These numbers are codes that represent the RGB (Red, Green, Blue) color values.
 
-That's a long line of code! Here's what it looks like when it's done:
+That's a long line of code! Here's what Line 64 looks like when it's done:
 
 ```python
 score_text = my_font.render("You got a perfect score! " + str(score) + " / " + str(number_of_questions), True, (0,128,0))
 ```
 
-
+On Line 65, make sure you're aligned with Line 63, and then **type** _`elif`_ to get the line started.
 
 
 
