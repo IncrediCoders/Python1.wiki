@@ -22,6 +22,7 @@ Here are all our Level 2 online resources:
 * **Bonus Articles** - Check out these bonus articles to learn about these core programming concepts:
     * **[Level 2: Variables & Lists](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Variables-&-Lists)** 
     * **[Level 2: Events](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Events)** 
+    * **[Level 2: While Loops](https://github.com/IncrediCoders/Python1/wiki/Level-2:-While-Loops)** 
 
 * **[Level 2: Online Articles](https://github.com/CodaKids/Python1/wiki/Level-2:-Online-Articles)** - I provided a list of articles that will you learn more about our assignment's core concepts. 
 
