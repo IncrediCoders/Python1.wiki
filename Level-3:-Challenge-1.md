@@ -216,13 +216,25 @@ That's a long line of code! Here's what Line 64 looks like when it's done:
 score_text = my_font.render("You got a perfect score! " + str(score) + " / " + str(number_of_questions), True, (0,128,0))
 ```
 
-On Line 65, make sure you're aligned with Line 63, and then **type** _`elif`_ to get the line started.
+On Line 65, make sure you're aligned with Line 63, and then **type** _`elif`_ to get the line started. Next, **add a space** and **type** _`score == 0:`_ If the score is equal to _`0`_ (zero), then that means the player got all the questions wrong!
+
+On Line 66, you're going to write the same code that you wrote on Line 64. Make sure your code is lined up with Line 64. Here are the changes to make:
+* **Change the first string** to instead say, _`"Woops! All the answers were wrong. "`_ Be sure to include the space before the end quote!
+* **Change the three RGB color values** at the end of the line, from _`(0,128,0)`_ to _`(255,0,0)`_ instead. This time, the text is going to be in red instead of green (because the player got all the answers wrong).
+
+Here's what Line 66 should look like:
+
+```python
+score_text = my_font.render("Woops! All the answers were wrong. " + str(score) + " / " + str(number_of_questions), True, (255,0,0))
+```
+
+On Line 67, make sure you're indented at the same level as Lines 63 and 65, and then **type** _`else:`_ This will make it so that Line 68 runs if Lines 63 and 65 are not true. In other words, Line 68 runs if the player got more than 0 and less than 12 answers correct.
+
+On Line 68, make sure you're indented at the same level as Lines 64 and 66, and then **start with the code you completed for Line 66**. Change the beginning part of the string to _`"You got "`_ instead. (Be sure to include the space before the end parenthesis.) And then change the RGB values at the end of the line to _`(0,128,0)`_ so that the text displays green. This RGB value is the same as it is on the end of Line 64.
 
 
 
-On Line 67, since this is last statement, you can just write _`else:`_ which will be for any other case where the player got more than 0 and less than 12 answers correct.
 
-On Line 66, you want to write out the code that will display the text that they got a certain amount of questions correct, and think about what can you change from Line 64 so it achieves this goal?
 
 On Line 67, what code can you right to set the score text size to (200,90)?
 
