@@ -230,23 +230,25 @@ score_text = my_font.render("Woops! All the answers were wrong. " + str(score) +
 
 On Line 67, make sure you're indented at the same level as Lines 63 and 65, and then **type** _`else:`_ This will make it so that Line 68 runs if Lines 63 and 65 are not true. In other words, Line 68 runs if the player got more than 0 and less than 12 answers correct.
 
-On Line 68, make sure you're indented at the same level as Lines 64 and 66, and then **start with the code you completed for Line 66**. Change the beginning part of the string to _`"You got "`_ instead. (Be sure to include the space before the end parenthesis.) And then change the RGB values at the end of the line to _`(0,128,0)`_ so that the text displays green. This RGB value is the same as it is on the end of Line 64.
+On Line 68, make sure you're indented at the same level as Lines 64 and 66, and then **start with the code you completed for Line 66**. **Change the beginning part of the string** to _`"You got "`_ instead. (Be sure to include the space before the end parenthesis.) And then **change the RGB values** at the end of the line to _`(0,128,0)`_ so that the text displays green. This RGB value is the same as it is on the end of Line 64.
 
+On Line 69, make sure you're aligned with Line 67, and then **type in** the _`screen.blit()`_ function. In the parentheses, **type in** the _`score_text`_ variable, **add a comma**, **add a space**, and then **type in** _`(200,90)`_ as the XY coordinates for displaying the text score. Make sure the line ends with a second parenthesis. This code displays the score.
 
+The final code on Line 69 should look like this:
 
+```python
+screen.blit(score_text, (200,90))
+```
 
+On Line 70, **type in** _`pygame.display.update()`_ to update what's on the screen.
 
-On Line 67, what code can you right to set the score text size to (200,90)?
+On Line 71, **type in** _`pygame.event.get()`_ to receive the event input, which in this case is a mouse click.
 
-On Line 68, using the pygame function, how do you update the score of the player?
+On Line 72, **type in** the _`time.sleep()`_ function. And then **add** _`5`_ into the parentheses. This tells Python to delay for five seconds before running the next line of code (Line 73), which closes the game's window. In other words, after the score displays, the game closes after five seconds.
 
-On Line 69, write the code that uses the pygame function that gets the event.
+On Line 73, set the _`running`_ variable to _`False`_ so that the program closes. Make sure you're lined up with Line 72, and then **type** the _`running`_ variable, **add a space**, **type in** the _`=`_ symbol, **add another space**, and then **type in** _`False`_.
 
-On Line 70, use the "time.sleep" function to set the screen to show up for just five seconds before it turns off after the game has been played.
-
-On Line 71, set the "running" variable to "False" so that the program does not run again.
-
-On Line 73, _`#If it's the not the last question, we display the next question`_, is a commented line that describes if there are more than twelve questions, then line 74 will be displayed.
+On Line 75, you'll see the commented line, _`# We display the next question after an incorrect or correct answer has been chosen`_. 
 
 On Line 74, _`line_number, question, answer, ANSWER_CHOICES = move_to_next_question(TRIVIA, question, line_number, ANSWER_CHOICES)`_, displays the text for if there is more than twelve lines of code.
 
