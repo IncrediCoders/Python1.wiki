@@ -268,7 +268,7 @@ I included a solution file for Level 3, Challenge 1. This file has all the code 
 
 ## Take the Next Challenge!
 
-Next, you can take on Level 3, Challenge 2! This is a challenge where you add in an incorrect answer that will create a total of four choices!
+Next, you can take on Level 3, Challenge 2! This is a challenge where you add in another incorrect answer that will create a total of four choices!
 
 * [Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-3:-Challenge-2) 
 
