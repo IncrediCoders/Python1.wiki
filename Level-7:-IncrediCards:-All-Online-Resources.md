@@ -18,6 +18,11 @@ Here are all our Level 7 online resources:
 
 * **[Level 7: Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-7:-Challenge-2)** - In this second challenge, you are going to add a second attack option, the Coded Attack (which has special abilities, like to get an extra turn).
 
+* **Bonus Articles** - Check out these bonus articles to learn about these core programming concepts:
+    * **[Level 7: Classes](https://github.com/IncrediCoders/Python1/wiki/Level-7:-Classes)** 
+    * **[Level 7: Dictionaries](https://github.com/IncrediCoders/Python1/wiki/Level-7:-Dictionaries)** 
+    * **[Level 7: Sets](https://github.com/IncrediCoders/Python1/wiki/Level-7:-Sets)** 
+
 * **[Level 7: Online Articles](https://github.com/CodaKids/Python1/wiki/Level-7:-Online-Articles)** - I provided a list of articles that will you learn more about our assignment's core concepts.
 
 * **[Level 7: Learning Quiz](https://github.com/CodaKids/Python1/wiki/Level-7:-Learning-Quiz)** - These questions are for a quiz you can take that will tell us what you've learned from today's assignment. You'll find the answers to the quiz in the Level 7 Solutions folder.
