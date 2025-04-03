@@ -1,0 +1,23 @@
+What are code conventions? We're glad you asked!
+
+Code conventions are the code styling decisions we made in the book. Each convention and decision was made for various reasons, so let's get into it!
+
+## Case Styles
+
+Typically, there are a few core casing styles (also called **_casing conventions_** or simply **_casing_**) that developers use: [Snake Case VS Camel Case VS Pascal Case VS Kebab Case – What's the Difference Between Casings?](https://www.freecodecamp.org/news/snake-case-vs-camel-case-vs-pascal-case-vs-kebab-case-whats-the-difference/)
+
+[Dionysia Lemonaki](https://www.freecodecamp.org/news/author/dionysialemonaki/) did an amazing job writing that article that explains the different casing styles. 
+
+You name a lot of variables and functions when you code, so you want to be consistent with your naming conventions. 
+
+Here is a very brief summary of the different casing styles:
+* **`camelCasing`**: It starts each new word with a capital letter.
+* PascalCasing: A form of camel casing, it also starts the first letter of the word. It was named after the Pascal programming language, which uses Pascal casing.
+* snake_casing: It uses an underscore between each word.
+* kebab-casing: It uses a dash between each word.
+* ALLCAPSCASING: Also known as the screaming case, it's all caps.
+* SCREAMING_SNAKE: All caps with snake casing, where you have an underscore between each word.
+
+We landed on using three of these casings for the book:
+* 
+
