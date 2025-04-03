@@ -45,13 +45,13 @@ What we call the Big Book Buddies are the extra pages that are resources, acting
 * **[What's the Big Idea?](https://github.com/CodaKids/Python1/wiki/What's-the-Big-Idea%3F)**: Why did we make this book?
 * **The Prestigious Praise Page**: The beginning of the book includes some of our top testimonials... and here are the rest!
 * **[Code Conventions](https://github.com/IncrediCoders/Python1/wiki/Code-Conventions)**: Why we made the decisions we made for the code concepts, conventions, styles, and formatting that we use in this repo and in the book.  
-* ** Repo Structure** - 
-* **Formidable FAQ** - We've gotten all sorts of questions that range from genuinely inquisitive to shocked and confused (from very smart and successful people). We definitely broke down the barriers on this one! Here are all the answers to your questions!
-* **[What's in the Book: Super TOC](https://github.com/CodaKids/Python1/wiki/What's-in-the-Book)** - Get a table of contents (TOC) that includes an explanation of what's in each chapter (which we call Levels) and what you'll learn!
-* **Glossary + Index** - See definitions and explanations of all the terms that are in the Index. And we include the page numbers as well!
-* **Character Glossary + Index** - See information and explanations of all of the heroes and villains in the book! And we also include the page numbers where you'll find the characters!
-* **My Badges Collection Page** - As you complete each level, attach that level's award badge to your My Badges page! You can print out the page and the badges.
-* **Total Learning Checklist** - Each level in the book ends with a Learning Checklist to check your knowledge (or your student's knowledge). This page is one big checklist of all the levels in the book! Head here to make sure you learned from the book (or to make sure your student did)!
-* **[Answers to the Big Book Quiz](https://github.com/CodaKids/Python1/wiki/Answers-to-the-Big-Book-Quiz)** - In the back of the book, we have the Big Book Quiz, with 15 questions that test your knowledge throughout the entire book (including questions from each Level in the book). Here are the answers to those questions!
+* **Repo Structure**: Where to find all the files in this GitHub repo, how to navigate to all the resources (including on this Wiki), and even why we made the decisions we made to organize the folders and files. 
+* **Formidable FAQ**: We've gotten all sorts of questions that range from genuinely inquisitive to shocked and confused (from very smart and successful people). We definitely broke down the barriers on this one! Here are all the answers to your questions!
+* **[What's in the Book - Super TOC](https://github.com/CodaKids/Python1/wiki/What's-in-the-Book)**: Get a table of contents (TOC) that includes an explanation of what's in each chapter (which we call Levels) and what you'll learn!
+* **Glossary + Index**: See definitions and explanations of all the terms that are in the Index. And we include the page numbers as well!
+* **Character Glossary + Index**: See information and explanations of all of the heroes and villains in the book! And we also include the page numbers where you'll find the characters!
+* **My Badges Collection Page**: As you complete each level, attach that level's award badge to your My Badges page! You can print out the page and the badges.
+* **Total Learning Checklist**: Each level in the book ends with a Learning Checklist to check your knowledge (or your student's knowledge). This page is one big checklist of all the levels in the book! Head here to make sure you learned from the book (or to make sure your student did)!
+* **[Answers to the Big Book Quiz](https://github.com/CodaKids/Python1/wiki/Answers-to-the-Big-Book-Quiz)**: In the back of the book, we have the Big Book Quiz, with 15 questions that test your knowledge throughout the entire book (including questions from each Level in the book). Here are the answers to those questions!
 
 If you have any questions, or if any of the online resources are too confusing (or seem inaccurate), then please let us know by creating a [GitHub Issue](https://github.com/CodaKids/Python1/wiki/Create-a-GitHub-Issue).
