@@ -36,7 +36,7 @@ Select your chapter to get started. Because we love videogames (and we're making
 When you write your code, here are three things to watch out for: 
 1. **Don't press Enter to add lines to the template files.** That makes it so that the  line numbers in the template files are different than your instructions and the final solution files. So, if you stick to the same number of lines, you'll be able to complete the instructions, and it will make it easier for you to troubleshoot or solve any issues that come up. 
 2. **Make sure you indent lines of code in the code blocks**, such as an _`if`_ code block or _`while`_ loop code block. Indentations are the only way that Python knows which code belongs to which block. 
-3. **Make sure you include a colon at the end of the first statement or line in a code block**, such as an _`if`_ statement or a _`for`_ loop statement.
+3. **Make sure you include a colon at the end of the first statement or line in a code block**, such as an _`if`_ statement or a _`for`_ loop statement. Similarly, you should also make sure each function has its end parenthesis at the end of the line (or at the end of the function, after the arguments or parameters).
 
 ## Big Book Buddies
 
