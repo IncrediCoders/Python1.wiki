@@ -160,7 +160,7 @@ if line_number >= (number_of_questions * 4)-4:
 
 This checks if you ran out of questions in your text file!
 
-Line 61 displays the end screen. Make sure you're lined up with the code comment on Line 62, and then _**type in this code on Line 61**_ to call the function that displays the end screen:
+Line 61 displays the image on top of the background, with Mrs. Codala saying that the game is over. Make sure you're lined up with the code comment on Line 62, and then _**type in this code on Line 61**_ to call the function that displays the end screen:
 
 ```python
 display_challenge1_end_screen()
@@ -252,7 +252,7 @@ On Line 75, you'll see the commented line, _`# We display the next question afte
 
 Line 76 checks to make sure the game is still running. If so, Line 77 runs to move to the next question in the TXT file. 
 
-On Line 79, the _`else:`_ statement runs if the game is not running (if it's the last question in the game). Then Line 80 switches over to the end screen with Mrs. Codala, to tell you your final score.
+On Line 79, the _`else:`_ statement runs if the game is not running (if it's the last question in the game). Then Line 80 displays the image of Mrs. Codala, to tell you that you finished the game.
 
 That's it! You did it!
 
