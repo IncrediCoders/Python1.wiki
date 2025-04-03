@@ -12,11 +12,11 @@ You name a lot of variables and functions when you code, so you want to be consi
 
 Here is a very brief summary of the different casing styles:
 * **`camelCasing`**: It starts each new word with a capital letter.
-* **PascalCasing**: A form of camel casing, it also starts the first letter of the word. It was named after the Pascal programming language, which uses Pascal casing.
-* `snake_casing`: It uses an underscore between each word. It's also called _underscore casing_.
-* _`kebab-casing`_: It uses a dash between each word.
-* ALLCAPSCASING: Also known as the screaming case, it's all caps.
-* SCREAMING_SNAKE: All caps with snake casing, where you have an underscore between each word.
+* *`*PascalCasing`**: A form of camel casing, it also starts the first letter of the word. It was named after the Pascal programming language, which uses Pascal casing.
+* **`snake_casing`**: It uses an underscore between each word. It's also called _underscore casing_.
+* **`kebab-casing`**: It uses a dash between each word.
+* **`ALLCAPSCASING`**: Also known as the screaming case, it's all caps.
+* **`SCREAMING_SNAKE`**: All caps with snake casing, where you have an underscore between each word.
 
 We landed on using three of these casings for the book:
 * **Snake Casing**: We use snake (or underscore) casing for functions, such as _`this_is_a_function()`_. A function is basically where you call a bunch of code to do a thing. More on that later.
