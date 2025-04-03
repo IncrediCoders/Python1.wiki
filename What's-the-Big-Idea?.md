@@ -10,15 +10,15 @@ There are so many reasons!
 
 # Make $100,000 a Year
 
-**What does that mean?** It means with a proper education, you could get a STARTING job, in an engineering role (Dev, PM, UX Design, UR... we'll explain these later) for a large technology company (we call it a _Big Tech Company_), at $100,000 a year (about $50 an hour), with the best insurance and benefits you'll find (on average), and the best vacation hours (and sometimes work hours). It's the best of every possibility! (Some companies even offer their employees free food!)
+**What does that mean?** It means with a proper education, you could get a STARTING job, in an engineering role (Dev, PM, UX Design, UR... we'll explain these later) for a large technology company (we call it a _Big Tech Company_), at $100,000 a year (about $50 an hour), with the best retirement, insurance, and benefits you'll find (on average), and the best vacation hours (and sometimes work hours). It's the best of every possibility! (Some companies even offer their employees free food! Some "perks" in big tech include three free meals a day, free drinks, free snacks, free barber/haircut, free personal trainer/gym membership, free access to a swimming pool, free masseuse/massage, free showers, and free college tuition. But I haven't seen a one company offer all these perks.)
 
-Keep in mind, that's just the starting salary. It can go up from there!
+Keep in mind, $100,000 is just the starting salary. It can go up from there (eventually $300,000+)!
 
-**So? Does money matter that much?** No, not for a lot of people. If you already have some money, you might not need more money (life might already be comfortable). But some people are living _**very hard lives**_, and this kind of money could change their lives forever, as well as the lives of everyone around them!
+**So? Does money matter that much?** No, not for a lot of people. If you already have some money, you might not need more money (life might already be comfortable). But some people are living _**very hard lives**_, and this kind of money could change their lives forever, as well as the lives of everyone around them! This could be the difference between a single mom providing for her kids or helping her kids through college. I've definitely seen plenty of people fight their way into big tech to provide for their kids. So, helping set up your kids for that life might be something you're interested in. But that's not all (or even the goal for many people)...
 
 # Change the World!!!
 
-Let's take a break from the financial or career-advancement aspects of benefits of programming and technology. We'll get back to that.
+Let's take a break from the financial or career-advancement aspects of the benefits of programming and technology. Let's assume that it doesn't matter. We'll get back to that later.
 
 Programming and technology can help you change the world in two ways:
 1. Create apps, sites, and tools that make lives better and that save lives! 
