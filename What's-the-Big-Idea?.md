@@ -46,7 +46,7 @@ Again, you might ask, **Why the focus on money? Why is money so important?** Bec
 
 # But Has the Technology Job Market Dried Up?
 
-No, but it certainly has changed. It's constantly changing (so that's not different than before). Obviously, if it's constantly change, the technology industry is going to change in different ways. 
+No, but it certainly has changed. It's constantly changing (so that's not different than before). Obviously, if the technology industry is constantly changing, then it's going to keep changing in different ways. 
 
 In 2020-2023, large tech companies grew and over-hired during COVID, and when people returned to work, the companies didn't have as high usage on a lot of the virtual technology that they ramped up on (video meetings, support infrastructure, and so on). Various other factors led to a recession in technology (and some other markets). And then AI advancements have also contributed to layoffs and slowdowns in hiring (more on AI later). It's true, and this has resulted in a lot of senior and talented developers and technologists getting laid off or moving on to find new work. That makes it harder (and different) to get into the industry, if a bunch of senior people are also looking for jobs.
 
