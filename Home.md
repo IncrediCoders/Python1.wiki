@@ -42,9 +42,10 @@ When you write your code, here are three things to watch out for:
 
 What we call the Big Book Buddies are the extra pages that are resources, acting as the buddies of the book! These are the pages that help expand on what you'll find in the book! This includes a lot of extra resources and information. Check out all our Big Book Buddies:
 
-* **[What's the Big Idea?](https://github.com/CodaKids/Python1/wiki/What's-the-Big-Idea%3F)** - Why did we make this book?
+* **[What's the Big Idea?](https://github.com/CodaKids/Python1/wiki/What's-the-Big-Idea%3F)**: Why did we make this book?
 * **The Prestigious Praise Page**: The beginning of the book includes some of our top testimonials... and here are the rest!
-* **Code Conventions and Repo Structure** - 
+* **[Code Conventions](https://github.com/IncrediCoders/Python1/wiki/Code-Conventions)**: Why we made the decisions we made for the code concepts, conventions, styles, and formatting that we use in this repo and in the book.  
+* ** Repo Structure** - 
 * **Formidable FAQ** - We've gotten all sorts of questions that range from genuinely inquisitive to shocked and confused (from very smart and successful people). We definitely broke down the barriers on this one! Here are all the answers to your questions!
 * **[What's in the Book: Super TOC](https://github.com/CodaKids/Python1/wiki/What's-in-the-Book)** - Get a table of contents (TOC) that includes an explanation of what's in each chapter (which we call Levels) and what you'll learn!
 * **Glossary + Index** - See definitions and explanations of all the terms that are in the Index. And we include the page numbers as well!
