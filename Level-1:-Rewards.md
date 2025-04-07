@@ -75,6 +75,8 @@ Well, that's it! You did it! I hope you enjoyed the designs that our wonderful a
 
 Here you go! Display it with pride!
 
+<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/Badge_01_Turtle_Award.png" alt="Badge_01_Turtle_Award" width="550"/>
+
 --
 
 
