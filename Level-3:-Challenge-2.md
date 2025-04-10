@@ -13,19 +13,17 @@ To find the Level 3 Challenge 2 code template, open the **Level 3** folder, the 
 
 # Explaining the Code
 
-On Line 1, _`from init import *`_, initializes the program (init). This includes code that sets up the file path for the images and text file, gets the fonts ready for this game, sets the window size, and loads the images. This statement allows you to use all the information in that file, for the rest of your program.
+On Line 1, _`from init import *`_, initializes the program (_`init`_ is short for initialization). This includes code that sets up the file path for the images and text file, gets the fonts ready for this game, sets the window size, and loads the images. This statement allows you to use all the information in that file, for the rest of your program.
 
 On Line 3, you'll see the comment, _`#We pull each line of text from the file into a list`_. As usual, comments don't do anything when you run the code (they just tell you information when you're looking at your files). This comment tells you what you will be doing for the next line (for Line 4). In this case, you will put the text from the file into a list.
 
-On Line 4, the code _`TRIVIA = read_file('Assets/Trivia.txt')`_ takes the trivia text from the file and puts it in the "TRIVIA" list variable.
+On Line 4, the code _`TRIVIA = read_file('Assets/Trivia.txt')`_ takes the trivia text from the **Trivia.txt** file and puts it in the _`TRIVIA`_ list variable.
 
-On Line 6, you'll see the comment, _`#We now have a list of variables that holds our current question, correct answer, and the two wrong choices, in that order`_. This comment continues onto another comment on Line 7.
+On Line 6, you'll see the comment, _`#We now have a list of variables that holds our current question, correct answer, and the two wrong choices, in that order`_. This comment continues onto another comment on Line 7, _`#We use these variables to display text on the screen`_. You will create a Python list that holds the text from the file for the current question (on Line 8), the correct answer (Line 9), and the two wrong choices (Lines 10-11).
 
-On Line 7, we have the comment, _`#We use these variables to display text on the screen`_. and including the information from Line 6, saying that you will create a list variable that has the text from the file for the current question, the correct answer (Line 9), and the two wrong choices (Lines 10-11). It has to be in that order.
+On Line 8, the code _`question = TRIVIA[0]`_ assigns the _`question`_ variable a spot in the _`TRIVIA[]`_ list for the current question. This is the question that the player will be asked on the screen. Line 8 sets the string of text (the question) to the first place in the _`TRIVIA`_ list that we created on Line 4. The first place in a Python list is the _`0`_ (zero) position.
 
-On Line 8, _`question = TRIVIA[0]`_, you are creating a variable for the question which was the first task from Line 6, and setting it to the first place in the "TRIVIA" list you created on Line 4.
-
-On Line 9, _`answer = TRIVIA[1]`_, you are creating a variable for the answer which was the second task from Line 6, and setting it to the second place in the "TRIVIA" list you created on Line 4.
+On Line 9, the code _`answer = TRIVIA[1]`_ accesses the second place in the TRIVIA[] list, which is the correct answer to the question. (In the Trivia.txt file, the correct answer comes right after the question. We later will randomize the order of the three answers as they appear on the screen, so that the player won't know which one is the right answer, based on the order they're displayed.)
 
 On Line 10, _`wrong_choice_1 = TRIVIA[2]`_, you are creating a variable for the first wrong choice which was the third task from Line 7, and setting it to the third place in the "TRIVIA" list you created on Line 4.
 
