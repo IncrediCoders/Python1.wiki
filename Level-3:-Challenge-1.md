@@ -244,15 +244,17 @@ On Line 70, **type in** _`pygame.display.update()`_ to update what's on the scre
 
 On Line 71, **type in** _`pygame.event.get()`_ to receive the event input, which in this case is a mouse click.
 
-On Line 72, **type in** the _`time.sleep()`_ function. And then **type** _`5`_ into the parentheses. This tells Python to delay for five seconds before running the next line of code (Line 73), which closes the game's window. In other words, after the score displays, the game closes after five seconds.
+On Line 72, **type in** the _`time.sleep()`_ function. And then **type** _`5`_ into the parentheses. This tells Python to delay for five seconds before running the next line of code (Line 73), which closes the game's window. In other words, after the score displays, the game closes after five seconds!
 
 On Line 73, set the _`running`_ variable to _`False`_ so that the program closes. Make sure you're lined up with Line 72, and then **type** the _`running`_ variable, **add a space**, **type in** the _`=`_ symbol, **add another space**, and then **type in** _`False`_.
 
+If Line 73 runs, the window automatically closes! Note that this is a different behavior from the main game and the Challenge 2 version. In those two versions of the game, the game ends, and you have to close the window by clicking the X/Edit button. We also have other games where you can choose to restart the game when it ends, including Level 4, SpaceWars, and Level 7, IncrediCards. We're showing you a few different ways to end the game so that you can pick the method you like the best! 
+
 On Line 75, you'll see the commented line, _`# We display the next question after an incorrect or correct answer has been chosen`_. 
 
-Line 76 checks to make sure the game is still running. If so, Line 77 runs to move to the next question in the TXT file. 
+Line 76 checks to make sure the game is still running. 
 
-On Line 79, the _`else:`_ statement runs if the game is not running (if it's the last question in the game). Then Line 80 displays the image of Mrs. Codala, to tell you that you finished the game.
+If so, Line 77 runs to move to the next question in the TXT file. 
 
 That's it! You did it!
 
