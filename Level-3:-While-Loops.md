@@ -6,6 +6,10 @@ _**Annie Conda** added this page on March 15, 2023_
 
 Here is a bonus article that will tell you more about While Loops!
 
+In addition to this bonus article, you can find other bonus articles that teach you the topics I covered in Level 3: [Lists](https://github.com/IncrediCoders/Python1/wiki/Level-3:-Lists) and [File Handling](https://github.com/IncrediCoders/Python1/wiki/Level-3:-File-Handling).
+
+# Learn About While Loops
+
 At the most basic level, a counting loop is repeating the code that is indented below it. A coding example of this would be trying to move down the page with a sprite as you did in Level 1! First, you want to figure out what the command is which in this case is "move down 1 pixel." Then, you figure out how many pixels are between the sprite and the bottom of the page, then you write "repeat [number of times]." For example, if it is 50 movements, you would write "repeat [50]" and then on the next line (indented) you would write "move down 1 pixel."
 
 Another type of loop is a conditional loop. This is similar to counting loops but instead of a repeat, there is a condition. Using the same "move down 1 pixel" example, for a conditional loop, "until" is a keyword. For this example, you would write "[until sprite reaches bottom]" and then on the next line (indented) write "move down 1 pixel." This means that the sprite will move down 1 pixel until it has reached the bottom of the page, and this loop will stop.
