@@ -28,7 +28,7 @@ Are you sure? You finished Level 1? Well then...
 Your rewards are:
 
 * **[Grafika Turtle Designs](https://github.com/CodaKids/Python1/wiki/Level-1:-Rewards#grafika-turtle-designs)** - See the process in designing her illustrations in the book!
-* **Paul's Backpack** - Art from the extra page of what's in Paul's backpack
+* **[Paul's Backpack](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Rewards#pauls-backpack)** - Art from the extra page of what's in Paul's backpack
 * **Turtle Map Game Art** - See the design process of the Turtle Map art.
 * **Level 1 Production Art** - See some early storyboards of Level 1.
 * **Turtle Award** - The Digital Copy of your Turtle Award!
@@ -56,6 +56,8 @@ And then this is how I look in the comics! In this example of early artwork on G
 Next, we have a more recent illustration of Grafika running to Paul's car:
 
 <img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_concept_sheets_v1_05.jpg" alt="grafika_concept_sheets_v1_05" width="800"/>
+
+<br>
 
 ### Paul's Backpack
 
