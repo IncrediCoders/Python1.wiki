@@ -29,9 +29,9 @@ Your rewards are:
 
 * **[Grafika Turtle Designs](https://github.com/CodaKids/Python1/wiki/Level-1:-Rewards#grafika-turtle-designs)** - See the process in designing her illustrations in the book!
 * **[Paul's Backpack](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Rewards#pauls-backpack)** - Art from the extra page of what's in Paul's backpack
-* **Turtle Map Game Art** - See the design process of the Turtle Map art.
+* **[Turtle Map Game Art](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Rewards#turtle-map-game-art)** - See the design process of the Turtle Map art.
 * **Level 1 Production Art** - See some early storyboards of Level 1.
-* **Turtle Award** - The Digital Copy of your Turtle Award!
+* **[The Turtle Award](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Rewards#the-turtle-award)** - The Digital Copy of your Turtle Award!
 
 ### Grafika Turtle Designs
 
@@ -59,6 +59,8 @@ Next, we have a more recent illustration of Grafika running to Paul's car:
 
 <br>
 
+<br>
+
 ### Paul's Backpack
 
 <img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/backpack_progress_v1_01.jpg" alt="backpack_progress_v1_01" width="950"/>
@@ -66,6 +68,8 @@ Next, we have a more recent illustration of Grafika running to Paul's car:
 <img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/backpack_progress_v1_02.jpg" alt="backpack_progress_v1_02" width="950"/>
 
 <img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/backpack_progress_v1_03.jpg" alt="backpack_progress_v1_03" width="950"/>
+
+<br>
 
 ### Turtle Map Game Art
 
