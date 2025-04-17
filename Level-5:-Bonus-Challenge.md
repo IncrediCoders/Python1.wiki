@@ -26,14 +26,41 @@ Now run the game, the level should look like this:
 <img src="https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Wiki%20Assets/Level_5/Level_5_Rewards/template.png" alt="template" width="1000"/>
 
 
-Folder setup:
-1. First, copy the **Assets** folder and rename it **Assets1**. This will save all the original level designs in the **Assets 1** folder (in case you need to switch back to use those levels). 
-2. In your new **Assets** folder (named **Assets**), open **Level1.txt**. You will see a file that includes 0's, 1's, 2's, two 3's and one 4. Each of these numbers represents a different part of a level: 
-    * **0**: The 0's are the air tiles (open space where the player can run, jump, or fly).
-    * **1**: The 1's are the ground tiles (regular tiles to run on).
-    * **2**: The 2's are the pain tiles (that kill or cause damage to the player).
-    * **3**: The 3's are the exit portals (you need two 3 tiles).
-    * **4**: The 4 is the entrance portal (you need just one 4 tile).
+This is your template for building a custom CreeperChase level!
+
+Let’s take a look at how to build a level. Open the LevelCustom.txt file in the Assets folder of Level 5. You should see a bunch of numbers.
+
+<img src="https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Wiki%20Assets/Level_5/Level_5_Rewards/texttemplate.png" alt="txttemplate" width="1000"/>
+
+We have the numbers 0-4 in this txt file. We’ve shown below what each number represents in your level.
+
+0 Air Tile, Paul may walk through these tiles and will fall through them if open space is beneath him.
+1 Brick Tile, Paul may walk on top of these tiles, but not through them.
+2 Hazard/Fire Tile, Paul dies if he touches these tiles.
+3 Exit Portal Tiles(s) This is the exit portal tile, whenever two 3s are stacked on top of each other, an exit portal will appear
+4 Spawn Tile, Paul spawns wherever you put the 4
+
+Let’s modify our template! 
+
+I’ve inserted a brick tile just to the right of where Paul spawns by replacing a 0 with a 1.
+
+<img src="https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Wiki%20Assets/Level_5/Level_5_Rewards/modtxttemplate1.png" alt="txttemplate1" width="1000"/>
+
+Save and Run.
+This makes the level look like this:
+
+src="https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Wiki%20Assets/Level_5/Level_5_Rewards/template1.png" alt="template1" width="1000"/>
+
+Now I’ve added a hazard tile in the air and created a dugout for Paul to pass the hazard tile. Keep in mind, I had to play with the spacing of the hazard tile and dugout in order to make sure Paul was actually able to get past this obstacle.
+
+src="https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Wiki%20Assets/Level_5/Level_5_Rewards/modtxttemplate2.png" alt="txttemplate2" width="1000"/>
+
+This configuration looks like this:
+
+src="https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Wiki%20Assets/Level_5/Level_5_Rewards/template2.png" alt="template2" width="1000"/>
+
+Now that we’ve used the main tiles for a level, you should able to modify this template and create some challenging levels!
+
 
 You will use these numbers to design your own custom level:
 1. Delete numbers in the original file and replace them with the numbers (tiles) of your choosing. 
