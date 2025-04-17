@@ -79,7 +79,7 @@ On Line 21, you'll see the code _`#TODO: Write a loop to go back and forth 5 tim
 >   
 > A For loop is a group of code that will repeat as many times as possible as long as the condition is true. For example, let's say your condition is that the loop will run until your variable equals 10. If your variable is initially set to equal zero, and you add one to your variable each time the loop runs, then your loop runs 10 times. This saves you from writing those lines of code more than one time.
 
-On Line 22, you'll see _`#To learn more about loops, follow the instructions on the wiki page`_. You're here! To learn more about Python For Loops, see this online articles:
+On Line 22, you'll see _`#To learn more about loops, follow the instructions on the wiki page`_. You're here! To learn more about Python For Loops, see these online articles:
 * [Python For Loops - W3 Schools](https://www.w3schools.com/python/python_for_loops.asp)
 * [Python For Loops - Geeks for Geeks](https://www.geeksforgeeks.org/python-for-loops/)
 * [For loops in Python documentation](https://wiki.python.org/moin/ForLoop)
