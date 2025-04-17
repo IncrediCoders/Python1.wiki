@@ -14,9 +14,11 @@ In the [Assets](https://github.com/IncrediCoders/Python1/tree/IncrediCoders/Solu
 
 First, you’ll need to change line 108 of the [CreeperChase_Solution.py](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Solutions/Level5/CreeperChase_Solution.py) file.
 Currently it says:
+
 Manager.run(SCREEN, WINDOW, BLUE, "MAIN")
 
 **Replace the “MAIN” argument with “BONUS”** so that it looks like this:
+
 Manager.run(SCREEN, WINDOW, BLUE, "BONUS")
 
 (Keep in mind we will have to change BONUS to MAIN if we want to play the original level in the future)
