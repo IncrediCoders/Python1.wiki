@@ -22,7 +22,7 @@ Manager.run(SCREEN, WINDOW, BLUE, "BONUS")
 (Keep in mind we will have to change BONUS to MAIN if we want to play the original level in the future)
 
 Now run the game, the level should look like this:
-![](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Wiki%20Assets/Level_5/Level_5_Rewards/template.pdf)
+<img src="https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Wiki%20Assets/Level_5/Level_5_Rewards/template.pdf" alt="template" width="200"/>
 
 
 Folder setup:
