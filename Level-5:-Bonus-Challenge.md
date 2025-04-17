@@ -10,6 +10,20 @@ It's time for an extra challenge. This time you're going to create your own leve
 To start this bonus challenge, open your completed Level 5 code and build your own levels by following along with my instructions below!
 
 # Creating Your Own Levels
+In the assets folder of level 5, you’ll find the file “LevelCustom.txt”. This is going to be your template for building a level where you choose the obstacles.
+
+First, we’ll need to change line 108 of the CreeperChase_Solution.py file.
+Currently it says:
+Manager.run(SCREEN, WINDOW, BLUE, "MAIN")
+
+We need to replace the “MAIN” with “BONUS” so that it looks like this:
+Manager.run(SCREEN, WINDOW, BLUE, "BONUS")
+
+(Keep in mind we will have to change BONUS to MAIN if we want to play the original level in the future)
+
+Now run the game, the level should look like this:
+![](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Wiki%20Assets/Level_5/Level_5_Rewards/template.pdf)
+
 
 Folder setup:
 1. First, copy the **Assets** folder and rename it **Assets1**. This will save all the original level designs in the **Assets 1** folder (in case you need to switch back to use those levels). 
