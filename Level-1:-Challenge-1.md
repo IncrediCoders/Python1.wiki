@@ -202,7 +202,7 @@ I included a solution file for Level 1, Challenge 1. This file has all the code 
 
 ## Take the Next Challenge!
 
-Next, you can take on Level 1, Challenge 2! Use loops to go back and forth between my house and the school, five times. (Paul's father, Monty, has to keep going back because Paul keeps forgetting his school supplies... at my house, apparently.)
+Next, you can take on Level 1, Challenge 2! Use loops to go back and forth between my house and the school, five times. My house is on the back of a giant turtle, but I'm pretty sure he'll stay put long enough for this to work! The reason for doing this is because Paul's father, Monty, has to keep going back because Paul keeps forgetting his school supplies... at my house, apparently!
 
 * [Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-1:-Challenge-2) 
 
