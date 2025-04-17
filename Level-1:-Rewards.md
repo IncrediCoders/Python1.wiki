@@ -27,9 +27,9 @@ Are you sure? You finished Level 1? Well then...
 
 Your rewards are:
 
-* **[Grafika Turtle Designs](https://github.com/CodaKids/Python1/wiki/Level-1:-Rewards#grafika-turtle-designs)** - See the process in designing her illustrations in the book!
-* **[Paul's Backpack](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Rewards#pauls-backpack)** - Art from the extra page of what's in Paul's backpack
-* **[Turtle Map Game Art](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Rewards#turtle-map-game-art)** - See the design process of the Turtle Map art.
+* **[Grafika Turtle Designs](https://github.com/CodaKids/Python1/wiki/Level-1:-Rewards#grafika-turtle-designs)** - See the process that the artists used to design illustrations of me in the book!
+* **[Paul's Backpack](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Rewards#pauls-backpack)** - Art from the extra page of what's in Paul's backpack. I find the strangest things in his backpack!
+* **[Turtle Map Game Art](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Rewards#turtle-map-game-art)** - See the design process of the Turtle Map art. That's the background art that's used in the Turtle Map program!
 * **Level 1 Production Art** - See some early storyboards of Level 1.
 * **[The Turtle Award](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Rewards#the-turtle-award)** - The Digital Copy of your Turtle Award!
 
