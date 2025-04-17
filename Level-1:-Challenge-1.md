@@ -83,10 +83,9 @@ On Line 17, _`turtle.setx(460)`_ sets the _x_ position of the turtle character (
 
 On Line 18, _`turtle.sety(-275)`_ sets the _y_ position of the turtle to -275 pixels. That means that the turtle is lowered 275 pixels on your screen (from the 0 _y_ position), before we set it down.
 
-On Line 19, _`turtle.pendown()`_ puts the pen back down on the window, so that when it is moved, the turtle will create a line from its current location to its next location.
+On Line 19, _`turtle.pendown()`_ puts the pen back down on the window, so that when the turtle is moved, it will create a line from its current location to its next location.
 
 To review, here are Lines 12-13, which set the turtle shape and color:
-
 
 > `turtle.shape("turtle")`
 
@@ -125,20 +124,22 @@ As you can see in the above image, the _x_ coordinate determines where your turt
 
 # Copy the Code
 
-The directions on Line 25 states, _`#TODO: Turn right 90 degrees and move forward 105 steps`_. We will code two separate movements, with one line of code for each movement.
+The comment on Line 25 state, _`#TODO: Turn right 90 degrees and move forward 105 steps`_. Next, you'll code two separate movements, with one line of code for each movement.
 
-The first movement, _Turn right 90 degrees_, can be represented by the code _`turtle.right(90)`_. Write this code on Line 26, uncommented.
+The first movement tells the turtle to _Turn right 90 degrees_. To tell the turtle to make this turn, _**write**_ _`turtle.right(90)`_ on Line 26.
 
-The second movement, _Move forward 105 steps_, can be represented by the code _`turtle.forward(105)`_. Write this code on Line 27, uncommented.
+The second command that you'll give the turtle is to _Move forward 105 steps_. To have the turtle move forward, _**write**_ _`turtle.forward(105)`_ on Line 27.
 
-The directions on Line 27 state, _`#TODO: Turn right 90 degrees and move forward 185 steps`_. This time, we will again write two lines of code. Use the turtle.right method to have the turtle turn 90 degrees to the right, and then on the next line, use the turtle.forward() method to move forward. 
+Leave Line 28 blank with no code.
+
+The comment on Line 29 states _`#TODO: Turn right 90 degrees and move forward 185 steps`_. This time, you'll write two lines of code. 
+
+`*Use the `turtle.right` method to have the turtle turn 90 degrees to the right*`, and then on the next line, `*use the `turtle.forward()` method to move forward*`. 
 
 _`turtle.left(90)`_
 _`turtle.forward(435)`_
 _`turtle.left(90)`_
 _`turtle.forward(105)`_
-
-Leave Line 28 blank with no code.
 
 On Line 29, _`#TODO: Turn right 90 degrees and move forward 185 steps`_, follow the same process as you did for the code on Line 25. For each movement that you have, create a new line. For example, to turn left 45 degrees, you would write the code, _`turtle.left(45)`_ how can you apply this to the code that you need to write for this statement? Write the answer on Line 30. After that, create a new line (Line 31) to write the second part of the statement. If _`turtle.forward(-50)`_ moves the turtle character back 50 steps, what would the code be for the second statement?
 
