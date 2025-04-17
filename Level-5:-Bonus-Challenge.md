@@ -12,7 +12,7 @@ To start this bonus challenge, open your completed Level 5 code and build your o
 # Creating Your Own Levels
 In the [Assets](https://github.com/IncrediCoders/Python1/tree/IncrediCoders/Solutions/Level5/Assets) folder of Level 5, you’ll find the “LevelCustom.txt” file. This is going to be your template for building a level where you choose the obstacles.
 
-First, we’ll need to change line 108 of the CreeperChase_Solution.py file.
+First, we’ll need to change line 108 of the [CreeperChase_Solution.py](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Solutions/Level5/CreeperChase_Solution.py) file.
 Currently it says:
 Manager.run(SCREEN, WINDOW, BLUE, "MAIN")
 
