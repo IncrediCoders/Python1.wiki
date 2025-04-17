@@ -134,7 +134,7 @@ Leave Line 28 blank with no code.
 
 The comment on Line 29 states _`#TODO: Turn right 90 degrees and move forward 185 steps`_. This time, you'll write two lines of code. 
 
-On Line 30, `*use the `turtle.right()` method to have the turtle turn 90 degrees to the right*`, and then on Line 31, `*use the `turtle.forward()` method to move forward 185 units*`. Python's Turtle method moves the turtle in units that are most commonly called the "Distance." It can also be close to measuring movements in pixels. We use the term "units" as that is likely the most accurate.
+On Line 30, `*use the `turtle.right()` method to have the turtle turn 90 degrees to the right*`, and then on Line 31, `**use the `turtle.forward()` method to move forward 185 units**`. Python's Turtle method moves the turtle in units that are most commonly called the "Distance." It can also be close to measuring movements in pixels. We use the term "units" as that is likely the most accurate.
 
 Here's how Lines 30-31 should look:
 
@@ -148,43 +148,47 @@ Leave Line 32 blank with no code.
 
 On Line 33, you'll see the comment, _`#TODO: Turn left and move to the end of the road`_. On Line 34, you're going to write the code that tells the turtle to turn left 90 degrees. On Line 35, your code will then move the turtle forward 385 units from its current position. You'll write each movement on a new line.
 
-On Line 34, _*type in the `turtle.left()` method*_. Check out how this line of code is written on Line 22. Instead of turning 180 degrees (like on Line 22),_*type in the argument `90`*_ in the parentheses to turn 90 degrees instead. 
+On Line 34, _**type in the `turtle.left()` method**_. Check out how this line of code is written on Line 22. Instead of turning 180 degrees (like on Line 22),_**type in the argument `90`**_ in the parentheses to turn 90 degrees instead. 
 
-On Line 35, _*type in the `turtle.forward()` method*_. This line of code is similar Line 31. Instead of going forward 185 units, you're going to move the turtle forward 385 units. _*Type `385` in the parentheses*_.
+On Line 35, _**type in the `turtle.forward()` method**_. This line of code is similar Line 31. Instead of going forward 185 units, you're going to move the turtle forward 385 units. _**Type `385` in the parentheses**_.
 
 Leave Line 36 blank with no code. 
 
 On Line 37, you'll find the comment, _`#TODO: Turn left and move to the intersection`_. You're going to turn the turtle to its left 90 degrees (on Line 38) and then move it forward 65 units (on Line 39). 
 
 Write each movement on a new line:
-* On Line 38, _*type in the method to turn the turtle to its left 90 degrees*_. This is the exact same code as Line 34.
-* On Line 39, _*type in the method to move the turtle forward 65 units*_. This is the same as Line 35, but you'll put the number _`65`_ in the parentheses instead, to move the turtle forward 65 units.
+* On Line 38, _**type in the method to turn the turtle to its left 90 degrees**_. This is the exact same code as Line 34.
+* On Line 39, _**type in the method to move the turtle forward 65 units**_. This is the same as Line 35, but you'll put the number _`65`_ in the parentheses instead, to move the turtle forward 65 units.
 
 Leave Line 40 blank with no code.
 
-On Line 41, you'll find the code comment,_`#TODO: Write more lines here to navigate the alternate route to school `_. You're going to write some methods that will create an alternate route to the school, for Monty Python (who's driving), Paul Python, and myself (I'm Grafika).
+On Line 41, you'll find the code comment,_`#TODO: Write more lines here to navigate the alternate route to school `_. You're going to write some methods that will create an alternate route to the school, for Monty Python (who's driving), Paul Python, and myself (I'm Grafika). Did you think I was driving? I'm too young to drive!
 
-On Line 42, _`#Cross the bridge and stay on the road!`_, it is giving you a hint to go over the bridge, and also setting the rule that you must stay on the road at all times.
+On Line 42, you'll find the comment, _`#Cross the bridge and stay on the road!`_ You're going to direct the turtle to go over the bridge, and of course your goal is to stay on the road at all times.
 
-On Line 43, you should start with the first movement to accomplish the goal of this challenge. A movement is turning a certain direction than going forward a certain number of pixels. Create a blank line in between each movement. 
+On Line 43, you'll start this new route with the first movement for your turtle. A movement is turning a certain direction than going forward a certain number of pixels. You'll create a blank line in between each movement. 
 
-For the first movement, you want to turn the turtle character to the right 90 degrees then move forward 105 pixels. 
+For the first movement, on Line 43, _**turn the turtle to the right 90 degrees**_. This is the exact same as the code on Line 30.
 
-For the second movement, you want to turn the turtle character to the left 90 degrees, then move it forward 435 pixels. 
+Then, on Line 44, _**move the turtle forward 105 units**_. This is the exact same as Line 31.
 
-For the third movement, you want to turn the turtle character to the left 90 degrees, then move it forward 105 pixels.
+For the second movement, on Lines 46-47, _**turn the turtle to the left 90 degrees**_ (on Line 46), and then _**move the turtle forward 435 units**_ (Line 47). 
 
-For the fourth movement, you want to turn the turtle character to the right 90 degrees, then move it forward 195 pixels.
+For the third movement, on Lines 49-50, _**turn the turtle to the left 90 degrees**_ (on Line 49), and then _**move it forward 105 units**_ (on Line 50).
 
-For the fifth movement, you want to turn the turtle character to the right 90 degrees, then move it forward 80 pixels.
+For the fourth movement, on Lines 52-53, _**turn the turtle to the right 90 degrees**_ (Line 52), and then _**move it forward 195 units**_ (Line 53).
 
-For the sixth movement, you want to turn the turtle character to the left 90 degrees, then move it forward 170 pixels.
+For the fifth movement, on Lines 55-56, _**turn the turtle to the right 90 degrees**_ (Line 55), and then _**move it forward 80 units**_ (Line 56).
 
-On Line 62, _`#This line stops the window from closing once we make it to the end`_, is an example of a good use of a comment to describe what the next line of code does.
+For the sixth movement, on Lines 58-59, _**turn the turtle to the left 90 degrees**_ (Line 58), and then _**move it forward 170 units**_ (Line 59).
 
-On Line 63, _`turtle.done()`_, as described in the comment on Line 62, stops the window from closing once we make it to the end. 
+Leave Line 60 blank, of course.
 
-You did it! You planned the alternate route to school!"
+On Line 61, you'll find the comment, _`#This line stops the window from closing once we make it to the end`_. When coding, you should leave comments like this to describe what the next line of code does.
+
+On Line 62, the code _`turtle.done()`_ stops the window from closing once we make it to the end. That's exactly what the comment says!
+
+You did it! You planned our alternate route to IncrediCoders Academy!
 
 # The Final Code
 
