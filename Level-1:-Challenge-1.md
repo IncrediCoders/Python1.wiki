@@ -134,37 +134,35 @@ Leave Line 28 blank with no code.
 
 The comment on Line 29 states _`#TODO: Turn right 90 degrees and move forward 185 steps`_. This time, you'll write two lines of code. 
 
-`*Use the `turtle.right` method to have the turtle turn 90 degrees to the right*`, and then on the next line, `*use the `turtle.forward()` method to move forward*`. 
+On Line 30, `*use the `turtle.right()` method to have the turtle turn 90 degrees to the right*`, and then on Line 31, `*use the `turtle.forward()` method to move forward 185 units*`. Python's Turtle method moves the turtle in units that are most commonly called the "Distance." It can also be close to measuring movements in pixels. We use the term "units" as that is likely the most accurate.
+
+Here's how Lines 30-31 should look:
 
 _`turtle.left(90)`_
-_`turtle.forward(435)`_
-_`turtle.left(90)`_
-_`turtle.forward(105)`_
 
-On Line 29, _`#TODO: Turn right 90 degrees and move forward 185 steps`_, follow the same process as you did for the code on Line 25. For each movement that you have, create a new line. For example, to turn left 45 degrees, you would write the code, _`turtle.left(45)`_ how can you apply this to the code that you need to write for this statement? Write the answer on Line 30. After that, create a new line (Line 31) to write the second part of the statement. If _`turtle.forward(-50)`_ moves the turtle character back 50 steps, what would the code be for the second statement?
-
-[Under the comment #TODO: Turn left and move to the end of the road, tell the turtle to do the following (use even more vague language... "Turn right. Go forward 195 steps. Turn right again. Go forward 80 steps.."):
-_`turtle.right(90)`_
-_`turtle.forward(195)`_
-_`turtle.right(90)`_
-_`turtle.forward(80)`_
-_`turtle.left(90)`_
-_`turtle.forward(170)`_
-]
+_`turtle.forward(185)`_
 
 Leave Line 32 blank with no code.
 
 # Write Your Own Code
 
-On Line 33, _`#TODO: Turn left and move to the end of the road`_, your first step is to locate the end of the road. Then, in order to get there, you have to turn left 90 degrees, then move forward 385 pixels from the current position of your turtle character. Write each movement on a new line.
+On Line 33, you'll see the comment, _`#TODO: Turn left and move to the end of the road`_. On Line 34, you're going to write the code that tells the turtle to turn left 90 degrees. On Line 35, your code will then move the turtle forward 385 units from its current position. You'll write each movement on a new line.
+
+On Line 34, _*type in the `turtle.left()` method*_. Check out how this line of code is written on Line 22. Instead of turning 180 degrees (like on Line 22),_*type in the argument `90`*_ in the parentheses to turn 90 degrees instead. 
+
+On Line 35, _*type in the `turtle.forward()` method*_. This line of code is similar Line 31. Instead of going forward 185 units, you're going to move the turtle forward 385 units. _*Type `385` in the parentheses*_.
 
 Leave Line 36 blank with no code. 
 
-On Line 37, _`#TODO: Turn left and move to the intersection`_. your first step is to locate the intersection. Then, in order to get there, you have to turn left 90 degrees, then move forward 65 pixels from the current position of your turtle character. Write each movement on a new line.  
+On Line 37, you'll find the comment, _`#TODO: Turn left and move to the intersection`_. You're going to turn the turtle to its left 90 degrees (on Line 38) and then move it forward 65 units (on Line 39). 
+
+Write each movement on a new line:
+* On Line 38, _*type in the method to turn the turtle to its left 90 degrees*_. This is the exact same code as Line 34.
+* On Line 39, _*type in the method to move the turtle forward 65 units*_. This is the same as Line 35, but you'll put the number _`65`_ in the parentheses instead, to move the turtle forward 65 units.
 
 Leave Line 40 blank with no code.
 
-On Line 41, _`#TODO: Write more lines here to navigate the alternate route to school `_, it tells you the goal of the code you are about to write which is to use methods to create an alternate route to the school.
+On Line 41, you'll find the code comment,_`#TODO: Write more lines here to navigate the alternate route to school `_. You're going to write some methods that will create an alternate route to the school, for Monty Python (who's driving), Paul Python, and myself (I'm Grafika).
 
 On Line 42, _`#Cross the bridge and stay on the road!`_, it is giving you a hint to go over the bridge, and also setting the rule that you must stay on the road at all times.
 
