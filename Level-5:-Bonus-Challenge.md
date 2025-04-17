@@ -49,15 +49,15 @@ I’ve inserted a brick tile just to the right of where Paul spawns by replacing
 Save and Run.
 This makes the level look like this:
 
-src="https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Wiki%20Assets/Level_5/Level_5_Rewards/template1.png" alt="template1" width="1000"/>
+<img src="https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Wiki%20Assets/Level_5/Level_5_Rewards/template1.png" alt="template1" width="1000"/>
 
 Now I’ve added a hazard tile in the air and created a dugout for Paul to pass the hazard tile. Keep in mind, I had to play with the spacing of the hazard tile and dugout in order to make sure Paul was actually able to get past this obstacle.
 
-src="https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Wiki%20Assets/Level_5/Level_5_Rewards/modtxttemplate2.png" alt="txttemplate2" width="1000"/>
+<img src="https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Wiki%20Assets/Level_5/Level_5_Rewards/modtxttemplate2.png" alt="txttemplate2" width="1000"/>
 
 This configuration looks like this:
 
-src="https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Wiki%20Assets/Level_5/Level_5_Rewards/template2.png" alt="template2" width="1000"/>
+<img src="https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Wiki%20Assets/Level_5/Level_5_Rewards/template2.png" alt="template2" width="1000"/>
 
 Now that we’ve used the main tiles for a level, you should able to modify this template and create some challenging levels!
 
