@@ -172,7 +172,7 @@ The comment on Line 48, _`#This line stops the window from closing once we make 
 
 Run the code and see if it works. If you are running into issues, make sure that Lines 26-45 are all tabbed (indented to the right of Line 23)! 
 
-Congratulations! You have made it to the house and back five times!
+Congratulations! You have made it to the house and back five times! And, thankfully, my house didn't move! Afterall, it is on the back of a giant turtle!
 
 # Next Steps
 
