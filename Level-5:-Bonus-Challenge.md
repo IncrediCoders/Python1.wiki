@@ -36,11 +36,11 @@ Let’s take a look at how to build a level. Open the LevelCustom.txt file in th
 
 We have the numbers 0-4 in this txt file. We’ve shown below what each number represents in your level.
 
-0 Air Tile, Paul may walk through these tiles and will fall through them if open space is beneath him.
-1 Brick Tile, Paul may walk on top of these tiles, but not through them.
-2 Hazard/Fire Tile, Paul dies if he touches these tiles.
-3 Exit Portal Tiles(s) This is the exit portal tile, whenever two 3s are stacked on top of each other, an exit portal will appear
-4 Spawn Tile, Paul spawns wherever you put the 4
+* **0 - Air Tile**: Paul may walk through these tiles and will fall through them if open space is beneath him.
+* **1 - Brick Tile**: Paul may walk on top of these tiles, but not through them.
+* **2 - Hazard/Fire Tile**: Paul dies if he touches these tiles.
+* **3 - Exit Portal Tiles(s)**: This is the exit portal tile, whenever two 3s are stacked on top of each other, an exit portal will appear
+* **4 - Spawn Tile**: Paul spawns wherever you put the 4
 
 Let’s modify our template! 
 
