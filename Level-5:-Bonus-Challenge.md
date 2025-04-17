@@ -21,7 +21,7 @@ Manager.run(SCREEN, WINDOW, BLUE, "MAIN")
 
 Manager.run(SCREEN, WINDOW, BLUE, "BONUS")
 
-(Keep in mind we will have to change BONUS to MAIN if we want to play the original level in the future)
+(Keep in mind that you'll need to change BONUS to MAIN if you want to build the original level in the future.)
 
 Now run the game, the level should look like this:
 
