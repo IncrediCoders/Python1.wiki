@@ -44,7 +44,7 @@ Let’s modify our template!
 
 I’ve inserted a brick tile just to the right of where Paul spawns by replacing a 0 with a 1.
 
-<img src="https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Wiki%20Assets/Level_5/Level_5_Rewards/modtxttemplate1.png" alt="txttemplate1" width="1000" height="1000"/>
+<img src="https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Wiki%20Assets/Level_5/Level_5_Rewards/modtxttemplate1.png" alt="txttemplate1" width="800"/>
 
 Save and Run.
 This makes the level look like this:
