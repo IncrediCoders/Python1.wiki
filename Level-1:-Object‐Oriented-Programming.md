@@ -8,7 +8,7 @@ Here is a bonus article that will tell you more about Object‐Oriented Programm
 
 In addition to this bonus article, you can find other bonus articles that teach you the topics I covered in Level 1: [Syntax](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Syntax), [Troubleshooting & Error Handling](https://github.com/IncrediCoders/Python1/wiki/Leve-1:-Troubleshooting-&-Error-Handling) and [Comments](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Comments).
 
-# Learn About Object‐Oriented Programming!
+# Learn About Object‐Oriented Programming
 
 TBD
 
