@@ -29,14 +29,3 @@ Your rewards are:
 <img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_2/Level_2_Rewards/Badge_02_Apple_Award.png" alt="Badge_02_Apple_Award" width="550"/>
 
 Great Work!
-
-
-----
-top scratcher avatar:
-https://onedrive.live.com/?authkey=%21AN0kWynIZPYRyy0&cid=42D7A9225D16B8B0&id=42D7A9225D16B8B0%2120507&parId=42D7A9225D16B8B0%2119541&o=OneUp
-
-frog painting:
-https://onedrive.live.com/?authkey=%21AN0kWynIZPYRyy0&cid=42D7A9225D16B8B0&id=42D7A9225D16B8B0%2120631&parId=42D7A9225D16B8B0%2119537&o=OneUp
-
-apple award:
-https://onedrive.live.com/?authkey=%21AN0kWynIZPYRyy0&cid=42D7A9225D16B8B0&id=42D7A9225D16B8B0%2119589&parId=42D7A9225D16B8B0%2119588&o=OneUp
