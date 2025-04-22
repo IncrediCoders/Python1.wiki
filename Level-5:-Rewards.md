@@ -12,3 +12,5 @@ Level 5 rewards:
 * Creeper Chase Game Art
 * Level 5 Production Art
 * Steampunk Award
+
+<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_5/Level_5_Rewards/Badge_05_Steampunk_Award.png" alt="Badge_05_Steampunk_Award" width="550"/>
