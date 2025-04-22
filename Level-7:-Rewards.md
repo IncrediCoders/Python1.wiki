@@ -10,3 +10,5 @@ Level 7 rewards:
 * IncrediCards Game Art
 * Level 7 Production Art
 * IncrediCards Badge
+
+<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_7/Level_7_Rewards/Badge_07_Incredicards_Award.png" alt="Badge_07_Incredicards_Award" width="550"/>
