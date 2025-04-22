@@ -26,5 +26,7 @@ Your rewards are:
 * Level 6 Production Art
 * **Mega Mechs Award**: Here's the Digital Copy of your Mega Mechs Award
 
+<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_6/Level_6_Rewards/Badge_06_MegaMechs_Award.png" alt="Badge_06_MegaMechs_Award" width="550"/>
+
 Great Work!
 
