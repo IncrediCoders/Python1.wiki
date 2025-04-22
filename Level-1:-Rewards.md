@@ -90,6 +90,28 @@ Here you go! Display it with pride!
 --
 
 
-Great Work! It's been a pleasure hosting Level 1 for you (or maybe with you). I will leave you with a spoiler though. You haven't seen the last of me! Mwahahaha!!!
+Great Work! It's been a pleasure hosting Level 1 for you (or maybe with you). 
 
--- Grafika Turtle
+Before I go, here are some projects that you can tackle next...
+
+# Next Steps
+
+You completed Level 1 in the book! If you haven't done the two extra challenges yet, I recommend that next. You can add to your Turtle Map program and learn more! When you're done (or if you're itching to complete the next Level in the book), you can move on to Level 2, the Class Introductions program!
+
+## Take the Challenges!
+
+1. **[Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-1:-Challenge-1):** Map an alternate route to IncrediCoders Academy. This time, you'll cross the bridge, over the lake. Be sure to stay on the road!
+
+2. **[Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-1:-Challenge-2):** Use loops to go back and forth between my house and the school, five times. (Paul's father, Monty, has to keep going back because Paul keeps forgetting his school supplies.)
+
+## Level 2
+
+After you're completely done with Level 1 (did you do the challenges?), then it's time to move on to Level 2! While you read through Level 2 in your book, you can check out the resources from Mrs. Scratcher, as she teaches you how to build the Class Discussion program:
+
+* [Level 2: Class Introductions: All Online Resources](https://github.com/CodaKids/Python1/wiki/Level-2:-Class-Introductions:-All-Online-Resources)
+
+I hope you had fun learning about Turtle Graphics! After all, I was named after it!
+
+I will leave you with a spoiler though. You haven't seen the last of me! Mwahahaha!!!
+
+-- Grafika Turtle  
