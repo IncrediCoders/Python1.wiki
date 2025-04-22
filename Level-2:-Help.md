@@ -126,7 +126,6 @@ Next, you can take on the two extra challenges to add to your Class Introduction
 
 2. **[Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-2:-Challenge-2):** Instead of using an if/else ladder, you will put the text and images into a Python list (it's a list of variables).
 
-
 ## More Level 2 Resources
 
 In addition to this Help page and the instructions for our Level 2 challenges, we also have Online Articles, a Learning Quiz, an Unplugged Activity, and a Rewards article:
@@ -137,7 +136,7 @@ In addition to this Help page and the instructions for our Level 2 challenges, w
 
 * **[Level 2: Unplugged Activity](https://github.com/CodaKids/Python1/wiki/Level-2:-Unplugged-Activity)** - I wrote this page with more details than what you saw in the book. In this game, you'll have one person act as the developer, and one person act as the variable where the developer choose a noun for the variable to say in the story that they tell!
 
-* **[Level 2: Rewards](https://github.com/CodaKids/Python1/wiki/Level-2:-Rewards)** - If you completed the Class Introductions project that we talked about, then I set up this page to act as a reward. You can see some illustrations of me and learn more about who I am! You'll also find the Apple Award digital download, to show off your accomplishment!
+* **[Level 2: Rewards](https://github.com/CodaKids/Python1/wiki/Level-2:-Rewards)** - If you completed the Class Introductions project that we covered in class, then I set up this page to act as a reward. You can see some illustrations of me and learn more about who I am! You'll also find the Apple Award digital download, to show off your accomplishment! Make sure you complete the Level 2 project from the book first though!
 
 ## Level 3
 
@@ -145,6 +144,8 @@ After you're completely done with Level 2 (did you do the challenges?), then it'
 
 * [Level 3: Classroom Quiz: All Online Resources](https://github.com/CodaKids/Python1/wiki/Level-3:-Classroom-Quiz:-All-Online-Resources)
 
-I hope you had fun learning about class introductions! This is something that is very important for all of the future levels! Enjoy!
+<br>
+
+I hope you had fun learning about class introductions! What you learned in this Level will be useful for all of the future levels! Enjoy!
 
 -- Mrs. Scratcher
