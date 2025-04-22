@@ -73,6 +73,8 @@ Next, we have a more recent illustration of Grafika running to Paul's car:
 
 ### Turtle Map Game Art
 
+<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/turtle_map_progress_sheets_v1_01.jpg" alt="turtle_map_progress_sheet_01" width="1000"/>
+
 In the Level 1 program, you command the Python Turtle to travel from Grafika's house to the IncrediCoders Academy.
 
 ### Level 1 Production Art
