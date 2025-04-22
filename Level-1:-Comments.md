@@ -43,6 +43,8 @@ After you're completely done with Level 1 (did you do the challenges?), then it'
 
 * [Level 2: Class Introductions: All Online Resources](https://github.com/CodaKids/Python1/wiki/Level-2:-Class-Introductions:-All-Online-Resources)
 
+<br>
+
 I hope you had fun learning about Comments! You'd be surprised how often you share code when programming. Comments help developers a lot more than you'd think!
 
 -- Grafika Turtle  
