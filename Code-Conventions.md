@@ -23,5 +23,5 @@ Here is a very brief summary of the different casing styles:
 We landed on using three of these casings for the book:
 * **Snake Casing**: We use snake (or underscore) casing for functions, such as _`this_is_a_function()`_. A function is basically where you call a bunch of code to do a thing. More on that later.
 * **Pascal/Camel Casing**: We use the Pascal style of camel casing (with the first letter capped) for variables and lists.
-* **All-Caps Casing**: We use all-caps casing (also called _scream casing_) for global variables, which are basically just variables that are used across multiple functions, modules, and even files. For example, the variable _`SCREEN`_ is in all caps.
+* **All-Caps Casing**: We use all-caps casing (also called _scream casing_) for environment variables, global variables, and ENUMS which are basically just variables that don't change (we want to keep the value throughout the program) or that are used across multiple functions, modules, and even files. For example, the variable _`SCREEN`_ is in all caps, because it is an environment variable, which means that it sets up the environment. The environment includes things like the background, window, or screen.
 
