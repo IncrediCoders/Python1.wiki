@@ -13,8 +13,8 @@ You name a lot of variables and functions when you code, so you want to be consi
 One thing to keep in mind is that the names of your variables and functions can't have spaces in them. So, these casing conventions don't include spaces, and they exist to make sure that the names you choose are consistent in how they appear.
 
 Here is a very brief summary of the different casing styles:
-* **`camelCasing`**: Although the first word starts with a lower-case letter, each new word starts with a capital letter. It uses no spacing or dashes in between the words.
-* **`PascalCasing`**: A form of camel casing, it also starts the first letter of the word. It was named after the Pascal programming language, which uses Pascal casing.
+* **`camelCasing`**: Although the first word starts with a lowercase letter, each new word starts with a capital letter. It uses no spacing or dashes in between the words. This is also called medial casing (since you use uppercase in the middle), and it was started for the chemistry industry in 1813.
+* **`PascalCasing`**: A form of camel casing, this is also referred to as _CamelCasing_, where the first word has a capital "C." It was named after the Pascal programming language, which uses Pascal casing.
 * **`snake_casing`**: It uses an underscore between each word. It's also called _underscore casing_.
 * **`kebab-casing`**: It uses a dash between each word.
 * **`ALLCAPSCASING`**: Also known as the screaming case, it's all caps.
