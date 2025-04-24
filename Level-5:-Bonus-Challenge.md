@@ -25,7 +25,7 @@ Currently it says:
 
 Now run the game, the level should look like this:
 
-<img src="https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Wiki%20Assets/Level_5/Level_5_Rewards/template.png" alt="template" width="1000"/>
+<img src="https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Wiki%20Assets/Level_5/template.png" alt="template" width="1000"/>
 
 
 This is your template for building a custom CreeperChase level!
