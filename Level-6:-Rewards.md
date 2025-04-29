@@ -1,6 +1,6 @@
 <img src="https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Wiki%20Assets/Level_6/level6_rewards_avatar.png" width="200"/>
 
-_**Queen Cobra** added this page on March 14, 2023_
+_**Queen Cobra** added this page on March 14, 2025_
 
 <br>
 
