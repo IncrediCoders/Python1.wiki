@@ -1,7 +1,7 @@
 
 ![SW_avatar5](https://github.com/CodaKids/Python1/assets/127263132/6a60a599-d4fb-4cf6-bbea-7343d4f8e7ac)
 
-_**SideWinder** added this page on June 6, 2023_
+_**SideWinder** added this page on June 6, 2025_
 
 <br>
 
@@ -204,6 +204,6 @@ After you're completely done with Level 4 (did you do the challenges?), then it'
 
 * [Level 5: Creeper Chase - All Online Resources](https://github.com/CodaKids/Python1/wiki/Level-5:-Creeper-Chase:-All-Online-Resources)
 
-I hope you had fun learning about space wars!
+I hope you had fun learning about Space Wars!
 
 -- SideWinder
