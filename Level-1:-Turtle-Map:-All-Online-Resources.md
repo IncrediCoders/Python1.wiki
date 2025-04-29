@@ -21,7 +21,7 @@ Here are all our Level 1 online resources:
 * **[Level 1: Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-1:-Challenge-2)** - For this challenge, I'll show you how to create a loop, so that you can have the turtle go back and forth between my house and the school, five times.
 
 * **Bonus Articles** - Check out these bonus articles to learn about these core programming concepts:
-    * **[Level 1: Syntax](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Syntax)** - Learn more about what syntax means in programming. 
+    * **[Level 1: Syntax](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Syntax)** - Learn more about what syntax means in programming. It's kind of like the rules of the language. Maybe that's why my brother loves rules!
     * **[Level 1: Object‐Oriented Programming](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Object%E2%80%90Oriented-Programming)** - Learn more about what object-oriented programming is and what the differences are.
     * **[Leve 1: Troubleshooting & Error Handling](https://github.com/IncrediCoders/Python1/wiki/Leve-1:-Troubleshooting-&-Error-Handling)** 
     * **[Level 1: Comments](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Comments)** 
