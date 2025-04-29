@@ -1,7 +1,7 @@
 
 ![SW_avatar4 Unplugged](https://github.com/CodaKids/Python1/assets/127263132/52d98fcd-0753-4a24-8c08-621fdc2f5d54)
 
-_**SideWinder** added this page on June 6, 2023_
+_**SideWinder** added this page on June 6, 2025_
 
 <br>
 
