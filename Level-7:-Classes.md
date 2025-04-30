@@ -2,6 +2,8 @@
 
 _**Syntax Turtle** added this page on June 6, 2025_
 
+<br/>
+
 Here is a bonus article that will tell you more about Classes!
 
 In addition to this bonus article, you can find other bonus articles that teach you the topics I covered in Level 7: [Dictionaries](https://github.com/IncrediCoders/Python1/wiki/Level-7:-Dictionaries) and [Sets](https://github.com/IncrediCoders/Python1/wiki/Level-7:-Sets).
