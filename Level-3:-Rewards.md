@@ -15,6 +15,12 @@ Your rewards are:
 * Level 3 Production Art
 * The Digital Copy of your Bow Award
 
+<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_3/Level_3_Rewards/annie_concept_sheets_v1_01.jpg" alt="annie_concept_sheets_v1_01" width="950"/>
+
+<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_3/Level_3_Rewards/annie_concept_sheets_v1_02.jpg" alt="annie_concept_sheets_v1_02" width="950"/>
+
+<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_3/Level_3_Rewards/annie_concept_sheets_v1_03.jpg" alt="annie_concept_sheets_v1_03" width="950"/>
+
 <img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_3/Level_3_Rewards/Badge_03_Bow_Award.png" alt="Badge_03_Bow_Award" width="550"/>
 
 Great Work!
