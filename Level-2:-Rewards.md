@@ -26,6 +26,8 @@ Your rewards are:
 * Level 2 Production Art
 * The Digital Copy of your Apple Award
 
+<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_2/Level_2_Rewards/scratcher_concept_sheets_v1_01.jpg" alt="scratcher_concept_sheets_v1_01" width="950"/>
+
 <img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_2/Level_2_Rewards/Badge_02_Apple_Award.png" alt="Badge_02_Apple_Award" width="550"/>
 
 Great Work!
