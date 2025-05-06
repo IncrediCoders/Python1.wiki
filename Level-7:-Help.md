@@ -238,7 +238,7 @@ We had you type out Lines 23-24. We had you copy Line 23, to add the Virobots ca
 
 For Line 24, we broke it up more, and we had you type in one part of the code at a time. Just like how the code is formatted on Lines 4-21, Line 24 starts with the _`woodchuck_norris`_ variable. You assign to it the return value of the _`Card()`_ function. Just like on Line 23, you put in the parameters that we mentioned in the book. These parameters provide the card name, TechType, weakness, strength (or resistance), the card image, and the card's TechType icon. Be sure to end the line of code with the end parenthesis of the _`Card()`_ function!
 
-On Line 26, we created a new list, with the code `**DECK = []`**.
+On Line 26, we created a new list, with the code **`DECK = []`**.
 
 On Lines 29-48, the card variables, which were made on Lines 4-24, are put into the **`DECK`** list.
 
