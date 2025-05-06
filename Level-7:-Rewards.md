@@ -6,7 +6,7 @@ _**Syntax Turtle** added this page on June 6, 2025_
 
 Level 7 rewards:
 * Paul Python Designs
-* Syntax turtle Designs
+* Syntax Turtle Designs
 * IncrediCards Game Art
 * Level 7 Production Art
 * IncrediCards Badge
