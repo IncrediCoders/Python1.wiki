@@ -23,15 +23,19 @@ On Line 6, you'll see the comment, _`#We now have a list of variables that holds
 
 On Line 8, the code _`question = TRIVIA[0]`_ assigns the _`question`_ variable a spot in the _`TRIVIA[]`_ list for the current question. This is the question that the player will be asked on the screen. Line 8 sets the string of text (the question) to the first place in the _`TRIVIA`_ list that we created on Line 4. The first place in a Python list is the _`0`_ (zero) position.
 
-On Line 9, the code _`answer = TRIVIA[1]`_ accesses the second place in the TRIVIA[] list, which is the correct answer to the question. (In the Trivia.txt file, the correct answer comes right after the question. We later will randomize the order of the three answers as they appear on the screen, so that the player won't know which one is the right answer, based on the order they're displayed.)
+On Line 9, the code _`answer = TRIVIA[1]`_ accesses the second place in the TRIVIA[] list, which is the correct answer to the question. (In the **Trivia.txt** file, the correct answer comes right after the question. We later will randomize the order of the three answers as they appear on the screen, so that the player won't know which one is the right answer, based on the order they're displayed.) Line 9 assigns the value to the _`answer`_ variable, so that it's clear what the answer is.
 
-On Line 10, _`wrong_choice_1 = TRIVIA[2]`_, you are creating a variable for the first wrong choice which was the third task from Line 7, and setting it to the third place in the "TRIVIA" list you created on Line 4.
+On Line 10, the code _`wrong_choice_1 = TRIVIA[2]`_ creates the _`wrong_choice_1`_ variable for the first of two wrong answers. (Every question has one correct answer and two wrong answers.) The code then assigns the #2 spot in the _`TRIVIA[]`_ list to the _`wrong_choice_1`_ variable. As I mentioned above, we do this so that we can randomize the order of the questions. (This way the questions will likely be in a different order almost every time that the player takes the quiz. So, the player can't memorize the order of the answers to know which answer is the correct answer.)
 
-On Line 11, _`wrong_choice_2 = TRIVIA[3]`_, you are creating a variable for the second wrong choice which was the fourth task from Line 7 and setting it to the fourth place in the "TRIVIA" list you created on Line 4.
+On Line 11, the code _`wrong_choice_2 = TRIVIA[3]`_ creates the _`wrong_choice_2`_ variable for the second wrong answer. The code assigns the #3 spot in the _`TRIVIA[]`_ list to the _`wrong_choice_2`_ variable. Because Python lists (and all arrays) start on spot #0, this is our fourth spot in the _`TRIVIA[]`_ list. (Back on Line 8, we assigned the #0 spot to the _`question`_ variable.)
 
-On Line 13, _`ANSWER_CHOICES = [answer, wrong_choice_1, wrong_choice_2]`_, you are creating a new variable called "ANSWER_CHOICES" where the first place in this list is the correct answer, the second place is the first wrong choice, and the third place is the second wrong choice, all from the variables you created on Lines 9-11.
+On Line 13, the code _`ANSWER_CHOICES = [answer, wrong_choice_1, wrong_choice_2]`_ creates the new _`ANSWER_CHOICES`_ type list variable. 
 
-On Line 14, _`randomize_answers(ANSWER_CHOICES) #Shuffles the first set of answer choices`_, this randomizes where the answer, and the wrong choices are when displayed making it unknown to the user where the correct answer is.
+**Type List Variable**: A type list variable is a type of variable that lets you list a few different items in it. It's a little like a list (or array), but you usually create it just for a few items that you won't need to revisit. In our case, we're putting three different variables in the _`ANSWER_CHOICES`_ type list variable. This is going to allow us to randomize (or mix up) the order of these three variables, so that when they appear on the screen, the player isn't going to know which one is the correct answer (at least not by memorizing the order of the answers). 
+
+On Line 13, for the three variables that we add to the _`ANSWER_CHOICES`_ type list variable: The first place in this list is the correct answer, the second place is the first wrong answer, and the third place is the second wrong answer.
+
+On Line 14, you'll see the code: _`randomize_answers(ANSWER_CHOICES) #Shuffles the first set of answer choices`_. This line randomizes the order of the answer and the two wrong choices, so that when the three answer choices are displayed on the screen, the player won't know which is the correct answer, based on the order of the answers.
 
 On Line 16, _`line_number = 0`_, this creates a new variable "line_number" and sets it to ), which is the starting place for later when you go through each of the different lines.
 
