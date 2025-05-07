@@ -21,6 +21,8 @@ On Line 4, the code _`TRIVIA = read_file('Assets/Trivia.txt')`_ takes the trivia
 
 On Line 6, you'll see the comment, _`#We now have a list of variables that holds our current question, correct answer, and the two wrong choices, in that order`_. This comment continues onto another comment on Line 7, _`#We use these variables to display text on the screen`_. You will create a Python list that holds the text from the file for the current question (on Line 8), the correct answer (Line 9), and the two wrong choices (Lines 10-11).
 
+The comments on Lines 6-7 are an example of using multiple lines of code for a code comment. This helps you explain a section of code, so that the reader can fix the code (if there's a bug), add features or capabilities to the code, or to copy the code for a different application (and save time in the process).
+
 On Line 8, the code _`question = TRIVIA[0]`_ assigns the _`question`_ variable a spot in the _`TRIVIA[]`_ list for the current question. This is the question that the player will be asked on the screen. Line 8 sets the string of text (the question) to the first place in the _`TRIVIA`_ list that we created on Line 4. The first place in a Python list is the _`0`_ (zero) position.
 
 On Line 9, the code _`answer = TRIVIA[1]`_ accesses the second place in the TRIVIA[] list, which is the correct answer to the question. (In the **Trivia.txt** file, the correct answer comes right after the question. We later will randomize the order of the three answers as they appear on the screen, so that the player won't know which one is the right answer, based on the order they're displayed.) Line 9 assigns the value to the _`answer`_ variable, so that it's clear what the answer is.
@@ -37,11 +39,13 @@ On Line 13, for the three variables that we add to the _`ANSWER_CHOICES`_ type l
 
 On Line 14, you'll see the code: _`randomize_answers(ANSWER_CHOICES) #Shuffles the first set of answer choices`_. This line randomizes the order of the answer and the two wrong choices, so that when the three answer choices are displayed on the screen, the player won't know which is the correct answer, based on the order of the answers.
 
-On Line 16, _`line_number = 0`_, this creates a new variable "line_number" and sets it to ), which is the starting place for later when you go through each of the different lines.
+Also, at the end of Line 14, you'll see the comment, _`#Shuffles the first set of answer choices`_. This is a common way to use comments in order to explain to the reader what that specific line of code does. That way, if someone opens up your code file, they can understand what's happening with each line of code. Not only does this help if they're trying to fix the code (like to fix a bug), but it's also helpful in case they want to reuse the code for another program. Not all lines of code (nor most lines of code) have a comment on the end like this one; usually just lines of code where the author thinks someone might need help understanding what the line does and why it exists.
 
-On Line 17, _`number_of_questions = 12`_, this creates a new variable "number_of_questions" which is the amount of questions that there are going to be, in this case, the number of questions is set to 12.
+On Line 16, the code _`line_number = 0`_ creates the new _`line_number`_ variable and sets it to _`0`_. This variable is used mostly by the **init.py** file to count the lines of the TXT file. The program uses this information to properly move on to the next question in the sequence and to find out when the game runs out of questions in the TXT file (because that's when the game ends).
 
-On Line 19, _`display_intro_screen() #Displays the intro screen`_, the first part does what the second part (a comment) describes which is to display the intro screen which is the screen before the questions.
+On Line 17, the code _`number_of_questions = 12`_ creates the _`number_of_questions`_ variable, which sets the total number of questions in the game. This variable is mostly used by the **init.py** file to track when you run out of questions, in order to end the game. For this version of the game, we set the number of questions to 12.
+
+On Line 19, you'll find the code _`display_intro_screen() #Displays the intro screen`_. the first part does what the second part (a comment) describes which is to display the intro screen which is the screen before the questions.
 
 On Line 21, _`running = True`_, this creates a new variable, "running", setting it to "True" which means that the program is running.
 
