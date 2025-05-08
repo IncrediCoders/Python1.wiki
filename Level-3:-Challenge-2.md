@@ -45,11 +45,11 @@ On Line 16, the code _`line_number = 0`_ creates the new _`line_number`_ variabl
 
 On Line 17, the code _`number_of_questions = 12`_ creates the _`number_of_questions`_ variable, which sets the total number of questions in the game. This variable is mostly used by the **init.py** file to track when you run out of questions, in order to end the game. For this version of the game, we set the number of questions to 12.
 
-On Line 19, you'll find the code _`display_intro_screen() #Displays the intro screen`_. the first part does what the second part (a comment) describes which is to display the intro screen which is the screen before the questions.
+On Line 19, you'll find the code _`display_intro_screen() #Displays the intro screen`_. The _`display_intro_screen()`_ function runs a block of code that lives in the **init.py** file. The block of code displays the intro screen until the player clicks near the "Click here to start" text to start the game.
 
-On Line 21, _`running = True`_, this creates a new variable, "running", setting it to "True" which means that the program is running.
+On Line 21, the code _`running = True`_ creates the _`running`_ variable and sets it to the _`True`_ value. This means that the program (the main part of the game) is now running.
 
-On Line 23, _`#This displays the question screen until the last question or until the player closes the window`_, this is a commented line that describes what will be run in this program. In this case it is the question screen that will be shown, and then it is closed when that last question is shown or when the player closes the window.
+On Line 23, you'll find the code comment, _`#This displays the question screen until the last question or until the player closes the window`_. This commented line describes what will be run in this program. The question screen will be shown, and then the game ends when the player closes the window.
 
 On Line 24, _`while running:`_, is the start of a while loop and since in Line 21, you set "running" to True, this line can also be read as "while True" and then the following lines of code will run when this is the case. 
 
