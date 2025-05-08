@@ -49,15 +49,17 @@ On Line 19, you'll find the code _`display_intro_screen() #Displays the intro sc
 
 On Line 21, the code _`running = True`_ creates the _`running`_ variable and sets it to the _`True`_ value. This means that the program (the main part of the game) is now running.
 
-On Line 23, you'll find the code comment, _`#This displays the question screen until the last question or until the player closes the window`_. This commented line describes what will be run in this program. The question screen will be shown, and then the game ends when the player closes the window.
+On Line 23, you'll find the code comment, _`#This while block runs the game until the player closes the window`_. This commented line describes what will be run in this _`while`_ block. The question screen will be shown, and then when you run out of questions, it displays the end screen, with a message from Mrs. Codala. The game ends when the player closes the window.
 
-On Line 24, _`while running:`_, is the start of a while loop and since in Line 21, you set "running" to True, this line can also be read as "while True" and then the following lines of code will run when this is the case. 
+Line 23 is an example of including a code comment on its own line. This tells the programmers who are reading your file what the next section of code does, to give them more context. This information is helpful if they need to update the code.
 
-On Line 25, _`display_question(question, ANSWER_CHOICES) #Displays the new question and the three answer choices`_, as the comment describes, displays the new question and the three answer choices which is the starting screen for this game.
+On Line 24, the code _`while running:`_ starts a _`while`_ loop that runs the entire game. It displays each new question until the user closes the window or until the game runs out of questions. On Line 21, we set _`running`_ to the _`True`_ value, so all the code inside the _`while`_ loop continues running until the value of _`running`_ is changed to _`False`_ instead. That happens on Lines 28-29, when the player clicks the close button on the window. At the end of the file, on Line 94, if the game runs out of questions, then running is set to _`False`_ (in the **init.py** file). The _`while`_ loop stops running, so the screen doesn't refresh with new questions.
 
-On Line 26, _`EVENTS = pygame.event.get()`_, sets the variable "EVENTS" to the list that came from pygame.
+On Line 25, you'll find the code, _`display_question(question, ANSWER_CHOICES) #Displays the new question and the three answer choices`_. As the comment describes, the _`display_question()`_ function displays the new question and the three answer choices on the screen. Because this is a loop, this code runs for each new question, and it changes the screen each time, displaying the new questions and answers. This function is defined in the **init.py** file.
 
-On Line 27, _`for event in EVENTS:`_, is a nested "for loop" which means it is a "for" loop within another loop, in this case within a "while" loop. The following code will run until there are no more events in the list "EVENTS".
+On Line 26, the code _`EVENTS = pygame.event.get()`_ sets the _`EVENTS`_ variable to the list that came from _`pygame.event`_ module. The Pygame extension comes with modules like this one, that capture player clicks. Our code puts that information into the _`EVENTS`_ variable so that the program knows where the player clicked.
+
+On Line 27, you'll see the code _`for event in EVENTS:`_ This is a nested _`for`_ loop, which means it is a _`for`_ loop within another loop. In this case, the _`for`_ loop is nested within our _`while`_ loop. The code that's in this _`for`_ block is going to run until there are no more events coming from the _`pygame.event.get()`_ function, which is stored in the EVENTS type list variable.
 
 On Line 28, _`if event.type == pygame.QUIT: #If the player clicks the Close button, it exits the game`_, is a nested "if" loop which means it is an "if loop" within another loop which similar to Line 29, it is within the "while" loop. This checks to see if the "type" of command in this list is "pygame.QUIT", if it is, then the program will quit out.
 
