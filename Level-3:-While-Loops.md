@@ -10,13 +10,23 @@ In addition to this bonus article, you can find other bonus articles that teach 
 
 # Learn About While Loops
 
+To do: Intro paragraph
+
+### Why While Loops Matter
+
+To do: Explain an example and how important While Loops are. I think in the book we gave the example of a robot taking out the trash every day. 
+
+### Some Common Uses
+
 At the most basic level, a counting loop is repeating the code that is indented below it. A coding example of this would be trying to move down the page with a sprite as you did in Level 1! First, you want to figure out what the command is which in this case is "move down 1 pixel." Then, you figure out how many pixels are between the sprite and the bottom of the page, then you write "repeat [number of times]." For example, if it is 50 movements, you would write "repeat [50]" and then on the next line (indented) you would write "move down 1 pixel."
 
 Another type of loop is a conditional loop. This is similar to counting loops but instead of a repeat, there is a condition. Using the same "move down 1 pixel" example, for a conditional loop, "until" is a keyword. For this example, you would write "[until sprite reaches bottom]" and then on the next line (indented) write "move down 1 pixel." This means that the sprite will move down 1 pixel until it has reached the bottom of the page, and this loop will stop.
 
 See more about these loops here: [Explaining Loops](https://www.tynker.com/blog/articles/ideas-and-tips/coding-at-school/how-to-explain-loops-to-kids/)
 
-However, for coding there are actual code command words that correlate with the different loops described above.
+### Python Example
+
+When programming in Python, there are actual code command words that tie into the different types of loops, like a _`for`_ loop and a _`while`_ loop.
 
 The first of these is the while loop. This loop has the same function as the conditional loop described above. Using the same example, moving one pixel with your sprite until you reach the bottom, a while loop would look like this:
 
@@ -31,6 +41,14 @@ _`MY.y_position += 1;`_
 _`MY.y_position`_ is just a placeholder representing where the sprite is vertically on the page, the _`!=`_ means not equal to 280 pixels which all together means when the sprites vertical position is not equal to 280 pixels (the bottom) do the following line of code indented below. Then on that line below, _`+=`_ means that you add 1 pixel to the variable representing the vertical position of the sprite until that variable's value is 280 pixels.
 
 Here is a video with a lot more helpful information: [What are Loops?](https://www.youtube.com/watch?v=r3Ti5Xp9W8A)
+
+### Comparing Programming Languages
+
+To do: Compare how Python, Java, and C# handle While Loops.
+
+### Learn More
+
+To do: Intro sentence and a bulleted list of all the chapters and sections of the book where we cover/mention While Loops and then the same for Wiki resources (Help, Challenge pages, Online Articles, etc.).
 
 # Next Steps
 
