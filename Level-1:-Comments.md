@@ -6,7 +6,7 @@ _**Grafika Turtle** added this page on March 14, 2025_
 
 Here is a bonus article that will tell you more about Comments!
 
-In addition to this bonus article, you can find other bonus articles that teach you the topics I covered in Level 1: [Object‐Oriented Programming](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Object%E2%80%90Oriented-Programming), [Troubleshooting & Error Handling](https://github.com/IncrediCoders/Python1/wiki/Leve-1:-Troubleshooting-&-Error-Handling) and [Syntax](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Syntax).
+In addition to this bonus article, you can find other bonus articles that teach you the topics I covered in Level 1: [Syntax](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Syntax), [Object‐Oriented Programming](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Object%E2%80%90Oriented-Programming), and [Troubleshooting & Error Handling](https://github.com/IncrediCoders/Python1/wiki/Leve-1:-Troubleshooting-&-Error-Handling).
 
 # Learn About Comments
 
