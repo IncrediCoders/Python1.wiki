@@ -11,6 +11,7 @@ In addition to this bonus article, you can find other bonus articles that teach 
 # Learn About Syntax
 
 When learning to code, understanding syntax is just as important as knowing what each command does. Syntax is the set of rules a programming language follows. Just like a sentence needs to be written the right way to make sense, code needs to be written with the correct syntax so the computer understands what you're asking it to do.
+
 Why Syntax Matters
 Even if your logic is correct, the program won’t run unless the syntax is correct too. Think of it like writing a sentence that makes sense. Small mistakes in punctuation or word order can totally change the meaning.
 
