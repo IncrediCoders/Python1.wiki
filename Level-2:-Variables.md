@@ -4,13 +4,15 @@ _**Mrs. Scratcher** added this page on March 14, 2025_
 
 <br/>
 
-Hello class! I prepared this bonus article that will help explain **_Variables and Lists_** in Python programming!
+Hello class! I prepared this bonus article that will help explain **_Variables_** in Python programming!
 
 In addition to this bonus article, you can find other bonus articles that teach you the topics I covered in Level 2: [Events](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Events), [Conditional Statements: If Then Else](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Conditional-Statements:-If-Then-Else), and [While Loops](https://github.com/IncrediCoders/Python1/wiki/Level-3:-While-Loops).
 
-# Learn about Variables & Lists
+# Learn about Variables
 
 TBD
+
+Lists are also very similar to variables! But with a list, you're more likely to put together a list for your program and not change what's in each spot in the list as often as you might change what's in a variable. For example, if the user enters 10 items into a grocery list, you'll want to capture that into a list. Each item in the list probably isn't going to change too often (unless the user starts over and builds a new list). Annie Conda talks about lists a lot more in Level 3. To learn more about lists in Python, see [Level 3: Lists](https://github.com/IncrediCoders/Python1/wiki/Level-3:-Lists).
 
 # Next Steps
 
