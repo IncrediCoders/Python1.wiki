@@ -53,11 +53,8 @@ What’s happening here:
 But what if we don’t follow the correct syntax?
 
 `apples_eaten = 0`
-
 `while apples_eaten < 5`
-
 `print("Paul Python eats an apple.")`
-
 `apples_eaten += 1`
 
 * The **colon :** is missing after `while apples_eaten < 5`
