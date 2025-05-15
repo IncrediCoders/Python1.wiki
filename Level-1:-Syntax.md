@@ -85,9 +85,13 @@ If it’s raining, Paul Python brings an umbrella.
 
 `boolean isRaining = true;`
 
-`if (isRaining){`
+`if (isRaining)`
 
-`System.out.println("Paul Python brings an umbrella.");}`
+`{`
+
+`System.out.println("Paul Python brings an umbrella.");`
+
+`}`
 
 **C#**
 
