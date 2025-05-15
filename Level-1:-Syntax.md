@@ -67,6 +67,50 @@ Without these, the computer will get confused and stop. Even though your logic i
 
 That’s why syntax is so important! It’s like using good grammar when giving instructions. When your code follows the rules, the computer knows exactly what to do, and Paul Python gets his apples on time!
 
+### Comparing Programming Languages
+Different programming languages can follow the same idea (or logic), but they each have their own rules for how you write them. That’s called syntax.
+
+**Scenario:**
+If it’s raining, Paul Python brings an umbrella.
+
+**Python**
+
+`is_raining = True`
+
+`if is_raining:`
+
+`print("Paul Python brings an umbrella.")`
+
+**Java**
+
+`boolean isRaining = true;`
+
+`if (isRaining){`
+
+`System.out.println("Paul Python brings an umbrella.");}`
+
+**C#**
+
+`bool isRaining = true;`
+
+
+`if (isRaining)`
+
+`{`
+
+`Console.WriteLine("Paul Python brings an umbrella.");`
+
+`}`
+
+
+**What's the difference?**
+* Even though the code looks different, all three do the same thing.
+* Python is simpler and cleaner for beginners. No semicolons, and indentation is used instead of curly braces.
+* Java and C# are more strict about syntax. You must use parentheses for conditions, curly braces for blocks, and semicolons at the end of statements.
+
+
+
+
 # Next Steps
 
 Next, if you need help completing the Turtle Map project in the book, you can find help at [Level 1: Help](https://github.com/CodaKids/Python1/wiki/Level-1:-Help). 
