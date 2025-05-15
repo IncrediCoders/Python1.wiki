@@ -27,6 +27,46 @@ With the correct syntax—capitalization, punctuation, and word order—the mean
 
 Coding works the same way. If your syntax isn’t right, the computer won’t understand your instructions—even if your idea makes perfect sense. That’s why paying attention to the little details in your code really matters.
 
+### Python Example
+Let’s look at how syntax works in real code using a simple example.
+
+Imagine Paul Python wants to eat 5 apples before he leaves for IncrediCoders Academy. You can use a while loop to tell the computer to keep feeding him apples until he’s eaten all 5.
+
+Here’s how the code will look in Python:
+
+`apples_eaten = 0`
+
+`while apples_eaten < 5:`
+
+`print("Paul Python eats an apple.")`
+
+`apples_eaten += 1`
+
+What’s happening here:
+
+* **apples_eaten = 0** sets how many apples Paul has eaten so far.
+
+* while **apples_eaten < 5:** means "keep going as long as Paul has eaten fewer than 5 apples."
+
+* The two indented lines tell the computer what to do each time: print the message and add 1 to the apple count.
+
+But what if we don’t follow the correct syntax?
+
+`apples_eaten = 0`
+
+`while apples_eaten < 5`
+
+`print("Paul Python eats an apple.")`
+
+`apples_eaten += 1`
+
+* The **colon :** is missing after `while apples_eaten < 5`
+* The two lines below the while loop should be indented
+
+Without these, the computer will get confused and stop. Even though your logic is right, Paul needs to eat apples. The computer doesn’t understand it unless the syntax is correct.
+
+That’s why syntax is so important! It’s like using good grammar when giving instructions. When your code follows the rules, the computer knows exactly what to do, and Paul Python gets his apples on time!
+
 # Next Steps
 
 Next, if you need help completing the Turtle Map project in the book, you can find help at [Level 1: Help](https://github.com/CodaKids/Python1/wiki/Level-1:-Help). 
