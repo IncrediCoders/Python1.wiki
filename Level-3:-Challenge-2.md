@@ -75,29 +75,31 @@ On Line 33, you'll find the code, _`if answer_1_rect.collidepoint(mouse_position
 
 On Line 34, you'll find the code, _`if answer_1_rect.collidepoint(mouse_position): #If the player clicks the 1st answer on the top`_. This is a nested if statement that only runs if the player clicks the top answer. You might notice that the hitbox for each answer is a little bigger than the text, so that you can "miss the text" a little with your mouse and still get the desired result (of clicking the answer). 
 
-On Line 35, you'll see the code, _` if ANSWER_CHOICES[0] == answer: #If it's the correct answer`_. Python checks to see if the first/top answer that the player chose is the correct answer. If it is the correct answer, then Python runs the code below it that is indented (the code in this _`if`_ block, on Lines 36-43).
+On Line 35, you'll see the code, _` if ANSWER_CHOICES[0] == answer: #If it's the correct answer`_. Python checks to see if the first/top answer that the player chose is the correct answer. If it is the correct answer, then Python runs the code below it that is indented (the code in this _`if`_ block, on Lines 36-43). If the answer isn't right, Python skips ahead to the _`else`_ statement on Line 44.
 
 On Line 36, you'll find the comment, _`#TODO: Uncomment these lines to add interactive effect`_. This comment instructs you to uncomment Lines 38-42. This is your first change to the code for this project!
 
-**NEW CODE**: TBD
+**NEW CODE**: On Lines 38-42, you're going to remove the hashtags before those lines of code. For instructions, see the next section, "Write Your Own Code." So, we're skipping ahead to explain Line 43...
 
-On Line 37, _`##Change color from blue to green`_, you want to change the current color (blue) to green.
+On Line 43, you'll see the code, _`display_codala(correct_a, "correct_text") # Displays the image of Mrs. Codala and her text for the correct answer`_. Since this was the correct answer choice, Mrs. Codala will be displayed with her text bubble saying that the player got the correct answer!
+
+On Line 44, you'll find the code, _`else: #If it's an incorrect answer`_. If the player picked the first answer, and it's wrong, then the code block runs, including Lines 45-52. This code is going to display the image of Mrs. Codala with her text bubble saying that the player got the incorrect answer. you're going to write this code yourself!
+
+# Write Your Own Code
+
+Let's start this off with the code comment on Line 36, _`#TODO: Uncomment these lines to add interactive effect`_. On Lines 38-42, you're going to remove the hashtags before those lines of code.
+
+On Line 37, you'll find the comment, _`# Change the color from blue to green`_. That's exactly what will happen when you make Lines 38-42 active! Because this block of code only runs if the user clicked the first answer (Line 34) and if it's correct (Line 35), then this block changes the blue text to green to visually show to the player that they got the answer right!
 
 On Line 38, _`#answer_1_text = my_font.render(answer, True, (0,128,0))`_, you want to uncomment this line which will display and load the text for the first question.
 
 On Line 39, _`#screen.blit(answer_1_text, answer_1_rect)`_, you want to uncomment this line as well which will draw out the answer to the first question that was displayed on Line 36.
 
-On Line 38, _`#pygame.display.update()`_, you will want to uncomment this line as well, and it will update the display to show the question and the answer.
+On Line 40, _`#pygame.display.update()`_, you will want to uncomment this line as well, and it will update the display to show the question and the answer.
 
-On Line 39, _`#pygame.event.get()`_, after you uncomment it, will get the next event in the "pygame.event" list.
+On Line 41, _`#pygame.event.get()`_, after you uncomment it, will get the next event in the "pygame.event" list.
 
-On Line 40, _`#time.sleep(1)`_, after this line is uncommented, it will start the timer to close the window if the player does not continue on interacting with the game. 
-
-On Line 41, _`display_codala(correct_a, "correct_text") #Displays codala and text for correct answer`_, since this was the correct answer choice, Codala will be displayed with her text bubble saying that the player got the correct answer.
-
-On Line 42, _`else: #If it's an incorrect answer`_, since this was the incorrect answer choice, Codala will be displayed with her text bubble saying that the player got the incorrect answer which is something that you will write in yourself.
-
-# Write Your Own Code
+On Line 42, _`#time.sleep(1)`_, after this line is uncommented, it will start the timer to close the window if the player does not continue on interacting with the game. 
 
 On Line 43, _`#TODO: Add interactive effect`_, in the next lines, you will be adding the interactive effect described on Line 44.
 
