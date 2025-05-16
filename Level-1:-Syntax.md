@@ -28,9 +28,15 @@ Now compare it to:
 
 With the correct syntax—capitalization, punctuation, and word order—the meaning is clear. Paul Python knows exactly what to do!
 
-Coding works the same way. If your syntax isn’t right, the computer won’t understand your instructions—even if your idea makes perfect sense. That’s why paying attention to the little details in your code really matters.
+Here are some silly examples about how important commas are in the English language:
+* **"Let's eat, Grandpa!"** vs. **"Let's eat Grandpa!"**: Make sure you include the comma so that you don't eat Grandpa!
+* **"Commas are important people!"** vs. **"Commas are important, people!"**: I'm pretty sure commas aren't people, right?
+* **"I like cooking, my family, and my pets."** vs. **"I like cooking my family and my pets."**: In the first example, you're listing off three things you like! In the second example, I think you're going to jail! 
+
+Coding works the same way as grammar, spelling, and punctuation does! If your syntax isn’t right, the computer won’t understand your instructions—-even if your idea makes perfect sense. That’s why paying attention to the little details in your code really matters.
 
 ### Python Example
+
 Let’s look at how syntax works in real code using a simple example.
 
 Imagine Paul Python wants to eat 5 apples before he leaves for IncrediCoders Academy. You can use a while loop to tell the computer to keep feeding him apples until he’s eaten all 5.
