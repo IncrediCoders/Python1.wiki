@@ -41,7 +41,6 @@ print("Paul Python eats an apple.")
 apples_eaten += 1
 ```
 
-
 What’s happening here:
 
 * **apples_eaten = 0** sets how many apples Paul has eaten so far.
@@ -110,6 +109,16 @@ Console.WriteLine("Paul Python brings an umbrella.");
    * Semicolons at the end of statements
 * The _`print()`_ function in Python is simpler than the equivalent functions in Java and C#.
 
+### Learn More
+
+In the book, we discuss the topic of syntax on these pages:
+* Page X: Grafika defines _syntax_. As she says, her brother is named after it!
+
+In the Wiki, we tackle the topic of syntax on these pages:
+* On the [Level 1: Help](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Help) page's [Glossary of Terms](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Help#3-glossary-of-terms), we define Syntax in #14.
+* In [Level 1: Challenge 1](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Challenge-1), we define [Syntax](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Challenge-1#syntax).
+* In the [Level 1: Learning Quiz](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Learning-Quiz#level-1-quiz-questions), we check how well you remember the term, _syntax_!
+* In our [Level 1: Unplugged Activity](https://github.com/IncrediCoders/Python1/wiki/Level-1%3A-Unplugged-Activity#instructions), you use some Python syntax when directing the human turtle!
 
 # Next Steps
 
