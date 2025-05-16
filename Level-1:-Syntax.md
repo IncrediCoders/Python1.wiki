@@ -63,6 +63,8 @@ apples_eaten += 1
 
 Without following these rules, the computer will get confused and stop. Even though your logic is right, Paul needs to eat apples. The computer doesn’t understand it unless the syntax is correct.
 
+Even if you want Python to understand what you mean, wanting something to happen doesn't make anything happen! For example, if your baby brother was throwing his baby food peas mush into your hair, then wanting him to stop isn't going to get him to stop! You have to take action and do something about it! (And hopefully not hurt your brother.) Python is the same way. You've got to take action to get the result you want!
+
 That’s why syntax is so important! It’s like using good grammar when giving instructions. When your code follows the rules, the computer knows exactly what to do, and Paul Python gets his apples on time!
 
 * 4 exam--- wut i U yuz orBULL spilling + grammR -QM- T wood B amOS IMP, 2 rd, -> -QM-
