@@ -110,10 +110,10 @@ Console.WriteLine("Paul Python brings an umbrella.");
 * Even though the code looks different, all three do the same thing.
 * Python is simpler and cleaner for beginners. No semicolons, and indentation is used instead of curly braces.
 * Java and C# are more strict about syntax. You must: 
-   * Clarify that your variable is a Boolean type (for a string, which is text).
-   * Use parentheses for conditions
-   * Curly braces for blocks
-   * Semicolons at the end of statements
+   * Clarify that your variable is a Boolean type (for assigning `True` or `False` to a variable).
+   * Use parentheses for conditions.
+   * Use curly braces for blocks.
+   * Include semicolons at the end of statements.
 * The _`print()`_ function in Python is simpler than the equivalent functions in Java and C#.
 
 ### Learn More
