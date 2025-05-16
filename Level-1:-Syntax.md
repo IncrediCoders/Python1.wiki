@@ -47,19 +47,19 @@ What’s happening here:
 
 * **while apples_eaten < 5:** means "keep going as long as Paul has eaten fewer than 5 apples."
 
-* The two indented lines tell the computer what to do each time: print the message and add 1 to the apple count. Each time the while loop runs, Paul eats another apple!
+* The two indented lines tell the computer what to do each time: print the message and add 1 to the apple count. Each time the `while` loop runs, Paul eats another apple!
 
 But what if we don’t follow the correct syntax?
 
 ```python
 apples_eaten = 0
 while apples_eaten < 5
-   print("Paul Python eats an apple.")
-   apples_eaten += 1
+print("Paul Python eats an apple.")
+apples_eaten += 1
 ```
 
-* The **colon :** is missing after `while apples_eaten < 5`
-* The two lines below the while loop should be indented
+* The **colon :** is missing after `while apples_eaten < 5` on the second line.
+* **Indentation**: The two lines below the `while` loop should be indented.
 
 Without these, the computer will get confused and stop. Even though your logic is right, Paul needs to eat apples. The computer doesn’t understand it unless the syntax is correct.
 
