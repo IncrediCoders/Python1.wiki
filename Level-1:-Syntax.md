@@ -58,7 +58,7 @@ print("Paul Python eats an apple.")
 apples_eaten += 1
 ```
 
-* The **colon :** is missing after `while apples_eaten < 5` on the second line.
+* The **colon (:)** is missing after `while apples_eaten < 5` on the second line.
 * **Indentation**: The two lines below the `while` loop should be indented.
 
 Without these, the computer will get confused and stop. Even though your logic is right, Paul needs to eat apples. The computer doesn’t understand it unless the syntax is correct.
