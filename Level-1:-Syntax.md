@@ -37,8 +37,8 @@ Here’s how the code will look in Python:
 ```python
 apples_eaten = 0
 while apples_eaten < 5:
-print("Paul Python eats an apple.")
-apples_eaten += 1
+   print("Paul Python eats an apple.")
+   apples_eaten += 1
 ```
 
 What’s happening here:
@@ -54,8 +54,8 @@ But what if we don’t follow the correct syntax?
 ```python
 apples_eaten = 0
 while apples_eaten < 5
-print("Paul Python eats an apple.")
-apples_eaten += 1
+   print("Paul Python eats an apple.")
+   apples_eaten += 1
 ```
 
 * The **colon :** is missing after `while apples_eaten < 5`
