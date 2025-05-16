@@ -127,6 +127,8 @@ Console.WriteLine("Paul Python brings an umbrella.");
    * Include semicolons at the end of statements.
 * The _`print()`_ function in Python is simpler than the equivalent functions in Java and C#.
 
+Syntax is important, because it makes some programming languages easier to use!
+
 ### Learn More
 
 In the IncrediCoders book, we discuss the topic of **syntax** on these pages:
