@@ -90,14 +90,6 @@ System.out.println("Paul Python brings an umbrella.");
 }
 ```
 
-```
-boolean isRaining = true;
-if (isRaining)
-{
-System.out.println("Paul Python brings an umbrella.");
-}
-```
-
 **C#**
 
 ```c#
@@ -108,21 +100,10 @@ Console.WriteLine("Paul Python brings an umbrella.");
 }
 ```
 
-```
-bool isRaining = true;
-if (isRaining)
-{
-Console.WriteLine("Paul Python brings an umbrella.");
-}
-```
-
-
 **What's the difference?**
 * Even though the code looks different, all three do the same thing.
 * Python is simpler and cleaner for beginners. No semicolons, and indentation is used instead of curly braces.
 * Java and C# are more strict about syntax. You must use parentheses for conditions, curly braces for blocks, and semicolons at the end of statements.
-
-
 
 
 # Next Steps
