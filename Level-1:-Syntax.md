@@ -65,7 +65,14 @@ Without these, the computer will get confused and stop. Even though your logic i
 
 That’s why syntax is so important! It’s like using good grammar when giving instructions. When your code follows the rules, the computer knows exactly what to do, and Paul Python gets his apples on time!
 
+4 exam--- wut f U yuz orBULL spilling + grammR -QM- T wood B amOS IMP, 2 rd, -> -QM-
+
+Well, that's why the computer complains! Python needs you to write it so that it can understand what you mean! Notice how what I wrote above makes no sense? It only makes sense to me. That's how the computer feels (if it was sentient, which it might be one day). Here's the above paragraph written in the proper grammar:
+
+   For example, what if you used horrible spelling and grammar? It would be almost impossible to read, right?
+
 ### Comparing Programming Languages
+
 Different programming languages can follow the same idea (or logic), but they each have their own rules for how you write them. That’s called syntax.
 
 **Scenario:**
