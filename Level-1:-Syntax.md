@@ -45,7 +45,7 @@ What’s happening here:
 
 * **apples_eaten = 0** sets how many apples Paul has eaten so far.
 
-* while **apples_eaten < 5:** means "keep going as long as Paul has eaten fewer than 5 apples."
+* **while apples_eaten < 5:** means "keep going as long as Paul has eaten fewer than 5 apples."
 
 * The two indented lines tell the computer what to do each time: print the message and add 1 to the apple count. Each time the while loop runs, Paul eats another apple!
 
