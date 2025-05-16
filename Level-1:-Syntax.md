@@ -61,7 +61,7 @@ apples_eaten += 1
 * The **colon (:)** is missing after `while apples_eaten < 5` on the second line.
 * **Indentation**: The two lines below the `while` loop should be indented.
 
-Without these, the computer will get confused and stop. Even though your logic is right, Paul needs to eat apples. The computer doesn’t understand it unless the syntax is correct.
+Without following these rules, the computer will get confused and stop. Even though your logic is right, Paul needs to eat apples. The computer doesn’t understand it unless the syntax is correct.
 
 That’s why syntax is so important! It’s like using good grammar when giving instructions. When your code follows the rules, the computer knows exactly what to do, and Paul Python gets his apples on time!
 
