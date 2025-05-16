@@ -67,7 +67,7 @@ That’s why syntax is so important! It’s like using good grammar when giving 
 
 * 4 exam--- wut i U yuz orBULL spilling + grammR -QM- T wood B amOS IMP, 2 rd, -> -QM-
 
-Well, that's why the computer complains! Python needs you to write it so that it can understand what you mean! Notice how what I wrote above makes no sense? It only makes sense to me. It's not fair to make you have to read it! That's how the computer feels! (If it was sentient, which it might be one day). Here's the above paragraph written in the proper grammar:
+Well, that's why the computer complains! Python needs you to write it so that it can understand what you mean! Notice how what I wrote above makes no sense? It only makes sense to me. It's not fair to make you have to read it! That's how the computer feels! (If it was sentient, which it might be one day.) Here's the above paragraph written in the proper grammar:
 
 * For example, what if you used horrible spelling and grammar? It would be almost impossible to read, right?
 
