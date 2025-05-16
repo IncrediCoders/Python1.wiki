@@ -34,13 +34,12 @@ Imagine Paul Python wants to eat 5 apples before he leaves for IncrediCoders Aca
 
 Here’s how the code will look in Python:
 
-`apples_eaten = 0`
-
-`while apples_eaten < 5:`
-
-`print("Paul Python eats an apple.")`
-
-`apples_eaten += 1`
+```python
+apples_eaten = 0
+while apples_eaten < 5:
+print("Paul Python eats an apple.")
+apples_eaten += 1
+```
 
 What’s happening here:
 
