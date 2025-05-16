@@ -111,7 +111,7 @@ Console.WriteLine("Paul Python brings an umbrella.");
 
 ### Learn More
 
-In the book, we discuss the topic of syntax on these pages:
+In the IncrediCoders book, we discuss the topic of syntax on these pages:
 * Page X: Grafika defines _syntax_. As she says, her brother is named after it!
 
 In the Wiki, we tackle the topic of syntax on these pages:
