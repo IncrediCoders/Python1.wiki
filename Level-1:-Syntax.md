@@ -41,13 +41,6 @@ print("Paul Python eats an apple.")
 apples_eaten += 1
 ```
 
-```
-apples_eaten = 0
-while apples_eaten < 5:
-print("Paul Python eats an apple.")
-apples_eaten += 1
-```
-
 
 What’s happening here:
 
@@ -59,13 +52,12 @@ What’s happening here:
 
 But what if we don’t follow the correct syntax?
 
-`apples_eaten = 0`
-
-`while apples_eaten < 5`
-
-`print("Paul Python eats an apple.")`
-
-`apples_eaten += 1`
+```python
+apples_eaten = 0
+while apples_eaten < 5
+print("Paul Python eats an apple.")
+apples_eaten += 1
+```
 
 * The **colon :** is missing after `while apples_eaten < 5`
 * The two lines below the while loop should be indented
@@ -82,36 +74,47 @@ If it’s raining, Paul Python brings an umbrella.
 
 **Python**
 
-`is_raining = True`
-
-`if is_raining:`
-
-`print("Paul Python brings an umbrella.")`
+```python
+is_raining = True
+if is_raining:
+   print("Paul Python brings an umbrella.")
+```
 
 **Java**
 
-`boolean isRaining = true;`
+```java
+boolean isRaining = true;
+if (isRaining)
+{
+System.out.println("Paul Python brings an umbrella.");
+}
+```
 
-`if (isRaining)`
-
-`{`
-
-`System.out.println("Paul Python brings an umbrella.");`
-
-`}`
+```
+boolean isRaining = true;
+if (isRaining)
+{
+System.out.println("Paul Python brings an umbrella.");
+}
+```
 
 **C#**
 
-`bool isRaining = true;`
+```c#
+bool isRaining = true;
+if (isRaining)
+{
+Console.WriteLine("Paul Python brings an umbrella.");
+}
+```
 
-
-`if (isRaining)`
-
-`{`
-
-`Console.WriteLine("Paul Python brings an umbrella.");`
-
-`}`
+```
+bool isRaining = true;
+if (isRaining)
+{
+Console.WriteLine("Paul Python brings an umbrella.");
+}
+```
 
 
 **What's the difference?**
