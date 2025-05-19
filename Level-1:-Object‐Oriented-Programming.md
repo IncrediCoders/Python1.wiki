@@ -105,6 +105,9 @@ So while the logic is the same: **"Paul Python is a student who goes to school."
 
 Just like saying the same sentence in English, Italian, or French, the meaning stays the same, but the way it’s written is a little different.
 
+### Learn More
+TBD
+
 # Next Steps
 
 Next, if you need help completing the Turtle Map project in the book, you can find help at [Level 1: Help](https://github.com/CodaKids/Python1/wiki/Level-1:-Help). 
