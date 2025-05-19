@@ -95,19 +95,15 @@ class Student
 
 ### What's the difference?
 
-Even though all three languages do the same thing, they each have their own style for how the code is written.
+* Even though all three languages do the same thing, they each have their own style for how the code is written.
 
-Python is the simplest and easiest to read. It doesn’t use semicolons or curly braces, just indentation to show what belongs inside the class or function. It also uses the `plain print()` command to show messages.
+* Python is the simplest and easiest to read. It doesn’t use semicolons or curly braces, just indentation to show what belongs inside the class or function. It also uses the `plain print()` command to show messages.
 
-Java and C# are a bit more strict. They both use semicolons `;` at the end of each line and curly braces `{}` to group the code.
+* Java and C# are a bit more strict. They both use semicolons `;` at the end of each line and curly braces `{}` to group the code.
 
 So while the logic is the same: **"Paul Python is a student who goes to school."** The way we write it changes depending on the programming language.
 
 Just like saying the same sentence in English, Italian, or French, the meaning stays the same, but the way it’s written is a little different.
-
-### Learn More
-
-
 
 # Next Steps
 
