@@ -10,8 +10,69 @@ In addition to this bonus article, you can find other bonus articles that teach 
 
 # Learn About Comments
 
-TBD
+Leaving notes in your program can be very helpful when you code, and these are called comments. You can use comments to explain what your code does, remind yourself of something, or temporarily turn off a line of code you don’t want to run yet.
 
+### Why Comments Matter
+
+Codes can get long and complicated, and comments make it easier to understand what’s going on, especially when you come back to your code later or when someone else is reading it. Comments are like writing sticky notes next to your homework to remind you what you were thinking. 
+
+### Python Example
+
+**For example:**
+
+```python
+# This is Paul Python going to school
+print("Paul Python goes to IncrediCoders Academy.")
+```
+The line that starts with a hashtag `#.` Python ignores it when running the program. But we, humans, can read it and understand what the code is about.
+
+### Comment Styles in Other Languages
+Different programming languages use different symbols to write comments. But they all serve the same purpose, adding helpful notes to your code. Here's how you write comments in other languages:
+
+**Python**
+```python
+# This is a comment
+```
+
+**Java**
+```java
+// This is a comment
+```
+
+**C#**
+```C#
+// This is a comment
+```
+
+However, when you want to write multiple comments (more than one line), some languages have a special way to do it. This is how it would look like:
+
+**Java and C#**
+
+```java
+/*
+This is comment line 1,
+This is comment line 2
+This is comment line 3
+*/
+```
+**Python**
+```python
+# This is comment 1
+# This is comment 2
+# This is comment 3
+```
+
+### What’s the Difference?
+* All programming languages use comments, but they use different symbols to start them.
+* Python uses hashtags `#` each line.
+* Java and C# use `//` for single-line and `/* */` for multi-lines.
+
+No matter the language, comments are not read by the computer. They're just there to help understand the code better.
+
+### Learn More
+
+In the Wiki, we tackle the topic of **comments** on this pages:
+* On the [Level 2: Help](https://github.com/IncrediCoders/Python1/wiki/Level-2%3A-Help) page's [Glossary of Terms](https://github.com/IncrediCoders/Python1/wiki/Level-2%3A-Help#2-glossary-of-terms), we define comments in #6.
 
 # Next Steps
 
