@@ -10,7 +10,20 @@ In addition to this bonus article, you can find other bonus articles that teach 
 
 # Learn About Object‐Oriented Programming
 
-TBD
+When coding gets a little more advanced, programmers use Object-Oriented Programming. That’s just an easy way of saying you organize your code around objects—which are like little bundles of data and actions.
+
+For example, at IncrediCoders Academy, each student has their own backpack, schedule, and favorite subject. Each student is an object with their own information and things they can do. In object‐oriented programming, we use objects in a similar way to build programs that are easier to manage and reuse.
+
+### Why Object-Oriented Programming Matters
+
+As your code gets bigger, it’s helpful to group related things together. Object-oriented programming lets you create classes for things. This makes it easier to keep your code organized and reuse code without rewriting everything. It's like printing a student information sheet, you don’t write everything about each student from scratch, you just fill out the student template.
+
+### Python Example
+
+Let’s say we want to describe a student named Paul Python who goes to school. In Object-Oriented Programming, we can use a class (a kind of blueprint) to tell the computer what a student is and what they can do.
+
+For example:
+
 
 
 # Next Steps
