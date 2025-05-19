@@ -8,10 +8,90 @@ Here is a bonus article that will tell you more about Troubleshooting & Error Ha
 
 In addition to this bonus article, you can find other bonus articles that teach you the topics I covered in Level 1: [Syntax](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Syntax), [Object‐Oriented Programming](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Object%E2%80%90Oriented-Programming) and [Comments](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Comments).
 
-# Learn About Troubleshooting & Error Handling!
+# Learn About Troubleshooting & Error Handling
 
-TBD
+When you write code, things won’t always go perfectly the first time. Just like solving puzzles, coding sometimes means finding and fixing mistakes. This is called troubleshooting. Sometimes the mistake is called an error, and the computer will usually try to tell you what went wrong.
 
+### Why It Matters
+Mistakes help you learn, and in coding, finding and fixing mistakes in your code helps you understand how things work and why they don’t. Troubleshooting builds your problem-solving muscles, just like figuring out which piece fits right into the puzzle.
+
+###Python Example
+
+Let’s look at this mistake and how we to fix it:
+
+```python
+print("Paul Python is going to school!"
+```
+
+When we try to run this code, this will give an error. The problem is that the closing parenthesis `)` is missing.
+
+**Corrected version:**
+
+```python
+print("Paul Python is going to school!")
+```
+
+### Common Types of Errors
+
+**Syntax Error:** Something is written the wrong way or using the wrong word.
+
+* Example: `pritn("Hello")` instead of `print("Hello")`
+
+**Name Error:** You try to use a name that hasn’t been created yet.
+
+* Example: print(paul) but you forgot to define paul = "Paul Python" first.
+
+**Indentation Error:** In Python, the spacing matters. Forgetting to indent can cause an error.
+
+* Example:
+```python
+if True:
+print("Hello")
+```
+Instead of:
+```python
+if True:
+    print("Hello")
+```
+
+### Comparing Programming Languages
+Different languages show errors in different ways. 
+
+**Scenario:** While writing a code, we forgot a semicolon.
+
+**Python**
+```python
+print("Hello")
+```
+
+**Java**
+```java
+System.out.println("Hello")
+```
+Java gives an error: ` “';' expected” `
+
+Because in Java, you must end a code with a semicolon `:`
+
+```java
+System.out.println("Hello");
+```
+**C#**
+```C#
+Console.WriteLine("Hello")
+```
+C# will also give an error: ` “';' expected” `
+
+Because you must add the semicolon `;` too in C#
+
+```C#
+Console.WriteLine("Hello");
+```
+
+### What’s the Difference?
+* Python is more forgiving for beginners. No semicolon `;` needed.
+* In Java and C#, they expect every detail to be just right. It’s important to read error messages carefully and check your code line by line.
+
+### Learn More
 
 # Next Steps
 
