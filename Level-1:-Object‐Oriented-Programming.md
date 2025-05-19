@@ -23,6 +23,89 @@ As your code gets bigger, it’s helpful to group related things together. Objec
 Let’s say we want to describe a student named Paul Python who goes to school. In Object-Oriented Programming, we can use a class (a kind of blueprint) to tell the computer what a student is and what they can do.
 
 For example:
+```python
+class Student:
+    def go_to_school(self):
+        print("Paul Python goes to IncrediCoders Academy.")
+
+paul = Student()
+paul.go_to_school()
+```
+What’s happening here:
+* `class Student:` means we’re making a class for a student.
+* Inside the class, we created a function called `go_to_school()` that tells what the student does.
+* `paul = Student()` means we made a student object named Paul.
+* `paul.go_to_school()` tells Paul to go to school!
+
+### Comparing Programming Languages
+
+Different programming languages let you do the same things, but the way you write the code (syntax) can look a little different. 
+
+Let’s compare how Python, Java, and C# all use Object-Oriented Programming to describe a simple situation.
+
+**Scenario:**
+Paul Python is a student. We want to tell the computer:
+“Paul Python is a student, and he goes to IncrediCoders Academy.”
+
+Let’s see how this looks in three languages:
+
+**Python**
+```python
+class Student:
+    def go_to_school(self):
+        print("Paul Python goes to IncrediCoders Academy.")
+
+paul = Student()
+paul.go_to_school()
+```
+**Java**
+
+```java
+public class Student {
+    public void goToSchool() {
+        System.out.println("Paul Python goes to IncrediCoders Academy.");
+    }
+
+    public static void main(String[] args) {
+        Student paul = new Student();
+        paul.goToSchool();
+    }
+}
+```
+
+**C#**
+
+```c#
+using System;
+
+class Student
+{
+    public void GoToSchool()
+    {
+        Console.WriteLine("Paul Python goes to IncrediCoders Academy.");
+    }
+
+    static void Main()
+    {
+        Student paul = new Student();
+        paul.GoToSchool();
+    }
+}
+```
+
+### What's the difference?
+
+Even though all three languages do the same thing, they each have their own style for how the code is written.
+
+Python is the simplest and easiest to read. It doesn’t use semicolons or curly braces, just indentation to show what belongs inside the class or function. It also uses the `plain print()` command to show messages.
+
+Java and C# are a bit more strict. They both use semicolons `;` at the end of each line and curly braces `{}` to group the code.
+
+So while the logic is the same: **"Paul Python is a student who goes to school."** The way we write it changes depending on the programming language.
+
+Just like saying the same sentence in English, Italian, or French, the meaning stays the same, but the way it’s written is a little different.
+
+### Learn More
 
 
 
