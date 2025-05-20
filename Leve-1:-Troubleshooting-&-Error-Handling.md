@@ -15,7 +15,7 @@ When you write code, things won’t always go perfectly the first time. Just lik
 ### Why It Matters
 Mistakes help you learn, and in coding, finding and fixing mistakes in your code helps you understand how things work and why they don’t. Troubleshooting builds your problem-solving muscles, just like figuring out which piece fits right into the puzzle.
 
-###Python Example
+### Python Example
 
 Let’s look at this mistake and how we to fix it:
 
