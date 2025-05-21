@@ -80,6 +80,9 @@ No matter which language you use, the main idea stays the same: **your code wait
 
 ### Learn More
 
+In the Wiki, we tackle the topic of **Events** on this page:
+* On the [Level 5: Help](https://github.com/IncrediCoders/Python1/wiki/Level-5%3A-Help) page's [Glossary of Terms](https://github.com/IncrediCoders/Python1/wiki/Level-2%3A-Help#2-glossary-of-terms), we define events in #6.
+
 # Next Steps
 
 Next, if you need help completing your Class Introductions assignment from the book, go to [Level 2: Help](https://github.com/CodaKids/Python1/wiki/Level-2:-Help).
