@@ -10,7 +10,75 @@ In addition to this bonus article, you can find other bonus articles that teach 
 
 # Learn about Events
 
-TBD
+An event is something that happens, and your code can be set up to respond when it does. Events are like signals or triggers that tell your program. Imagine you hear the school bell ring. That’s an event! It tells you it’s time to head to class.
+
+In coding, events can be things like clicking a button, pressing a key, moving the mouse, or tapping the screen.
+
+### Why Events Matter
+
+Events make your programs interactive! Without events, your code just runs straight through. But with events, your program can wait and respond to what the user does.
+
+That’s how video games work, how apps know when to scroll, and how Paul Python knows where to walk across the map.
+
+### Python Example
+
+Let’s look at a simple example using Paul Python.
+
+**Scenario:** Paul Python is playing a game where he only starts walking to school when the spacebar is pressed.
+
+```python
+key_pressed = "space"
+
+if key_pressed == "space":
+    print("Paul Python walks to school!")
+```
+
+**What does this mean?**
+
+If the spacebar is pressed, the program prints a message saying Paul Python is walking.
+
+Even though this is a simple example, it shows how an event works. You can write code that waits for something to happen, then takes action.
+
+### Comparing Programming Languages
+
+Many programming languages use events, but they write them a little differently. No matter the language, the idea is the same: **wait for something to happen, then do something.** 
+
+Let’s look at how three different languages respond to a simple event, pressing a button.
+
+**Python**
+
+```python
+button_pressed = True
+
+if button_pressed:
+    print("Button was pressed!")
+```
+
+**Java**
+```java
+button.addActionListener(e -> {
+    System.out.println("Button was pressed!");
+});
+```
+
+**C#**
+```C#
+button.Click += (sender, e) => {
+    Console.WriteLine("Button was pressed!");
+};
+```
+
+**What’s the Difference?**
+
+All three languages can handle events, like pressing a button or a key. But the way you write the code is a little different:
+
+* Python is the easiest to read. It often uses plain words and simple structure, which is great for beginners.
+* Java and C# need a bit more setup. They use something called event listeners to wait for actions like button clicks.
+* In Java and C#, you have to tell the program exactly what kind of event you're waiting for and how to respond, using a bit more code.
+
+No matter which language you use, the main idea stays the same: **your code waits for something to happen, then does something in response.**
+
+### Learn More
 
 # Next Steps
 
