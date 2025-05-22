@@ -10,7 +10,82 @@ In addition to this bonus article, you can find other bonus articles that teach 
 
 # Learn about Conditional Statements: If Then Else
 
-TBD
+An If-Then-Else statement allows your program to make decisions. It checks a condition, such as a yes/no question, and then runs different code depending on whether the answer is true or false.
+
+### Why If-Then-Else Matters
+Programs often need to choose what to do next, depending on what’s happening. Without decision-making, your code would do the same thing every time.                                                                                                                                                                                                                                                                                                                                                                                                                                    But with If-Then-Else, your code can react and adjust.
+
+For example, every day, Paul Python uses If-Then-Else logic for his decision to go to IncrediCoders Academy:
+“If today is a school day, then go to class. Else, stay at home.”
+
+### Python Example
+In Python, If-Then-Else lets your program check something and do different things based on the answer.
+
+**Scenario:**
+Paul Python wants to know if today is a school day. If it is, he’ll go to school. If not, he’ll stay home and relax.
+
+```python
+school_day = True
+
+if school_day:
+    print("Paul Python goes to IncrediCoders Academy!")
+else:
+    print("Paul Python stays home and plays games!")
+```
+
+**What’s happening here:**
+* If `school_day` is `True`, Paul goes to school.
+* If `school_day is `False`, he stays home.
+
+### Comparing Programming Languages
+Most programming languages use If-Then-Else statements to let the code make decisions. While the idea is the same, the way it’s written (syntax) is a little different in each language.
+
+**Python**
+
+```python
+cold = True
+
+if cold:
+    print("Wear a jacket!")
+else:
+    print("Wear a t-shirt!")
+```
+
+**Java**
+
+```java
+boolean cold = true;
+
+if (cold) {
+    System.out.println("Wear a jacket!");
+} else {
+    System.out.println("Wear a t-shirt!");
+}
+```
+
+**C#**
+
+```c#
+bool cold = true;
+
+if (cold)
+{
+    Console.WriteLine("Wear a jacket!");
+}
+else
+{
+    Console.WriteLine("Wear a t-shirt!");
+}
+```
+
+**What’s the Difference?**
+In all three languages, the idea is the same: check a condition and do one thing or the other. However:
+
+* Python uses plain words and colons `:` to start each block of code.
+* Java and C# use parentheses `()` and curly braces `{}` to organize their code.
+* In Java and C#, you also need to say what kind of data you're using (like `boolean` or `bool` for true/false).
+
+Even though the syntax is different, If-Then-Else works the same everywhere, it helps your program make smart decisions!
 
 # Next Steps
 
