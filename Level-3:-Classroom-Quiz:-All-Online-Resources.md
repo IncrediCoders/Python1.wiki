@@ -17,7 +17,7 @@ Here are all our Level 3 online resources:
 
 * **[Level 3: Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-3:-Challenge-1)** - For this challenge, you're going to add a score to the game for the classroom quiz. Then, when the game ends, you will display that score!
 
-* **[Level 3: Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-3:-Challenge-2)** - In this challenge, you will add a third answer that is fake! This will total four choices for each question.
+* **[Level 3: Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-3:-Challenge-2)** - In this challenge, you'll make the text more interactive, so that it highlights and changes color when you click an answer, depending on whether you got the answer right.
 
 * **[Level 3: Bonus Challenges](https://github.com/CodaKids/Python1/wiki/Level-3:-Bonus-Challenges)** - In these three bonus challenges, you'll switch to a longer quiz we wrote for you, you'll add more questions to the quiz, and you'll learn how to make your own quiz, on any topic!
 
