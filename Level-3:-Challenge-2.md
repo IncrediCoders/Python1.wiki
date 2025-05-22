@@ -184,12 +184,15 @@ On Line 81, _`#TODO: Add interactive effect`_, as you did before, you will be wr
 
 On Line 82, _`#Change color from blue to red`_, your goal for the next lines is to change the color from blue to red.
 
+'''python
  answer_3_text = my_font.render(ANSWER_CHOICES[2], True, (255,0,0))
-                    screen.blit(answer_3_text, answer_3_rect)
-                    pygame.display.update()
-                    pygame.event.get()
-                    time.sleep(1)
-                    display_codala(incorrect_a, "incorrect_text")
+ screen.blit(answer_3_text, answer_3_rect)
+ pygame.display.update()
+ pygame.event.get()
+ time.sleep(1)
+ display_codala(incorrect_a, "incorrect_text")
+'''
+
 On Line 83, you first want to display the text like you did on previous lines look back to what you did on Line 45 for guidance.
 
 On Line 84, next you want to draw on the screen the text like you did on previous lines look back to what you did on Line 46 for guidance.
