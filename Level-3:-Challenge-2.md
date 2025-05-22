@@ -95,19 +95,19 @@ On Line 37, you'll find the comment, _`# Change the color from blue to green`_. 
 
 On Line 38, the code _`#answer_1_text = my_font.render(answer, True, (0,128,0))`_ is commented out, so that it doesn't run. 
 
-   _**Delete the hashtag**_ (the pound symbol) from the front of this line to load the text for the first question into the answer_1_text variable.
+* _**Delete the hashtag**_ (the pound symbol) from the front of this line to load the text for the first question into the _`answer_1_text`_ variable.
 
-On Line 39, _**remove the hashtag**_ from _`#screen.blit(answer_1_text, answer_1_rect)`_ to uncomment this line so that it runs. This line draws out the answer to the first question that was displayed on Line 36.
+On Line 39, _**remove the hashtag**_ from _`#screen.blit(answer_1_text, answer_1_rect)`_ to uncomment this line so that it runs. This line creates the image for the text and the rectangle to be displayed, but they aren't visible on the screen yet.
 
-On Line 40, _`#pygame.display.update()`_, you will want to uncomment this line as well, and it will update the display to show the question and the answer.
+On Line 40, _**remove the hashtag**_ from _`#pygame.display.update()`_ to uncomment and run the line of code. This line updates the display to show the question and the answer that was drawn on Line 39.
 
-On Line 41, _`#pygame.event.get()`_, after you uncomment it, will get the next event in the "pygame.event" list.
+On Line 41, _**remove the hashtag**_ from _`#pygame.event.get()`_ to uncomment it. This will get the next event in the "pygame.event" list. [TO REVIEW THIS]
 
-On Line 42, _`#time.sleep(1)`_, after this line is uncommented, it will start the timer to close the window if the player does not continue on interacting with the game. 
+On Line 42, _**remove the hashtag**_ from _`#time.sleep(1)`_ to uncomment it. This line starts the timer to pause the game for one second, so that the player can see that the text changed color.
 
-On Line 43, _`#TODO: Add interactive effect`_, in the next lines, you will be adding the interactive effect described on Line 44.
+On Line 45, _`#TODO: Add the interactive effect`_, in the next lines, you will be adding the interactive effect described on Line 44.
 
-On Line 44, _`#Change color from blue to red`_, you want to write out in the next lines the code that will change the color from blue to red.
+On Line 46, _`# Change color from blue to red`_, you want to write out in the next lines the code that will change the color from blue to red.
 
 On Line 45, look back at Line 36 to write out the first step for changing the color from blue to red. 
 
