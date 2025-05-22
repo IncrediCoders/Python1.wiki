@@ -79,6 +79,7 @@ else
 ```
 
 **What’s the Difference?**
+
 In all three languages, the idea is the same: check a condition and do one thing or the other. However:
 
 * Python uses plain words and colons `:` to start each block of code.
