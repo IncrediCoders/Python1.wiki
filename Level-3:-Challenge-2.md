@@ -203,19 +203,23 @@ On Line 86, the next step that you want to write out is getting the information 
 
 On Line 87, the final step is you want to write out the code for a timer in case the player does not continue with the game like on Line 49.
 
-# Copy the Code
+# Explaining the Code
 
-On Line 88, _`display_codala(incorrect_a, "incorrect_text")`_, since this was the incorrect answer, Codala will be displayed with her text bubble saying that the player got the incorrect answer.
+Now we're going to explain the last section of code!
+
+On Line 90, _`display_codala(incorrect_a, "incorrect_text")`_, since this was the incorrect answer, Codala will be displayed with her text bubble saying that the player got the incorrect answer.
+
+On Line 91, _`#If it's the not the last question, we display the next question`_, is a commented line that describes if there are more than twelve questions, then line 74 will be displayed.
+
+On Line 92, _`line_number, question, answer, ANSWER_CHOICES = move_to_next_question(TRIVIA, question, line_number, ANSWER_CHOICES)`_, displays the text for if there is more than twelve lines of code.
+
+On Line 93, _`#Checks if it's the last question and display end screen`_, This is describing what the next line of code which I will describe on that line.
             
-On Line 90, _`#Checks if it's the last question and display end screen`_, This is describing what the next line of code which I will describe on that line.
-            
-On Line 91, _`running = check_if_last_question(line_number, running, number_of_questions)`_, this is a true or false question, if false, the program will quit, and if true it will continue on to the next question.
+On Line 94, _`running = check_if_last_question(line_number, running, number_of_questions)`_, this is a true or false question, if false, the program will quit, and if true it will continue on to the next question.
 
-On Line 92, _`#If it's the not the last question, we display the next question`_, is a commented line that describes if there are more than twelve questions, then line 74 will be displayed.
+We have a new 95-96.
 
-On Line 93, _`line_number, question, answer, ANSWER_CHOICES = move_to_next_question(TRIVIA, question, line_number, ANSWER_CHOICES)`_, displays the text for if there is more than twelve lines of code.
-
-On Line 94, _`pygame.quit()`_, this line of code quits of the pygame program.
+# Next Steps
 
 ## More Level 3 Resources
 
