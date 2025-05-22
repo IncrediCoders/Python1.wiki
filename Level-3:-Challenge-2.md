@@ -7,7 +7,7 @@ _**Annie Conda** added this page on March 15, 2025_
 
 Let's begin your second challenge for Level 3!
 
-In this challenge, you are going to add a third fake answer to every question which will total 4 choices!
+In this challenge, you'll make the text more interactive, so that it highlights and changes color when you click an answer, depending on whether you got the answer right. If the answer is wrong, the text you clicked changes to red. If the answer is right, the text changes color to green!
 
 To find the Level 3 Challenge 2 code template, open the **Level 3** folder, the **Challenges** folder, and then the **Challenge 2** folder. You should already have the files downloaded onto your computer (see [Load the IncrediCoders Files](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files)). Open the [ClassroomQuizChallenge2.py](https://github.com/CodaKids/Python1/blob/IncrediCoders/Level3/Challenges/Challenge2/ClassroomQuizChallenge2.py) file in Visual Studio Code to build the program by following along with my instructions below!
 
