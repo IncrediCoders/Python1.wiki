@@ -59,7 +59,9 @@ On Line 25, you'll find the code, _`display_question(question, ANSWER_CHOICES) #
 
 On Line 26, the code _`EVENTS = pygame.event.get()`_ sets the _`EVENTS`_ variable to the list that came from _`pygame.event`_ module. The Pygame extension comes with modules like this one, that capture player clicks. Our code puts that information into the _`EVENTS`_ variable so that the program knows where the player clicked.
 
-On Line 27, you'll see the code _`for event in EVENTS:`_ This is a nested _`for`_ loop, which means it is a _`for`_ loop within another loop. In this case, the _`for`_ loop is nested within our _`while`_ loop. The code that's in this _`for`_ block is going to run until there are no more events coming from the _`pygame.event.get()`_ function, which is stored in the EVENTS type list variable.
+On Line 27, you'll see the code _`for event in EVENTS:`_ This is a nested _`for`_ loop, which means it is a _`for`_ loop within another loop. In this case, the _`for`_ loop is nested within our _`while`_ loop. The code that's in this _`for`_ block goes from Line 27 until the end of the file (Line 96). This block of code is going to run until there are no more events coming from the _`pygame.event.get()`_ function, which is stored in the _`EVENTS`_ list.
+
+This loop can be thought of as a "for each" loop. It allows us to access every element in the _`EVENTS`_ list and assign it each time to the _`events`_ variable. This list runs once for each event that happens (such as a mouse click). 
 
 On Line 28, you'll find the code, _`if event.type == pygame.QUIT: #If the player clicks the Close button, it exits the game`_. This _`if`_ statement checks to see if the user clicks the Close button on the window. If so, Line 29 runs, which closes the program and the window. You'll code like this in every Pygame-based Python game. Without these lines of code (Lines 28-29), the window wouldn't close when the player clicks the Close button on the window.
 
@@ -71,7 +73,7 @@ On Line 31, you'll find the code, _`if event.type == pygame.MOUSEBUTTONDOWN: #If
 
 On Line 32, you'll find the code comment, _`# Check to see if player has clicked on one of the possible answers`_. This comment uses a full line to explain what's required for the _`if`_ block (from Lines 33-92) to run. This _`if`_ block only runs if the player clicks one of the three possible answers.
 
-On Line 33, you'll find the code, _`if answer_1_rect.collidepoint(mouse_position) or answer_2_rect.collidepoint(mouse_position) or answer_3_rect.collidepoint(mouse_position):`_ This line of code sets up the three embedded _`if`_ statements on Lines 34, 53, and 72.
+On Line 33, you'll find the code, _`if answer_1_rect.collidepoint(mouse_position) or answer_2_rect.collidepoint(mouse_position) or answer_3_rect.collidepoint(mouse_position):`_ This line of code sets up the three embedded _`if`_ statements on Lines 34, 53, and 72. This line of code makes sure the player clicks on one of the three possible answers. This ensures that nothing happens unless the player clicks one of the answers. 
 
 On Line 34, you'll find the code, _`if answer_1_rect.collidepoint(mouse_position): #If the player clicks the 1st answer on the top`_. This is a nested if statement that only runs if the player clicks the top answer. You might notice that the hitbox for each answer is a little bigger than the text, so that you can "miss the text" a little with your mouse and still get the desired result (of clicking the answer). 
 
@@ -91,9 +93,11 @@ Let's start this off with the code comment on Line 36, _`#TODO: Uncomment these 
 
 On Line 37, you'll find the comment, _`# Change the color from blue to green`_. That's exactly what will happen when you make Lines 38-42 active! Because this block of code only runs if the user clicked the first answer (Line 34) and if it's correct (Line 35), then this block changes the blue text to green to visually show to the player that they got the answer right!
 
-On Line 38, _`#answer_1_text = my_font.render(answer, True, (0,128,0))`_, you want to uncomment this line which will display and load the text for the first question.
+On Line 38, the code _`#answer_1_text = my_font.render(answer, True, (0,128,0))`_ is commented out, so that it doesn't run. 
 
-On Line 39, _`#screen.blit(answer_1_text, answer_1_rect)`_, you want to uncomment this line as well which will draw out the answer to the first question that was displayed on Line 36.
+   _**Delete the hashtag**_ (the pound symbol) from the front of this line to load the text for the first question into the answer_1_text variable.
+
+On Line 39, _**remove the hashtag**_ from _`#screen.blit(answer_1_text, answer_1_rect)`_ to uncomment this line so that it runs. This line draws out the answer to the first question that was displayed on Line 36.
 
 On Line 40, _`#pygame.display.update()`_, you will want to uncomment this line as well, and it will update the display to show the question and the answer.
 
