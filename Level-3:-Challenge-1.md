@@ -280,7 +280,7 @@ In addition to this Help page and the instructions for our Level 3 challenges, w
 
 * **[Level 3: Help](https://github.com/CodaKids/Python1/wiki/Level-3:-Help)** - This page helps you complete the instructions in the book, in case you get stuck.
 
-* **[Level 3: Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-3:-Challenge-1)** - On this page, I show you how to add a score to the game, so you can get all the questions right, then when the game ends, displaying the score.
+* **[Level 3: Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-3:-Challenge-2):** On this page, I show you how to make the text of the answer choices turn red or green to show if you got the answer right, as a visual feedback effect.
 
 * **[Level 3: Online Articles](https://github.com/CodaKids/Python1/wiki/Level-3:-Online-Articles)** - I made you a list of different web pages I found, which will help you learn more about the Classroom Quiz. 
 
