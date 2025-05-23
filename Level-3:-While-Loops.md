@@ -53,7 +53,50 @@ Here is a video with a lot more helpful information: [What are Loops?](https://w
 
 ### Comparing Programming Languages
 
-To do: Compare how Python, Java, and C# handle While Loops.
+While loops work in most programming languages, and the idea is always the same: keep repeating while the condition is true. What changes is how you write it.
+
+**Scenario:**
+While there are cookies left in the jar, take one.
+
+**Python**
+
+```python
+cookies = 3
+
+while cookies > 0:
+    print("Take a cookie!")
+    cookies -= 1
+```
+
+**Java**
+```java
+int cookies = 3;
+
+while (cookies > 0) {
+    System.out.println("Take a cookie!");
+    cookies--;
+}
+```
+
+**C#**
+```c#
+int cookies = 3;
+
+while (cookies > 0)
+{
+    Console.WriteLine("Take a cookie!");
+    cookies--;
+}
+
+```
+
+**What’s the Difference?**
+
+* Python is short and clean. It uses `:` and indentation to show what happens inside the loop.
+* Java and C# use `()` for the condition and `{}` for the block of code.
+* In Java and C#, you have to tell the computer the type of variable you're using (int for a number, for example).
+
+But no matter the language, while loops keep doing something repeatedly until it’s time to stop.
 
 ### Learn More
 
