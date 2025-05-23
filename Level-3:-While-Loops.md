@@ -10,11 +10,18 @@ In addition to this bonus article, you can find other bonus articles that teach 
 
 # Learn About While Loops
 
-To do: Intro paragraph
+A while loop lets your code repeat something over and over, as long as a certain condition is true. It's great when you don't know exactly how many times something should happen. You just know it should keep going until something changes.
+
+In real life, you might say:
+“While I still have homework, I’ll keep working.”
+That means you’ll repeat your work until you’re done!
 
 ### Why While Loops Matter
 
-To do: Explain an example and how important While Loops are. I think in the book we gave the example of a robot taking out the trash every day. 
+While loops are perfect for repeating tasks when you’re waiting for a condition to change. They're often used in games, animations, or whenever you want your code to keep checking something.
+
+At IncrediCoders Academy, Paul Python might say:
+“While I am not at the classroom door, I’ll keep walking down the hall.”
 
 ### Some Common Uses
 
