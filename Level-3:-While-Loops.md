@@ -37,13 +37,15 @@ When programming in Python, there are actual code command words that tie into th
 
 The first of these is the while loop. This loop has the same function as the conditional loop described above. Using the same example, moving one pixel with your sprite until you reach the bottom, a while loop would look like this:
 
-_`while (MY.y_position != 280)`_
+```python
+while (MY.y_position != 280)
 
 {
     
-_`MY.y_position += 1;`_
+MY.y_position += 1;
 
 }
+```
 
 _`MY.y_position`_ is just a placeholder representing where the sprite is vertically on the page, the _`!=`_ means not equal to 280 pixels which all together means when the sprites vertical position is not equal to 280 pixels (the bottom) do the following line of code indented below. Then on that line below, _`+=`_ means that you add 1 pixel to the variable representing the vertical position of the sprite until that variable's value is 280 pixels.
 
