@@ -57,6 +57,8 @@ Next, we have a more recent illustration of Grafika running to Paul's car:
 
 <img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_concept_sheets_v1_05.jpg" alt="grafika_concept_sheets_v1_05" width="800"/>
 
+<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Level_1_Rewards/grafika_concept_sheets_v1_06.jpg" alt="grafika_concept_sheets_v1_06" width="800"/>
+
 <br>
 
 <br>
