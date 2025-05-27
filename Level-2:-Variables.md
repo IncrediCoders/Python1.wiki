@@ -12,10 +12,26 @@ In addition to this bonus article, you can find other bonus articles that teach 
 
 A variable is like a labeled box that stores information in your program. You can put something inside, change what's inside, or check what's inside later. Variables help you remember values while your program is running.
 
-Think of a variable like a pencil case: you can put something in it like your pencils and erasers, take it out, or swap it for something else. You just need to remember what you called your backpack!
+Think of a variable like a pencil case: you can put something in it like your pencils and erasers, take it out, or swap it for something else. You just need to remember what you called your pencil case.
 
 ### Why Variables Matter
-Variables are used in almost every program. They let you store and reuse information like numbers, names, scores, or even whether something is on or off. Without variables, your program wouldn’t be able to remember anything!
+Variables are used in almost every program. They let you store and reuse information like numbers, names, scores, or even whether something is on or off. Without variables, your program wouldn’t be able to remember anything.
+
+### Python Example
+In Python, creating a variable is super simple. You just name it, use `=`, and then give it a value.
+
+**Scenario:**
+Paul Python is keeping track of how many pencils he has.
+
+```python
+pencils = 5
+
+print("Paul has", pencils, "pencils.")
+
+pencils = pencils - 1  # He gives one pencil to Grafica Turtle
+
+print("Now Paul has", pencils, "pencils.")
+```
 
 ### About Lists
 
