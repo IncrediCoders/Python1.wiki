@@ -33,6 +33,10 @@ pencils = pencils - 1  # He gives one pencil to Grafica Turtle
 print("Now Paul has", pencils, "pencils.")
 ```
 
+Paul starts with 5 pencils, then gives one away to Grafica Turtle, so now he has 4.
+
+The variable `pencils` remembers his pencil count!
+
 ### About Lists
 
 Lists are also very similar to variables! But with a list, you're more likely to put together a list for your program and not change what's in each spot in the list as often as you might change what's in a variable. 
