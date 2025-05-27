@@ -20,6 +20,7 @@ Here are all our Level 2 online resources:
 * **[Level 2: Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-2:-Challenge-2)** - This challenge will show you how to build your code using a Python list of variables, rather than an If/Else Ladder (like we used in class). This page walks you through the new code in the challenge.
 
 * **Bonus Articles** - Check out these bonus articles to learn about these core programming concepts:
+    * **[Level 2: Initialization Files](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Initialization-Files)**
     * **[Level 2: Variables](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Variables)** 
     * **[Level 2: Events](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Events)** 
     * **[Level 2: Conditional Statements: If‐else, If‐then, Else‐if](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Conditional-Statements:-If-Then-Else)**
