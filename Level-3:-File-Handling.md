@@ -75,6 +75,13 @@ class Program {
 }
 ```
 
+**What’s the Difference?**
+* Python is the shortest and easiest. It uses just a couple of lines.
+* Java and C# are more detailed, and you need to write a little more.
+
+### Learn More
+TBD
+
 # Next Steps
 
 Next, you can take on the two extra challenges and a bonus challenge to add to your Classroom Quiz program and learn more! When you're done, you can move on to Level 4, the Space Wars game!
