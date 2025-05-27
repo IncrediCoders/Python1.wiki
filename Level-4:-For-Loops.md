@@ -9,6 +9,63 @@ In addition to this bonus article, you can find another bonus article on topics 
 
 # Learn about For Loops
 
+A for loop helps you repeat something a specific number of times. Instead of writing the same line of code again and again, a for loop does it for you automatically.
+
+It’s like saying, “Write your name on the paper 5 times,” and the computer listens. Super helpful for patterns, animations, or checking lots of things at once.
+
+### Why For Loops Matter
+For loops make your code shorter and smarter. Instead of copying and pasting, you write one loop that handles everything.
+
+### Python Example
+Python uses the for keyword with something called a range() to tell the loop how many times to repeat.
+
+**Scenario:**
+Paul Python wants to print “Hello!” 3 times.
+
+```python
+for i in range(3):
+    print("Hello!")
+```
+**This means:**
+* `range(3)` tells Python to run the loop 3 times.
+* Each time, it prints "Hello!"
+
+### Comparing Programming Languages
+All programming languages have for loops, but they use different styles to say how many times to repeat something.
+
+Let's look at this example:
+We want to print the word “Hi” 5 times.
+
+**Python**
+```python
+for i in range(5):
+    print("Hi")
+```
+
+**Java**
+```java
+for (int i = 0; i < 5; i++) {
+    System.out.println("Hi");
+}
+
+```
+
+**C#**
+
+```c#
+for (int i = 0; i < 5; i++) {
+    Console.WriteLine("Hi");
+}
+
+```
+
+**What’s the Difference?**
+
+* Python uses `range()` and is super easy to read.
+* Java and C# need to create a counting variable `(int i = 0)` and update it.
+* All three languages can repeat actions, but they just say it differently.
+
+### Learn More
 TBD
 
 # Next Steps
