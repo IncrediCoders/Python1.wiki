@@ -35,9 +35,39 @@ print("Now Paul has", pencils, "pencils.")
 
 Paul starts with 5 pencils, then gives one away to Grafica Turtle, so now he has 4.
 
-The variable `pencils` remembers his pencil count!
+The variable `pencils` remembers his pencil count.
 
-### About Lists
+### Comparing Programming Languages
+
+**Scenario:**
+We want to store how many apples Paul Python has.
+
+**Python**
+```python
+apples = 3
+```
+
+**Java**
+```java
+int apples = 3;
+```
+
+**C#**
+```C#
+int apples = 3;
+```
+
+**What’s the Difference?**
+
+* Python doesn’t need you to say what kind of value the variable holds.
+* **Java** and **C#** need you to be more specific. You have to tell them the type, like int for a whole number.
+* All three languages use `=` to store a value in the variable.
+
+No matter the language, variables let your program remember important information and use it again later.
+
+### Learn More
+
+**About Lists**
 
 Lists are also very similar to variables! But with a list, you're more likely to put together a list for your program and not change what's in each spot in the list as often as you might change what's in a variable. 
 
