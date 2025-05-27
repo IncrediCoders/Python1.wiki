@@ -10,7 +10,12 @@ In addition to this bonus article, you can find other bonus articles that teach 
 
 # Learn about Variables
 
-TBD
+A variable is like a labeled box that stores information in your program. You can put something inside, change what's inside, or check what's inside later. Variables help you remember values while your program is running.
+
+Think of a variable like a pencil case: you can put something in it like your pencils and erasers, take it out, or swap it for something else. You just need to remember what you called your backpack!
+
+### Why Variables Matter
+Variables are used in almost every program. They let you store and reuse information like numbers, names, scores, or even whether something is on or off. Without variables, your program wouldn’t be able to remember anything!
 
 ### About Lists
 
