@@ -10,7 +10,70 @@ In addition to this bonus article, you can find other bonus articles that teach 
 
 # Learn About File Handling
 
-TBD
+File handling means your code can open, read, write, and save information in a file. It's how programs can remember things even after they stop running.
+
+Imagine writing your homework in a notebook: when you're done, you close it. Later, you can open it again and keep working. Code can do the same with files!
+
+### Why File Handling Matters
+Sometimes, your program needs to save things like scores, notes, or settings—even after it's turned off. That’s when file handling comes in handy! It helps your program remember what happened before.
+
+### Python Example
+In Python, saving and reading a file is easy. You just tell the computer what file to open, whether you want to write or read, and what to do.
+
+**Scenario:**
+Paul Python wants to save his favorite animal in a file.
+
+```python
+# Save to a file
+with open("favorite.txt", "w") as file:
+    file.write("Turtle")
+
+# Read from the file
+with open("favorite.txt", "r") as file:
+    print(file.read())
+```
+
+What this does:
+
+* `w` means write to the file (it will save "Turtle").
+* `r` means read from the file (it will show what’s inside).
+
+### Comparing Programming Languages
+Every programming language can save and read files, but they look a little different when they do it.
+
+**Scenario:**
+We want to save the word "Hello" in a file called greeting.txt.
+
+**Python**
+
+```python
+with open("greeting.txt", "w") as file:
+    file.write("Hello")
+```
+
+**Java**
+```java
+import java.io.FileWriter;
+
+public class Main {
+  public static void main(String[] args) throws Exception {
+    FileWriter file = new FileWriter("greeting.txt");
+    file.write("Hello");
+    file.close();
+  }
+}
+```
+
+**C#**
+```C#
+using System.IO;
+
+class Program {
+  static void Main() {
+    File.WriteAllText("greeting.txt", "Hello");
+  }
+}
+```
 
 # Next Steps
 
