@@ -35,11 +35,13 @@ It looks like this:
 
 ![image](https://github.com/user-attachments/assets/01c8f147-6ebb-466c-96d7-6ec9a5a9467b)
 
-Press Enter, and you should see the game running in the Output tab. If you do not see the Output tab next to your Shell tab, you can create an output tab by clicking the "**+**" symbol and selecting the **Output** tab in the list. It is also possible that the Output tab might not load when you run the game. If this is the case, press the **Refresh Connection** button, refresh the page in your browser, OR close the Output tab and reopen it, and then rerun the command above.
+Press Enter, and you should see the game running in the VNC tab. If you do not see the VNC tab next to your Shell tab, you can create the VNC tab by clicking the "**+**" symbol and selecting the **VNC** tab in the list. It is also possible that the VNC tab might not load when you run the game. If this is the case, press the **Refresh Connection** button, refresh the page in your browser, OR close the VNC tab and reopen it, and then rerun the command above.
 
 Here's an example of what the game looks like when you run it:
 
 ![image](https://github.com/user-attachments/assets/bb683364-448c-4741-879e-2d0976760c84)
+
+A newer known issue is if you run multiple apps/games without closing the VNC tab, then the windows overlap on top of each other in the same tab. This doesn't affect the gameplay of the top (and most recently run) application. To fix this issue, close the VNC tab and run the app again.
 
 Congratulations! You should be able to run the game now!
 
