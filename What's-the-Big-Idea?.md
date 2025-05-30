@@ -44,11 +44,11 @@ Here are the roles that benefit the most from the Technology Gold Rush...
 
 3. **Technical Writers** - These are people who write the online articles, technical whitepapers, and more! 
 
-4. **UX Designers** - Let's not say the word "STEM" again. Instead, let's use "STEAM!" Art gets an equal seat at the compensation table (with User Experience Designers), as you design how the software/hardware is going to work (what the interactions are going to be like), and you lead efforts to get those art assets implemented! For this role, you'll want to look for education that specializes in Interaction Design (especially around technology). 
+4. **UX Designers** - Let's not say the word "STEM" again. Instead, let's use "STEAM!" Art gets an equal seat at the compensation table (called User Experience Designers), as you design how the software/hardware is going to work (what the interactions are going to be like), and you lead efforts to get those art assets implemented! For this role, you'll want to look for education that specializes in Interaction Design (especially around technology). 
 
 5. **User Researchers** - This is a smaller group, but User Researchers are very important to the technology industry! Have you wanted to research stuff for a living? User Researchers research customer interactions and behaviors, funneling the feedback into the product.
 
-Then there are several roles that are in technology, that help support the product that the people above are making: **Technical Writers** (do you love to write?), **Data Scientists/Analysts**, **Operations/IT Management** (fixing stuff and ironing out processes), and **Technical Field/Sales/Solution Architects** (helping customers implement the technologies). Sometimes people start in these roles and move into doing almost the same thing for Engineering teams.
+Then there are several roles that are in technology, that help support the product that the people above are making: **Technical Writers** (do you love to write? -- yes, they are listed above as well as it's a core role but also supporting), **Data Scientists/Analysts**, **Operations/IT Management** (fixing stuff and ironing out processes), and **Technical Field/Sales/Solution Architects** (helping customers implement the technologies). Sometimes people start in these roles and move into doing almost the same thing for Engineering teams.
 
 Again, you might ask, **Why the focus on money? Why is money so important?** Because that single mom out there who's struggling to pay her bills has an opportunity to change her life. And the more of us who can come alongside her to help her, the better our society becomes. Who knows where her journey will start. It can start with a friend or simply a comic book.
 
@@ -68,7 +68,11 @@ Also, keep in mind that the technology industry is constantly changing (it's ver
 
 Well, it would still be valuable to learn computer science (and Python, via our book). Because chances are your ideal job might exist for a technology company. For example, **Marketing Managers**, **Finance Managers/Analysts/Accountants**, **Business Managers**, **HR Managers**, **Corporate Lawyers**, and even **Business Administrators/Secretaries** can make over three times more (plus the added benefits), working for a Big Technology Company. (I've even see custodial businesses seek out contracts with big tech companies because they pay better.) By taking computer science classes and learning technologies, you set yourself to get internships doing a non-technical discipline at the technology companies, doing startups or class assignments for technology-related projects, and you basically build out your experience and knowledge in your discipline of choice, but for the technology industry!
 
-But what if you want to be a sous chef, veterinarian, or stay at home to raise a family? True, a technology education can't help you there. But having a technical background is a great safety net, in case you want to join the Technology industry later on. You never know what life's going to throw your way!
+Of these "non-tech" jobs, Marketing has a LOT of opportunity! Big Tech needs marketers to sell the technology, so if you can specialize in technology as a marketing manager, then you'll find a lot of opportunities to grow your salary up to a similar level as what developers are making (plus the opportunities to impact the world)!
+
+But what if you want to be a sous chef, veterinarian, auto mechanic, plumber, dentist, or stay at home to raise a family? True, a technology education can't help you there. But having a technical background is a great safety net, in case you want to join the Technology industry later on. You never know what life's going to throw your way!
+
+Also, if you learn technology, you might end up working together with other smart people to build an app, service, or device that will help change your industry!
 
 # But What about AI?
 
@@ -76,7 +80,7 @@ Isn't AI going to take over these jobs? (So, is attempting to get a job even wor
 
 Well, the reason that this section is last(ish) is because it affects all the topics above it. 
 
-Think of it this way... **You can be on one of two sides of AI when working with technology**... **It can be your job, or it can replace your job** (or future job). Obviously, you'll want the first one. 
+Think of it this way... **You can be on one of two sides of AI when working with technology**... **It can be your job, or it can replace your job** (or future job). Obviously, you'll want the first one. You can build job "security" by being one of the people who is helping integrate AI into a business.
 
 So, we recommend that you embrace AI! Use it as a student, developer, technologist, and maybe even as an artist. That's the first step. If you're a developer, use the Microsoft/GitHub Copilot, OpenAI, and other developer AI features! When doing project management, social media, content writing, or most anything, use OpenAI ChatGPT, Microsoft Copilot, Google Gemini, or any of the others! Be sure to use it ethically and don't cheat, but you should still make use of AI.
 
