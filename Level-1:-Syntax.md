@@ -137,7 +137,7 @@ In the IncrediCoders book, we discuss the topic of **syntax** on these pages:
 In the Wiki, we tackle the topic of **syntax** on these pages:
 * On the [Level 1: Help](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Help) page's [Glossary of Terms](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Help#3-glossary-of-terms), we define Syntax in #14.
 * In [Level 1: Challenge 1](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Challenge-1), we define [Syntax](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Challenge-1#syntax).
-* In the [Level 1: Learning Quiz](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Learning-Quiz#level-1-quiz-questions), we check how well you remember the term, _syntax_!
+* In the [Level 1: Learning Quiz](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Learning-Quiz#level-1-quiz-questions), we check how well you remember the term, _syntax_, in Question #3!
 * In our [Level 1: Unplugged Activity](https://github.com/IncrediCoders/Python1/wiki/Level-1%3A-Unplugged-Activity#instructions), you use some Python syntax when directing the human turtle!
 
 # Next Steps
