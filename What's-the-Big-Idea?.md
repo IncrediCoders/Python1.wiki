@@ -20,7 +20,9 @@ As you might know, even when the "Gold Rush" is on technology, technology does n
 
 Keep in mind, $100,000 is just the starting salary. It can go up from there (eventually to $300,000+)!
 
-**So? Does money matter that much?** No, not for a lot of people. If you already have some money, you might not need more money (life might already be comfortable). But some people are living _**very hard lives**_, and this kind of money could change their lives forever, as well as the lives of everyone around them! This could be the difference between a single mom providing for her kids or helping her kids through college. I've definitely seen plenty of people fight their way into big tech to provide for their kids. So, helping set up your kids for that life might be something you're interested in. But that's not all (or even the goal for many people)...
+**So? Does money matter that much?** No, not for a lot of people. If you already have some money, you might not need more money (life might already be comfortable). But some people are living _**very hard lives**_, and this kind of money could change their lives forever, as well as the lives of everyone around them! This could be the difference between a single mom surviving or thriving in providing for her kids or helping her kids, or the ability for her to get her kids through college. I've definitely seen plenty of people fight their way into big tech to provide for their kids. So, helping set up your kids for that life might be something you're interested in. I've also seen people "retire" from Big Tech, after their kids are through college. Those professionals then take risks or pursue projects they're more passionate about.
+
+But that's not all (or even the goal for many people). Let's talk about how the future generation might...
 
 # Change the World!!!
 
