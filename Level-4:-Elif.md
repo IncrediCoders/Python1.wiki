@@ -9,7 +9,86 @@ In addition to this bonus article, you can find another bonus article on topics 
 
 # Learn about For Elif
 
-TBD
+In programming, we use conditions to make choices. We have already discussed `if` and `else` previously. But what if you have more than two choices?
+
+That’s where `elif` comes in. It means “else if” and helps your program check more than one condition.
+
+### Why Elif Matters
+
+`elif` is useful when you want your code to try different paths until one fits. It helps your program decide what to do in more complex situations, like grading tests or choosing what to wear based on the weather. For example, if it’s hot, Paul Python will wear shorts. If it’s cold, he'll wear a jacket. If it’s rainy, he'll take an umbrella.
+
+### Python Example
+
+In Python, you can use `if`, `elif`, and `else` together to check several different conditions.
+
+**Scenario:**
+Paul Python wants to decide what to bring to school based on the weather.
+
+```python
+weather = "rainy"
+
+if weather == "sunny":
+    print("Bring sunglasses!")
+elif weather == "rainy":
+    print("Bring an umbrella!")
+else:
+    print("Just bring a backpack.")
+```
+
+**What this means:**
+* If the weather is sunny, bring sunglasses.
+* If it’s rainy, bring an umbrella.
+* Otherwise, just bring a backpack.
+
+The program checks each condition in order and runs the first one that is true.
+
+### Comparing Programming Languages
+Different languages check conditions in different ways. But they all let you say:
+“If this happens, do that. If something else happens, do something else.”
+
+**For example:**
+We want to print a message based on someone’s score:
+* If score is 90 or higher: “Great job!”
+* If score is 70 or higher: “Nice work!”
+* Otherwise: “Keep practicing!”
+
+**Python**
+```python
+score = 85
+
+if score >= 90:
+    print("Great job!")
+elif score >= 70:
+    print("Nice work!")
+else:
+    print("Keep practicing!")
+```
+
+**Java**
+```java
+int score = 85;
+
+if (score >= 90) {
+    System.out.println("Great job!");
+} else if (score >= 70) {
+    System.out.println("Nice work!");
+} else {
+    System.out.println("Keep practicing!");
+}
+```
+
+**C#**
+```c#
+int score = 85;
+
+if (score >= 90) {
+    Console.WriteLine("Great job!");
+} else if (score >= 70) {
+    Console.WriteLine("Nice work!");
+} else {
+    Console.WriteLine("Keep practicing!");
+}
+```
 
 # Next Steps
 
