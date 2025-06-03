@@ -10,8 +10,61 @@ In addition to this bonus article, you can find other bonus articles that teach 
 
 # Learn About Dictionaries
 
-TBD
+A dictionary in programming is like a real-life dictionary—it stores keys and their values. In code, it helps you match one thing to another, like a name to a phone number or a student to a grade. Instead of using a list with just numbers, a dictionary lets you label things. You can also add, change, or remove things in a dictionary.
 
+### Why Dictionaries Matter
+Dictionaries are helpful when you want to look something up quickly. Instead of guessing where something is, you just ask for it by name, just like looking for a word in a real dictionary.
+
+### Python Example
+In Python, you make a dictionary using curly braces {}, with keys and values separated by a colon.
+
+**Scenario:**
+Paul Python wants to remember each friend’s favorite fruit.
+
+```python
+favorite_fruits = {
+    "Grafica Turtle": "Apple",
+    "Annie Conda": "Banana",
+    "Bayo Wolf": "Grapes"
+}
+
+# Let's find out what Annie Conda likes
+print(favorite_fruits["Annie Conda"])
+```
+
+**This will print**: `Banana` because that’s Annie Conda’s favorite fruit.
+
+### Comparing Programming Languages
+Dictionaries exist in many languages, but they might have different names, like “maps” or “hash tables.”
+
+**Scenario:**
+Let’s store the favorite colors of Paul Python and Grafika Turtle.
+
+**Python**
+```python
+favorite_colors = {
+    "Paul Python": "Blue",
+    "Grafika Turtle": "Green"
+}
+```
+
+**Java**
+```java
+import java.util.HashMap;
+
+HashMap<String, String> favoriteColors = new HashMap<>();
+favoriteColors.put("Paul Python", "Blue");
+favoriteColors.put("Grafika Turtle", "Green");
+```
+
+**C#**
+```c#
+using System.Collections.Generic;
+
+Dictionary<string, string> favoriteColors = new Dictionary<string, string>();
+favoriteColors["Paul Python"] = "Blue";
+favoriteColors["Grafika Turtle"] = "Green";
+```
 # Next Steps
 
 Next, you can take on the two extra challenges to build more features for the IncrediCards game, and to learn more! 
