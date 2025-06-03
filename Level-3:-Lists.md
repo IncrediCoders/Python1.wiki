@@ -36,21 +36,21 @@ This means that Paul Python has 3 items in his backpack: a notebook, a pencil, a
 All programming languages have lists, sometimes called arrays. But the syntax is different. Some are easier to read than others.
 
 **Scenario:**
-We want to store the names of Paul’s 3 friends: Grafica Turtle, Annie Conda, and Bayo Wolf.
+We want to store the names of Paul’s 3 friends: Grafika Turtle, Annie Conda, and Bayo Wolf.
 
 **Python**
 ```python
-friends = ["Grafica Turtle", "Annie Conda", "Bayo Wolf"]
+friends = ["Grafika Turtle", "Annie Conda", "Bayo Wolf"]
 ```
 
 **Java**
 ```java
-String[] friends = {"Grafica Turtle", "Annie Conda", "Bayo Wolf"};
+String[] friends = {"Grafika Turtle", "Annie Conda", "Bayo Wolf"};
 ```
 
 **C#**
 ```c#
-string[] friends = {"Grafica Turtle", "Annie Conda", "Bayo Wolf"};
+string[] friends = {"Grafika Turtle", "Annie Conda", "Bayo Wolf"};
 ```
 
 **What’s the Difference?**
