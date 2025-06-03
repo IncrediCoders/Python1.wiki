@@ -65,6 +65,15 @@ Dictionary<string, string> favoriteColors = new Dictionary<string, string>();
 favoriteColors["Paul Python"] = "Blue";
 favoriteColors["Grafika Turtle"] = "Green";
 ```
+
+**What’s the Difference?**
+* Python uses simple curly braces `{}` and colons `:`. It’s quick and easy.
+* Java and C# require more setup and use `HashMap` or `Dictionary`.
+* All three let you store key–value pairs so you can look up information fast.
+
+### Learn More
+TBD
+
 # Next Steps
 
 Next, you can take on the two extra challenges to build more features for the IncrediCards game, and to learn more! 
