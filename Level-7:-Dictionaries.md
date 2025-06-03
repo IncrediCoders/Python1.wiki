@@ -23,7 +23,7 @@ Paul Python wants to remember each friend’s favorite fruit.
 
 ```python
 favorite_fruits = {
-    "Grafica Turtle": "Apple",
+    "Grafika Turtle": "Apple",
     "Annie Conda": "Banana",
     "Bayo Wolf": "Grapes"
 }
