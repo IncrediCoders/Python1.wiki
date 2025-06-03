@@ -28,12 +28,12 @@ pencils = 5
 
 print("Paul has", pencils, "pencils.")
 
-pencils = pencils - 1  # He gives one pencil to Grafica Turtle
+pencils = pencils - 1  # He gives one pencil to Grafika Turtle
 
 print("Now Paul has", pencils, "pencils.")
 ```
 
-Paul starts with 5 pencils, then gives one away to Grafica Turtle, so now he has 4.
+Paul starts with 5 pencils, then gives one away to Grafika Turtle, so now he has 4.
 
 The variable `pencils` remembers his pencil count.
 
