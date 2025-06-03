@@ -67,7 +67,7 @@ favoriteColors["Grafika Turtle"] = "Green";
 ```
 
 **What’s the Difference?**
-* Python uses simple curly braces `{}` and colons `:`. It’s quick and easy.
+* Python uses simple curly braces `{}` and colons `:`.
 * Java and C# require more setup and use `HashMap` or `Dictionary`.
 * All three let you store key–value pairs so you can look up information fast.
 
