@@ -90,6 +90,14 @@ if (score >= 90) {
 }
 ```
 
+**What’s the Difference?**
+* Python uses `elif` (short for “else if”).
+* Java and C# both use `else if` with parentheses and curly braces.
+* All three let you check multiple conditions and choose what to do.
+
+### Learn More
+TBD
+
 # Next Steps
 
 Next, you can take on the two extra challenges to add to your Space Wars program and learn more! When you're done, you can move on to Level 5, the Creeper Chase!
