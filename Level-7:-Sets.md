@@ -10,6 +10,68 @@ In addition to this bonus article, you can find other bonus articles that teach 
 
 # Learn About Sets
 
+A set is like a collection of things, but with no repeats. In programming, a set is a group of items where each one is unique, and the order doesn't matter. You can use a set when you only care what’s there, not how many times it shows up or the order it’s in. 
+
+### Why Sets Matter
+Sets help you clean up data and find what's different, shared, or missing between groups. They're great when you want to check for duplicates or make sure there aren’t any. You can also use sets to find what items two groups share or don’t share.
+
+### Python Example
+In Python, a set is made with curly braces `{}`, just like a dictionary, but only with values, not key-value pairs.
+
+**Scenario:**
+Paul Python collects pet names from his class.
+
+```python
+pets = {"dog", "cat", "hamster", "cat", "dog"}
+print(pets)
+```
+**This will print:**
+```python
+{'dog', 'cat', 'hamster'}
+```
+
+**What does this mean:** Even though "dog" and "cat" were listed twice, the set only keeps one of each.
+
+### Comparing Programming Languages
+All three languages, Python, Java, and C#, have sets. They may look different, but they all make sure no item is repeated.
+
+**Scenario:**
+We want to store a list of favorite fruits without repeats.
+
+**Python**
+```python
+fruits = {"apple", "banana", "apple"}
+print(fruits)
+# This will print: {'apple', 'banana'}
+```
+
+**Java**
+```java
+import java.util.HashSet;
+
+HashSet<String> fruits = new HashSet<>();
+fruits.add("apple");
+fruits.add("banana");
+fruits.add("apple");
+System.out.println(fruits);
+```
+
+**C#**
+```c#
+using System.Collections.Generic;
+
+HashSet<string> fruits = new HashSet<string>();
+fruits.Add("apple");
+fruits.Add("banana");
+fruits.Add("apple");
+Console.WriteLine(string.Join(", ", fruits));
+```
+
+**What’s the Difference?**
+* Python uses curly braces `{}` to create sets and automatically removes repeats.
+* Java and C# use something called `HashSet`, and you use `.add()` to put things in.
+
+### Learn More
 TBD
 
 # Next Steps
