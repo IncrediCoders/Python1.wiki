@@ -117,7 +117,7 @@ On Line 46, it says, _`# Change the color from blue to red`_. This code block wi
 
 On Line 47, you're going to change the color of the text from blue to red. This is a little similar to the code on Line 38. _**Type out the answer 1 variable**_:
 
-''' python
+'''python
 answer_1_text
 '''
 
