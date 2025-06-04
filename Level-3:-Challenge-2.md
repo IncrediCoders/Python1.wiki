@@ -85,7 +85,7 @@ On Line 36, you'll find the comment, _`#TODO: Uncomment these lines to add inter
 
 On Line 43, you'll see the code, _`display_codala(correct_a, "correct_text") # Displays the image of Mrs. Codala and her text for the correct answer`_. Since this was the correct answer choice, Mrs. Codala will be displayed with her text bubble saying that the player got the correct answer!
 
-On Line 44, you'll find the code, _`else: #If it's an incorrect answer`_. If the player picked the first answer, and it's wrong, then the code block runs, including Lines 45-52. This code is going to display the image of Mrs. Codala with her text bubble saying that the player got the incorrect answer. you're going to write this code yourself!
+On Line 44, you'll find the code, _`else: #If it's an incorrect answer`_. If the player picked the first answer, and it's wrong, then the code block runs, including Lines 45-52. This code is going to display the image of Mrs. Codala with her text bubble saying that the player got the incorrect answer. You're going to write this code yourself!
 
 # Write Your Own Code
 
@@ -105,11 +105,21 @@ On Line 41, _**remove the hashtag**_ from _`#pygame.event.get()`_ to uncomment i
 
 On Line 42, _**remove the hashtag**_ from _`#time.sleep(1)`_ to uncomment it. This line starts the timer to pause the game for one second, so that the player can see that the text changed color.
 
-On Line 45, _`#TODO: Add the interactive effect`_, in the next lines, you will be adding the interactive effect described on Line 44.
+Lines 43-44 already have the code ready to go! But here's what's on those lines and what it does...
 
-On Line 46, _`# Change color from blue to red`_, you want to write out in the next lines the code that will change the color from blue to red.
+On Line 43, you'll see the code, _`display_codala(correct_a, "correct_text") # Displays the image of Mrs. Codala and her text for the correct answer`_. Since this was the correct answer choice, Mrs. Codala will be displayed with her text bubble saying that the player got the correct answer!
 
-On Line 45, look back at Line 36 to write out the first step for changing the color from blue to red. 
+On Line 44, you'll find the code, _`else: #If it's an incorrect answer`_. If the player picked the first answer, and it's wrong, then the code block runs, including Lines 45-52. This code is going to display the image of Mrs. Codala with her text bubble saying that the player got the incorrect answer. 
+
+On Line 45, you'll see the comment _`#TODO: Add the interactive effect`_. In the next lines of code, you will add the interactive effect described in the code comment on Line 46...
+
+On Line 46, it says, _`# Change the color from blue to red`_. This code block will change the color from blue to red when it displays the text. The color is changed on Line 47.
+
+On Line 47, you're going to change the color of the text from blue to red. This is a little similar to the code on Line 38. _**Type out the answer 1 variable**_:
+
+''' python
+answer_1_text
+'''
 
 On Line 46, look back at the second step to changing the color on Line 37 that makes sense to go after what you wrote on Line 45.
 
