@@ -157,13 +157,9 @@ On Line 53, you'll see the code _`if answer_2_rect.collidepoint(mouse_position):
 
 On Line 54, you'll see the code _`if ANSWER_CHOICES[1] == answer:`_ If the answer that the player selected (the second answer) is correct, the following indented code will run (which is the rest of this _`if`_ block, Lines 55-62).
 
-On Line 55, you'll find the comment, _`#TODO: Add the interactive effect`_. This is similar to section of code that you uncommented on Lines 38-42. 
+On Line 55, you'll find the comment, _`#TODO: Add the interactive effect`_. This is similar to the section of code that you uncommented on Lines 38-42. 
 
 On Line 56, the code comment says, _`# Change the color from blue to green`_. That's what you're going to do next: you'll change the text from blue to green.
-
-On Line 57, you first want to display the text like you did on previous lines look back to what you did on Line 45 for guidance.
-
-On Line 56, next you want to draw on the screen the text like you did on previous lines look back to what you did on Line 46 for guidance.
 
 Line 57 is almost the same as Line 38. The only difference is that the variable at the beginning of the line is different, because this line of code displays the text on the second line (for the second answer).
 
@@ -178,6 +174,8 @@ The rest of the line is the same as Line 38. You set the _`my_font.render()`_ fu
 _**Type out the rest of the line of code, based on what you see in Line 38**_.
 
 ======= I'm here
+
+On Line 56, next you want to draw on the screen the text like you did on previous lines look back to what you did on Line 46 for guidance.
 
 On Line 58, the next step that you want to write out is getting the information from the pygame file like on Line 48.
 
