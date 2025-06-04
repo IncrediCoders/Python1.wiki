@@ -50,7 +50,7 @@ Here are the roles that benefit the most from the Technology Gold Rush...
 
 Then there are several roles that are in technology, that help support the product that the people above are making: **Technical Writers** (do you love to write? -- yes, they are listed above as well as it's a core role but also supporting), **Data Scientists/Analysts**, **Operations/IT Management** (fixing stuff and ironing out processes), and **Technical Field/Sales/Solution Architects** (helping customers implement the technologies). Sometimes people start in these roles and move into doing almost the same thing for Engineering teams.
 
-Again, you might ask, **Why the focus on money? Why is money so important?** Because that single mom out there who's struggling to pay her bills has an opportunity to change her life. And the more of us who can come alongside her to help her, the better our society becomes. Who knows where her journey will start. It can start with a friend or simply a comic book.
+Again, you might ask, **Why the focus on money? Why is money so important?** Many people are unable to feed and support their families. And the more of us who can come alongside those people, to help them, the better our society becomes. Who knows where that person's journey toward financial freedom will start. It can start with a friend or simply a comic book.
 
 # But Has the Technology Job Market Dried Up?
 
