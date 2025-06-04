@@ -26,7 +26,7 @@ But that's not all (or even the goal for many people). Let's talk about how the 
 
 # Change the World!!!
 
-Let's take a break from the financial or career-advancement aspects of the benefits of programming and technology. Let's assume that it would be selfish (buying things you don't need and living for money instead of people. We'll get back to that later. How can learning how to program help you change the world?
+Let's take a break from the financial or career-advancement aspects of the benefits of programming and technology. Let's assume that it would be selfish (buying things you don't need and living for money instead of for others). We'll get back to that later. How can learning how to program help you change the world?
 
 Programming and technology can help you change the world in two ways:
 1. Create apps, sites, and tools that make lives better and that save lives! 
