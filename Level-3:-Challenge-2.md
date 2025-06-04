@@ -101,7 +101,7 @@ On Line 39, _**remove the hashtag**_ from _`#screen.blit(answer_1_text, answer_1
 
 On Line 40, _**remove the hashtag**_ from _`#pygame.display.update()`_ to uncomment and run the line of code. This line updates the display to show the question and the answer that was drawn on Line 39.
 
-On Line 41, _**remove the hashtag**_ from _`#pygame.event.get()`_ to uncomment it. This will get the next event in the "pygame.event" list. [TO REVIEW THIS]
+On Line 41, _**remove the hashtag**_ from _`#pygame.event.get()`_ to uncomment it. This will get the next event in the "pygame.event" list.
 
 On Line 42, _**remove the hashtag**_ from _`#time.sleep(1)`_ to uncomment it. This line starts the timer to pause the game for one second, so that the player can see that the text changed color.
 
@@ -115,35 +115,69 @@ On Line 45, you'll see the comment _`#TODO: Add the interactive effect`_. In the
 
 On Line 46, it says, _`# Change the color from blue to red`_. This code block will change the color from blue to red when it displays the text. The color is changed on Line 47.
 
-On Line 47, you're going to change the color of the text from blue to red. This is a little similar to the code on Line 38. _**Type out the answer 1 variable**_:
+On Line 47, you're going to change the color of the text from blue to red. This is a little similar to the code on Line 38. 
+
+_**Type out the answer 1 variable**_:
 
 ```python
 answer_1_text
 ```
 
-On Line 46, look back at the second step to changing the color on Line 37 that makes sense to go after what you wrote on Line 45.
+Next, on the same line, _**add a space**_, _**type in the `=` equal symbol**_, _**add another space**_, and then _**type in this function**_:
 
-On Line 47, next you want to write the code to update the color from pygame looking back at Line 38.
+```python
+my_font.render()
+```
 
-On Line 48, the next step you want to do is get the information from pygame looking back at Line 39.
+In the parentheses on that line, you're going to add in three parameters. In the parentheses, _**type in these three arguments**_, and _**include a comma after the first two**_:
 
-On Line 49, the final step is setting the timer for if the player is inactive, to do this look back at Line 40.
+1. _`ANSWER_CHOICES[0]`_
+2. _`True`_
+3. _`(255,0,0)`_
 
-On Line 50, _` display_codala(incorrect_a, "incorrect_text") #Display codala and text for incorrect answer`_, since this was the incorrect answer choice, Codala will be displayed with her text bubble saying that the player got the incorrect answer.
+The first argument displays the text in the _`0`_ position of the _`ANSWER_CHOICES[]`_ list, which is the first of the three answers. The second argument (_`True`_) tells the function to display this text. the third argument _`(255,0,0)`_ tells the program to make the text color red.
 
-On Line 51, _`if answer_2_rect.collidepoint(mouse_position): #If the player clicks the 2nd answer`_, similar to Line 32, the program will read if the player selected the second answer from the top.
+The final line of code looks like this:
 
-On Line 52, _`if ANSWER_CHOICES[1] == answer:`_, if the answer that the player selected was correct, the following indented code will be run.
+```python
+ answer_1_text = my_font.render(ANSWER_CHOICES[0], True, (255,0,0))
+```
 
-On Line 53, _`#TODO: Add interactive effect`_, is what you are going to do on the next lines which I describe on Line 54.
+Line 48 is the exact same as Line 39! _**Copy Line 39 here**_, at the same indentation level as Lines 45-47. The _`screen.blit()`_ function creates the image for the text and the rectangle to be displayed, but they aren't visible on the screen yet.
 
-On Line 54, _`#Change color from blue to green`_, is what you will do on the following lines, changing the color from blue to green.
+Line 49 is the exact same as Line 40! _**Copy Line 40 here**_, at the same indentation level as Lines 45-48. This line updates the display to show the question and the answer that was drawn on Line 48.
 
-On Line 55, you first want to display the text like you did on previous lines look back to what you did on Line 45 for guidance.
+Line 50 is the exact same as Line 41! _**Copy Line 41 here**_, at the same indentation level as Lines 45-49. This Pygame function get the next event in the "pygame.event" list.
+
+Line 51 is the exact same as Line 42! _**Copy Line 42 here**_, at the same indentation level as Lines 45-50. This line starts the timer to pause the game for one second, so that the player can see that the text changed color.
+
+On Line 52, you'll see the code _`display_codala(incorrect_a, "incorrect_text") # Displays the image of Mrs. Codala and her text for the incorrect answer`_. Because this was the incorrect answer choice, the Mrs. Codala is displayed with her text bubble saying that the player got the incorrect answer.
+
+On Line 53, you'll see the code _`if answer_2_rect.collidepoint(mouse_position): # If the player clicks the 2nd answer`_. Similar to Line 34, this _`if`_ block (Lines 54-71) runs if the player selected the middle answer (the second answer from the top).
+
+On Line 54, you'll see the code _`if ANSWER_CHOICES[1] == answer:`_ If the answer that the player selected (the second answer) is correct, the following indented code will run (which is the rest of this _`if`_ block, Lines 55-62).
+
+On Line 55, you'll find the comment, _`#TODO: Add the interactive effect`_. This is similar to section of code that you uncommented on Lines 38-42. 
+
+On Line 56, the code comment says, _`# Change the color from blue to green`_. That's what you're going to do next: you'll change the text from blue to green.
+
+On Line 57, you first want to display the text like you did on previous lines look back to what you did on Line 45 for guidance.
 
 On Line 56, next you want to draw on the screen the text like you did on previous lines look back to what you did on Line 46 for guidance.
 
-On Line 57, next you want to update the pygame program like you did on Line 47.
+Line 57 is almost the same as Line 38. The only difference is that the variable at the beginning of the line is different, because this line of code displays the text on the second line (for the second answer).
+
+_**Type in the answer 2 variable**_:
+
+```python
+answer_2_text
+```
+
+The rest of the line is the same as Line 38. You set the _`my_font.render()`_ function to the _`answer_2_text`_ variable. Just like in Line 38, _`(0,128,0)`_ is the RGB value for the green text. 
+
+_**Type out the rest of the line of code, based on what you see in Line 38**_.
+
+======= I'm here
 
 On Line 58, the next step that you want to write out is getting the information from the pygame file like on Line 48.
 
