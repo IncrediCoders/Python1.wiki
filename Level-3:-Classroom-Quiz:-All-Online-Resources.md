@@ -24,6 +24,7 @@ Here are all our Level 3 online resources:
 * **Bonus Articles** - Check out these bonus articles to learn about these core programming concepts:
     * **[Level 3: Lists](https://github.com/IncrediCoders/Python1/wiki/Level-3:-Lists)** 
     * **[Level 3: File Handling](https://github.com/IncrediCoders/Python1/wiki/Level-3:-File-Handling)** 
+    * **[Level 3: Arguments](https://github.com/IncrediCoders/Python1/wiki/Level-3:-Arguments)** 
 
 * **[Level 3: Online Articles](https://github.com/CodaKids/Python1/wiki/Level-3:-Online-Articles)** - I provided a list of articles that will you learn more about our assignment's core concepts.
 
