@@ -23,8 +23,10 @@ Here are all our Level 1 online resources:
 * **Bonus Articles** - Check out these bonus articles to learn about these core programming concepts:
     * **[Level 1: Syntax](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Syntax)** - Learn more about what syntax means in programming. It's kind of like the rules of the language. Maybe that's why my brother loves rules!
     * **[Level 1: Object‐Oriented Programming](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Object%E2%80%90Oriented-Programming)** - Learn more about what object-oriented programming is and what the differences are.
+    * **[Leve 1: Turtle Graphics](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Turtle-Graphics)**
     * **[Leve 1: Troubleshooting & Error Handling](https://github.com/IncrediCoders/Python1/wiki/Leve-1:-Troubleshooting-&-Error-Handling)** - These are testing methods to find and fix bugs, which are errors in your code!
     * **[Level 1: Comments](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Comments)** - You use code comments to describe the code. This way other programmers can fix your code, add to it, or use it in a different file or program.
+    * **[Level 1: Methods](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Methods)**
 
 * **[Level 1: Online Articles](https://github.com/CodaKids/Python1/wiki/Level-1:-Online-Articles)** - I made you a list of different web pages I found, which will help you learn more about Turtle Graphics. 
 
