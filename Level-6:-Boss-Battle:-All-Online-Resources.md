@@ -20,6 +20,10 @@ Here are all our Level 6 online resources:
 
 * **[Level 6: Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-6:-Challenge-2)** - In the second challenge, you will add another plasma bolt projectile for the Cryptic Creeper to attack with!
 
+* **Bonus Articles** - Check out these bonus articles to learn about these core programming concepts:
+    * **[Level 6: Collision](https://github.com/IncrediCoders/Python1/wiki/Level-6:-Collision)** 
+    * **[Level 6: Hit Box](https://github.com/IncrediCoders/Python1/wiki/Level-6:-Hit-Box)** 
+
 * **[Level 6: Online Articles](https://github.com/CodaKids/Python1/wiki/Level-6:-Online-Articles)** - I provided a list of articles that will you learn more about our assignment's core concepts.
 
 * **[Level 6: Learning Quiz](https://github.com/CodaKids/Python1/wiki/Level-6:-Learning-Quiz)** - These questions are for a quiz you can take that will tell us what you've learned from today's assignment. You'll find the answers to the quiz in the Level 6 Solutions folder.
