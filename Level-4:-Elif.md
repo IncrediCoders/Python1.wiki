@@ -91,9 +91,9 @@ if (score >= 90) {
 ```
 
 **What’s the Difference?**
-* Python uses `elif` (short for “else if”).
-* Java and C# both use `else if` with parentheses and curly braces.
-* All three let you check multiple conditions and choose what to do.
+* Python uses _`elif`_ (short for “else if”). You need to include a colon at the end of the _`elif`_ statement/line of code, and the code in the block needs to be indented under the _`elif`_ statement.
+* Java and C# both use _`else if`_ with parentheses and curly braces.
+* All three languages let you check multiple conditions and choose what to do.
 
 ### Learn More
 TBD
