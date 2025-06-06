@@ -6,7 +6,7 @@ _**Annie Conda** added this page on March 15, 2025_
 
 Here is a bonus article that will tell you more about Lists!
 
-In addition to this bonus article, you can find other bonus articles that teach you the topics I covered in Level 3: [File Handling](https://github.com/IncrediCoders/Python1/wiki/Level-3:-File-Handling).
+In addition to this bonus article, you can find other bonus articles that teach you the topics I covered in Level 3: [File Handling](https://github.com/IncrediCoders/Python1/wiki/Level-3:-File-Handling) and [While Loops](https://github.com/IncrediCoders/Python1/wiki/Level-3:-While-Loops).
 
 # Learn About Lists
 
