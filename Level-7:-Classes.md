@@ -10,7 +10,83 @@ In addition to this bonus article, you can find other bonus articles that teach 
 
 # Learn About Classes
 
-TBD
+A class in programming is like a blueprint for something you want to build. It’s a way to group data, such as a name or color, and actions like moving or jumping, into one neat package.
+
+If you were designing characters in a video game, each one could be built from the same class, but with different names, colors, and abilities.
+
+### Why Classes Matter
+Classes help programmers organize their code. Instead of writing the same thing over and over, you can use a class to create many similar things, like students, pets, or game objects.
+
+### Python Example
+In Python, a class starts with the word class, and you can give it any name you want. You then add attributes (things the object knows) and methods (things the object can do).
+
+**Scenario:**
+Let’s create a class for a student at IncrediCoders Academy.
+
+```python
+class Student:
+    def __init__(self, name, grade):
+        self.name = name
+        self.grade = grade
+
+    def say_hello(self):
+        print("Hi, I'm " + self.name + " and I'm in grade " + str(self.grade))
+
+# Let's make Paul Python a student
+paul = Student("Paul Python", 5)
+paul.say_hello()
+```
+
+**This will print:** Hi, I'm Paul Python and I'm in grade 5
+
+The class defines how a student works, and Paul Python is one object made from that class.
+
+### Comparing Programming Languages
+Most programming languages use classes to organize objects. The setup can look a little different, but the idea is the same.
+
+**Scenario:**
+We’ll create a class named `Student` with a name and grade.
+
+**Python**
+```python
+class Student:
+    def __init__(self, name, grade):
+        self.name = name
+        self.grade = grade
+```
+
+**Java**
+```java
+public class Student {
+    String name;
+    int grade;
+
+    public Student(String name, int grade) {
+        this.name = name;
+        this.grade = grade;
+    }
+}
+```
+
+**C#**
+```c#
+public class Student {
+    public string name;
+    public int grade;
+
+    public Student(string name, int grade) {
+        this.name = name;
+        this.grade = grade;
+    }
+}
+```
+
+**What’s the Difference?**
+
+* Python uses self and has a special method called `__init__` to start.
+* Java and C# need to write the type of each variable (like `String` or `int`) and use `public` to share them.
+
+### Learn More
 
 # Next Steps
 
