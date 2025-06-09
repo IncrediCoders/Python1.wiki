@@ -51,70 +51,59 @@ This shows how Object-Oriented Programming helps group things together—Bubbles
 
 ### Comparing Programming Languages
 
-Different programming languages let you do the same things, but the way you write the code (syntax) can look a little different. 
+Most modern programming languages use Object-Oriented Programming. The way objects are made can look different, but the goal is the same: break your program into smaller parts that do specific jobs.
 
-Let’s compare how Python, Java, and C# all use Object-Oriented Programming to describe a simple situation.
-
-**Scenario:**
-Paul Python is a student. We want to tell the computer:
-“Paul Python is a student, and he goes to IncrediCoders Academy.”
-
-Let’s see how this looks in three languages:
+Imagine a game character who has a name and can jump. Let’s compare how different languages handle that object’s data and action:
 
 **Python**
 ```python
-class Student:
-    def go_to_school(self):
-        print("Paul Python goes to IncrediCoders Academy.")
+class Character:
+    def __init__(self, name):
+        self.name = name
 
-paul = Student()
-paul.go_to_school()
+    def jump(self):
+        print(self.name + " jumps!")
 ```
 **Java**
 
 ```java
-public class Student {
-    public void goToSchool() {
-        System.out.println("Paul Python goes to IncrediCoders Academy.");
+public class Character {
+    String name;
+
+    public Character(String name) {
+        this.name = name;
     }
 
-    public static void main(String[] args) {
-        Student paul = new Student();
-        paul.goToSchool();
+    public void jump() {
+        System.out.println(name + " jumps!");
     }
 }
+
 ```
 
 **C#**
 
 ```c#
-using System;
+public class Character {
+    public string name;
 
-class Student
-{
-    public void GoToSchool()
-    {
-        Console.WriteLine("Paul Python goes to IncrediCoders Academy.");
+    public Character(string name) {
+        this.name = name;
     }
 
-    static void Main()
-    {
-        Student paul = new Student();
-        paul.GoToSchool();
+    public void Jump() {
+        Console.WriteLine(name + " jumps!");
     }
 }
 ```
 
 **What's the difference?**
-* Even though all three languages do the same thing, they each have their own style for how the code is written.
 
-* Python is the simplest and easiest to read. It doesn’t use semicolons or curly braces, just indentation to show what belongs inside the class or function. It also uses the `plain print()` command to show messages.
+* All three languages use OOP to group information and actions into one object.
+* Python uses simpler words like `self` and doesn’t need to say the type (like `string`).
+* Java and C# require more structure, but they follow the same idea: keep related things together.
 
-* Java and C# are a bit more strict. They both use semicolons `;` at the end of each line and curly braces `{}` to group the code.
-
-So while the logic is the same: **"Paul Python is a student who goes to school."** The way we write it changes depending on the programming language.
-
-Just like saying the same sentence in English, Italian, or French, the meaning stays the same, but the way it’s written is a little different.
+Object-Oriented Programming is like organizing your code into a team of helpers. Each one knows what to do and handles their own job, just like your classmates at IncrediCoders Academy.
 
 ### Learn More
 TBD
