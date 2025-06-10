@@ -25,3 +25,6 @@ We landed on using three of these casings for the book:
 * **Pascal/Camel Casing**: We use the Pascal style of camel casing (with the first letter capped) for variables and lists.
 * **All-Caps Casing**: We use all-caps casing (also called _scream casing_) for environment variables, global variables, and ENUMS which are basically just variables that don't change (we want to keep the value throughout the program) or that are used across multiple functions, modules, and even files. For example, the variable _`SCREEN`_ is in all caps, because it is an environment variable, which means that it sets up the environment. The environment includes things like the background, window, or screen.
 
+## Advanced Coding
+
+These advanced techniques include docstrings (which we use a little in this book; these are like comments), sets (instead of lists), exception handling (which is especially useful for programs with data entry), advanced debugging (and the logging module), f-strings for organized string formatting, and list comprehensions (which we use a little).
