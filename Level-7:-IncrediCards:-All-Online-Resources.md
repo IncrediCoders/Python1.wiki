@@ -22,8 +22,7 @@ Here are all our Level 7 online resources:
     * **[Level 7: Classes](https://github.com/IncrediCoders/Python1/wiki/Level-7:-Classes)** 
     * **[Level 7: Dictionaries](https://github.com/IncrediCoders/Python1/wiki/Level-7:-Dictionaries)** 
     * **[Level 7: Sets](https://github.com/IncrediCoders/Python1/wiki/Level-7:-Sets)** 
-    * **[Level 7: Advanced Coding](https://github.com/IncrediCoders/Python1/wiki/Level-7:-Advanced-Coding)** 
-
+   
 * **[Level 7: Online Articles](https://github.com/CodaKids/Python1/wiki/Level-7:-Online-Articles)** - I provided a list of articles that will you learn more about our assignment's core concepts.
 
 * **[Level 7: Learning Quiz](https://github.com/CodaKids/Python1/wiki/Level-7:-Learning-Quiz)** - These questions are for a quiz you can take that will tell us what you've learned from today's assignment. You'll find the answers to the quiz in the Level 7 Solutions folder.
