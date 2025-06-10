@@ -20,11 +20,17 @@ Well then...
 
 Your rewards are:
 
-* Queen Cobra Designs
+* Cryptic Creeper Designs
 * Virobots Designs
 * Boss Battle Game Art
 * Level 6 Production Art
 * **Mega Mechs Award**: Here's the Digital Copy of your Mega Mechs Award
+
+<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_6/Level_6_Rewards/cryptic_creeper_concept_sheets_v1_01.jpg" alt="cryptic_creeper_concept_sheets_v1_01" width="950"/>
+
+<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_6/Level_6_Rewards/cryptic_creeper_concept_sheets_v1_02.jpg" alt="cryptic_creeper_concept_sheets_v1_02" width="950"/>
+
+<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_6/Level_6_Rewards/cryptic_creeper_concept_sheets_v1_03.jpg" alt="cryptic_creeper_concept_sheets_v1_03" width="950"/>
 
 <img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_6/Level_6_Rewards/Badge_06_MegaMechs_Award.png" alt="Badge_06_MegaMechs_Award" width="550"/>
 
