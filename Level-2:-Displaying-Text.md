@@ -10,32 +10,67 @@ In addition to this bonus article, you can find other bonus articles that teach 
 
 # Learn about Displaying Text
 
-### Why Displaying Text Matter
+One of the first things you'll do in coding is make your program show a message; this is called displaying text. It helps the user know what’s happening or lets you test if your code is working.
+
+### Why Displaying Text Matters
+
+Displaying text helps you communicate with the user. You can show greetings, instructions, scores, or even fun messages. It’s also helpful when fixing problems—text can tell you what the program is doing. If your program could talk, it would use text messages to speak.
 
 ### Python Example
 
-```python
+In Python, we use the `print()` command to show text on the screen.
 
+**Scenario:**
+Paul Python wants his program to say _“Welcome to IncrediCoders Academy!”_
+
+```python
+print("Welcome to IncrediCoders Academy!")
+```
+
+**This will show:**
+
+```python
+Welcome to IncrediCoders Academy!
+```
+You can also show the user’s name:
+
+```python
+name = "Paul Python"
+print("Hello, " + name + "!")
+```
+
+**This will show:**
+
+```python
+Hello, Paul Python!
 ```
 
 ### Comparing Programming Languages
 
+Most languages have their own way of displaying text. The idea is the same, but the commands look slightly different.
+
 **Python**
 ```python
-
+print("Hi there!")
 ```
 
 **Java**
 ```java
-
+System.out.println("Hi there!");
 ```
 
 **C#**
 ```C#
-
+Console.WriteLine("Hi there!");
 ```
 
 **What’s the Difference?**
+
+* Python is the simplest, just `print()`.
+* Java and C# need longer commands like `System.out.println()` and `Console.WriteLine()`, but they do the same thing.
+* All three display messages to help users understand what’s going on.
+
+Displaying text is a small step that makes your code feel more alive. Whether it’s saying hello or showing a score, it’s your way of talking to the world.
 
 ### Learn More
 
