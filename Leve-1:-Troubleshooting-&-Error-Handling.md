@@ -6,7 +6,7 @@ _**Grafika Turtle** added this page on March 14, 2025_
 
 Here is a bonus article that will tell you more about Troubleshooting & Error Handling!
 
-In addition to this bonus article, you can find other bonus articles that teach you the topics I covered in Level 1: [Syntax](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Syntax), [Object‐Oriented Programming](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Object%E2%80%90Oriented-Programming) and [Comments](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Comments).
+In addition to this bonus article, you can find other bonus articles that teach you the topics I covered in Level 1: [Syntax](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Syntax), [Object‐Oriented Programming](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Object%E2%80%90Oriented-Programming), [Methods](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Methods), [Turtle Graphics](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Turtle-Graphics), and [Comments](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Comments).
 
 # Learn About Troubleshooting & Error Handling
 
