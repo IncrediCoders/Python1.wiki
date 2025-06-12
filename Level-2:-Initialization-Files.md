@@ -37,8 +37,10 @@ my_robot = Robot("Bubbles")
 ```
 
 **Output:**
-```Booting up...
-Hi! My name is Bubbles```
+```
+Booting up...
+Hi! My name is Bubbles
+```
 
 ### Comparing Programming Languages
 
