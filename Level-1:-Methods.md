@@ -10,19 +10,87 @@ In addition to this bonus article, you can find other bonus articles that teach 
 
 # Learn About Methods
 
-TBD
+A method is like a mini-program inside an object. It’s a set of instructions that the object can run when asked. You can think of a method as something an object can do.
 
-### Why Methods Matters
+For example, if Paul Python is an object, a method could be `walk_to_school()` or `say_hello()`. Instead of writing the same code over and over, you just call the method whenever you want that action to happen.
 
-TBD
+### Why Methods Matter
+
+Methods make your code easier to read and reuse. Instead of writing long steps every time, you just give the object a command using its method. It’s like giving your character a button that says, _“Do this!”_
 
 ### Python Example
 
-TBD
+In Python, methods are like special functions that belong to an object. 
+
+**Scenario:**
+
+Paul Python builds a robot. The robot can wave and jump using methods.
+
+```python
+class Robot:
+    def wave(self):
+        print("Hello!")
+
+    def jump(self):
+        print("Jumping up!")
+
+# Create a robot object
+my_robot = Robot()
+
+# Use the robot's methods
+my_robot.wave()
+my_robot.jump()
+```
+
+Output:
+
+```python
+Hello!
+Jumping up!
+```
+
+Each method (`wave`, `jump`) is something the robot knows how to do. You can tell it to do those things any time.
 
 ### Comparing Programming Languages
 
-TBD
+Methods work similarly across most programming languages, but the way you write them (syntax) is a little different.
+
+**Scenario:**
+Let’s create a robot with a `say_hello()` method in Python, Java, and C#.
+
+**Python**
+
+```python
+class Robot:
+    def say_hello(self):
+        print("Hello!")
+```
+
+**Java**
+```java
+public class Robot {
+    public void sayHello() {
+        System.out.println("Hello!");
+    }
+}
+```
+
+**C#**
+```C#
+public class Robot {
+    public void SayHello() {
+        Console.WriteLine("Hello!");
+    }
+}
+```
+
+**What’s the Difference?**
+
+* All three use methods to tell an object what it can do.
+* Python is the simplest, just `def` and a print line.
+* Java and C# need extra pieces like `public` and type names (`void`), but they follow the same idea.
+
+Methods are like action buttons on your objects. Once you create them, your objects are ready to do cool stuff, just press the right button.
 
 ### Learn More
 
