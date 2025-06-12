@@ -6,7 +6,7 @@ _**Mrs. Scratcher** added this page on March 14, 2025_
 
 Hello class! I prepared this bonus article that will help explain **_Displaying Text_** in Python programming!
 
-In addition to this bonus article, you can find other bonus articles that teach you the topics I covered in Level 2: [Events](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Events), [Variables](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Variables), [Conditional Statements: If Then Else](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Conditional-Statements:-If-Then-Else), [Displaying Text](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Displaying-Text), and [While Loops](https://github.com/IncrediCoders/Python1/wiki/Level-3:-While-Loops).
+In addition to this bonus article, you can find other bonus articles that teach you the topics I covered in Level 2: [Events](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Events), [Variables](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Variables), [Conditional Statements: If Then Else](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Conditional-Statements:-If-Then-Else), [Initialization Files](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Initialization-Files), and [While Loops](https://github.com/IncrediCoders/Python1/wiki/Level-3:-While-Loops).
 
 # Learn about Displaying Text
 
