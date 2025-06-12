@@ -12,7 +12,7 @@ In addition to this bonus article, you can find other bonus articles that teach 
 
 TBD
 
-### Why Syntax Matters
+### Why Turtle Graphics Matters
 
 TBD
 
