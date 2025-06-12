@@ -6,7 +6,7 @@ _**Mrs. Scratcher** added this page on March 14, 2025_
 
 Hello class! I prepared this bonus article that will help explain **_Conditional Statements: If Then Else_** in Python programming!
 
-In addition to this bonus article, you can find other bonus articles that teach you the topics I covered in Level 2: [Events](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Events), [Variables & Lists](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Variables-&-Lists), [Initialization Files](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Initialization-Files), [Displaying Text](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Displaying-Text), and [While Loops](https://github.com/IncrediCoders/Python1/wiki/Level-3:-While-Loops).
+In addition to this bonus article, you can find other bonus articles that teach you the topics I covered in Level 2: [Events](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Events), [Variables](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Variables-&-Lists), [Initialization Files](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Initialization-Files), [Displaying Text](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Displaying-Text), and [While Loops](https://github.com/IncrediCoders/Python1/wiki/Level-3:-While-Loops).
 
 # Learn about Conditional Statements: If Then Else
 
