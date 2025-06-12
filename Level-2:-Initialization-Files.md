@@ -42,24 +42,47 @@ Booting up...
 Hi! My name is Bubbles
 ```
 
+The `__init__` method runs automatically when the object is created. It’s like the robot’s checklist before doing anything else.
+
 ### Comparing Programming Languages
+
+Most programming languages have ways to initialize things when the program or object starts. The details look different, but the purpose is the same: get everything ready.
 
 **Python**
 ```python
-
+class Character:
+    def __init__(self, name):
+        self.name = name
 ```
 
 **Java**
 ```java
+public class Character {
+    String name;
 
+    public Character(String name) {
+        this.name = name;
+    }
+}
 ```
 
 **C#**
 ```C#
+public class Character {
+    public string name;
 
+    public Character(string name) {
+        this.name = name;
+    }
+}
 ```
 
 **What’s the Difference?**
+
+* In Python, `__init__` is a special method that sets up the object.
+* In Java and C#, this is done using a constructor with the same name as the class.
+
+Initialization files help your program get started the right way, just like your own morning routine before a big day at IncrediCoders Academy.
 
 ### Learn More
 
