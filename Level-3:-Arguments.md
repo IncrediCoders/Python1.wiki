@@ -6,9 +6,9 @@ _**Annie Conda** added this page on March 15, 2025_
 
 Here is a bonus article that will tell you more about While Loops!
 
-In addition to this bonus article, you can find other bonus articles that teach you the topics I covered in Level 3: [Lists](https://github.com/IncrediCoders/Python1/wiki/Level-3:-Lists), [Arguments](https://github.com/IncrediCoders/Python1/wiki/Level-3:-Arguments), and [File Handling](https://github.com/IncrediCoders/Python1/wiki/Level-3:-File-Handling).
+In addition to this bonus article, you can find other bonus articles that teach you the topics I covered in Level 3: [Lists](https://github.com/IncrediCoders/Python1/wiki/Level-3:-Lists), [While Loops](https://github.com/IncrediCoders/Python1/wiki/Level-3:-While-Loops), and [File Handling](https://github.com/IncrediCoders/Python1/wiki/Level-3:-File-Handling).
 
-# Learn About While Loops
+# Learn About Arguments
 
 A while loop lets your code repeat something over and over, as long as a certain condition is true. It's great when you don't know exactly how many times something should happen. You just know it should keep going until something changes.
 
@@ -16,7 +16,7 @@ In real life, you might say:
 “While I still have homework, I’ll keep working.”
 That means you’ll repeat your work until you’re done!
 
-### Why While Loops Matter
+### Why Arguments Matter
 
 While loops are perfect for repeating tasks when you’re waiting for a condition to change. They're often used in games, animations, or whenever you want your code to keep checking something.
 
