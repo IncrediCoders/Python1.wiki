@@ -6,7 +6,7 @@ _**Annie Conda** added this page on March 15, 2025_
 
 Here is a bonus article that will tell you more about While Loops!
 
-In addition to this bonus article, you can find other bonus articles that teach you the topics I covered in Level 3: [Lists], [Arguments](https://github.com/IncrediCoders/Python1/wiki/Level-3:-Arguments),(https://github.com/IncrediCoders/Python1/wiki/Level-3:-Lists) and [File Handling](https://github.com/IncrediCoders/Python1/wiki/Level-3:-File-Handling).
+In addition to this bonus article, you can find other bonus articles that teach you the topics I covered in Level 3: [Lists](https://github.com/IncrediCoders/Python1/wiki/Level-3:-Lists), [Arguments](https://github.com/IncrediCoders/Python1/wiki/Level-3:-Arguments), and [File Handling](https://github.com/IncrediCoders/Python1/wiki/Level-3:-File-Handling).
 
 # Learn About While Loops
 
