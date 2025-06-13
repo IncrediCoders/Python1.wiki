@@ -10,39 +10,77 @@ In addition to this bonus article, you can find other bonus articles that teach 
 
 # Learn About Arguments
 
+An argument is the information you give to a function or method so it knows exactly what to do. It's like giving instructions with details.
+
+If Mrs. Scratcher tells Paul Python, “Bring me a pencil,” the pencil is the argument. It tells him what to bring. Without it, he wouldn’t know what to do.
 
 ### Why Arguments Matter
 
+Arguments help you reuse the same function or method in different ways. Instead of writing the same code over and over, you can just pass different arguments to make things happen.
 
 ### Python Example
 
+In Python, you pass arguments inside the parentheses when calling a function.
+
+**Scenario:**
+
+Paul Python writes a function to greet someone by name.
 
 ```python
+def greet(name):
+    print("Hello, " + name + "!")
 
+greet("Annie Conda")
+greet("Grafika Turtle")
 ```
 
+This will print:
+```
+Hello, Annie Conda!
+Hello, Grafika Turtle!
+```
+
+In this example:
+
+* `name` is the argument.
+* You can reuse the same function and just give it a different name each time.
+
 ### Comparing Programming Languages
+
+All programming languages use arguments to pass information into functions or methods, though the syntax can look different.
 
 **Python**
 
 ```python
-
+def greet(name):
+    print("Hello, " + name + "!")
 ```
 
 **Java**
 ```java
-
+public void greet(String name) {
+    System.out.println("Hello, " + name + "!");
+}
 ```
 
 **C#**
 ```c#
-
+public void Greet(string name) {
+    Console.WriteLine("Hello, " + name + "!");
+}
 ```
 
 **What’s the Difference?**
 
+* In all three, the argument (`name`) is passed to the function to customize the greeting.
+* Python is the most beginner-friendly with less code.
+* Java and C# need extra keywords like `public`, `void`, and the data type (`String` or `string`), but they work the same way.
+
+Arguments are how we give our code the right information. Just like asking a friend to bring a pencil, snack, or backpack. You need to say what you want. Arguments let you do that in code.
+
 ### Learn More
 
+TBD
 
 # Next Steps
 
