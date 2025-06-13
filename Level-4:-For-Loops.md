@@ -5,7 +5,7 @@ _**SideWinder** added this page on June 6, 2025_
 
 Hi Paul, and I guess whoever else is reading this! I wrote you this bonus article about **_For Loops_**, because I'm like the best friend ever!
 
-In addition to this bonus article, you can find another bonus article on topics I showed you in Level 4: [Elif](https://github.com/IncrediCoders/Python1/wiki/Level-4:-Elif)
+In addition to this bonus article, you can find another bonus article on topics I showed you in Level 4: [Elif](https://github.com/IncrediCoders/Python1/wiki/Level-4:-Elif) and [States](https://github.com/IncrediCoders/Python1/wiki/Level-4:-States)
 
 # Learn about For Loops
 
