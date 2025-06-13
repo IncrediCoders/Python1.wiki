@@ -9,34 +9,80 @@ In addition to this bonus article, you can find another bonus article on topics 
 
 # Learn about For States
 
-### Why States Matters
+In coding, a state describes what something is like right now, its current condition. A state can be whether something is on or off, moving or still, or open or closed.
+
+Think of Paul Python at IncrediCoders Academy. Is he sitting in class? Walking to lunch? Playing in the playground? Each one is a different state.
+
+### Why States Matter
+
+States help your program make decisions and react to changes. For example, a game character might only jump if the “jumping” state is false, or a door might only open if the state is locked = false. Knowing the state of something lets your code decide what should happen next.
+
 
 ### Python Example
 
+In Python, we usually keep track of state using variables that store the current condition.
 
 **Scenario:**
 
+Paul Python has a door in his classroom. It should only open if it's unlocked.
+
 ```python
+door_locked = False
+
+if door_locked == False:
+    print("The door opens.")
+else:
+    print("The door is locked.")
 ```
+
+**Output:**
+
+```
+The door opens.
+```
+
+Here, `door_locked` is the state. It tells us whether the door should open or stay closed.
+
 
 ### Comparing Programming Languages
 
+Most programming languages use variables to keep track of state, then check that state with if statements.
+
+For example, checking if a light is on or off.
 
 **Python**
 ```python
+light_on = True
 
+if light_on:
+    print("The light is shining.")
 ```
 
 **Java**
 ```java
+boolean lightOn = true;
 
+if (lightOn) {
+    System.out.println("The light is shining.");
+}
 ```
 
 **C#**
 ```c#
+bool lightOn = true;
+
+if (lightOn) {
+    Console.WriteLine("The light is shining.");
+}
 ```
 
 **What’s the Difference?**
+* All three use a true/false variable to store the state (`light_on`, `lightOn`, or `lightOn`).
+* The if statement checks that state and responds.
+* Python uses `True` and `False` and is the easiest to read.
+* Java and C# are a little longer, but they do the same thing.
+
+States are how your program remembers what’s going on. Just like Paul Python knows if he’s in class or at recess, your code needs to know the state so it can act the right way.
 
 ### Learn More
 TBD
