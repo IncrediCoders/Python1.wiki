@@ -15,9 +15,11 @@ If you're a Windows user, we have the EXE files ready for you to download and ru
 
 **If you're using Mac or Linux**, you can run the games from Replit (or if you're a Windows user who wants to use Replit instead of Visual Studio Code or don't want to download the EXE files).
 
-In Replit, you'll need to open the IncrediCoders Solutions app. See (The Final Code)[https://github.com/IncrediCoders/Python1/wiki/Set-up-the-Replit-online-editor#the-final-code] below. In the IncrediCoders Solutions app, navigate to the folder for the level you would like to run, and find the file ending with "**_Solution.py**" (for example, **ClassroomQuiz_Solution.py** for Level 3). This is the file that you're going to open in the Replit Shell.
+In Replit, you'll need to open the IncrediCoders Solutions app. See [The Final Code](https://github.com/IncrediCoders/Python1/wiki/Set-up-the-Replit-online-editor#the-final-code) below. In the IncrediCoders Solutions app, navigate to the folder for the level you would like to run, and find the file ending with "**_Solution.py**" (for example, **ClassroomQuiz_Solution.py** for Level 3). This is the file that you're going to open in the Replit Shell.
 
 [Image of the folders and the solution file highlighted or pointed to with an arrow.]
+
+[To change these instructions below to how you currently access the Shell: Add > Search for Shell > And then navigate to the folder/file.]
 
 Click the **Shell** tab on the top of the screen, and then navigate to the folder that your solution file is in. To navigate to the folder of the level, type "cd (Level#)" without the parentheses. (For example, type **`cd Level3`** in the Shell.) The commands are case sensitive, so "_`cd`_" is lowercase "_`Level3`_" is uppercase with no space in "_`Level3`_". We're running level 3 in this example.
 
