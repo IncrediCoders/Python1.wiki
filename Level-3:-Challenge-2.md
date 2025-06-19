@@ -196,7 +196,7 @@ On Line 66, you're going to assign the _`my_font.render()`_ function to the _`an
 * In the parentheses, you're going to pass in three arguments. _**Type them in**_:
    * _`ANSWER_CHOICeS[1]`_ - This grabs the second answer from the list of answers in your text file. It's not the correct answer, because if it was, then it would have been displayed as the correct answer back in the _`if`_ block that starts on line 54.
    * _`True`_ - This argument means that it's ready to render. It's always used in this function.
-   * (255,0,0) - This is your new red color. It's the same argument that's used in Line 47, which also turns the text red.
+   * _`(255,0,0)`_ - This is your new red color. It's the same argument that's used in Line 47, which also turns the text red.
 
 Make sure you use commas between the arguments and end Line 66 with an end parenthesis. Here's what Line 66 should look like: _`answer_2_text = my_font.render(ANSWER_CHOICES[1], True, (255,0,0))`_
 
