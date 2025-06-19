@@ -15,7 +15,7 @@ If you're a Windows user, we have the EXE files ready for you to download and ru
 
 **If you're using Mac or Linux**, you can run the games from Replit (or if you're a Windows user who wants to use Replit instead of Visual Studio Code or don't want to download the EXE files).
 
-In Replit, navigate to the level you would like to run, and find the file ending with "**_Solution.py**" (for example, **ClassroomQuiz_Solution.py** for Level 3).
+In Replit, you'll need to open the IncrediCoders-Solutions app. See (TBD)[]. In the IncrediCoders-Solutions app, navigate to the level you would like to run, and find the file ending with "**_Solution.py**" (for example, **ClassroomQuiz_Solution.py** for Level 3).
 
 [Image of the folders and the solution file highlighted or pointed to with an arrow.]
 
