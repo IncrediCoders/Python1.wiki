@@ -2,6 +2,31 @@
 
 _**Queen Cobra** added this page on June 6, 2025_
 
+Here is a bonus article that will tell you more about Hit Box!
+
+In addition to this bonus article, you can find other bonus articles that teach you the topics I covered in Level 6: [Collision](https://github.com/IncrediCoders/Python1/wiki/Level-6:-Collision).
+
+# Learn About Hit Box
+
+A hit box is the invisible shape around an object that helps your program know where it can be touched or bumped into. It's often a rectangle, square, or circle that wraps around a character, item, or obstacle.
+
+### Why Hit Box Matters
+
+Without a hit box, your game wouldn’t know exactly when or where two things collide. Hit boxes make collision detection more accurate and fair, especially in games where timing and movement matter.
+
+### Python Example
+
+TBD
+
+### Comparing Programming Languages
+
+TBD
+
+### Learn More
+
+TBD
+
+
 # Next Steps
 
 Next, you can take on the two extra challenges to chase the Creeper and learn more! When you're done, you can move on to Level 7, IncrediCards!
