@@ -15,6 +15,18 @@ When a collision happens, your program can respond: play a sound, show a message
 ### Why Collision Matters
 Collision makes your code interactive and smart. Without it, nothing would react. Your game would just be a bunch of objects floating around
 
+### Python Example
+
+TBD
+
+### Comparing Programming Languages
+
+TBD
+
+### Learn More
+
+TBD
+
 # Next Steps
 
 Next, you can take on the two extra challenges to chase the Creeper and learn more! When you're done, you can move on to Level 7, IncrediCards!
