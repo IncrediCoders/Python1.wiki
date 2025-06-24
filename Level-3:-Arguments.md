@@ -14,6 +14,20 @@ An argument is the information you give to a function or method so it knows exac
 
 If Mrs. Scratcher tells Paul Python, “Bring me a pencil,” the pencil is the argument. It tells him what to bring. Without it, he wouldn’t know what to do.
 
+### Arguments vs. Parameters
+These two words are very similar, but they have different roles:
+
+* A parameter is the placeholder inside the function definition. It's like a blank space that’s waiting to be filled.
+* An argument is the actual value you send into the function when you use it.
+
+Think of it like writing a birthday card:
+
+The card has a line that says:
+
+"Happy Birthday, _**[name]**_!" That’s the parameter `(name)`.
+
+When Paul Python gives the card to Grafika Turtle and fills in “Happy Birthday, _**Grafika Turtle**_,” that’s the argument.
+
 ### Why Arguments Matter
 
 Arguments help you reuse the same function or method in different ways. Instead of writing the same code over and over, you can just pass different arguments to make things happen.
