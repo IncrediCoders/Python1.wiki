@@ -3,9 +3,77 @@
 
 _**Intelli-Scents** added this page on March 14, 2025_
 
-Here is a bonus article that will tell you more about Functions!
+Here is a bonus article that will tell you more about Functions.
 
-In addition to this bonus article, you can find other bonus articles that teach you the topics I covered in Level 5:
+# Learn About Functions
+
+A function is a reusable piece of code that does something specific. You can give it a name and then use it anytime you need that action again like pressing a button.
+
+Instead of writing the same steps over and over, you just call the function. It helps you keep your code organized, clean, and easy to read.
+
+### Why Functions Matter
+
+Functions save time. Once you write a function, you can use it as many times as you want—just by calling its name. This is super helpful when your program starts getting bigger.
+
+### Python Example
+In Python, we create a function using the word `def`, followed by the function name and parentheses.
+
+**Scenario:**
+Paul Python wants to greet his classmates every morning.
+
+```python
+def say_hello():
+    print("Good morning, class!")
+
+# Call the function
+say_hello()
+say_hello()
+```
+This will print:
+
+```python
+Good morning, class!
+Good morning, class!
+```
+
+* `say_hello` is the function.
+* Every time we call it, it prints the message.
+* No need to retype the same thing again and again!
+
+### Comparing Programming Languages
+Most programming languages have functions, though they might use different keywords or structure.
+
+**Python**
+```python
+def welcome():
+    print("Welcome!")
+```
+
+**Java**
+```java
+public void welcome() {
+    System.out.println("Welcome!");
+}
+```
+
+**C#**
+```c#
+public void Welcome() {
+    Console.WriteLine("Welcome!");
+}
+```
+
+**What’s the Difference?**
+
+* Python is the simplest; just use `def` and start writing.
+* Java and C# require more setup (`public`, `void`, etc.) but do the same thing.
+* In all languages, a function is like a named action you can run again and again.
+
+Functions are like magical tools in your program. Once you build them, they’re ready to go whenever you need them.
+
+### Learn More
+
+TBD
 
 # Next Steps
 
