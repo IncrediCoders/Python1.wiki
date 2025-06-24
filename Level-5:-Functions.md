@@ -3,6 +3,10 @@
 
 _**Intelli-Scents** added this page on March 14, 2025_
 
+Here is a bonus article that will tell you more about Functions!
+
+In addition to this bonus article, you can find other bonus articles that teach you the topics I covered in Level 5:
+
 # Next Steps
 
 Next, you can take on the two extra challenges to chase the Creeper and learn more! When you're done, you can move on to Level 6, the Boss Battle!
