@@ -200,13 +200,32 @@ On Line 66, you're going to assign the _`my_font.render()`_ function to the _`an
 
 Make sure you use commas between the arguments and end Line 66 with an end parenthesis. Here's what Line 66 should look like: _`answer_2_text = my_font.render(ANSWER_CHOICES[1], True, (255,0,0))`_
 
+Next is Line 67! _**Copy (or paste) the code in from Line 58**_. Make sure the line is indented at the same level as Lines 64-66. The screen.blit() function creates the image for the text and the rectangle to be displayed, but they aren't visible on the screen yet.
+
+Next in Line 68! _**Copy (or paste) the code in from Line 59**_. Make sure the line is indented at the same level as Lines 64-67. This code will update the screen and change the color of the text from blue to red. 
+
+[Line 69 - To be deleted: pygame.event.get(). All the line numbers will need to be updated.]
+
+On Line 70, the final step for this code block is to write out the code for a timer that lets the player see that the color of the text changed to red. The timer lasts for one second. _**Copy (or paste) the code in from Line 61**_. Make sure the line is indented at the same level as Lines 64-69. 
+
+Line 71 is already written for you. The _`display_codala()`_ function displays the image of Mrs. Codala, letting the reader know that the answer wasn't correct, as well as the text that displays on the screen, "_That is incorrect_."
+
+Lines 72-73 set up the next _`if`_ block, to check if the player clicks the third answer and it is the correct answer.
+
+Line 74 let's you know that you'll need to write Lines 76-80, to change the answer text from blue to green. This line contains the comment, _`#TODO: Add the interactive effect`_.
+
+Likewise, Line 75 has the comment, _`# Change the color from blue to green`_. It's valuable to include comments like this in your code so that anyone reading your code will understand what the _`if`_ block is doing.
+
+Line 76 is very similar to Line 57. _**Copy the code from Line 57**_, but _**change the variable at the beginning**_ from _`answer_2_text`_ to _`answer_3_text`_ instead. The difference is because we're changing the color on the third answer instead of the second answer (like Line 57 does). The _`answer`_ argument in the function passes the line of text (into our _`answer_3_text`_ variable) that's the answer to the question from our text file. The _`(0,128,0)`_ function is what changes the color from blue to green.
+
+[Line 79 - To be deleted: pygame.event.get(). All the line numbers will need to be updated.]
+
+[Line 88 - To be deleted: pygame.event.get(). All the line numbers will need to be updated.]
+
 ======= I'm here
 
-On Line 68, next you want to update the pygame program like you did on Line 49.
 
-On Line 69, the next step that you want to write out is getting the information from the pygame file like on Line 50.
 
-On Line 70, the final step is you want to write out the code for a timer in case the player does not continue with the game like on Line 51.
 
 On Line 69, _`display_codala(incorrect_b, "incorrect_text")`_, this will display Codala's speech bubble saying that the answer was incorrect.
 On Line 70, _`if answer_3_rect.collidepoint(mouse_position): #If the player clicks the 3rd answer`_
