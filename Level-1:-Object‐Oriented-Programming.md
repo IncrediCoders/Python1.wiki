@@ -20,7 +20,7 @@ OOP makes big programs easier to build and understand. Each object is responsibl
 
 For example, you’re one student (an object), and so is Paul Python. You each have your own backpack, class schedule, and favorite snack. You’re both students, but you’re still different from each other. That’s how objects work—same kind of thing, but each one is unique.
 
-## Principles of Organizing Code
+### Principles of Organizing Code
 
 OOP uses four core principles to organize code as consistently and efficiently as possible:
 
