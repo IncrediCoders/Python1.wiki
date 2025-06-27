@@ -11,9 +11,16 @@ A function is a reusable piece of code that does something specific. You can giv
 
 Instead of writing the same steps over and over, you just call the function. It helps you keep your code organized, clean, and easy to read.
 
+### Functions vs Arguments
+
+* A function is a set of instructions with a name. It tells the computer: “Here’s what to do when this is called.”
+* An argument is the information you give to a function. It tells the function: “Here’s what to use when you do it.”
+
+We have previously discussed what an Argument is at level 3. You can review it here: [Level 3: Arguments](https://github.com/IncrediCoders/Python1/wiki/Level-3:-Arguments)
+
 ### Why Functions Matter
 
-Functions save time. Once you write a function, you can use it as many times as you want—just by calling its name. This is super helpful when your program starts getting bigger.
+Functions save time. Once you write a function, you can use it as many times as you want just by calling its name. This is super helpful when your program starts getting bigger.
 
 ### Python Example
 In Python, we create a function using the word `def`, followed by the function name and parentheses.
