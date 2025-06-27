@@ -20,6 +20,18 @@ OOP makes big programs easier to build and understand. Each object is responsibl
 
 For example, you’re one student (an object), and so is Paul Python. You each have your own backpack, class schedule, and favorite snack. You’re both students, but you’re still different from each other. That’s how objects work—same kind of thing, but each one is unique.
 
+## Methods of Organizing Code
+
+OOP uses a framework of methods to organize code as consistently and efficiently as possible. It includes four methods:
+
+* **Encapsulation** – Keep code parts together and hide the details.
+
+* **Abstraction** – Show only what's needed and hide the rest.
+
+* **Inheritance** – Use features from one class in another.
+
+* **Polymorphism** – Same action can work in different ways.
+
 ### Python Example
 
 You can think of an object as something in your program that has a name and can do things. Let’s create an object that represents a pet and let it say hello.
