@@ -20,9 +20,9 @@ OOP makes big programs easier to build and understand. Each object is responsibl
 
 For example, you’re one student (an object), and so is Paul Python. You each have your own backpack, class schedule, and favorite snack. You’re both students, but you’re still different from each other. That’s how objects work—same kind of thing, but each one is unique.
 
-## Methods of Organizing Code
+## Principles of Organizing Code
 
-OOP uses a framework of methods to organize code as consistently and efficiently as possible. It includes four methods:
+OOP uses four core principles to organize code as consistently and efficiently as possible:
 
 * **Encapsulation** – Keep code parts together and hide the details.
 
