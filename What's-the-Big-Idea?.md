@@ -82,23 +82,23 @@ Also, if you learn technology, you might end up working together with other smar
 
 # But What about AI?
 
-Isn't AI going to take over these jobs? (So, is attempting to get a job even worth it?) And why did we wait to put this section near the bottom??? :)
-
-Well, the reason that this section is last(ish) is because it affects all the topics above it.
+Isn't AI going to take over these jobs? (So, is attempting to get a job even worth it?) 
 
 **The Bumps of AI**: AI is currently bumpy! And it's going to continue to be bumpy! What does that mean? Publishers are currently moving away from publishing content that's more oriented toward information (because readers can ask AI for conceptual information now). And so they're focusing more on technical how-to and experience-oriented content. (This is one way that it's affecting us, as authors/writers.) Another way that AI is bumpy, is that we're seeing upper management tell developers to just use AI to build the apps, and then they can just check in and facilitate the AI doing the development. (And they justify hiring less developers because of this.) The development managers and engineers have to explain to the management that AI currently doesn't really work that way. AI just helps developers, like Copilot in Word or Copilot in Bing search or Gemini in Google Search. It might help provide you with a basic template, and it helps give you ideas. It doesn't really do your job for you (yet). However, it can still be embraced to make those developers more productive, so that they can get more bugs fixed and focus on the big features! So, some bumpiness is the pushback and conversations that are required between executives and developers. 
 
 Here's one way you might think of it... **You can be on one of two sides of AI when working with technology**... **It can be your job, or it can replace your job** (or future job). Obviously, you'll want the first one. You can build job "security" by being one of the people who is helping integrate AI into a business.
 
+**AI is good**, but it can only really build on things that already exist. AI can combine things in new ways like “creating” music or art, but it can’t really create something truly novel (we train the models with human knowledge). You can innovate where AI can’t!
+
 **So, we recommend that you embrace AI!** Use it as a student, developer, technologist, and maybe even as an artist. That's the first step. If you're a developer, use the Microsoft/GitHub Copilot, OpenAI, and other developer AI features! When doing project management, social media, content writing, or most anything, use OpenAI ChatGPT, Microsoft Copilot, Google Gemini, or any of the others! Be sure to use it ethically and don't cheat, but you should still make use of AI.
 
 Once you're comfortable with it, you can see how to take AI to the next level! See if you can get into prompt engineering. See if you can build AI features for your app or site. (Microsoft Copilot Studio makes it easy(ish) to create an Agent to host on your website, and their AI Builder is a low/no code way to build some AI tasks, like document retrieval and comparison.) Maybe as a Business Administrator you can play with building a tool that uses Microsoft AI Builder and Power Automate to make your job easier (and focus on higher-impact tasks). Even as a student, you can see how AI can impact your work or your faculty's and administration's work! Maybe you graduate with a degree and leave behind an AI-impact (with a lasting legacy) at your school!
 
-It's true that the Gold Rush of Technology is now leaning more towards the Gold Rush of AI. However, AI is built on all these lessons in programming and technology development. So, this is how you get started.
+It's true that the Gold Rush of Technology is now leaning more towards the Gold Rush of AI. However, AI is built on all these lessons in programming and technology development. So, this is how you get started!
 
 The more you leverage AI to impact your business/job and the more you are a necessary part of the future of AI, **then AI is more likely to have a positive impact on your future than a negative one**!
 
-**But isn't AI going to lead us to Terminator, the Matrix, or Battlestar Galactica** (where the robots take over)? It might, but the more skeptical and wise people (like you) who are working on it, the better chance humanity has to survive the future robot wars! 
+**But isn't AI going to lead us to Terminator, the Matrix, or Battlestar Galactica** (where the robots take over)? It might, but the more skeptical and wise people (like you) who are working on AI, the better chance humanity has to survive the future robot wars! 
 
 And... **Can you guess what the #1 programming language to learn is for AI?** Yes, you've got it. [It's Python](https://www.geeksforgeeks.org/top-programming-languages-for-artificial-intelligence/). That was intentional on our part (and obviously Python's part). It's the book you've got right now. So, give it a shot, and see what you can do! 
 
