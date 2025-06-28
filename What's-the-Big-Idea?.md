@@ -66,13 +66,17 @@ Also, keep in mind that the technology industry is constantly changing (it's ver
 
 # But What If I Don't Want to Work in Technology?
 
-Well, it would still be valuable to learn computer science (and Python, via our book). Because chances are your ideal job might exist for a technology company. For example, **Marketing Managers**, **Finance Managers/Analysts/Accountants**, **Business Managers**, **HR Managers**, **Corporate Lawyers**, and even **Business Administrators/Secretaries** can make over three times more (plus the added benefits), working for a Big Technology Company. (I've even seen custodial businesses seek out contracts with big tech companies because they pay better.) By taking computer science classes and learning technologies, you set yourself to get internships doing a non-technical discipline at the technology companies, doing startups or class assignments for technology-related projects, and you basically build out your experience and knowledge in your discipline of choice, but for the technology industry!
+**You could be Nordstrom!** You see, the Gold Rush sent a lot of miners out west, to California, Alaska (very northwest), and even Washington state (that's where I live). Because the miners had money, other people set up shops around the mining business to sell to their products to the mining industry. And one of those stores, was a shoe store named Nordstrom! What does that have to do with you?
+
+Similar to how a shoe shop succeeded around the Gold Rush of the early 1900s, it would still be valuable for people to learn computer science (and Python, via our book). Because chances are your ideal job might exist for a technology company. For example, **Marketing Managers**, **Finance Managers/Analysts/Accountants**, **Business Managers**, **HR Managers**, **Corporate Lawyers**, and even **Business Administrators/Secretaries** can make over three times more (plus the added benefits), working for a Big Technology Company! (I've even seen custodial businesses seek out contracts with big tech companies because they pay better.) By taking computer science classes and learning technologies, you set yourself to get internships doing a non-technical discipline at the technology companies, doing startups or class assignments for technology-related projects, and you basically build out your experience and knowledge in your discipline of choice, but for the technology industry!
+
+In other words, just like Nordstrom had a great business in connecting to the success of the Gold Rush, you also can find success in other business roles, working for the current Gold Rush, big technology companies.
 
 Of these "non-tech" jobs, Marketing has a LOT of opportunity! Big Tech needs marketers to sell the technology, so if you can specialize in technology as a marketing manager, then you'll find a lot of opportunities to grow your salary up to a similar level as what developers are making (plus the opportunities to impact the world)!
 
-But what if you want to be a sous chef, veterinarian, auto mechanic, plumber, dentist, or stay at home to raise a family? True, a technology education can't help you there. But having a technical background is a great safety net, in case you want to join the Technology industry later on. You never know what life's going to throw your way!
+But what if you want to be a sous chef, veterinarian, auto mechanic, plumber, dentist, or stay at home to raise a family? True, a technology education most likely can't help you there (although vets and dentists purposefully open shop near big tech companies). But having a technical background is a great safety net, in case you want to join the Technology industry later on. You never know what life's going to throw your way!
 
-Also, if you learn technology, you might end up working together with other smart people to build an app, service, or device that will help change your industry!
+Also, if you learn technology, you might end up working together with other smart people to build an app, service, or device that will help change your industry and save lives!
 
 # But What about AI?
 
