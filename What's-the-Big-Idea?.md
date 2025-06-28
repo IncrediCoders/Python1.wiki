@@ -106,7 +106,3 @@ Before we go, we want to make it clear that we have provided details about caree
 
 We hope you took all that to heart, and you're ready to learn (or to continue learning)! Let's get back to the book! And you should probably also check  out the rest of our resources, at [IncrediCoders: Python Adventures - All Online Resources](https://github.com/CodaKids/Python1/wiki).
 
-[TBD]
-* Education Resources
-* Coda Kids Academy
-* Career Strategy & Development 
