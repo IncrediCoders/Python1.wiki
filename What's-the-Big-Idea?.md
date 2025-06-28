@@ -96,6 +96,8 @@ It's true that the Gold Rush of Technology is now leaning more towards the Gold 
 
 The more you leverage AI to impact your business/job and the more you are a necessary part of the future of AI, **then AI is more likely to have a positive impact on your future than a negative one**!
 
+**But isn't AI going to lead us to Terminator, the Matrix, or Battlestar Galactica** (where the robots take over)? It might, but the more skeptical and wise people (like you) who are working on it, the better chance humanity has to survive the future robot wars! 
+
 And... **Can you guess what the #1 programming language to learn is for AI?** Yes, you've got it. [It's Python](https://www.geeksforgeeks.org/top-programming-languages-for-artificial-intelligence/). That was intentional on our part (and obviously Python's part). It's the book you've got right now. So, give it a shot, and see what you can do! 
 
 # Next Steps
