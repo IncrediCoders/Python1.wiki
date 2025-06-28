@@ -8,7 +8,7 @@ As you might know, even when the "Gold Rush" is on technology, technology does n
 * **Enterprise**: What started as "software" and software for developers, the Enterprise market (software for corporations) rose to the forefront in the 90s and beyond!
 * **Web**: The Dot-Com Boost (and Bubble and Burst) started strong in the late 90s as it became clear that we could run entire businesses, stores, and services online!
 * **Cloud**: In the mid-2000s, the big tech companies (starting with AWS/Amazon, Microsoft, and Google) figured out that they could host all the data that runs our businesses and sell that as a service (a host of services that also build the solutions those companies need).
-* **AI**: AI shot up to a new focal point with generative AI when Chat GPT launched in 2022. Now AI is a focus of pretty much every technology business. We continue this topic of AI later on this page.
+* **AI**: AI shot up to a new focal point with generative AI when Chat GPT launched in 2022. Now AI is a focus of pretty much every technology business. We continue this topic of AI later on this page. See [But What About AI?](https://github.com/IncrediCoders/Python1/wiki/What's-the-Big-Idea%3F#but-what-about-ai)
 
 **Second, you can change the world!** If you learn how to code and how to lead other coders, you could create apps and technologies that prevent starvation and help people succeed who might be underprivileged in some way. Skip ahead to [Change the World](https://github.com/IncrediCoders/Python1/wiki/What's-the-Big-Idea%3F#change-the-world).
 
