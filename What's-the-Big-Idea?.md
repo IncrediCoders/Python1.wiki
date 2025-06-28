@@ -40,7 +40,7 @@ I've known multiple people who made money in the technology industry and then ta
 
 Here are the roles that benefit the most from the Technology Gold Rush...
 
-1. **Developers** - These are computer programmers. You write code. You should learn Python (of course), but you should also learn Java and C#. Beyond that, you can pick up some other languages as well. You should also learn several IDEs (the apps you code in, like Visual Studio Code and Replit). The more you know, the more opportunities you'll have.
+1. **Developers** - These are computer programmers. You write code. You should learn Python (of course), but you should also learn Java and C#. Beyond that, you can pick up some other languages as well. You should also learn several IDEs (integrated development environments... the apps you code in, like Visual Studio Code and Replit). The more you know, the more opportunities you'll have.
 
 2. **Program Managers** - You could get a CS degree (or even a Business Degree, although you might have to fight harder for the first job) and then not code for your job! You put together the plan and schedule, lead people to get things done, and you do everything in your power to make the technology great (and ship it). You can learn coding, only to get the job and never code again! But, it's still valuable. What you learned shapes who you are, your decisions, and your understanding of what your teammates are doing. This role is also called Technical Product Managers.
 
