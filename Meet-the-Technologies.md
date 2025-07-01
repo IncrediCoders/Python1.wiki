@@ -23,10 +23,6 @@ I believe the Python community is the most passionate programming community, bec
 
 And, yes, that means Python is typically seen as the top programming language for AI right now: https://lnkd.in/g34s9RWa
 
-So those are a lot of the reasons why we landed on the Python programming language! 
+There are other languages that teach programming to kids. Right now, kids often learn on tile-based programming (Code.org, Lego Mindstorm, Tinker, Scratch Jr., Kodu), and then they learn (or skip up to learning) block-based coding (Scratch, Code.org, and Microsoft MakeCode). At Microsoft, I helped with Small Basic (and wrote a book for age 10+: https://lnkd.in/gGPnnBJT). 
 
-That led me to the thought... how can we teach Python to an even younger audience? Right now, kids often learn on tile-based programming ([Code.org](http://code.org/), Lego Mindstorm, Tinker, Scratch Jr., Kodu), and then they learn (or skip up to learning) block-based coding (Scratch, [Code.org](http://code.org/), and Microsoft MakeCode). At Microsoft, I helped with Small Basic (and wrote a book for age 10+: https://lnkd.in/gGPnnBJT), as I wondered what it would take for kids to start learning programming even younger! 
-
-And so, the idea of this book was born...
-
-A comic book that teaches kids age 8+ how to code in Python!
+Our goal with the book is to see if we can help kids learn the #1 programming language much earlier in the typical computer science education journey!
