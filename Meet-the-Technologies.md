@@ -19,7 +19,7 @@ I believe the Python community is the most passionate programming community, bec
 
 2. It has a vast ecosystem of technologies and modules, including a large standard library.
 
-3. It banked on the future (placed the right bets), by differentiating and focusing on being a great language for AI, data science, automation, and web development. Since all those needs/uses have grown (and will continue to grow), so has usage of Python! This includes the rise of AI tools and frameworks, like TensorFlow and PyTorch. Some good Python AI libraries also include Numpy and Pybrain. Are there any you recommend?
+3. It banked on the future (placed the right bets), by differentiating and focusing on being a great language for AI, data science, automation, and web development. Since all those needs/uses have grown (and will continue to grow), so has usage of Python! This includes the rise of AI tools and frameworks, like TensorFlow and PyTorch. Some good Python AI libraries also include Numpy and Pybrain.
 
 And, yes, that means Python is typically seen as the top programming language for AI right now: https://lnkd.in/g34s9RWa
 
