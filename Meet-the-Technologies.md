@@ -13,13 +13,7 @@ Python is the top programming language: https://lnkd.in/gK3mD4xv
 
 It's also the most recommended programming language to learn: https://lnkd.in/g9-UV6M2
 
-I selected it because...
-
-The Python community is the most intense! 
-
-I see more interest and passion in the Python programming community than any other programming community (in my opinion; please leave a comment if you disagree). Of the professional languages, they seem the most passionate that all developers should learn on it (and they have good points).
-
-I believe the community is passionate and it's doing so well because: 
+I believe the Python community is the most passionate programming community, because 
 
 1. Python is powerful but simplifies some of the more complex aspects of coding. It catered to some core standard and important principles: procedural, object-oriented, and functional programming.
 
