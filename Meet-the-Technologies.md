@@ -23,6 +23,6 @@ I believe the Python community is the most passionate programming community, bec
 
 And, yes, that means Python is typically seen as the top programming language for AI right now: https://lnkd.in/g34s9RWa
 
-There are other languages that teach programming to kids. Right now, kids often learn on tile-based programming (Code.org, Lego Mindstorm, Tinker, Scratch Jr., Kodu), and then they learn (or skip up to learning) block-based coding (Scratch, Code.org, and Microsoft MakeCode). At Microsoft, I helped with Small Basic (and I wrote a book for age 10+: https://aka.ms/SmallBasicBook), which is one of the only text-based languages that teach kids to code. 
+There are other languages that teach programming to kids. Right now, kids often learn on tile-based programming (Code.org, Lego Mindstorm, Tinker, Scratch Jr., Kodu), and then they learn (or skip up to learning) block-based coding (Scratch, Code.org, and Microsoft MakeCode). At Microsoft, I helped with Small Basic (and I wrote a book for age 10+: https://aka.ms/SmallBasicBook), which is one of the only text-based languages that exists to teach kids to code. 
 
 Our goal with the IncrediCoders book is to see if we can help kids learn the #1 programming language much earlier in the typical computer science education journey!
