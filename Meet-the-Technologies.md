@@ -7,13 +7,9 @@ Meet the tools:
 * Replit: This online IDE allows you to write, run, and debug code directly from your web browser!
 * GitHub: This web-based platform hosts Git repositories and provides us with tools for version control and collaboration, including our Wiki!
 
-Why Python? 
+# Python
 
-We went deep into Python... Our main character is a python... Paul Python! And that was a challenge (to address another time), as you don't see a lot of cartoony snakes (for good reasons); one reason is that snakes don't have hands! 
-
-But why did we land on the Python programming language?
-
-When making this decision, Python was the number 3 or so programming language. But now, it's the top programming language: https://lnkd.in/gK3mD4xv
+Python is the top programming language: https://lnkd.in/gK3mD4xv
 
 It's also the most recommended programming language to learn: https://lnkd.in/g9-UV6M2
 
