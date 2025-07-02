@@ -12,6 +12,8 @@ In addition to this bonus article, you can find other bonus articles that teach 
 
 A dictionary in programming is like a real-life dictionary—it stores keys and their values. In code, it helps you match one thing to another, like a name to a phone number or a student to a grade. Instead of using a list with just numbers, a dictionary lets you label things. You can also add, change, or remove things in a dictionary.
 
+[TO DO: What is the relationship between Dictionaries and State Machines?]
+
 ### Why Dictionaries Matter
 Dictionaries are helpful when you want to look something up quickly. Instead of guessing where something is, you just ask for it by name, just like looking for a word in a real dictionary.
 
