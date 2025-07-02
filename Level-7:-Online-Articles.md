@@ -48,6 +48,14 @@ Check out these articles, which explain how classes work in Python:
 
 * [Python Classes and Objects - w3schools.com](https://www.w3schools.com/python/python_classes.asp) - This site gives a brief description on what a class is in Python. Then, it gives a description with coded examples about how to create a class, create an object, and also how to use the "init" function, and what it means in Python. 
 
+# More About Dictionaries
+
+TBD
+
+# More About Sets
+
+TBD
+
 # More About Random Functions
 
 A Python random function generates indiscriminate numbers. You use this in order to make a random decision, like a coin flip (in our case, for IncrediCards).
