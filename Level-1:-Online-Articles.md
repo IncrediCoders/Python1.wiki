@@ -57,6 +57,18 @@ Here are some more helpful Online Articles that will explain and show more examp
 
 * [Pikachu Using Python's Turtle - Python For Fun ](https://pythonforfun.in/2020/10/20/pikachu-using-pythons-turtle/) - This example is of a Pikachu drawing, read over the code, then press the play button to see the code run and the result! Pay attention to the overlapping shapes and the transitions between the colors. Then, you can edit the code and see how the object changes!
 
+# More About Troubleshooting & Error Handling
+
+TBD
+
+# More About Comments
+
+TBD
+
+# More About Methods
+
+TBD
+
 # Next Steps
 
 Next, you can check out the rest of our Level 1 resources. When you're done with Level 1, you can move on to Level 2, the Class Introductions program!
