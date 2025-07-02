@@ -104,7 +104,6 @@ Here are some helpful articles about python lists, if-else ladders, and reading 
 
 * [Python Tutorial: Reading/Writing Files - codebasics](https://www.youtube.com/watch?v=YgI94IRXySk) - In this video, he describes and clarifies about reading/ writing files, how to work with a file, how to open, create and close a file, use of “functions”, “modules” and “flags”. He also provides examples in a Python program. 
 
-
 * [Python Tutorial: How to Read a Text File - Tech with Tim](https://www.youtube.com/watch?v=0EgSo7hsRWM) - In this video, he describes how to read from a text file using python. He then walks through a step-by-step example of how to do these functions in a Python program, and describes what the different function do. 
 
 * [Reading Files in Python - Mike Dane](https://www.youtube.com/watch?v=jC7CPoSDNzE) - This video gives a brief description on how to read files, and also how to store things inside text files. Then, he provides written out coded examples of files and reading those files in a Python program and describes what each command means. 
@@ -114,6 +113,10 @@ Here are some helpful articles about python lists, if-else ladders, and reading 
 * [Python File Reading Examples - porgramiz.com](https://www.programiz.com/python-programming/file-operation) - This page gives an in depth YouTube video of what reading a file means, as well as some coded examples. There are also written out coded examples below the video with descriptions about each of the parts. 
 
 * [Python Read Text File - pythonexamples.com](https://pythonexamples.org/python-read-text-file/) - This site gives you an in depth step by step process on how to build code commands to read a text file. Below each step is a written out coded example using the coded commands described above it. This also includes the output of the program.
+
+# More About While Loops
+
+TBD
 
 # Next Steps
 
