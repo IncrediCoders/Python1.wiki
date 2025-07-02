@@ -24,13 +24,14 @@ For example, you’re one student (an object), and so is Paul Python. You each h
 
 OOP uses four core principles to organize code as consistently and efficiently as possible:
 
-* **Encapsulation** – Keep code parts together and hide the details.
+* **Encapsulation keeps important parts of code together safely, so others can only use them in the right way.** For example, think about Paul’s father’s car. The car has a big engine and lots of parts inside, but Paul doesn't need to touch those. He just uses the steering wheel and pedals to drive. That’s encapsulation—the car hides the engine and complicated stuff and gives you simple controls to use it safely. If the engine was exposed, then the car (and the passengers) could be at risk. In programming, we do the same thing. We put important data inside a class and only allow people to use it through safe buttons, like methods. This keeps everything clean and protected, so that no one accidentally breaks the program, just like exposing the engine might do damage to the car.
 
-* **Abstraction** – Show only what's needed and hide the rest.
+* **Abstraction is hiding the messy and complicated details and only showing the simple parts that are needed.** For example, imagine a student using a tablet at IncrediCoders Academy. The tablet does many smart things like loading apps and running code, but the student doesn’t see all that. They just open Visual Studio Code, write Python, and click Run. That’s abstraction—the tablet hides all the tricky things and only shows what the student needs to see. In programming, we use abstraction to make things simple by showing only the important parts and hiding everything else behind the scenes. Similarly, in the IncrediCoders: Python Adventures book, we use the concept of abstraction even with the Init.py files, where some of the classes and lines of code are hidden, so that you can focus on the code that you need to write when you make the game!
 
-* **Inheritance** – Use features from one class in another.
+* **Polymorphism helps objects take on many forms.** The same action can work in different ways. It means the same thing can behave differently, depending on the situation, making programs more flexible and easier to manage. For example, think about Paul Python. At home, he is a _**son**_ who helps his father. At school, he is a _**student**_ who listens to Mrs. Scratcher and does his homework. With his friend Grafika Turtle, he is a _**teammate**_ who plays coding games. Paul is the same person, but he acts differently in each role. That’s polymorphism—one object, many forms.
+In programming, we do the same thing. We use one method name, like _`draw()`_. Then, the programmer can use the same method in very different ways. It keeps the code clean, organized, and adaptable.
 
-* **Polymorphism** – Same action can work in different ways.
+* **Inheritance uses features from one class in another.** It helps make programs easier to build and maintain by allowing one class to reuse features from another, instead of rewriting the same code. For example, think about Paul Python and his father—they are both very similar in appearance and structure, and that’s because Paul inherits some of his physical body features from his father, like the color of his body. That’s inheritance—one object receiving built-in traits from another. In programming, we create a parent class with common features, and other classes inherit those features automatically, keeping the code clean, reusable, and easy to work with. 
 
 ### Python Example
 
