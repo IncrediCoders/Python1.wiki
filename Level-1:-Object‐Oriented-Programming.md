@@ -114,6 +114,7 @@ public class Character {
 
 * All three languages use OOP to group information and actions into one object.
 * Python uses simpler words like `self` and doesn’t need to say the type (like `string`).
+* Python relies on indentations for the class structure, rather than curly braces.
 * Java and C# require more structure, but they follow the same idea: keep related things together.
 
 Object-Oriented Programming is like organizing your code into a team of helpers. Each one knows what to do and handles their own job, just like your classmates at IncrediCoders Academy.
