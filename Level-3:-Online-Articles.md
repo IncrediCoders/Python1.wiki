@@ -82,7 +82,7 @@ Here are some helpful articles about python lists, if-else ladders, and reading 
 
 * [Python If-Else Examples - geeksforgeeks.org](https://www.geeksforgeeks.org/python-if-else/) - This page does provide a brief description and definition of if-else ladders, but it also provides more in depth diagrams about the process of if-else ladders, as well as coded examples using the code commands for if-else ladders. 
 
-# More About Reading a File
+# More About File Handling
 
 * [Python File Open - w3schools.com](https://www.w3schools.com/python/python_file_open.asp) - This site provides a brief definition and description of what reading a file means, then it gives examples using the code commands described. In these examples, you can edit the code and see how that changes the output of the program. 
 
@@ -94,7 +94,7 @@ Here are some helpful articles about python lists, if-else ladders, and reading 
 
 * [Python Read Text File - pythontutorial.net](https://www.pythontutorial.net/python-basics/python-read-text-file/) - This site describes the different parts to reading a text file. Then, it gives some coded examples of these parts combined together to ultimately read a file. Then there is a brief summary at the end.
 
-## File Reading Videos
+## File Handling Videos
 
 * [Python File Objects: Reading and Writing to Files - Corey Schafer](https://www.youtube.com/watch?v=Uh2ebFW8OYM) - In this video, he describes how to read and write to files. He describes how to contact with file objects while using Python, and learning how to read and write from them and providing coded examples for them. 
 
@@ -108,7 +108,7 @@ Here are some helpful articles about python lists, if-else ladders, and reading 
 
 * [Reading Files in Python - Mike Dane](https://www.youtube.com/watch?v=jC7CPoSDNzE) - This video gives a brief description on how to read files, and also how to store things inside text files. Then, he provides written out coded examples of files and reading those files in a Python program and describes what each command means. 
 
-## File Reading Examples
+## File Handling Examples
 
 * [Python File Reading Examples - porgramiz.com](https://www.programiz.com/python-programming/file-operation) - This page gives an in depth YouTube video of what reading a file means, as well as some coded examples. There are also written out coded examples below the video with descriptions about each of the parts. 
 
