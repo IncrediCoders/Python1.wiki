@@ -52,6 +52,8 @@ Here are some helpful articles about python lists, if-else ladders, and reading 
 
 # More About If-Else Ladders
 
+[NOTE: Move this to Level 2.]
+
 * [Python If Else - geeksforgeeks.org](https://www.geeksforgeeks.org/python-if-else/#:~:text=if%2Delif%2Delse%20ladder&text=The%20if%20statements%20are%20executed,else%20statement%20will%20be%20executed.) - This page goes in depth on the different forms of if-else ladders. It also provides diagrams of the process of how if-else ladders work describing what happens if an event does not happen.
 
 * [If Else Statement in Python - intellipaat.com](https://intellipaat.com/blog/tutorial/python-tutorial/python-if-else-statements/) - This site provides a YouTube video at the top that you can watch for more examples of code commands for if-else ladders. Below this video, there are more descriptions and definitions, as well as more examples of if-else ladder code commands. 
