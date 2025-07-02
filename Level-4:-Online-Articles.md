@@ -19,6 +19,10 @@ Here are some more Online Articles that will help with Elif, Key Events, and Mov
   * [Moving/Rotating Sprites Videos](https://github.com/CodaKids/Python1/wiki/Level-4:-Online-Articles#movingrotating-sprites-videos)
   * [Moving/Rotating Sprites Examples](https://github.com/CodaKids/Python1/wiki/Level-4:-Online-Articles#movingrotating-sprites-examples)
 
+# More About For Loops
+
+TBD
+
 # More About Elif Statements
 
 * [Python Elif - 365datascience.com](https://365datascience.com/tutorials/python-tutorials/elif-python/) - This site give an in depth description of the definition of elif as well as the different code commands for elif. It also provides coded examples using these code commands, as well as displaying the output of the program.  
@@ -50,6 +54,8 @@ Here are some more Online Articles that will help with Elif, Key Events, and Mov
 * [Python If-Else - tutorialspoint.com](https://www.tutorialspoint.com/python/python_if_else.htm) - This site describes what elif code commands are and how they can be used. Then, it displays diagrams of the process of the elif statements, as well as multiple coded examples that show the diagram being used in an actual program. 
 
 # More About Key Events
+
+[Check if this is the same. We did Key Events in Level 2.]
 
 * [Keyboard events - pythonhosted.org](https://pythonhosted.org/pyglet/programming_guide/keyboard_events.html) - This site gives you the different commands that are considered "key events" where a key is pressed. It also goes more in depth than the challenges for this course talking about modifiers and how they interact with key events.
 
@@ -102,6 +108,10 @@ Here are some more Online Articles that will help with Elif, Key Events, and Mov
 * [Sprite Move Angle - arcade.academy](https://api.arcade.academy/en/latest/examples/sprite_move_angle.html) - This site specifically looks at rotating your sprite on or at an angle. It gives you an example of the code commands used to rotate a sprite, as well as move that sprite around. You can run the code and see what each of the commands do for the sprite.
 
 * [Sprite Collect Rotating- api.aracade.academy](https://api.arcade.academy/en/latest/examples/sprite_collect_rotating.html) - This site give shows a full program on how to move and rotate sprites. There is the written out code of the program at the bottom, and the top graphic displays what the code does to the program. 
+
+# More About States
+
+TBD
 
 # Next Steps
 
