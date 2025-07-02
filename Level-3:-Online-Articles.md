@@ -16,9 +16,9 @@ Here are some helpful articles about python lists, if-else ladders, and reading 
   * [If-Else Ladder Videos](https://github.com/CodaKids/Python1/wiki/Level-3:-Online-Articles#if-else-ladder-videos)
   * [If-Else Ladder Examples](https://github.com/CodaKids/Python1/wiki/Level-3:-Online-Articles#if-else-ladder-examples)
 
-* [More About Reading a File](https://github.com/CodaKids/Python1/wiki/Level-3:-Online-Articles#more-about-reading-a-file)
-  * [Reading a File Videos](https://github.com/CodaKids/Python1/wiki/Level-3:-Online-Articles#file-reading-videos)
-  * [Reading a File Examples](https://github.com/CodaKids/Python1/wiki/Level-3:-Online-Articles#file-reading-examples)
+* [More About File Handling](https://github.com/CodaKids/Python1/wiki/Level-3:-Online-Articles#more-about-file-handling)
+  * [File Handling Videos](https://github.com/CodaKids/Python1/wiki/Level-3:-Online-Articles#file-handling-videos)
+  * [File Handling Examples](https://github.com/CodaKids/Python1/wiki/Level-3:-Online-Articles#file-handling-examples)
 
 # More About Python Lists
 
