@@ -200,9 +200,9 @@ On Line 66, you're going to assign the _`my_font.render()`_ function to the _`an
 
 Make sure you use commas between the arguments and end Line 66 with an end parenthesis. Here's what Line 66 should look like: _`answer_2_text = my_font.render(ANSWER_CHOICES[1], True, (255,0,0))`_
 
-Next is Line 67! _**Copy (or paste) the code in from Line 58**_. Make sure the line is indented at the same level as Lines 64-66. The screen.blit() function creates the image for the text and the rectangle to be displayed, but they aren't visible on the screen yet.
+Next is Line 67! _**Copy (or paste) the code in from Line 58**_. Make sure the line is indented at the same level as Lines 64-66. The _`screen.blit()`_ function creates the image for the text and the rectangle to be displayed, but they aren't visible on the screen yet.
 
-Next in Line 68! _**Copy (or paste) the code in from Line 59**_. Make sure the line is indented at the same level as Lines 64-67. This code will update the screen and change the color of the text from blue to red. 
+Next is Line 68! _**Copy (or paste) the code in from Line 59**_. Make sure the line is indented at the same level as Lines 64-67. This code will update the screen and change the color of the text from blue to red. 
 
 [Line 69 - To be deleted: pygame.event.get(). All the line numbers will need to be updated.]
 
@@ -218,7 +218,60 @@ Likewise, Line 75 has the comment, _`# Change the color from blue to green`_. It
 
 Line 76 is very similar to Line 57. _**Copy the code from Line 57**_, but _**change the variable at the beginning**_ from _`answer_2_text`_ to _`answer_3_text`_ instead. The difference is because we're changing the color on the third answer instead of the second answer (like Line 57 does). The _`answer`_ argument in the function passes the line of text (into our _`answer_3_text`_ variable) that's the answer to the question from our text file. The _`(0,128,0)`_ function is what changes the color from blue to green.
 
+Line 77 is very similar to Line 67. _**Copy the code from Line 67**_, but _**change the variables**_ from _`answer_2_text`_ and _`answer_2_rect`_ to _`answer_3_text`_ and _`answer_3_rect`_ instead. The _`screen.blit()`_ function creates the image for the text and the rectangle to be displayed, but they aren't visible on the screen yet.
+
+Adding in this code should feel very repetitive! Each time you add an _`if`_ block for conditional logic, you're changing the code a little! But the code is very similar in each _`if`_ block. That might seem strange to repeat your code so much, but this challenge is helping you get used to these repetitive tasks and the process of copying and changing code. Why? Because developers write repetitive code a lot!
+
+Even if it feels like you're repeating the same thing and not learning much, each time you copy and change the code for a new set of logic, you get even more familiar with the process of writing out similar logical blocks of code like this!
+
+Line 78 is the same as Line 68! _**Copy (or paste) the code in from Line 68**_. Make sure the line is indented at the same level as Lines 74-77. This code will update the screen and change the color of the text from blue to green. (That rhymes! I'm a poet and didn't know it, and I only had to mention this line of code to show it!)
+
 [Line 79 - To be deleted: pygame.event.get(). All the line numbers will need to be updated.]
+
+Line 80 is the exact same as Line 70! _**Copy (or paste) the code in from Line 70**_. Make sure the line is indented at the same level as Lines 74-79. This code adds a timer that lasts for one second of delay before running the next line of code. It lets the player see that the color of the text changed to green, which is the point of this challenge. It won't do us any good if we don't give the player a chance to see that we're changing the color of the answers! 
+
+Line 81 is already in the file for you! The code _`display_codala(correct_a, "correct_text")`_ will bring up the image of Mrs. Codala and the text to tell the player that they got the answer right!
+
+On Line 82, you'll see the code _`else:`_ An _`else`_ block runs when the _`if`_ statement/block isn't true. So, if the _`if`_ statement on Line 73 isn't true (if the third answer is not correct), then this _`else`_ block runs. 
+
+In Python, an _`else`_ statement is tied to the last _`if`_ statement at the same indentation level. Let's look at an example.
+
+If you write more than one _`if`_ statement and then an _`else`_ statement, then the _`else`_ statement only pairs with the last if statement:
+
+```python
+x = 3
+if x > 5:
+    print("Greater than 5")
+if x < 5:
+    print("Less than 5")
+else:
+    print("Not less than 5")
+```
+
+So, the _`else`_ statement is tied to the second _`if`_ statement, but not the first one. You'll also notice that the code isn't terribly useful or clear.
+
+If you want to work through multiple _`if`_ statements before you run the __`else`__ statement, then you'll use an _`if`_/_`elif`_/_`else`_ chain. Here's an example of running a few _`if`_ conditions through a chain:
+
+```python
+x = 10
+if x > 15:
+    print("Greater than 15")
+elif x > 5:
+    print("Greater than 5")
+else:
+    print("5 or less")
+```
+
+The example above uses an _`if`_ block and an _`elif`_ block, before you get to the _`else`_ block. That code uses the _`else`_ statement to let you know that your number in the _`x`_ variable is _`"5 or less"`_.
+
+Back to the Challenge!
+
+On Line 83, you'll see the comment, #TODO: Add the interactive effect. That's what you're going to do, for the last section of code that you'll add in this challenge!
+
+Line 84 holds the comment, _`# Change the color from blue to red`_. Comments like this help you (and others) remember what a particular block of code is doing! That might not seem important (to document your code), but you have to revisit code a lot when you fix bugs, share code, or add features to your program. So, you want to make sure the person reading your code knows what everything does!
+
+
+
 
 [Line 88 - To be deleted: pygame.event.get(). All the line numbers will need to be updated.]
 
