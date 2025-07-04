@@ -192,9 +192,9 @@ On Line 65, you'll find the comment, _`# Change the color from blue to red`_. So
 On Line 66, you're going to assign the _`my_font.render()`_ function to the _`answer_2_text`_ variable. It's very similar to Line 47, so take a look at that line first. Make sure you're indented at the same level as Lines 64-65. 
 * _**Type in**_ the _`answer_2_text`_ variable. We're using this variable because we're rendering (or showing) the text for Answer 2.
 * _**Add a space**_, _**type in**_ the _`=`_ equal symbol, and _**add another space**_. You're setting the new value of the _`answer_2_text`_ variable.
-* Type in the _`my_font.render()`_ function. It's not just a clever name! This function renders (or displays) the font (or text) for Answer 2.
+* Type in the _`my_font.render()`_ function. It's not just a clever name! This function renders (or displays) the font (which includes the text and color) for Answer 2.
 * In the parentheses, you're going to pass in three arguments. _**Type them in**_:
-   * _`ANSWER_CHOICeS[1]`_ - This grabs the second answer from the list of answers in your text file. It's not the correct answer, because if it was, then it would have been displayed as the correct answer back in the _`if`_ block that starts on line 54.
+   * _`ANSWER_CHOICES[1]`_ - This grabs the second answer from the list of answers in your text file. It's not the correct answer, because if it was, then it would have been displayed as the correct answer back in the _`if`_ block that starts on line 54.
    * _`True`_ - This argument means that it's ready to render. It's always used in this function.
    * _`(255,0,0)`_ - This is your new red color. It's the same argument that's used in Line 47, which also turns the text red.
 
@@ -248,7 +248,9 @@ else:
     print("Not less than 5")
 ```
 
-So, the _`else`_ statement is tied to the second _`if`_ statement, but not the first one. You'll also notice that the code isn't terribly useful or clear.
+So, the _`else`_ statement is tied to the second _`if`_ statement, but not the first one. You'll also notice that the code isn't very useful or clear. 
+
+Sometimes you'll see the logic in code and recognize that it's not very good. Then, you'll either need to fix it in a small way or in a larger way, where you rewrite the code for more direct, clear, and sometimes simple logic. By logic, we mean the flow or steps you take to get the result you want in the program. Basically, programming is like a big puzzle that you're trying to solve! You want to get your result (or your feature to behave the way you intend) in the best way possible.
 
 If you want to work through multiple _`if`_ statements before you run the __`else`__ statement, then you'll use an _`if`_/_`elif`_/_`else`_ chain. Here's an example of running a few _`if`_ conditions through a chain:
 
@@ -266,81 +268,47 @@ The example above uses an _`if`_ block and an _`elif`_ block, before you get to 
 
 Back to the Challenge!
 
-On Line 83, you'll see the comment, #TODO: Add the interactive effect. That's what you're going to do, for the last section of code that you'll add in this challenge!
+On Line 83, you'll see the comment, _`#TODO: Add the interactive effect`_. That's what you're going to do, for the last section of code that you'll add in this challenge!
 
 Line 84 holds the comment, _`# Change the color from blue to red`_. Comments like this help you (and others) remember what a particular block of code is doing! That might not seem important (to document your code), but you have to revisit code a lot when you fix bugs, share code, or add features to your program. So, you want to make sure the person reading your code knows what everything does!
 
+It's time to write some more code! This is your last code block, so let's get to it!
 
+Line 85 is very similar to Line 66, which changed Answer 2 to red (because it was the wrong answer). This time, you're changing Answer 3 to red (because it's the wrong answer). It's time to copy some code and make two changes:
 
+   * _**Copy the code from Line 66**_ and write it on Line 85. 
+   * _**Change the variable**_ from _`answer_2_text`_ to _`answer_3_text`_ instead. This is because you're changing the text for Answer 3 instead of Answer 2. As you can see, this code assigns the _`my_font.render()`_ function to our variable. 
+   * _**Change the number**_ _`1`_ in _`ANSWER_CHOICES[1]`_ to a _`2`_ instead, so that it now says _`ANSWER_CHOICES[2]`_ in the first argument (there are three arguments in the parentheses, separated by commas. This grabs the Answer 3 text in the third answer spot for the question. Remember that Python lists start at number _`0`_, so that's why number _`2`_ is the third spot in the _`ANSWER_CHOICES[]`_ list.
+
+Those are your only two changes! The other two arguments in Line 85 are:
+   * _`True`_ - This argument means that it's ready to render. It's always used in this function.
+   * _`(255,0,0)`_ - This is your new red color. It's the same argument that's used in Line 47, which also turns the text red.
+
+Line 86 is the same as Line 77! _**Copy (or paste) the code in from Line 77**_. Make sure the line is indented at the same level as Lines 83-85. The _`screen.blit()`_ function creates the image for the text and the rectangle to be displayed, but they aren't visible on the screen yet.
+
+Line 87 is the same as Line 78! _**Copy (or paste) the code in from Line 78**_. I won't tell you to make sure the code is indented with the other lines in this code block, because you probably have that down now! (Oh, wait, I think I just told you again.) This code will update the screen and change the color of the text from blue to red.
 
 [Line 88 - To be deleted: pygame.event.get(). All the line numbers will need to be updated.]
 
-======= I'm here
+Line 89 is the same as Line 80! _**Copy (or paste) the code in from Line 80**_. This code adds a timer that lasts for one second of delay before running the next line of code. It lets the player see that the color of the text changed from blue to red, so that the player has a chance to see that we changed the color of the answer. 
 
-
-
-
-On Line 69, _`display_codala(incorrect_b, "incorrect_text")`_, this will display Codala's speech bubble saying that the answer was incorrect.
-On Line 70, _`if answer_3_rect.collidepoint(mouse_position): #If the player clicks the 3rd answer`_
-
-On Line 71, _`if ANSWER_CHOICES[2] == answer:`_ this is a true or false statement checking to see if the answer choice is the correct answer (true) or not (false).
-
-On Line 72, _`#TODO: Add interactive effect `_, this describes what you will be writing on the next lines which I describe more on Line 73.
-
-On Line 73, _`#Change color from blue to green`_, is the goal for the next lines, to change the color from blue to green.
-
-On Line 74, you first want to display the text like you did on previous lines look back to what you did on Line 45 for guidance.
-
-On Line 75, next you want to draw on the screen the text like you did on previous lines look back to what you did on Line 46 for guidance.
-
-On Line 76, next you want to update the pygame program like you did on Line 47.
-
-On Line 77, the next step that you want to write out is getting the information from the pygame file like on Line 48.
-
-On Line 78, the final step is you want to write out the code for a timer in case the player does not continue with the game like on Line 49.
-
-On Line 79, _`display_codala(correct_a, "correct_text")`_, since this was the correct answer, Codala will be displayed with her text bubble saying that the player got the correct answer.
-
-On Line 80, _`else:`_, the following lines will run if it is the incorrect answer which you will write yourself.
-
-On Line 81, _`#TODO: Add interactive effect`_, as you did before, you will be writing code for an interactive effect described on Line 81.
-
-On Line 82, _`#Change color from blue to red`_, your goal for the next lines is to change the color from blue to red.
-
-```python
- answer_3_text = my_font.render(ANSWER_CHOICES[2], True, (255,0,0))
- screen.blit(answer_3_text, answer_3_rect)
- pygame.display.update()
- pygame.event.get()
- time.sleep(1)
- display_codala(incorrect_a, "incorrect_text")
-```
-
-On Line 83, you first want to display the text like you did on previous lines look back to what you did on Line 45 for guidance.
-
-On Line 84, next you want to draw on the screen the text like you did on previous lines look back to what you did on Line 46 for guidance.
-
-On Line 85, next you want to update the pygame program like you did on Line 47.
-
-On Line 86, the next step that you want to write out is getting the information from the pygame file like on Line 48.
-
-On Line 87, the final step is you want to write out the code for a timer in case the player does not continue with the game like on Line 49.
+You did it! You finished this code block!
 
 # Explaining the Code
 
 Now we're going to explain the last section of code!
 
-On Line 90, _`display_codala(incorrect_a, "incorrect_text")`_, since this was the incorrect answer, Codala will be displayed with her text bubble saying that the player got the incorrect answer.
+On Line 90, the code _`display_codala(incorrect_a, "incorrect_text")`_ will display the Mrs. Codala image and some screen text. Since this was the incorrect answer, the Mrs. Codala image and text will tell the player that they got the incorrect answer.
 
-On Line 91, _`#If it's the not the last question, we display the next question`_, is a commented line that describes if there are more than twelve questions, then line 74 will be displayed.
+Line 91 shows the comment, _`#If it's the not the last question, we display the next question`_. This commented line lets you know that if this isn't the last question, then it runs again! There are 12 questions in our TXT file and in our _`number_of_questions`_ variable (back on Line 17).
 
-On Line 92, _`line_number, question, answer, ANSWER_CHOICES = move_to_next_question(TRIVIA, question, line_number, ANSWER_CHOICES)`_, displays the text for if there is more than twelve lines of code.
+On Line 92, the code _`line_number, question, answer, ANSWER_CHOICES = move_to_next_question(TRIVIA, question, line_number, ANSWER_CHOICES)`_ sets up those variables for the next question.
 
-On Line 93, _`#Checks if it's the last question and display end screen`_, This is describing what the next line of code which I will describe on that line.
+On Line 93, you'll see the comment, _`# Checks if it's the last question and display end screen`_. Be sure to remember to use code comments like this one to clarify any important steps in your code logic.
             
-On Line 94, _`running = check_if_last_question(line_number, running, number_of_questions)`_, this is a true or false question, if false, the program will quit, and if true it will continue on to the next question.
+On Line 94, the code _`running = check_if_last_question(line_number, running, number_of_questions)`_ is a function that checks if your question number has reached the limit yet (which is 12, in our _`number_of_questions`_ variable on Line 17). If _`running`_ is false (we reached the 12th question), then the program will quit. If you haven't reached the 12th question yet, the program will ignore Lines 95-96 and continue on to the next question (going back up through our loop).
 
-We have a new 95-96.
+Line 95 checks if running is false. If it is, Line 96 runs, which displays our end screen! An image of Mrs. Codala opens up, which tells you that you finished the game! If you want to make (and play) a version of the game that shows you your final score, try out the [Level 3: Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-3:-Challenge-1) (if you haven't yet)!
 
 # Next Steps
 
