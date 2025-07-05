@@ -29,9 +29,11 @@ I prepared some questions to check what you learned!
 
 10. What line of code would you write in this program to see if the user pressed the "#5" key?
 
-# Next Steps
+# Answers
 
-If you're a teacher or parent, you'll also have access to the Learning Quiz answers.
+Ready to check the answers to these questions? You'll find them in the Level 2 solution folder.
+
+# Next Steps
 
 Next, you can take on the two extra challenges to add to your Class Introductions program and learn more! When you're done, you can move on to Level 3, the Classroom Quiz!
 
