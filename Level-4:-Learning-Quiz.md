@@ -29,9 +29,11 @@ I prepared some questions to check what you learned!
 
 10. What is an example of state that you used in this program?
 
-# Next Steps
+# Answers
 
-If you're a teacher or parent, you'll also have access to the Learning Quiz answers.
+Ready to check the answers to these questions? You'll find them in the Level 4 solution folder.
+
+# Next Steps
 
 Next, you can take on the two extra challenges to add to your Space Wars program and learn more! When you're done, you can move on to Level 5, the Creeper Chase!
 
