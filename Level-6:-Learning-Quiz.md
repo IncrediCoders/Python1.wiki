@@ -26,6 +26,10 @@ I prepared some questions to check what you learned!
 
 10. How do you set the ".active" attribute to False, so that you have to pause before you can hit the Creeper again? 
 
+# Answers
+
+Ready to check the answers to these questions? You'll find them in the Level 6 solution folder.
+
 # Next Steps
 
 Next, you can take on the two extra challenges to chase the Creeper and learn more! When you're done, you can move on to Level 6, the Boss Battle!
