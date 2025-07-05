@@ -29,9 +29,11 @@ I prepared some questions to check what you learned!
 
 10. How many pixels and in what direction will the turtle sprite move if the line of code is, `turtle.forward(150)`
 
-# Next Steps
+# Answers
 
-If you're a teacher or parent, you'll also have access to the Learning Quiz answers.
+Ready to check the answers to these questions? You'll find them in the Level 1 solution folder.
+
+# Next Steps
 
 Next, you can take on the two extra challenges to add to your Turtle Map program and learn more! When you're done, you can move on to Level 2, the Class Introductions program!
 
