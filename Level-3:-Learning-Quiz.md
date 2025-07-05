@@ -31,7 +31,7 @@ I prepared some questions to check what you learned!
 
 # Answers
 
-Ready to check the answers to these questions? You'll find them in the Level 5 solution folder.
+Ready to check the answers to these questions? You'll find them in the Level 3 solution folder.
 
 # Next Steps
 
