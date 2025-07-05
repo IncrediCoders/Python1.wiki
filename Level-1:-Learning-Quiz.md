@@ -31,6 +31,8 @@ I prepared some questions to check what you learned!
 
 # Next Steps
 
+If you're a teacher or parent, you'll also have access to the quiz answers.
+
 Next, you can take on the two extra challenges to add to your Turtle Map program and learn more! When you're done, you can move on to Level 2, the Class Introductions program!
 
 ## Take the Challenges!
