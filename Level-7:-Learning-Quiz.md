@@ -26,6 +26,10 @@ I prepared some questions to check what you learned!
 
 10. What are the names of the 6 game states?
 
+# Answers
+
+Ready to check the answers to these questions? You'll find them in the Level 7 solution folder.
+
 # Next Steps
 
 Next, you can take on the two extra challenges to build the IncrediCards and learn more! 
