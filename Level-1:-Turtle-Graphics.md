@@ -10,11 +10,11 @@ In addition to this bonus article, you can find other bonus articles that teach 
 
 # Learn About Turtle Graphics
 
-TBD
+Turtle Graphics is a fun way to learn coding by drawing pictures using simple commands. You control a turtle on the screen, it's like a little robot with a pencil. You can tell it to move forward, turn, change colors, and draw shapes.
 
 ### Why Turtle Graphics Matters
 
-TBD
+Turtle Graphics helps you understand coding ideas like steps, directions, loops, and coordinates. But instead of just numbers and words, you get to see your code in action through drawings.
 
 ### Python Example
 
@@ -22,7 +22,9 @@ TBD
 
 ### Comparing Programming Languages
 
-TBD
+Turtle Graphics is mainly used in Python. Most other languages don’t come with turtle drawing tools built-in, and need more setup or use game libraries instead. That’s why Python is a great place to start for drawing with code. 
+
+Turtle Graphics makes coding visual, fun, and creative. You're not just learning code, you’re making art with it.
 
 ### Learn More
 
