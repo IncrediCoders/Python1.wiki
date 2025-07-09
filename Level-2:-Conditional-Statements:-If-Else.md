@@ -8,7 +8,7 @@ Hello class! I prepared this bonus article that will help explain **_Conditional
 
 In addition to this bonus article, you can find other bonus articles that teach you the topics I covered in Level 2: [Events](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Events), [Variables](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Variables), [Initialization Files](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Initialization-Files), [Displaying Text](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Displaying-Text), and [While Loops](https://github.com/IncrediCoders/Python1/wiki/Level-3:-While-Loops).
 
-# Learn about Conditional Statements: If Then Else
+# Learn about Conditional Statements: If Else
 
 An If-Then-Else statement allows your program to make decisions. It checks a condition, such as a yes/no question, and then runs different code depending on whether the answer is true or false.
 
