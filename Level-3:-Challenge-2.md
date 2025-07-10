@@ -298,19 +298,19 @@ You did it! You finished this code block!
 
 Now we're going to explain the last section of code!
 
-On Line 90, the code _`display_codala(incorrect_a, "incorrect_text")`_ will display the Mrs. Codala image and some screen text. Since this was the incorrect answer, the Mrs. Codala image and text will tell the player that they got the incorrect answer.
+On Line 90, the code _`display_codala(incorrect_a, "incorrect_text")`_ will display the image of Mrs. Codala and some screen text. Since this is part of the _`else`_ code block that runs when the third answer is incorrect, the image of Mrs. Codala and the text will tell the player that they got the answer wrong.
 
-Line 91 shows the comment, _`#If it's the not the last question, we display the next question`_. This commented line lets you know that if this isn't the last question, then it runs again! There are 12 questions in our TXT file and in our _`number_of_questions`_ variable (back on Line 17).
+Line 91 shows the comment, _`# We move to the next question`_. This commented line tells you that the next line of code (Line 92) loads the next question into our variables to advance the quiz.
 
-On Line 92, the code _`line_number, question, answer, ANSWER_CHOICES = move_to_next_question(TRIVIA, question, line_number, ANSWER_CHOICES)`_ sets up those variables for the next question.
+On Line 92, the code _`line_number, question, answer, ANSWER_CHOICES = move_to_next_question(TRIVIA, question, line_number, ANSWER_CHOICES)`_ sets up those variables for the next question in our quiz.
 
-On Line 93, you'll see the comment, _`# Checks if it's the last question and display end screen`_. Be sure to remember to use code comments like this one to clarify any important steps in your code logic.
+On Line 93, you'll see the comment, _`# Checks if it's the last question and display end screen`_. Be sure to remember to use code comments like this one to clarify any important steps in your code logic. This line returns True if there's at least one more question.
             
-On Line 94, the code _`running = check_if_last_question(line_number, running, number_of_questions)`_ is a function that checks if your question number has reached the limit yet (which is 12, in our _`number_of_questions`_ variable on Line 17). If _`running`_ is false (we reached the 12th question), then the program will quit. If you haven't reached the 12th question yet, the program will ignore Lines 95-96 and continue on to the next question (going back up through our loop).
+On Line 94, the code _`running = check_if_not_last_question(line_number, running, number_of_questions)`_ includes the _`check_if_not_last_question()`_ function, which checks if your question number is less than the limit (which is 12, in our _`number_of_questions`_ variable on Line 17). If it isn't the last question (it's question 11 or lower), then _`running`_ is set to true. If this is the last question (the 12th question), then _`running`_ is set false. This sets up Lines 95-96 to end the program. If you haven't reached the 12th question yet, the program will ignore Lines 95-96 and continue on to the next question (going back up through our loop).
 
-Line 95 checks if running is false. If it is, Line 96 runs, which displays our end screen! An image of Mrs. Codala opens up, which tells you that you finished the game! 
+Line 95 checks if _`running`_ is _`false`_. If it is _`false`_, Line 96 runs, which displays our end screen! An image of Mrs. Codala opens up, which tells you that you finished the game! 
 
-If you want to make (and play) a version of the game that shows you your final score, try out the [Level 3: Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-3:-Challenge-1) (if you haven't yet)!
+If you want to make (and play) a version of the game that shows you your final score, try out [Level 3: Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-3:-Challenge-1) (if you haven't yet)!
 
 # Next Steps
 
