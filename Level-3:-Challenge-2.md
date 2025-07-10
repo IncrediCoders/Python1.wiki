@@ -101,7 +101,9 @@ On Line 39, _**remove the hashtag**_ from _`#screen.blit(answer_1_text, answer_1
 
 On Line 40, _**remove the hashtag**_ from _`#pygame.display.update()`_ to uncomment and run the line of code. This line updates the display to show the question and the answer that was drawn on Line 39.
 
-On Line 41, _**remove the hashtag**_ from _`#pygame.event.get()`_ to uncomment it. This will get the next event in the "pygame.event" list.
+On Line 41, _**remove the hashtag**_ from _`#pygame.event.get()`_ to uncomment it. This line helps clear the queue of events so that we don't get extra clicks in the game before it's time. For example, if the player clicks a lot, then the clicks won't go on through the end of the question and then respond as clicks on that answer for the next question, before the player sees the next question.
+
+This is an issue in the main game (that you build using the book), which we're fixing for Challenge 1 and Challenge 2.
 
 On Line 42, _**remove the hashtag**_ from _`#time.sleep(1)`_ to uncomment it. This line starts the timer to pause the game for one second, so that the player can see that the text changed color.
 
@@ -147,7 +149,7 @@ Line 48 is the exact same as Line 39! _**Copy Line 39 here**_, at the same inden
 
 Line 49 is the exact same as Line 40! _**Copy Line 40 here**_, at the same indentation level as Lines 45-48. This line updates the display to show the question and the answer that was drawn on Line 48.
 
-Line 50 is the exact same as Line 41! _**Copy Line 41 here**_, at the same indentation level as Lines 45-49. This Pygame function get the next event in the "pygame.event" list.
+Line 50 is the exact same as Line 41! _**Copy Line 41 here**_, at the same indentation level as Lines 45-49. This Pygame function clears out the queue of events, so that the player doesn't accidentally click into the answer for the next question before they can see it. This is an issue in the main game (in the book), which we're fixing for Challenges 1 and 2.
 
 Line 51 is the exact same as Line 42! _**Copy Line 42 here**_, at the same indentation level as Lines 45-50. This line starts the timer to pause the game for one second, so that the player can see that the text changed color.
 
@@ -175,9 +177,9 @@ _**Type out the rest of the line of code, based on what you see in Line 38**_.
 
 On Line 58, make sure your code is indented at the same levels as Lines 55-57. _**Type in**_ the _`screen.blit()`_ function. Inside the parentheses, _**type in**_ the _`answer_2_text`_ variable, add a comma and a space, and then _**type in**_ the _`answer_2_rect`_ variable. This is similar to Line 48, but the variables are for the second answer instead of the first answer. This function creates the image for the text and the rectangle to be displayed, but they aren't visible on the screen yet.
 
-On Line 59, you're going to update the screen! Make sure you're still indented at the same level as Lines 55-58. _**Type or paste in the code**_ you used on Line 49, to update the screen with the now-green text. 
+On Line 59, you're going to update the screen! Make sure you're still indented at the same level as Lines 55-58. _**Type or paste in the code rom Line 49**_, to update the screen with the now-green text. 
 
-[Line 60 - To be deleted: pygame.event.get(). All the line numbers will need to be updated.]
+Line 60 is the same as Line 50. _**Type or paste in the code from Line 50**_ to clear out the queue of events. This function helps make sure the player doesn't accidentally click into the answer for the next question before they can see it. 
 
 Line 61 is the same as Line 51. _**Type or paste in the code**_ from Line 51 to wait one second for the player to see that the color of the text changed from blue to green. You'd think that one second isn't long enough, but when you play the game, it's not too fast.
 
@@ -204,7 +206,7 @@ Next is Line 67! _**Copy (or paste) the code in from Line 58**_. Make sure the l
 
 Next is Line 68! _**Copy (or paste) the code in from Line 59**_. Make sure the line is indented at the same level as Lines 64-67. This code will update the screen and change the color of the text from blue to red. 
 
-[Line 69 - To be deleted: pygame.event.get(). All the line numbers will need to be updated.]
+Line 69 is the same as Line 60. _**Type or paste in the code from Line 60**_ to clear out the queue of events. Make sure the line is indented at the same level as Lines 64-68. This function helps make sure the player doesn't accidentally click into the answer for the next question before they can see it. 
 
 On Line 70, the final step for this code block is to write out the code for a timer that lets the player see that the color of the text changed to red. The timer lasts for one second. _**Copy (or paste) the code in from Line 61**_. Make sure the line is indented at the same level as Lines 64-69. 
 
@@ -226,7 +228,7 @@ Even if it feels like you're repeating the same thing and not learning much, eac
 
 Line 78 is the same as Line 68! _**Copy (or paste) the code in from Line 68**_. Make sure the line is indented at the same level as Lines 74-77. This code will update the screen and change the color of the text from blue to green. (That rhymes! I'm a poet and didn't know it, and I only had to mention this line of code to show it!)
 
-[Line 79 - To be deleted: pygame.event.get(). All the line numbers will need to be updated.]
+Line 79 is the same as Line 69. _**Type or paste in the code from Line 69**_ to clear out the queue of events. Make sure the line is indented at the same level as Lines 74-78. This function helps make sure the player doesn't accidentally click into the answer for the next question before they can see it. 
 
 Line 80 is the exact same as Line 70! _**Copy (or paste) the code in from Line 70**_. Make sure the line is indented at the same level as Lines 74-79. This code adds a timer that lasts for one second of delay before running the next line of code. It lets the player see that the color of the text changed to green, which is the point of this challenge. It won't do us any good if we don't give the player a chance to see that we're changing the color of the answers! 
 
@@ -284,15 +286,15 @@ Those are your only two changes! The other two arguments in Line 85 are:
    * _`True`_ - This argument means that it's ready to render. It's always used in this function.
    * _`(255,0,0)`_ - This is your new red color. It's the same argument that's used in Line 47, which also turns the text red.
 
-Line 86 is the same as Line 77! _**Copy (or paste) the code in from Line 77**_. Make sure the line is indented at the same level as Lines 83-85. The _`screen.blit()`_ function creates the image for the text and the rectangle to be displayed, but they aren't visible on the screen yet.
+Line 86 is the same as Line 77! _**Type or paste the code in from Line 77**_. Make sure the line is indented at the same level as Lines 83-85. The _`screen.blit()`_ function creates the image for the text and the rectangle to be displayed, but they aren't visible on the screen yet.
 
-Line 87 is the same as Line 78! _**Copy (or paste) the code in from Line 78**_. I won't tell you to make sure the code is indented with the other lines in this code block, because you probably have that down now! (Oh, wait, I think I just told you again.) This code will update the screen and change the color of the text from blue to red.
+Line 87 is the same as Line 78! _**Type or paste the code in from Line 78**_. I won't tell you to make sure the code is indented with the other lines in this code block, because you probably have that down now! (Oh, wait, I think I just told you again.) This code will update the screen and change the color of the text from blue to red.
 
-[Line 88 - To be deleted: pygame.event.get(). All the line numbers will need to be updated.]
+Line 88 is the same as Line 79. _**Type or paste in the code from Line 79**_ to clear out the queue of events. This function helps make sure the player doesn't accidentally click into the answer for the next question before they can see it. 
 
-Line 89 is the same as Line 80! _**Copy (or paste) the code in from Line 80**_. This code adds a timer that lasts for one second of delay before running the next line of code. It lets the player see that the color of the text changed from blue to red, so that the player has a chance to see that we changed the color of the answer. 
+Line 89 is the same as Line 80! _**Type or paste the code in from Line 80**_. This code adds a timer that lasts for one second of delay before running the next line of code. It lets the player see that the color of the text changed from blue to red, so that the player has a chance to see that we changed the color of the answer. 
 
-You did it! You finished this code block!
+You did it! You finished writing this code block!
 
 # Explaining the Code
 
