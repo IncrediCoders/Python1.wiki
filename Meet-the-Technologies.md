@@ -1,13 +1,13 @@
 For this IncrediCoders book, we selected some key professional technologies for you to learn! We could teach the next generation of coders tools designed for kids, but if they learn professional tools, then they can be trained like a college graduate before they even get to middle school! 
 
 Meet the tools:
-* **[Python](https://github.com/IncrediCoders/Python1/wiki/Meet-the-Technologies#python)**: The #1 programming language is also the best language to learn for AI development! It’s powerful yet simplifies some complex aspects of coding.
-* **Pygame**: This set of Python modules allows you to create videogames in Python!
-* **Visual Studio Code**: Microsoft’s IDE (integrated development environment) is the gold standard, cross-platform code editor. 
-* **Replit**: This online IDE allows you to write, run, and debug code directly from your web browser!
-* **GitHub**: This web-based platform hosts Git repositories and provides us with tools for version control and collaboration, including our Wiki!
+1. **[Python](https://github.com/IncrediCoders/Python1/wiki/Meet-the-Technologies#python)**: The #1 programming language is also the best language to learn for AI development! It’s powerful yet simplifies some complex aspects of coding.
+2. **Pygame**: This set of Python modules allows you to create videogames in Python!
+3. **Visual Studio Code**: Microsoft’s IDE (integrated development environment) is the gold standard, cross-platform code editor. 
+4. **Replit**: This online IDE allows you to write, run, and debug code directly from your web browser!
+5. **GitHub**: This web-based platform hosts Git repositories and provides us with tools for version control and collaboration, including our Wiki!
 
-# Python
+# 1. Python
 
 Python is the top programming language: https://lnkd.in/gK3mD4xv
 
@@ -26,3 +26,13 @@ And, yes, that means Python is typically seen as the top programming language fo
 There are other languages that teach programming to kids. Right now, kids often learn on tile-based programming (Code.org, Lego Mindstorm, Tinker, Scratch Jr., Kodu), and then they learn (or skip up to learning) block-based coding (Scratch, Code.org, and Microsoft MakeCode). At Microsoft, I helped with Small Basic (and I wrote a book for age 10+: https://aka.ms/SmallBasicBook), which is one of the only text-based languages that exists to teach kids to code. 
 
 Our goal with the IncrediCoders book is to see if we can help kids learn the #1 programming language much earlier in the typical computer science education journey!
+
+# 2. Pygame
+
+Part of the vision of the IncrediCoders comic was to make games! The IncrediCoders comic is divided into 7 chapters, called Levels, which feature games, but we have a few "visual programs" before we get into the games. 
+
+Level 1 (Turtle Map) guides you to move the turtle along the map to find the route to their school, IncrediCoders Academy. Level 2 (Class Introductions) allows you to flip through the students who give their introductions to learn about them. Level 3 (Classroom Quiz) is a quiz game that tests you on how well you paid attention to the introductions. Level 4 (SpaceWars) is an Asteroids game, where you compete with another player. Level 5 (Creeper Chase) is a side-view single-room game inspired by Donkey Kong, Mario, Metroid, and more (kids love to play this one, so I think we might have landed on something a little addicting). Level 6 (Boss Battle) is inspired by Legend of Zelda single-room boss battles. And then Level 7 (IncrediCards) is inspired by Pokemon Cards and Magic the Gathering. 
+
+Pygame is a Python module that gives us the graphics, images, text, audio, events (keys and clicks), math, timers, and game mechanics that we use in Levels 2-7. It especially gives you a lot more control over the elements on your graphical interface (you can make your game look good). To learn more, head to [pygame.org](https://www.pygame.org).
+
+If you're looking, another solid option for a Python game library is Arcade (graphics performance, physics, a more complicated platformer, etc.). 
