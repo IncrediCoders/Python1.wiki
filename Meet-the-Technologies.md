@@ -3,7 +3,7 @@ For this IncrediCoders book, we selected some key professional technologies for 
 Meet the tools:
 1. **[Python](https://github.com/IncrediCoders/Python1/wiki/Meet-the-Technologies#python)**: The #1 programming language is also the best language to learn for AI development! It’s powerful yet simplifies some complex aspects of coding.
 2. **[Pygame](https://github.com/IncrediCoders/Python1/wiki/Meet-the-Technologies#2-pygame)**: This set of Python modules allows you to create videogames in Python!
-3. **Visual Studio Code**: Microsoft’s IDE (integrated development environment) is the gold standard, cross-platform code editor. 
+3. **[Visual Studio Code](https://github.com/IncrediCoders/Python1/wiki/Meet-the-Technologies#3-visual-studio-code)**: Microsoft’s IDE (integrated development environment) is the gold standard, cross-platform code editor. 
 4. **Replit**: This online IDE allows you to write, run, and debug code directly from your web browser!
 5. **GitHub**: This web-based platform hosts Git repositories and provides us with tools for version control and collaboration, including our Wiki!
 
@@ -49,6 +49,4 @@ We found that VSC is an industry standard and can offer some advanced features, 
 
 We noted that VSC might be too ambitious for some learners (especially if they don't have adults or others to help), so we also offer Replit apps for all our template and solution files. We found that Replit uses a simpler interface, you don't have to load the files and folders, and you can use it with an online browser (so you don't have to download or install any software). We also have a [setup page for using Replit](https://github.com/IncrediCoders/Python1/wiki/Set-up-the-Replit-online-editor). Also, please let us know if you have suggestions about that setup process.
 
-In addition to the Wiki, we also have setup instructions for both VSC and Replit in the book, but the more detailed information is on the GitHub Wiki, so that we can more easily add to it and keep it up to date.
-
-What do you think about using Visual Studio Code to teach kids programming? What would you use? Leave a comment to let us know!
+In addition to the Wiki, we also have setup instructions for both VSC and Replit in the book, but the more detailed information is here, on the GitHub Wiki, so that we can more easily add to it and keep it up to date.
