@@ -36,3 +36,19 @@ Level 1 (Turtle Map) guides you to move the turtle along the map to find the rou
 Pygame is a Python module that gives us the graphics, images, text, audio, events (keys and clicks), math, timers, and game mechanics that we use in Levels 2-7. It especially gives you a lot more control over the elements on your graphical interface (you can make your game look good). To learn more, head to [pygame.org](https://www.pygame.org).
 
 If you're looking, another solid option for a Python game library is Arcade (graphics performance, physics, a more complicated platformer, etc.). 
+
+# 3. Visual Studio Code
+
+Other Python books for kids have typically used an out-of-box IDE like IDLE. Or they might build their own IDE for kids, like Tynker or Trinket. But we wanted to set up kids to use a professional programming IDE that's free but available on different operating systems. 
+
+That led us to VSC, where we keep it fairly simple (in how we use VSC) so that kids can get a taste of professional programming. To help with this transition, we have a [setup page](https://github.com/IncrediCoders/Python1/wiki/IncrediCoders:-Install-Visual-Studio-Code,-Python,-and-Pygame), a page to [load the files](https://github.com/IncrediCoders/Python1/wiki/Load-the-IncrediCoders-Files), and a page for some [VSC tips and tricks](https://github.com/IncrediCoders/Python1/wiki/Tips-and-Tricks-for-Visual-Studio-Code). 
+
+If you have any suggestions to improve any of those pages, leave a comment and let us know!
+
+We found that VSC is an industry standard and can offer some advanced features, a lot of customization, and a large ecosystem of technologies, as developers continue to learn. Some interesting technologies you can use with VSC include EduBlocks (and other block-based learning tools) and notebooks for data science!
+
+We noted that VSC might be too ambitious for some learners (especially if they don't have adults or others to help), so we also offer Replit apps for all our template and solution files. We found that Replit uses a simpler interface, you don't have to load the files and folders, and you can use it with an online browser (so you don't have to download or install any software). We also have a [setup page for using Replit](https://github.com/IncrediCoders/Python1/wiki/Set-up-the-Replit-online-editor). Also, please let us know if you have suggestions about that setup process.
+
+In addition to the Wiki, we also have setup instructions for both VSC and Replit in the book, but the more detailed information is on the GitHub Wiki, so that we can more easily add to it and keep it up to date.
+
+What do you think about using Visual Studio Code to teach kids programming? What would you use? Leave a comment to let us know!
