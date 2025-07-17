@@ -18,10 +18,10 @@ The process of creating and opening Python EXE files includes a lot of unexpecte
 
 **We recommend you open the files using the following steps:**
 1. Open the download pages in a new window or tab (right-click the link and then click **Open link in new tab**). 
-2. When the OneDrive page opens, click the **Download** button in the upper-left corner of the screen (sometimes it's in the center of the screen). This page may say something in the middle, like "The resource can't be found." You can find the button in the upper left.
-3. Because the file is an EXE file, when you download it, you might need to choose **Options > Keep** and **Show more > Keep anyway** from your browser's control menu.
-
-**NOTE**: While we ensure the EXE files here are safe to download and run, EXE files often might contain security risks. You should not download and run EXE files from websites or emails without first verifying their safety. This is also why the browsers make you click through additional steps (such as **Keep** and **Keep anyway**), because they find it too difficult to guarantee that they can prevent the security risks.
+2. When the OneDrive page opens, click the **Download** button.
+3. Because the file is an EXE file:
+   * On the Edge browser, when you download an EXE file, you might need to choose **Options > Keep** and **Show more > Keep anyway** from your browser's control menu.
+   * Sometimes with Microsoft Defender, you might see a message that says, "Windows protected your PC." Click "More info" and "Run Anyway."
 
 ## For Windows
 
@@ -48,14 +48,13 @@ The process of creating and opening Python EXE files includes a lot of unexpecte
     * [[Level 7, Challenge 1|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFTAQAAAAAB0vc2VIM5bQg5QomIfwrfvg?e=dmdbst]]
     * [[Level 7, Challenge 2|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFUAQAAAAABOxQXeN0eHpEvj-Je7R7lkg?e=WtRVvc]]
 
-
-
 ## For Mac
 
-* [[Level 1 download link|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21115&authkey=ANr-HkShmfLz4vQ]]
-* [[Level 2 download link|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21116&authkey=AHzWO8xlVkFwqgA]]
-* [[Level 3 download link|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21117&authkey=AMfdMoLYA8AvBC8]]
-* [[Level 4 download link|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21121&authkey=AAGlN8MTJ5IELNc]]
+For Mac and other operating systems (such as Linux), we offer the Replit apps, which you can run in a web browser. 
+
+(You can also run all the files through Visual Studio Code and other IDEs on Mac computers.)
+
+See [How to Run the Games in Replit](https://github.com/IncrediCoders/Python1/wiki/Set-up-the-Replit-online-editor#how-to-run-the-games).
 
 # Installation Instructions
 
@@ -63,30 +62,11 @@ The process of creating and opening Python EXE files includes a lot of unexpecte
 
 Follow these steps to download the programs and try them out:
 
-1. Download the applications to your computer. (The links are above.)
-2. You will see an application with the level name (such as "Level1_TurtleMap" for the Windows version of the Level 1 program, "Turtle Map").
-3. Open the application to run/play the game.
+1. Download the EXE applications to your computer. (The links are above.)
+2. You will see an EXE file with the level name (such as "TurtleMap_Solution" for the Windows version of the Level 1 program, "Turtle Map").
+3. Open the EXE file to run/play the game.
 
-> **NOTE:** For Windows, you may see a warning and have to click the option "Keep" and then "Show More" > "Keep anyway", in order to begin downloading the file. If a Windows Defender screen appears, click "More info" and "Run Anyway". This is a limitation with PyInstaller.
-
-## Mac Instructions
-
-> **NOTE:** We currently have Games 1-4 available for Mac.
-
-Follow these steps to download the programs and try them out:
-
-1. Download the zip files to your computer. (The links are above.)
-2. Unzip the file, and you will see the folder with the level name (such as "Level1_Mac_TurtleMap_Solution" for the Level 1 program, "Turtle Map").
-3. Open the folder, and scroll down to the bottom. There is an executable APP file among all the other setup files (such as "TurtleMap_Solution").
-4. Open the APP file to run/play the game.
-
-> **NOTE:** For Mac, you may see a warning like
-> "TurtleMap_Solution cannot be opened because it is from an unidentified developer." Follow these steps:
-> 1. In your MacOS **System Preferences** window, open **Security & Privacy**, and make sure you're in the **General** tab. At the bottom of the screen, under **Allow apps downloaded from:**, select **Anywhere**. If you don't see this option, proceed to step 2.
-> 2. If there is no such choice in your current MacOS version, you can open the Mac Terminal and change the setting with this command:
-> `sudo spctl --master-disable`
-> * Click Enter. Then you can open the application directly. If you want to change back to the master switch, use this command: `sudo spctl --master-enable`
-> * Note that if you run the `master-disable` command (Step 2 above), then you will enable/add the **Allow apps downloaded from Anywhere** option to your settings.
+> **NOTE:** For Windows, you may see a warning and have to click the option "Keep" and then "Show More" > "Keep anyway", in order to begin downloading the file. If a Microsoft Defender screen appears, click "More info" and "Run Anyway". This is a limitation with PyInstaller.
 
 # Game Instructions
 
