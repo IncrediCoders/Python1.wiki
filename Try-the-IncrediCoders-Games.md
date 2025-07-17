@@ -21,7 +21,7 @@ The process of creating and opening Python EXE files includes a lot of unexpecte
 2. When the OneDrive page opens, click the **Download** button.
 3. Because the file is an EXE file:
    * On the Microsoft Edge browser, when you download an EXE file, you might need to choose **Options > Keep** and **Show more > Keep anyway** from your browser's control menu. We haven't seen this issue with Chrome and other browsers.
-   * Sometimes with Microsoft Defender, you might see a message that says, "Windows protected your PC." Click **More info** and **Run Anyway**.
+   * Sometimes with Microsoft Defender, you might see a message that says, "Windows protected your PC." Click **More info** and **Run anyway**.
 
 ## For Windows
 
@@ -66,7 +66,7 @@ Follow these steps to download the programs and try them out:
 2. You will see an EXE file with the level name (such as "TurtleMap_Solution" for the Windows version of the Level 1 program, "Turtle Map").
 3. Open the EXE file to run/play the game.
 
-> **NOTE:** In the Microsoft Edge browser, you may see a warning and have to click the option "Keep" and then "Show More" > "Keep anyway", in order to begin downloading the file. If a Microsoft Defender screen appears, click "More info" and "Run Anyway". This is a limitation with PyInstaller.
+> **NOTE:** In the Microsoft Edge browser, you may see a warning and have to click the option "Keep" and then "Show More" > "Keep anyway", in order to begin downloading the file. If a Microsoft Defender screen appears and says, "Windows protected your PC", click "More info" and "Run anyway". This is a limitation with PyInstaller.
 
 # Game Instructions
 
