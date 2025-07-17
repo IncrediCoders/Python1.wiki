@@ -29,10 +29,7 @@ It should look like this:
 
 Press Enter, and you should now see that the Shell directory changes to Level 3:
 
-<img width="177" height="24" alt="image" src="https://github.com/user-attachments/assets/30315724-a2ab-42b9-8fb2-a63ce7858ffa" />
-
-
-![image](https://github.com/user-attachments/assets/c49df15e-7dc8-4ebd-b73a-feff21c3941d)
+<img width="192" height="43" alt="image" src="https://github.com/user-attachments/assets/6cf40d37-7d16-45e9-ab57-e0c4f09f308b" />
 
 You are now operating in the Level 3 folder! To run the file, type **`python ClassroomQuiz_Solution.py`** in the Shell. It's also case sensitive, so make sure the capitalization is accurate.
 
