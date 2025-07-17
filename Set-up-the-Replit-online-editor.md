@@ -24,6 +24,7 @@ In Replit, you'll need to open the IncrediCoders Solutions app. See [The Final C
 Click the **Shell** tab on the top of the screen, and then navigate to the folder that your solution file is in. To navigate to the folder of the level, type "cd (Level#)" without the parentheses. (For example, type **`cd Level3`** in the Shell.) The commands are case sensitive, so "_`cd`_" is lowercase "_`Level3`_" is uppercase with no space in "_`Level3`_". We're running level 3 in this example.
 
 It should look like this:
+<img width="197" height="32" alt="image" src="https://github.com/user-attachments/assets/565494e8-8e67-4af4-bebd-a6ce87567f82" />
 
 ![image](https://github.com/user-attachments/assets/7ee91447-ef11-4604-b3d2-6a8441985379)
 
