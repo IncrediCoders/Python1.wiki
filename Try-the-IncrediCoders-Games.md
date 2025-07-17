@@ -17,7 +17,7 @@ On this page:
 The process of creating and opening Python EXE files includes a lot of unexpected and dynamic obstacles, and these requirements and obstacles are constantly changing. Because some EXE files can be security risks, it's not easy to create EXE files or download them in a safe way. We hope that these processes will become simpler in the future (but still just as safe). Because of that, there are a few unusual steps to take to try out the games from our book, to ensure you can download and safely run the EXE files for these games.
 
 **We recommend you open the files using the following steps:**
-1. Open the download pages in a new window or tab (right-click the link and then click **Open link in new tab**). 
+1. **Open the download pages in a new tab** or window (middle-click the link or right-click the link and then click **Open link in new tab**). 
 2. When the OneDrive page opens, click the **Download** button.
 3. Because the file is an EXE file:
    * On the Microsoft Edge browser, when you download an EXE file, you might need to choose **Options > Keep** and **Show more > Keep anyway** from your browser's control menu. We haven't seen this issue with Chrome and other browsers.
