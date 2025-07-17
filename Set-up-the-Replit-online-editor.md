@@ -27,9 +27,10 @@ It should look like this:
 
 <img width="197" height="32" alt="image" src="https://github.com/user-attachments/assets/565494e8-8e67-4af4-bebd-a6ce87567f82" />
 
-![image](https://github.com/user-attachments/assets/7ee91447-ef11-4604-b3d2-6a8441985379)
-
 Press Enter, and you should now see that the Shell directory changes to Level 3:
+
+<img width="177" height="24" alt="image" src="https://github.com/user-attachments/assets/30315724-a2ab-42b9-8fb2-a63ce7858ffa" />
+
 
 ![image](https://github.com/user-attachments/assets/c49df15e-7dc8-4ebd-b73a-feff21c3941d)
 
