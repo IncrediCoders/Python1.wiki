@@ -20,7 +20,7 @@ The process of creating and opening Python EXE files includes a lot of unexpecte
 1. Open the download pages in a new window or tab (right-click the link and then click **Open link in new tab**). 
 2. When the OneDrive page opens, click the **Download** button.
 3. Because the file is an EXE file:
-   * On the Edge browser, when you download an EXE file, you might need to choose **Options > Keep** and **Show more > Keep anyway** from your browser's control menu.
+   * On the Microsoft Edge browser, when you download an EXE file, you might need to choose **Options > Keep** and **Show more > Keep anyway** from your browser's control menu. We haven't seen this issue with Chrome and other browsers.
    * Sometimes with Microsoft Defender, you might see a message that says, "Windows protected your PC." Click "More info" and "Run Anyway."
 
 ## For Windows
@@ -66,7 +66,7 @@ Follow these steps to download the programs and try them out:
 2. You will see an EXE file with the level name (such as "TurtleMap_Solution" for the Windows version of the Level 1 program, "Turtle Map").
 3. Open the EXE file to run/play the game.
 
-> **NOTE:** For Windows, you may see a warning and have to click the option "Keep" and then "Show More" > "Keep anyway", in order to begin downloading the file. If a Microsoft Defender screen appears, click "More info" and "Run Anyway". This is a limitation with PyInstaller.
+> **NOTE:** In the Microsoft Edge browser, you may see a warning and have to click the option "Keep" and then "Show More" > "Keep anyway", in order to begin downloading the file. If a Microsoft Defender screen appears, click "More info" and "Run Anyway". This is a limitation with PyInstaller.
 
 # Game Instructions
 
@@ -75,8 +75,7 @@ Now we'll show you how to play all the games that you'll build in the book. We a
 ## Level 1: Turtle Map
 
 Download the game:
-* [[Level 1 for Windows|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21127&authkey=AEiv5x8jDuVw1lM]]
-* [[Level 1 for Mac|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21115&authkey=ANr-HkShmfLz4vQ]]
+* [[Level 1 for Windows|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIE7AQAAAAABD7COhmkiwp2dZ9DbIE00vg?e=pnDHvv]]
 
 There are no instructions! You tell the turtle what to do in the code. The program moves the turtle along the path you chose, in the **TurtleMap.py** file.
 
@@ -90,8 +89,7 @@ Things to look out for when you run the program:
 ## Level 2: Class Introductions
 
 Download the game:
-* [[Level 2 for Windows|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21143&authkey=ACogyOiV_wTVf0E]]
-* [[Level 2 for Mac|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21116&authkey=AHzWO8xlVkFwqgA]]
+* [[Level 2 for Windows|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFAAQAAAAABVOe1_6jG6NygCkHUcbNpXA?e=a6Ub3a]]
 
 In this program, you press keys on your keyboard to switch to different students at IncrediCoders Academy! Learn more about the students, including their names, where they live, and some of their favorite things. 
 
@@ -123,8 +121,7 @@ In Challenge 2, instead of numbers, you'll use the Left and Right arrow keys to 
 ## Level 3: Classroom Quiz
 
 Download the game:
-* [[Level 3 for Windows|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21148&authkey=ABMFou9tgqFWBxw]]
-* [[Level 3 for Mac|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21115&authkey=ANr-HkShmfLz4vQ]]
+* [[Level 3 for Windows|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFEAQAAAAABBrKzjabCHajGjBkDBwLbeA?e=f0Nrlg]]
 
 In this program, you are given several questions that quiz you on different pieces of information on the characters that you learned in Level 2: Class Introductions.
 
@@ -141,8 +138,7 @@ As an added Bonus Challenge, you can create your own quiz questions (and answers
 ## Level 4: Space Wars
 
 Download the game:
-* [[Level 4 for Windows|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21147&authkey=AJAMr3Z77gzDCIU]]
-* [[Level 4 for Mac|https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21115&authkey=ANr-HkShmfLz4vQ]]
+* [[Level 4 for Windows|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFGAQAAAAABLJXM0Q5zJHdAldCGztQuCQ?e=wbOFmo]]
 
 This is a two-player game with two spaceships battling each other:
 
@@ -171,7 +167,7 @@ Click **Replay** to start again!
 ## Level 5: Creeper Chase
 
 Download the game:
-* [[Level 5 for Windows|https://onedrive.live.com/download?resid=81D6E8E81E7CDB2C%21255&authkey=!AB3ayA8Q0rVVcZE]]
+* [[Level 5 for Windows|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFKAQAAAAABF7C2uLSZMyEp4DfGuEWt8A?e=PCwmDV]]
 
 In this game, you will be moving throughout each level to try and reach the portal at the end. There are six levels that alternate between our two planets that you'll visit, Lavash and Foodera. The first three levels are on foot, where you can run and jump. The next three levels give you the ability to fly with your jetpack!
 
@@ -194,7 +190,7 @@ Finish all 6 levels, and there will be an animation screen telling you that you 
 ## Level 6: Boss Battle
 
 Download the game:
-* [[Level 6 for Windows|https://onedrive.live.com/download?resid=81D6E8E81E7CDB2C%21254&authkey=!AJwYBL0W4Y5XjDA]]
+* [[Level 6 for Windows|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFOAQAAAAABz61-Wu-x0TNWzSObvYtzyQ?e=5wp1pL]]
 
 In this game, you will be fighting as Paul Python against the Cryptic Creeper, in an ultimate boss battle! 
 
@@ -216,7 +212,7 @@ Keep trying this battle to win the game, and then to see how little health you c
 ## Level 7: IncrediCards
 
 Download the game:
-* [[Level 7 for Windows|https://onedrive.live.com/download?resid=81D6E8E81E7CDB2C%21253&authkey=!AP-tUUlJQoU38ic]]
+* [[Level 7 for Windows|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFSAQAAAAABH4QSDkpiZFA2FdRB3_JhqA?e=X1AALw]]
 
 In this game, you'll attack your opponent's character cards to defeat them!
 
