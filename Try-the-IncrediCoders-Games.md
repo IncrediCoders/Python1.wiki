@@ -21,7 +21,7 @@ The process of creating and opening Python EXE files includes a lot of unexpecte
 2. When the OneDrive page opens, click the **Download** button.
 3. Because the file is an EXE file:
    * On the Microsoft Edge browser, when you download an EXE file, you might need to choose **Options > Keep** and **Show more > Keep anyway** from your browser's control menu. We haven't seen this issue with Chrome and other browsers.
-   * Sometimes with Microsoft Defender, you might see a message that says, "Windows protected your PC." Click "More info" and "Run Anyway."
+   * Sometimes with Microsoft Defender, you might see a message that says, "Windows protected your PC." Click **More info** and **Run Anyway**.
 
 ## For Windows
 
