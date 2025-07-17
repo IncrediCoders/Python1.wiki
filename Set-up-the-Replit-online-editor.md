@@ -25,17 +25,17 @@ Click the **Shell** tab on the top of the screen, and then navigate to the folde
 
 It should look like this:
 
-<img width="197" height="32" alt="image" src="https://github.com/user-attachments/assets/565494e8-8e67-4af4-bebd-a6ce87567f82" />
+   <img width="197" height="32" alt="image" src="https://github.com/user-attachments/assets/565494e8-8e67-4af4-bebd-a6ce87567f82" />
 
 Press Enter, and you should now see that the Shell directory changes to Level 3:
 
-<img width="192" height="43" alt="image" src="https://github.com/user-attachments/assets/6cf40d37-7d16-45e9-ab57-e0c4f09f308b" />
+   <img width="192" height="43" alt="image" src="https://github.com/user-attachments/assets/6cf40d37-7d16-45e9-ab57-e0c4f09f308b" />
 
 You are now operating in the Level 3 folder! To run the file, type **`python ClassroomQuiz_Solution.py`** in the Shell. It's also case sensitive, so make sure the capitalization is accurate.
 
 It looks like this:
 
-<img width="434" height="41" alt="image" src="https://github.com/user-attachments/assets/110fb14f-0cdf-4f26-a641-a8d8fe6dfaed" />
+   <img width="434" height="41" alt="image" src="https://github.com/user-attachments/assets/110fb14f-0cdf-4f26-a641-a8d8fe6dfaed" />
 
 Press Enter, and you should see the game running in the VNC tab. If you do not see the VNC tab next to your Shell tab, you can create the VNC tab by clicking the "**+**" symbol and selecting the **VNC** tab in the list. It is also possible that the VNC tab might not load when you run the game. If this is the case, press the **Refresh Connection** button, refresh the page in your browser, OR close the VNC tab and reopen it, and then rerun the command above.
 
