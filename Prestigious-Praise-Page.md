@@ -1,3 +1,7 @@
+We're excited to share some of the amazing feedback we've received about our upcoming book, IncrediCoders. Educators, developers, and authors from around the world have shared their thoughts on how this unique blend of storytelling, comics, and coding is inspiring the next generation of programmers. 
+
+Here's what they had to say:
+
 "I opened **IncrediCoders** expecting another well-intentioned “kids-and-code” manual; I closed it feeling I’d just binge-read a Saturday-morning graphic novel that happened to smuggle in a semester of Python fundamentals!"
 
 -**Dr. Adnan Masood**, Microsoft Regional Director, Author of 7 books, including _Responsible AI in the Enterprise (Packt)_
