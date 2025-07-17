@@ -1,4 +1,4 @@
-"I opened IncrediCoders expecting another well-intentioned “kids-and-code” manual; I closed it feeling I’d just binge-read a Saturday-morning graphic novel that happened to smuggle in a semester of Python fundamentals!"
+"I opened **IncrediCoders** expecting another well-intentioned “kids-and-code” manual; I closed it feeling I’d just binge-read a Saturday-morning graphic novel that happened to smuggle in a semester of Python fundamentals!"
 
 -**Dr. Adnan Masood**, Microsoft Regional Director, Author of 7 books, including _Responsible AI in the Enterprise (Packt)_
 
