@@ -7,7 +7,7 @@ Here's what they had to say:
 
 "**IncrediCoders: Python Adventures** is a fun way for younger audiences to learn the Python programming language. I enjoyed the colorful illustrations and how they mixed in everyday activities with relevant Python code."
  
--**Michael Driscoll**, Contributor to _Real Python_ and _The Mouse VS The Python_; author of _Python 101_, _Python 201_, and _Automating Excel with Python_
+-** Michael Driscoll**, Contributor to _Real Python_ and _The Mouse VS The Python_; author of _Python 101_, _Python 201_, and _Automating Excel with Python_
  
 “I love how **IncrediCoders** blends comic illustrations, storytelling, and humor to help young learners get started with coding. Who better to learn Python with than an actual talking Python?! The characterization was really well done; they came to life and told the story. It’s the first coding book I’ve ever seen with a “post-credits” scene! This is exactly the type of book I’d have enjoyed taking home from the library. And I hope it inspires another generation of developers.”
 
