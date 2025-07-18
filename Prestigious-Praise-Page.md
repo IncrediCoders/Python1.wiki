@@ -2,11 +2,11 @@ We're excited to share some of the amazing feedback we've received about our upc
 
 Here's what they had to say:
 
-> "I opened **IncrediCoders** expecting another well-intentioned “kids-and-code” manual; I closed it feeling I’d just binge-read a Saturday-morning graphic novel that happened to smuggle in a semester of Python fundamentals!"
-> * **Dr. Adnan Masood**, Microsoft Regional Director, Author of 7 books, including _Responsible AI in the Enterprise (Packt)_
+"I opened **IncrediCoders** expecting another well-intentioned “kids-and-code” manual; I closed it feeling I’d just binge-read a Saturday-morning graphic novel that happened to smuggle in a semester of Python fundamentals!"
+* **Dr. Adnan Masood**, Microsoft Regional Director, Author of 7 books, including _Responsible AI in the Enterprise (Packt)_
 
-> "**IncrediCoders: Python Adventures** is a fun way for younger audiences to learn the Python programming language. I enjoyed the colorful illustrations and how they mixed in everyday activities with relevant Python code."
-> - **Michael Driscoll**, Contributor to _Real Python_ and _The Mouse VS The Python_; author of _Python 101_, _Python 201_, and _Automating Excel with Python_
+"**IncrediCoders: Python Adventures** is a fun way for younger audiences to learn the Python programming language. I enjoyed the colorful illustrations and how they mixed in everyday activities with relevant Python code."
+- **Michael Driscoll**, Contributor to _Real Python_ and _The Mouse VS The Python_; author of _Python 101_, _Python 201_, and _Automating Excel with Python_
  
 “I love how **IncrediCoders** blends comic illustrations, storytelling, and humor to help young learners get started with coding. Who better to learn Python with than an actual talking Python?! The characterization was really well done; they came to life and told the story. It’s the first coding book I’ve ever seen with a “post-credits” scene! This is exactly the type of book I’d have enjoyed taking home from the library. And I hope it inspires another generation of developers.”
 - **Craig Steel**, Author of 16 books, including _Coding Projects in Python_ (DK)
@@ -38,7 +38,7 @@ Here's what they had to say:
 
 -**Ashutosh Shashi**, Author of _Python Programming for Students and Beginners_
  
-”I love the illustrations in this book! The idea of the rewards page and the character designs is a great way to encourage students to learn, and the Turtle Award badge is adorable beyond words! This book makes me want to collect 3D printed figurines of the characters! So much great work has been put into the art and design of **IncrediCoders**!
+”I love the illustrations in this book! The idea of the rewards page and the character designs is a great way to encourage students to learn, and the Turtle Award badge is adorable beyond words! This book makes me want to collect 3D printed figurines of the characters! So much great work has been put into the art and design of **IncrediCoders**!"
 
 -**Nikki Slaugher**, AI & Emerging Tech Specialist, Illustrator of _Sasquatch Loves Bacon Day_
 
