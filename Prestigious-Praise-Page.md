@@ -3,7 +3,8 @@ We're excited to share some of the amazing feedback we've received about our upc
 Here's what they had to say:
 
 > "I opened **IncrediCoders** expecting another well-intentioned “kids-and-code” manual; I closed it feeling I’d just binge-read a Saturday-morning graphic novel that happened to smuggle in a semester of Python fundamentals!"
->-&nbsp;**Dr. Adnan Masood**, Microsoft Regional Director, Author of 7 books, including _Responsible AI in the Enterprise (Packt)_
+
+>--&nbsp;**Dr. Adnan Masood**, Microsoft Regional Director, Author of 7 books, including _Responsible AI in the Enterprise (Packt)_
 
 "**IncrediCoders: Python Adventures** is a fun way for younger audiences to learn the Python programming language. I enjoyed the colorful illustrations and how they mixed in everyday activities with relevant Python code."
  
