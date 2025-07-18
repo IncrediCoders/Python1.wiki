@@ -5,17 +5,14 @@ Here's what they had to say:
 > "I opened **IncrediCoders** expecting another well-intentioned “kids-and-code” manual; I closed it feeling I’d just binge-read a Saturday-morning graphic novel that happened to smuggle in a semester of Python fundamentals!"
 > * **Dr. Adnan Masood**, Microsoft Regional Director, Author of 7 books, including _Responsible AI in the Enterprise (Packt)_
 
-"**IncrediCoders: Python Adventures** is a fun way for younger audiences to learn the Python programming language. I enjoyed the colorful illustrations and how they mixed in everyday activities with relevant Python code."
- 
-- **Michael Driscoll**, Contributor to _Real Python_ and _The Mouse VS The Python_; author of _Python 101_, _Python 201_, and _Automating Excel with Python_
+> "**IncrediCoders: Python Adventures** is a fun way for younger audiences to learn the Python programming language. I enjoyed the colorful illustrations and how they mixed in everyday activities with relevant Python code."
+> - **Michael Driscoll**, Contributor to _Real Python_ and _The Mouse VS The Python_; author of _Python 101_, _Python 201_, and _Automating Excel with Python_
  
 “I love how **IncrediCoders** blends comic illustrations, storytelling, and humor to help young learners get started with coding. Who better to learn Python with than an actual talking Python?! The characterization was really well done; they came to life and told the story. It’s the first coding book I’ve ever seen with a “post-credits” scene! This is exactly the type of book I’d have enjoyed taking home from the library. And I hope it inspires another generation of developers.”
-
--**Craig Steel**, Author of 16 books, including _Coding Projects in Python_ (DK)
+- **Craig Steel**, Author of 16 books, including _Coding Projects in Python_ (DK)
  
 “Programming is fun, but it's often a challenge to engage young readers in a way that doesn't come across as goofy or out of touch. Nevertheless, Ed Price manages to pull off this difficult feat with ease. **IncrediCoders** is engaging and leads readers on a fun adventure. The illustration is beautiful and callouts are useful. I wish this had been around when I was a kid!”
- 
--**Robert Oliver**, Author of _Python QuickStart Guide_
+- **Robert Oliver**, Author of _Python QuickStart Guide_
  
 "**IncrediCoders** is visually engaging and well-structured. I read it three times, and I believe it's one of the best presentations for a book about the Python programming language."  
 
