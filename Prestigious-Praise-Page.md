@@ -15,48 +15,35 @@ Here's what they had to say:
 - **Robert Oliver**, Author of _Python QuickStart Guide_
  
 "**_IncrediCoders_** is visually engaging and well-structured. I read it three times, and I believe it's one of the best presentations for a book about the Python programming language."  
-
--**Dr. Gaurav Aroraa**, Author of 22 books, including _Python Programming Demystified_
+* **Dr. Gaurav Aroraa**, Author of 22 books, including _Python Programming Demystified_
  
 “**_IncrediCoders_** looks fantastic! I particularly love how children are guided to follow the code to help the characters while also being introduced to tools like GitHub. It’s a brilliant way to make learning engaging while familiarizing them with professional tools they’ll use in the future. This is truly a valuable resource for young learners!”
-
--**Josep Ferrer**, Python educator and founder of _DataBites_
+* **Josep Ferrer**, Python educator and founder of _DataBites_
 
 “Making programming fun and easy at the same time ... that's what **_IncrediCoders_** has accomplished with this book. The book feels like reading a comic, playing with friends, and learning coding, all at once. Difficult concepts like using while loops are made as easy as brushing your teeth. It is clear that a lot of creativity and strenuous effort has been put into this book. QR codes are provided to delve into details, and they are placed playfully such that they blend easily into the flow of the story.”
-
--**Abhay Joshi**, Author of _Advanced Scratch Programming_
+* **Abhay Joshi**, Author of _Advanced Scratch Programming_
 
 “Ed Price and the **_IncrediCoders_** team have done an amazing job integrating comics storytelling and video games to teach kids how to program! They've created not just a book but an entire learning system that captivates kids and invites them into a learning adventure!"
-
--**Dr. Johnny Lin**, Associate Teaching Professor, Computing and Software Systems, University of Washington Bothell. Lead author of "_An Introduction to Python Programming for Scientists and Engineers_"
+* **Dr. Johnny Lin**, Associate Teaching Professor, Computing and Software Systems, University of Washington Bothell. Lead author of "_An Introduction to Python Programming for Scientists and Engineers_"
  
 “Join Paul Python and his friends as they guide you through Python programming! This fun and engaging book is perfect for kids who want to learn how to code. As an author of technical books for children, I highly recommend it. **_IncrediCoders_** covers everything from basic editing and fundamental programming concepts to object-oriented programming—all the way to creating simple video games! Plus, the comic-style illustrations are absolutely amazing.”
-
--**Dr. Michiro Negishi**, Author of _MY CELL PHONE CAN THINK: A Textbook on AI_
+* **Dr. Michiro Negishi**, Author of _MY CELL PHONE CAN THINK: A Textbook on AI_
  
 “**_IncrediCoders_** is an imaginative and captivating graphic novel that beautifully blends creativity with coding concepts. A must-read for curious minds eager to explore technology through storytelling!”
-
--**Ashutosh Shashi**, Author of _Python Programming for Students and Beginners_
+* **Ashutosh Shashi**, Author of _Python Programming for Students and Beginners_
  
 ”I love the illustrations in this book! The idea of the rewards page and the character designs is a great way to encourage students to learn, and the Turtle Award badge is adorable beyond words! This book makes me want to collect 3D printed figurines of the characters! So much great work has been put into the art and design of **_IncrediCoders_**!"
-
--**Nikki Slaugher**, AI & Emerging Tech Specialist, Illustrator of _Sasquatch Loves Bacon Day_
+* **Nikki Slaugher**, AI & Emerging Tech Specialist, Illustrator of _Sasquatch Loves Bacon Day_
 
  
 "**_IncrediCoders_** is FANTASTIC! It is everything I would hope that kids could learn and have fun with these days. I had nothing of this sort while growing up, and I really wish that I had. The fact that kids can be immersed in this fun-natured learning environment is absolutely thrilling! I have taught many programming classes to kids, but none of the content was this rich and exciting. I would highly recommend this for kids and even adults that are trying to ease into programming."
- 
--**Caitlin Schmocker**, Lead Full Stack Developer and author of _Harold the Misfit_
+* **Caitlin Schmocker**, Lead Full Stack Developer and author of _Harold the Misfit_
  
 "**_IncrediCoders_** is well-structured, engaging, and educational. It provides a good balance of theory and hands-on coding, making it accessible for different levels of learners. The examples used are relevant. The book is a strong resource with a well-organized structure and engaging examples. The narrative of the story keeps things very engaging, and the challenges at the end of the chapters help readers think beyond and push their boundaries in learning."
- 
--**Prabhu Rajendran**, Data Scientist and Pricing Analysis/Strategy Manager
+* **Prabhu Rajendran**, Data Scientist and Pricing Analysis/Strategy Manager
  
 "The material on GitHub is great! I especially like the way "unplugged" activities are included as something parents and teachers can use to spark the learning and "aha" moments!"
- 
--Eric Jarvi, Senior Security Software Security Engineer at Microsoft
-
-
-
+* **Eric Jarvi**, Senior Security Software Security Engineer at Microsoft
 
 # Next Steps
 
