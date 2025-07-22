@@ -23,6 +23,7 @@ Here are all our Level 6 online resources:
 * **Bonus Articles** - Check out these bonus articles to learn about these core programming concepts:
     * **[Level 6: Collision](https://github.com/IncrediCoders/Python1/wiki/Level-6:-Collision)** 
     * **[Level 6: Hit Box](https://github.com/IncrediCoders/Python1/wiki/Level-6:-Hit-Box)** 
+    * **[Level 6: Audio](https://github.com/IncrediCoders/Python1/wiki/Level-6:-Audio)** 
 
 * **[Level 6: Online Articles](https://github.com/CodaKids/Python1/wiki/Level-6:-Online-Articles)** - I provided a list of articles that will you learn more about our assignment's core concepts.
 
