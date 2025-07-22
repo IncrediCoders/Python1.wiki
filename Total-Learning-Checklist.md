@@ -1,4 +1,6 @@
-# CHECKLIST FOR ALL LEVELS:
+# Checklist for All the Levels
+
+This page includes all the checklists that you'll find at the end of each level in the _**IncrediCoders: Python Adventures**_ book! Teachers and parents can talk through these list items with the students (or themselves) to make sure they learned each topic. If not, follow up in the book and on our Wiki resource pages, like each level's Help page, Bonus Articles, and Online Articles to make sure the student learns each topic thoroughly.
 
 ## LEVEL 1 LEARNING CHECKLIST:
 * YOU DOWNLOADED THE LEVEL 1 "TURTLE MAP" CODE AND IMAGE
