@@ -32,6 +32,18 @@ Your rewards are:
 
 <img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_6/Level_6_Rewards/cryptic_creeper_concept_sheets_v1_03.jpg" alt="cryptic_creeper_concept_sheets_v1_03" width="950"/>
 
+<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_6/Level_6_Rewards/virobot_concept_sheets_v1_01.jpg" alt="virobot_concept_sheets_v1_01" width="950"/>
+
+<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_6/Level_6_Rewards/virobot_concept_sheets_v1_02.jpg" alt="virobot_concept_sheets_v1_02" width="950"/>
+
+<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_6/Level_6_Rewards/virobot_concept_sheets_v1_03.jpg" alt="virobot_concept_sheets_v1_03" width="950"/>
+
+<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_6/Level_6_Rewards/virobot_concept_sheets_v1_04.jpg" alt="virobot_concept_sheets_v1_04" width="950"/>
+
+<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_6/Level_6_Rewards/virobot_concept_sheets_v1_05.jpg" alt="virobot_concept_sheets_v1_05" width="950"/>
+
+<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_6/Level_6_Rewards/virobot_concept_sheets_v1_06.jpg" alt="virobot_concept_sheets_v1_06" width="950"/>
+
 <img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_6/Level_6_Rewards/Badge_06_MegaMechs_Award.png" alt="Badge_06_MegaMechs_Award" width="550"/>
 
 Great Work!
