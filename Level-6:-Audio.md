@@ -8,20 +8,63 @@ In addition to this bonus article, you can find other bonus articles that teach 
 
 # Learn About Audio
 
-In coding, a collision happens when two things bump into each other, like a ball hitting the ground.
+Adding audio to your program makes it more exciting and interactive! You can play sound effects, background music, or even victory jingles when something fun happens in your game.
 
-When a collision happens, your program can respond: play a sound, show a message, or change what’s happening in the game. That’s how games know when things "touch."
+In coding, audio is handled with special tools that can load and play sound files like `.wav` or `.mp3`. In our book, we use **Pygame’s mixer**, a simple way to work with sounds in Python.
 
 ### Why Audio Matters
-Collision makes your code interactive and smart. Without it, nothing would react. Your game would just be a bunch of objects floating around
+
+Sound can make a big difference. Imagine playing a game with no sounds, no footsteps, no celebration music, no warnings; it would feel flat. With audio, your program comes to life and feels more real.
 
 ### Python Example
 
-TBD
+Before playing sounds, we need to use the `pygame.mixer` tool. It helps load and play audio.
+
+**Scenario:**
+Paul Python wants to play a sound when a button is clicked.
+
+```python
+import pygame
+
+pygame.mixer.init()
+ding_sound = pygame.mixer.Sound("ding.wav")
+ding_sound.play()
+```
+
+What happens:
+* The `pygame.mixer.init()` line starts the sound system.
+* `ding.wav` is loaded as a sound.
+* When `.play()` is called, the sound plays!
+
+Make sure the file ding.wav is in the same folder as your code.
 
 ### Comparing Programming Languages
 
-TBD
+Most programming languages can handle audio, but they each do it differently. Here's a quick look:
+
+**Python**
+```python
+pygame.mixer.Sound("ding.wav").play()
+```
+
+**Java**
+```java
+Clip clip = AudioSystem.getClip();
+clip.open(AudioSystem.getAudioInputStream(new File("ding.wav")));
+clip.start();
+```
+**C#**
+```c#
+SoundPlayer player = new SoundPlayer("ding.wav");
+player.Play();
+```
+
+**What’s the Difference?**
+* Python with Pygame is short and simple, and great for beginners.
+* Java and C# need more setup and longer code to play the same sound.
+* Python is great when you want to quickly test and hear results with just a few lines.
+
+Adding sound is like giving your game a voice. It helps players know when something happened—and makes everything more fun!
 
 ### Learn More
 
