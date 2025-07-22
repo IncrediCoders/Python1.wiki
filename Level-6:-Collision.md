@@ -4,7 +4,7 @@ _**Queen Cobra** added this page on June 6, 2025_
 
 Here is a bonus article that will tell you more about Collision!
 
-In addition to this bonus article, you can find other bonus articles that teach you the topics I covered in Level 6: [Hit Box](https://github.com/IncrediCoders/Python1/wiki/Level-6:-Hit-Box).
+In addition to this bonus article, you can find other bonus articles that teach you the topics I covered in Level 6: [Hit Box](https://github.com/IncrediCoders/Python1/wiki/Level-6:-Hit-Box) & [Audio](https://github.com/IncrediCoders/Python1/wiki/Level-6:-Audio).
 
 # Learn About Collision
 
