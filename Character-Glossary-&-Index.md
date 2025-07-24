@@ -1,3 +1,5 @@
+At the back of IncrediCoders, you’ll also find a Character Glossary and Index that introduces all the fun and quirky characters in the story. From Paul Python to Mrs. Scratcher and beyond, this section helps you remember who’s who, what they do, and how they help bring coding concepts to life.
+
 # **#** 
 
 9” Snails, 26-27, 36 
