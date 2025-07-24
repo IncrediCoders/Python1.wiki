@@ -1,3 +1,5 @@
+At the back of _**IncrediCoders**_, you’ll find a helpful Glossary and Index to support your learning journey. The glossary defines key coding terms and concepts used throughout the book, while the index helps you quickly find where each topic appears
+
 # A 
 add_rotation() function,  43-44
 
