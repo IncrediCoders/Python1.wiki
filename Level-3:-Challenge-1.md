@@ -58,7 +58,7 @@ On Line 26, _`while running:`_ starts the _`while`_ loop. The code in this _`whi
 
 On Line 27, you'll find the code _`display_question(question, ANSWER_CHOICES) #Displays the new question and the three answer choices`_. As the comment describes, this function displays the new question and the three answer choices, which it pulls from the _`question`_ variable and the _`ANSWER_CHOICES[]`_ list.
 
-On Line 28, _`EVENTS = pygame.event.get()`_ creates the _`EVENTS`_ list and sets the list to the values that come from the _`pygame.event.get()`_ function. These events are mouse clicks that come from the player, either on the window's **close** button or on one of the answers.
+On Line 28, _`EVENTS = pygame.event.get()`_ creates the _`EVENTS`_ list and sets the list to the values that come from the _`pygame.event.get()`_ function. These events are mouse clicks that come from the player, either clicking on the window's **close** button or on one of the answers.
 
 On Line 29, _`for event in EVENTS:`_ is a nested loop, which means it is a loop within another loop. In this case, it's nested within the _`while`_ loop that starts on Line 26. The following code (Lines 30-78) will run until there are no more events in the _`EVENTS`_ list.
 
@@ -242,7 +242,7 @@ screen.blit(score_text, (200,90))
 
 On Line 70, **type in** _`pygame.display.update()`_ to update what's on the screen.
 
-On Line 71, **type in** _`pygame.event.get()`_ to reset the event queue. This helps make sure the player doesn't accidentally click through on the answer to the next question.
+On Line 71, **type in** _`pygame.event.get()`_ to clear the event queue. This helps make sure the player doesn't accidentally click through on the answer to the next question.
 
 On Line 72, **type in** the _`time.sleep()`_ function. And then **type** _`5`_ into the parentheses. This tells Python to delay for five seconds before running the next line of code (Line 73), which closes the game's window. In other words, after the score displays, the game closes after five seconds!
 
