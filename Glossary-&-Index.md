@@ -47,3 +47,153 @@ Dictionary, 83
 display_codala() function, 31-34 
 
 display_question() function, 30 
+
+# E 
+elif keyword, 41-45, 53-55, 67-68 
+
+Elif statement, 41-42, 53-54, 67 
+
+else keyword, 31-34, 54, 56, 81-82 
+
+Else statement, 31-34 
+
+Event, 20-21, 30-31, 41 
+
+event.get() function, 20, 30, 41 
+
+event.key method, 21 
+
+event.type method, 20, 31, 41 
+
+# F 
+False keyword, 20, 30-31, 57, 66, 69, 81-82 
+
+fire_bullet() function, 41-42 
+
+For loop, 20, 31, 41, 55 
+
+from keyword, 7, 41
+
+Function, 19, 30, 32-34, 52-53, 55-56, 65-66, 69
+
+# H 
+Hashtag, 9, 21, 32, 43, 65, 77 
+
+Hitbox, 66-69 
+
+# I
+If, 20-22, 31-34, 41-44, 54-56, 64-66, 69, 80-82
+
+If ladder, 22, 31 
+
+import keyword, 6-7, 41 
+
+Incredicards.py file, 76 
+
+Index, 29, 33
+
+init.py, 7, 19, 28, 40-41, 52, 57, 64-65, 76-77, 80
+
+Initialization, 19
+
+# K 
+key_down() function, 41-42
+
+key_held_down() function, 43-45, 52-53
+
+# L 
+List, 28-30, 33, 77 
+
+load_file() function, 19 
+
+# M 
+Method, 9, 19, 66-67, 77-83
+
+min() function, 53-54
+
+Module, 9, 19 
+
+MY.player_collides_with() function, 55 
+
+MY.player_hitbox.location method, 67 
+
+# P 
+Parameter, 53, 57, 76, 78, 82
+
+PLAYER_ACCEL variable, 53 
+
+player_attack_update() function, 69 
+
+PLAYER_DECEL variable, 54 
+
+player_pain_anim() function, 66 
+
+pygame module, 20-21, 23, 45 
+
+pygame.KEYDOWN method, 20 
+
+pygame.math.Vector2() function, 66-68 
+
+pygame.QUIT method, 20
+
+Python programming language, 6 
+
+# R 
+random module, 77 
+
+restart_level() function, 56 
+
+# S 
+ship_rotate variable, 43-44
+
+SpaceWars.py file, 40-41, 45
+
+start() method, 79
+
+State, 45, 57, 78, 83
+
+stop() function, 41, 52
+
+Syntax, 7 
+
+# T 
+TRIVIA[ ] list, 28-30 
+
+Trivia.txt file, 28, 30, 34 
+
+True keyword, 30, 79, 81-82 
+
+turtle module, 6-9 
+
+turtle.color() function, 7 
+
+turtle.Screen() function, 6 
+
+turtle.setx() function, 8 
+
+turtle.sety() function, 8 
+
+turtle.shape() function, 7 
+
+TurtleMap.py file, 7 
+
+# U 
+update() function, 41, 52, 64, 80
+
+# V 
+Value, 28-29
+
+Variable, 17-22, 28-31, 34, 53-56, 66, 68, 76-77 
+
+# W 
+while keyword, 20, 30 
+
+While loop, 20, 30, 41
+
+while running: statement, 30 
+
+# X 
+X axis, 8 
+
+# Y 
+Y axis, 8 
