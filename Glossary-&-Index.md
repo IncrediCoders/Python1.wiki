@@ -5,7 +5,7 @@ add_rotation() function,  43-44
 
 add_velocity() function, 43, 45
 
-ANSWER_CHOICES[] list, 29, 31-34 
+ANSWER_CHOICES[ ] list, 29, 31-34 
 
 Argument, 32-33, 52-53, 56, 68, 76-77
 
