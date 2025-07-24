@@ -242,7 +242,7 @@ screen.blit(score_text, (200,90))
 
 On Line 70, **type in** _`pygame.display.update()`_ to update what's on the screen.
 
-On Line 71, **type in** _`pygame.event.get()`_ to clear the event queue. This helps make sure the player doesn't accidentally click through on the answer to the next question.
+On Line 71, **type in** _`pygame.event.get()`_ to clear the event queue.
 
 On Line 72, **type in** the _`time.sleep()`_ function. And then **type** _`5`_ into the parentheses. This tells Python to delay for five seconds before running the next line of code (Line 73), which closes the game's window. In other words, after the score displays, the game closes after five seconds!
 
