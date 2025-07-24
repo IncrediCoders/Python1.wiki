@@ -40,7 +40,6 @@ The process of creating and opening Python EXE files includes a lot of unexpecte
 * [[Level 5: Creeper Chase - download link|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFKAQAAAAABF7C2uLSZMyEp4DfGuEWt8A?e=PCwmDV]]
     * [[Level 5, Challenge 1|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFLAQAAAAABKjpN0sgj5McflsceGGV2-Q?e=fggAYP]]
     * [[Level 5, Challenge 2|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFMAQAAAAABqXxK1cpa15h1l5K0MqKoRA?e=mogLzx]]
-    * [[Level 5, Challenge 2 Harder|https://1drv.ms/u/c/81d6e8e81e7cdb2c/EfxreOhbvBdMl5ezQss9CW0BigtAaI-gylt3cUvZeSD-9w?e=KaZlNr]]
 * [[Level 6: Boss Battle - download link|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFOAQAAAAABz61-Wu-x0TNWzSObvYtzyQ?e=5wp1pL]]
     * [[Level 6, Challenge 1|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFPAQAAAAABvK-Wd4RtjAV0GwtWyJxE4Q?e=bzODVg]]
     * [[Level 6, Challenge 2|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFQAQAAAAABoBEv2cmFNJsRqYp7Sa8sUg?e=7OdOcQ]]
