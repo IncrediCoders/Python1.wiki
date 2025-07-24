@@ -57,9 +57,9 @@ On Line 24, the code _`while running:`_ starts a _`while`_ loop that runs the en
 
 On Line 25, you'll find the code, _`display_question(question, ANSWER_CHOICES) #Displays the new question and the three answer choices`_. As the comment describes, the _`display_question()`_ function displays the new question and the three answer choices on the screen. Because this is a loop, this code runs for each new question, and it changes the screen each time, displaying the new questions and answers. This function is defined in the **init.py** file.
 
-On Line 26, the code _`EVENTS = pygame.event.get()`_ sets the _`EVENTS`_ variable to the list that came from _`pygame.event`_ module. The Pygame extension comes with modules like this one, that capture player clicks. Our code puts that information into the _`EVENTS`_ variable so that the program knows where the player clicked.
+On Line 26, the code _`EVENTS = pygame.event.get()`_ sets the _`EVENTS`_ variable to the list that came from _`pygame.event.get()`_ function. The Pygame extension comes with functions like this one, that capture player clicks. Our code puts that information into the _`EVENTS`_ variable so that the program knows where the player clicked.
 
-On Line 27, you'll see the code _`for event in EVENTS:`_ This is a nested _`for`_ loop, which means it is a _`for`_ loop within another loop. In this case, the _`for`_ loop is nested within our _`while`_ loop. The code that's in this _`for`_ block goes from Line 27 until the end of the file (Line 96). This block of code is going to run until there are no more events coming from the _`pygame.event.get()`_ function, which is stored in the _`EVENTS`_ list.
+On Line 27, you'll see the code _`for event in EVENTS:`_ This is a nested _`for`_ loop, which means it is a _`for`_ loop within another loop. In this case, the _`for`_ loop is nested within our _`while`_ loop. The code that's in this _`for`_ block goes from Line 27 until the end of the file (Line 96). This block of code is going to run until there are no more events coming from the _`pygame.event.get()`_ function. The mouse-click events are stored in the _`EVENTS`_ list.
 
 This loop can be thought of as a "for each" loop. It allows us to access every element in the _`EVENTS`_ list and assign it each time to the _`events`_ variable. This list runs once for each event that happens (such as a mouse click). 
 
@@ -101,7 +101,7 @@ On Line 39, _**remove the hashtag**_ from _`#screen.blit(answer_1_text, answer_1
 
 On Line 40, _**remove the hashtag**_ from _`#pygame.display.update()`_ to uncomment and run the line of code. This line updates the display to show the question and the answer that was drawn on Line 39.
 
-On Line 41, _**remove the hashtag**_ from _`#pygame.event.get()`_ to uncomment it. This line helps clear the queue of events so that we don't get extra clicks in the game before it's time. For example, if the player clicks a lot, then the clicks won't go on through the end of the question and then respond as clicks on that answer for the next question, before the player sees the next question.
+On Line 41, _**remove the hashtag**_ from _`#pygame.event.get()`_ to uncomment it. This line helps clear the queue of events so that we don't get extra clicks in the game before it's time. For example, if the player clicks a lot, then the clicks won't go on through the end of the question. This makes sure the players don't accidentally click an answer to the next question before they see it.
 
 This is an issue in the main game (that you build using the book), which we're fixing for Challenge 1 and Challenge 2.
 
