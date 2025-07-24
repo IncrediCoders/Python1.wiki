@@ -36,3 +36,46 @@ Frappuccino, 16, 48, 74
 Grafika Turtle, 1, 5-12, 14, 16, 18, 25-27, 36, 38, 48, 50-51, 59, 61-63, 71-84, 87 
 
 Grandpa, 5
+
+# H 
+Hardcore Corgi, 14, 16, 74 
+
+# I 
+IncrediCoders Academy, 1, 6, 10, 12, 14-16, 18, 26-27, 29, 36, 38-39, 48-51, 74-75
+
+Intelli-Scents, 6, 10, 12, 14-16, 26-27, 38, 47-48, 50-58, 65, 74
+
+# J 
+Java Lynn, 14, 16, 19, 25-27, 39, 48-49, 57, 60-61, 74 
+
+Jitter Bug, 14, 25, 48, 74 
+
+Jumping Bean, 16, 48, 74 
+
+Justin Timbersnake, 12, 38 
+
+# L 
+Lady BaaBaa, 26 
+
+LAN-Lord, 1-2, 48, 74, 100
+
+Library Anne, 48, 74 
+
+# M 
+Maximus Muskox, 4 
+
+Mecha Pig, 36, 38, 51, 70, 74-75, 85 
+
+Misty Muskox, 4 
+
+Molecute, 36
+
+Monty Python, 1, 3-6, 9, 36 
+
+Mr. Kodu, 38, 74 
+
+Mr. Mutt, 14-15, 37, 39 
+
+Mrs. Codala, 2-3, 13-16, 25-27, 31, 33-34, 74-75 
+
+Mrs. Scratcher, 2, 13-24, 74 
