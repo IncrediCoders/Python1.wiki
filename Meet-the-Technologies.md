@@ -50,3 +50,9 @@ We found that VSC is an industry standard and can offer some advanced features, 
 We noted that VSC might be too ambitious for some learners (especially if they don't have adults or others to help), so we also offer Replit apps for all our template and solution files. We found that Replit uses a simpler interface, you don't have to load the files and folders, and you can use it with an online browser (so you don't have to download or install any software). We also have a [setup page for using Replit](https://github.com/IncrediCoders/Python1/wiki/Set-up-the-Replit-online-editor). Also, please let us know if you have suggestions about that setup process.
 
 In addition to the Wiki, we also have setup instructions for both VSC and Replit in the book, but the more detailed information is here, on the GitHub Wiki, so that we can more easily add to it and keep it up to date.
+
+# Next Steps
+
+We hope you took all that to heart, and you're ready to learn (or to continue learning)! Let's get back to the book! And you should probably also check  out the rest of our resources, at [IncrediCoders: Python Adventures - All Online Resources](https://github.com/CodaKids/Python1/wiki).
+
+And you can take a gander at all the rest of our [Big Book Buddies](https://github.com/IncrediCoders/Python1/wiki#big-book-buddies), which are pages we have on the Wiki that help out as buddies of the book!
