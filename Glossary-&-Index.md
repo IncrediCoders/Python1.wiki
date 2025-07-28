@@ -1,9 +1,9 @@
 At the back of _**IncrediCoders**_, you’ll find a helpful Glossary and Index to support your learning journey. The glossary defines key coding terms and concepts used throughout the book, while the index helps you quickly find where each topic appears
 
 # A 
-add_rotation() function,  43-44
+add_rotation( ) function,  43-44
 
-add_velocity() function, 43, 45
+add_velocity( ) function, 43, 45
 
 ANSWER_CHOICES[ ] list, 29, 31-34 
 
@@ -15,21 +15,21 @@ Array, 28, 77
 BossBattle.py file, 65 
 
 # C 
-Card() function, 76-77 
+Card( ) function, 76-77 
 
-change() function, 57 
+change( ) function, 57 
 
-check_events() function, 69 
+check_events( ) function, 69 
 
-check_win() function, 45, 69 
+check_win( ) function, 45, 69 
 
 Class, 19, 78-79, 83
 
 ClassIntroductions.py file, 17, 21
 
-ClassroomQuiz.py file, 28, 30 
+ClassroomQuiz.py file, 28, 30, 35
 
-collidepoint() function, 31-33 
+collidepoint( ) function, 31-33 
 
 Collision, 55, 64-65
 
@@ -46,9 +46,10 @@ delta_time argument, 41, 44, 52, 56-57, 64, 69
 
 Dictionary, 83 
 
-display_codala() function, 31-34 
+display_codala( ) function, 31-34 
 
-display_question() function, 30 
+display_question( ) function, 30 
+
 
 # E 
 elif keyword, 41-45, 53-55, 67-68 
