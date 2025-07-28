@@ -57,3 +57,9 @@ What we call the Big Book Buddies are the extra pages that are resources, acting
 * **[Answers to the Big Book Quiz](https://github.com/CodaKids/Python1/wiki/Answers-to-the-Big-Book-Quiz)**: In the back of the book, we have the Big Book Quiz, with 15 questions that test your knowledge throughout the entire book (including questions from each Level in the book). Here are the answers to those questions!
 
 If you have any questions, or if any of the online resources are too confusing (or seem inaccurate), then please let us know by creating a [GitHub Issue](https://github.com/CodaKids/Python1/wiki/Create-a-GitHub-Issue).
+
+# Next Steps
+
+We hope you took all that to heart, and you're ready to learn (or to continue learning)! Let's get back to the book! And you should probably also check  out the rest of our resources, at [IncrediCoders: Python Adventures - All Online Resources](https://github.com/CodaKids/Python1/wiki).
+
+And you can take a gander at all the rest of our [Big Book Buddies](https://github.com/IncrediCoders/Python1/wiki#big-book-buddies), which are pages we have on the Wiki that help out as buddies of the book!
