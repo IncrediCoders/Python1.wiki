@@ -118,7 +118,7 @@ I included a solution file for Level 2: Class Introductions. This file has all t
 
 # Next Steps
 
-Next, you can take on the two extra challenges to add to your Class Introductions program and learn more! When you're done, you can move on to Level 3, the Classroom Quiz!
+Next, you can take on the two extra challenges to add to your Class Introductions program and learn more! When you're done, you can move on to Level 3, the Classroom Quiz! You might decide to do the challenges later, after you do more of the main tutorials from the book levels.
 
 ## Take the Challenges!
 
