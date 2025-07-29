@@ -4,6 +4,11 @@ _**Paul Python** added this page on July 29, 2025_
 
 <br/>
 
+Replit is very easy to set up! You're going to need an internet connection to use it. On this page, I show you how to:
+* [Set Up Your Replit Account](https://github.com/IncrediCoders/Python1/wiki/Set-up-the-Replit-online-editor#set-up-your-replit-account)
+* [Run the Games](https://github.com/IncrediCoders/Python1/wiki/Set-up-the-Replit-online-editor#Run-the-games)
+* [Navigate the Folders](https://github.com/IncrediCoders/Python1/wiki/Set-up-the-Replit-online-editor#navigate-the-folders)
+
 ## Set Up Your Replit Account
 
 To create a Replit account, go to [Replit.com](https://replit.com) and click the **Sign up** button on the upper right. It will ask you to create a Replit account, by using an existing Google, GitHub, or X account, or by entering your email and a unique username and password for the site.
@@ -15,7 +20,7 @@ Once you've logged into your account, you're going to fork the app that we set u
 
 Welcome to your new Replit workspace! The forked (_remixed_) app includes the Pygame template folders for each level (with all the library modules loaded). Replit makes it easy to move between folders.
 
-## How to Run the Games
+## Run the Games
 
 If you're a Windows user, we have the EXE files ready for you to download and run at [Try the IncrediCoders Games](https://github.com/IncrediCoders/Python1/wiki/Try-the-IncrediCoders-Games). 
 
@@ -53,7 +58,7 @@ A newer known issue is if you run multiple apps/games without closing the VNC ta
 
 Congratulations! You should be able to run the game now!
 
-## The WAV Files
+### The WAV Files
 
 Currently, Replit can't run WAV and sound files. As a result, Replit will run the IncrediCoders games with those files. However, it will largely ignore that code, and it won't play any sounds. This means that the following games won't run with sound:
 * Level 4, SpaceWars: Challenge 1
