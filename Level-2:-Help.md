@@ -106,7 +106,7 @@ Make sure you indent the lines. It's very important to indent all lines under th
 
 You'll find the character variables back up in your file, on Lines 5-16.
 
-The keys use the same syntax for the Pygame key variable, so the 9 key is represented by the pygame.K_9 object, and the w key is represented by the pygame.K_w object. 
+The keys use the same syntax for the Pygame key variable, so the **9** key is represented by the _`pygame.K_9`_ object, and the **W** key is represented by the _`pygame.K_w`_ object. 
 
 # 4. The Final Code
 
