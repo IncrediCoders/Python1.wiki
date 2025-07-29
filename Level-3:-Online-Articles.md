@@ -118,6 +118,11 @@ Here are some helpful articles about python lists, if-else ladders, and reading 
 
 TBD
 
+# More About Arguments
+
+TBD
+
+
 # Next Steps
 
 Next, you can take on the two extra challenges to add a score to your game and to add a visual feedback effect! When you're done, you can move on to Level 4, the Class Introductions program!
