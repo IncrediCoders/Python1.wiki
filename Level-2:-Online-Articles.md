@@ -18,6 +18,10 @@ Here are some more helpful articles about variables, key events, and if statemen
   * [If Statement Videos](https://github.com/CodaKids/Python1/wiki/Level-2:-Online-Articles#if-statement-videos)
   * [If Statement Examples](https://github.com/CodaKids/Python1/wiki/Level-2:-Online-Articles#if-statement-examples)
 
+# More About Initialization
+
+TBD
+
 # More About Variables
 
 * [Variables in Python – Real Python](https://realpython.com/python-variables/) - This site gives you an in depth description of the different types of code that can be written using variables. It also provides examples of each way showing both the written out code and what will be printed out after the code is run.
@@ -108,6 +112,14 @@ and the different command for it. He provides different examples of these statem
 * [Python If Conditions with Examples - tutorialsteacher.com](https://www.tutorialsteacher.com/python/python-if-elif) - This site gives a little bit of a description of what if statements are, however there are mainly examples. It shows the use of the if statement in the input area, and then under that, in the output area, it shows you the result of the code commands.
 
 * [Python: if-statement – thispointer.com](https://thispointer.com/python-if-statement/) - This site gives a little bit of a description of what if statements are, however there are mainly examples. It shows the use of the if statement in the input area, and then under that, in the output area, it shows you the result of the code commands.
+
+# More About While Loops
+
+TBD
+
+# More About Displaying Text
+
+TBD
 
 # Next Steps
 
