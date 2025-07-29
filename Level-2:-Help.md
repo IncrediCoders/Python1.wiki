@@ -102,7 +102,7 @@ if event.key == pygame.K_4:
     current_text = text_intelli_scents
 ```
 
-Make sure you indent the lines. It's very important to indent all lines under the if condition, inside an if block.
+Make sure you indent the lines. It's very important to indent all lines under the _`if`_ condition (also called an _`if`_ statement), which is inside the _`if`_ block.
 
 You'll find the character variables back up in your file, on Lines 5-16.
 
