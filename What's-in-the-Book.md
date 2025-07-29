@@ -5,7 +5,7 @@ This page explains what's in each Levels: the story summaries and what you'll le
 **Story**: Paul Python wins the online Mega Mechs tournament and wins a scholarship to the prestigious IncrediCoders Academy. Two weeks later, Paul and his father pick up Grafika Turtle on the way to the school. Grafika shows Paul Turtle Graphics to help Paul's father, Monty, chart a course to the school.
 
 Template File:
-* [https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level1/TurtleMap.py]
+* [Level1/TurtleMap.py](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level1/TurtleMap.py)
 
 **Lessons Learned**:
 * Importing Modules
