@@ -11,6 +11,14 @@ Here are some more helpful Online Articles that will explain and show more examp
   * [Turtle Graphics Videos](https://github.com/CodaKids/Python1/wiki/Level-1:-Online-Articles#turtle-graphics-videos)
   * [Turtle Graphics Examples](https://github.com/CodaKids/Python1/wiki/Level-1:-Online-Articles#turtle-graphics-examples)
 
+# More About Syntax
+
+TBD
+
+# More About Object-Oriented Programming
+
+TBD
+
 # More About Turtle Graphics
 
 * [Turtle graphics — Python documentation](https://docs.python.org/3/library/turtle.html) - This site gives a more in depth summary of what turtle graphics are. After the summary, there is a lay out of all the different functions that turtle graphics can do. These categories include Turtle Motion, Pen Control, and Turtle State and a few others with coding commands below them.
