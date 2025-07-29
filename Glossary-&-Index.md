@@ -3,7 +3,7 @@ At the back of _**IncrediCoders**_, you’ll find a helpful Glossary and Index t
 # A 
 _**`add_rotation( )`**_ function,  43-44
 
-add_velocity( ) function, 43, 45
+`**add_velocity( )**` function, 43, 45
 
 ANSWER_CHOICES[ ] list, 29, 31-34 
 
