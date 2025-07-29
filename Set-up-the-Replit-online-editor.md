@@ -1,10 +1,10 @@
-## Set Up Your Replit Account
-
 <img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Ch1_pg8_border_03_flipped_paul.png" alt="paul_ch1_avatar" width="200"/>
 
 _**Paul Python** added this page on July 29, 2025_
 
 <br/>
+
+## Set Up Your Replit Account
 
 To create a Replit account, go to [Replit.com](https://replit.com) and click the **Sign up** button on the upper right. It will ask you to create a Replit account, by using an existing Google, GitHub, or X account, or by entering your email and a unique username and password for the site.
 
