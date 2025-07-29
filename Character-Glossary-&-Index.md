@@ -2,12 +2,12 @@ At the back of _**IncrediCoders**_, you’ll also find a Character Glossary and 
 
 # **#** 
 
-9” Snails, 26-27, 36 
+**9” Snails**, 26-27, 36 
 
 # A 
-Amphib Ian, 16, 48, 74 
+**Amphib Ian**, 16, 48, 74 
 
-Annie Conda, 13-14, 16, 25-36, 38, 48, 50-51, 59, 61-64, 71-76, 78, 82, 87, 100 
+**Annie Conda**, 13-14, 16, 25-36, 38, 48, 50-51, 59, 61-64, 71-76, 78, 82, 87, 100 
 
 # B 
 Bayo Wolf, 13-14, 19, 22, 26-27, 37-39, 42, 47-49, 61-62, 71-74, 87, 100
