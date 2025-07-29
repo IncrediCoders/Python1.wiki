@@ -9,7 +9,7 @@ At the back of _**IncrediCoders**_, you’ll find a helpful Glossary and Index t
 
 **Argument**, 32-33, 52-53, 56, 68, 76-77
 
-Array, 28, 77
+**Array**, 28, 77
 
 # B 
 BossBattle.py file, 65 
