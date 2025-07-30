@@ -1,3 +1,9 @@
+<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Ch1_pg8_border_03_flipped_paul.png" alt="paul_ch1_avatar" width="200"/>
+
+_**Paul Python** added this page on July 29, 2025_
+
+<br/>
+
 For this IncrediCoders book, we selected some key professional technologies for you to learn! We could teach the next generation of coders tools designed for kids, but if they learn professional tools, then they can be trained like a college graduate before they even get to middle school! 
 
 Meet the tools:
