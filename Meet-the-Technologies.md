@@ -4,7 +4,7 @@ _**Paul Python** added this page on July 29, 2025_
 
 <br/>
 
-For this IncrediCoders book, we selected some key professional technologies for you to learn! We could teach the next generation of coders tools designed for kids, but if they learn professional tools, then they can be trained like a college graduate before they even get to middle school! 
+For this _**IncrediCoders**_ book, we selected some key professional technologies for you to learn! We could teach the next generation of coders tools designed for kids, but if they learn professional tools, then they can be trained like a college graduate before they even get to middle school! 
 
 Meet the tools:
 1. **[Python](https://github.com/IncrediCoders/Python1/wiki/Meet-the-Technologies#python)**: The #1 programming language is also the best language to learn for AI development! It’s powerful yet simplifies some complex aspects of coding.
