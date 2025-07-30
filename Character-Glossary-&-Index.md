@@ -1,3 +1,9 @@
+<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Ch1_pg8_border_03_flipped_paul.png" alt="paul_ch1_avatar" width="200"/>
+
+_**Paul Python** added this page on July 29, 2025_
+
+<br/>
+
 At the back of _**IncrediCoders**_, you’ll also find a Character Glossary and Index that introduces all the fun and quirky characters in the story. From Paul Python to Mrs. Scratcher and beyond, this section helps you remember who’s who, what they do, and how they help bring coding concepts to life.
 
 # **#** 
