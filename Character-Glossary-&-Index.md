@@ -4,7 +4,7 @@ _**Paul Python** added this page on July 29, 2025_
 
 <br/>
 
-At the back of _**IncrediCoders**_, you’ll also find a Character Glossary and Index that introduces all the fun and quirky characters in the story. From Paul Python to Mrs. Scratcher and beyond, this section helps you find them in the book and remember who’s who, what they do, and how they help bring coding concepts to life!
+At the back of _**IncrediCoders**_, you’ll also find a Character Glossary and Index that introduces all the fun and quirky characters in the story. From Paul Python (me) to Mrs. Scratcher and beyond, this section helps you find them in the book and remember who’s who, what they do, and how they help bring coding concepts to life!
 
 # **#** 
 
