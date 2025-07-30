@@ -4,7 +4,7 @@ _**Paul Python** added this page on July 29, 2025_
 
 <br/>
 
-Okay. So, the writer of our book is going to explain why he wrote the book...
+Okay. So, now the writer of our book is going to explain why he wrote the book...
 
 # What's the Big Idea? Why do we do what we do?
 
