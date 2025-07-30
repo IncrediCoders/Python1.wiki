@@ -1,4 +1,10 @@
-We're excited to share some of the amazing feedback we've received about our upcoming book, IncrediCoders. Educators, developers, and authors from around the world have shared their thoughts on how this unique blend of storytelling, comics, and coding is inspiring the next generation of programmers. 
+<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Ch1_pg8_border_03_flipped_paul.png" alt="paul_ch1_avatar" width="200"/>
+
+_**Paul Python** added this page on July 29, 2025_
+
+<br/>
+
+I'm excited to share some of the amazing feedback that the book publishers have received about our book, IncrediCoders. Educators, developers, and authors from around the world have shared their thoughts on how this unique blend of storytelling, comics, and coding is inspiring the next generation of programmers. 
 
 Here's what they had to say:
 
