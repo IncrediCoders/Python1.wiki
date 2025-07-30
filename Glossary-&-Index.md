@@ -1,3 +1,9 @@
+<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Ch1_pg8_border_03_flipped_paul.png" alt="paul_ch1_avatar" width="200"/>
+
+_**Paul Python** added this page on July 29, 2025_
+
+<br/>
+
 At the back of _**IncrediCoders**_, you’ll find a helpful Glossary and Index to support your learning journey. The glossary defines key coding terms and concepts used throughout the book, while the index helps you quickly find where each topic appears
 
 # A 
