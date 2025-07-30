@@ -1,3 +1,9 @@
+<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Ch1_pg8_border_03_flipped_paul.png" alt="paul_ch1_avatar" width="200"/>
+
+_**Paul Python** added this page on July 29, 2025_
+
+<br/>
+
 This page walks you through updating the following software:
 1. [Visual Studio Code](https://github.com/CodaKids/Python1/wiki/Updating-Your-Software#1-visual-studio-code)
 2. [Python](https://github.com/CodaKids/Python1/wiki/Updating-Your-Software#2-python)
