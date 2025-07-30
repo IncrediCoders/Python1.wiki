@@ -1,3 +1,9 @@
+<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Ch1_pg8_border_03_flipped_paul.png" alt="paul_ch1_avatar" width="200"/>
+
+_**Paul Python** added this page on July 29, 2025_
+
+<br/>
+
 If you have any questions/comments/concerns or find any issues with our online resources, please create a GitHub Issue so that we can help. We are using [Github Issues](https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues) to track comments and suggestions, answer questions, and generally interact with the community in real time as you start your journey in tech (and help the Power Posse in the process)!
 
 Before being able to create an issue, you'll be prompted to [sign up for GitHub](https://github.com/signup). Follow the prompts to make an account if you don't already have one (it's free!) and make sure you are signed in. For more information, see [Creating an account on GitHub](https://docs.github.com/get-started/signing-up-for-github/signing-up-for-a-new-github-account).
