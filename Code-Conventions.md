@@ -1,3 +1,9 @@
+<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Ch1_pg8_border_03_flipped_paul.png" alt="paul_ch1_avatar" width="200"/>
+
+_**Paul Python** added this page on July 29, 2025_
+
+<br/>
+
 What are code conventions? We're glad you asked!
 
 Code conventions are the code styling decisions we made in the book. Each convention and decision was made for various reasons, so let's get into it!
