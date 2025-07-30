@@ -1,6 +1,8 @@
-[Avatar image of Paul Python]
+<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Ch1_pg8_border_03_flipped_paul.png" alt="paul_ch1_avatar" width="200"/>
 
-_**Paul Python** added this page on June 9, 2023_
+_**Paul Python** added this page on July 29, 2025_
+
+<br/>
 
 On page 87 in the book, we test your knowledge with the Big Book Quiz! Here are the answers to those questions!
 
