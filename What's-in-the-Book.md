@@ -1,6 +1,12 @@
-# What's in the Book - Super TOC
+<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Ch1_pg8_border_03_flipped_paul.png" alt="paul_ch1_avatar" width="200"/>
+
+_**Paul Python** added this page on July 29, 2025_
+
+<br/>
 
 This page explains what's in each Level: The story summaries, what you'll learn, and what page the information is on!
+
+# What's in the Book - Super TOC
 
 ### Level 1 - Turtle Map
 
