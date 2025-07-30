@@ -1,3 +1,9 @@
+<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Ch1_pg8_border_03_flipped_paul.png" alt="paul_ch1_avatar" width="200"/>
+
+_**Paul Python** added this page on July 29, 2025_
+
+<br/>
+
 # Checklist for All the Levels
 
 This page includes all the checklists that you'll find at the end of each level in the _**IncrediCoders: Python Adventures**_ book! Teachers and parents can talk through these list items with the students (or themselves) to make sure they learned each topic. If not, follow up in the book and on our Wiki resource pages, like each level's Help page, Bonus Articles, and Online Articles to make sure the student learns each topic thoroughly.
