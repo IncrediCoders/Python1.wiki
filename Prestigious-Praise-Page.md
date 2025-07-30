@@ -4,7 +4,7 @@ _**Paul Python** added this page on July 29, 2025_
 
 <br/>
 
-I'm excited to share some of the amazing feedback that the book publishers have received about our book, IncrediCoders. Educators, developers, and authors from around the world have shared their thoughts on how this unique blend of storytelling, comics, and coding is inspiring the next generation of programmers. 
+I'm excited to share some of the amazing feedback that the book publishers have received about our book, _**IncrediCoders**_! Educators, developers, and authors from around the world have shared their thoughts on how this unique blend of storytelling, comics, and coding is inspiring the next generation of programmers. 
 
 Here's what they had to say:
 
