@@ -1,3 +1,11 @@
+<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Ch1_pg8_border_03_flipped_paul.png" alt="paul_ch1_avatar" width="200"/>
+
+_**Paul Python** added this page on July 29, 2025_
+
+<br/>
+
+Okay. So, the writer of our book is going to explain why he wrote the book. Looks like there are a lot of reasons!
+
 # What's the Big Idea? Why do we do what we do?
 
 There are so many reasons! 
