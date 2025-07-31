@@ -58,157 +58,157 @@ At the back of _**IncrediCoders**_, you’ll find a helpful Glossary and Index t
 
 
 # E 
-**elif ** keyword, 41-45, 53-55, 67-68 
+**elif** keyword, 41-45, 53-55, 67-68 
 
-**Elif ** statement, 41-42, 53-54, 67 
+**Elif** statement, 41-42, 53-54, 67 
 
-**else ** keyword, 31-34, 54, 56, 81-82 
+**else** keyword, 31-34, 54, 56, 81-82 
 
-Else statement, 31-34 
+**Else** statement, 31-34 
 
-Event, 20-21, 30-31, 41 
+**Event**, 20-21, 30-31, 41 
 
-event.get( ) function, 20, 30, 41 
+**`event.get()`** function, 20, 30, 41 
 
-event.key method, 21 
+**event.key** method, 21 
 
-event.type method, 20, 31, 41 
+**event.type** method, 20, 31, 41 
 
 # F 
-False keyword, 20, 30-31, 57, 66, 69, 81-82 
+**False** keyword, 20, 30-31, 57, 66, 69, 81-82 
 
-fire_bullet( ) function, 41-42 
+**`fire_bullet()`** function, 41-42 
 
-For loop, 20, 31, 41, 55 
+**For loop**, 20, 31, 41, 55 
 
-from keyword, 7, 41
+**from** keyword, 7, 41
 
-Function, 19, 30, 32-34, 52-53, 55-56, 65-66, 69
+**Function**, 19, 30, 32-34, 52-53, 55-56, 65-66, 69
 
 
 # H 
-Hashtag, 9, 21, 32, 43, 65, 77 
+**Hashtag**, 9, 21, 32, 43, 65, 77 
 
-Hitbox, 66-69 
+**Hitbox**, 66-69 
 
 # I
-If, 20-22, 31-34, 41-44, 54-56, 64-66, 69, 80-82
+**If**, 20-22, 31-34, 41-44, 54-56, 64-66, 69, 80-82
 
-If ladder, 21-22, 24, 31 
+**If ladder**, 21-22, 24, 31 
 
-import keyword, 6-7, 41 
+**import** keyword, 6-7, 41 
 
-Incredicards.py file, 76 
+**Incredicards.py** file, 76 
 
-Index, 29, 33
+**Index**, 29, 33
 
-init.py, 7, 19, 28, 40-41, 52, 57, 64-65, 76-77, 80
+**init.py**, 7, 19, 28, 40-41, 52, 57, 64-65, 76-77, 80
 
-Initialization, 19, 40
+**Initialization**, 19, 40
 
 # K 
-key_down( ) function, 41-42
+**`key_down()`** function, 41-42
 
-key_held_down( ) function, 43-45, 52-53
+**`key_held_down()`** function, 43-45, 52-53
 
 # L 
-List, 28-30, 33, 77 
+**List**, 28-30, 33, 77 
 
-load_file( ) function, 19 
+**`load_file()`** function, 19 
 
 # M 
-Method, 9, 19, 30, 66-67, 77-83
+**Method**, 9, 19, 30, 66-67, 77-83
 
-min( ) function, 53-54
+**`min()`** function, 53-54
 
-Module, 9, 19 
+**Module**, 9, 19 
 
-MY.player_collides_with( ) function, 55 
+**`MY.player_collides_with()`** function, 55 
 
-MY.player_hitbox.location method, 67 
+**MY.player_hitbox.location** method, 67 
 
 # P 
-Parameter, 53, 57, 76, 78, 82
+**Parameter**, 53, 57, 76, 78, 82
 
-PLAYER_ACCEL variable, 53 
+**PLAYER_ACCEL** variable, 53 
 
-player_attack_update( ) function, 69 
+**`player_attack_update()`** function, 69 
 
-PLAYER_DECEL variable, 54 
+**PLAYER_DECEL** variable, 54 
 
-player_pain_anim( ) function, 66 
+**`player_pain_anim()`** function, 66 
 
-pygame module, 19-21, 23, 31, 41-45, 52-53, 66 
+**pygame** module, 19-21, 23, 31, 41-45, 52-53, 66 
 
-pygame.KEYDOWN method, 20 
+**pygame.KEYDOWN** method, 20 
 
-pygame.math.Vector2( ) function, 66-68 
+**`pygame.math.Vector2()`** function, 66-68 
 
-pygame.QUIT method, 20
+**pygame.QUIT** method, 20
 
-Python programming, 6, 17-18, 24, 28-29, 78
+**Python programming**, 6, 17-18, 24, 28-29, 78
 
 
 # R 
-random module, 77 
+**random** module, 77 
 
-restart_level( ) function, 56 
+**`restart_level()`** function, 56 
 
 # S 
-ship_rotate variable, 43-44
+**ship_rotate** variable, 43-44
 
-SpaceWars.py file, 40-41, 45
+**SpaceWars.py** file, 40-41, 45
 
-start( ) method, 79
+**start() **method, 79
 
-State, 45, 57, 78, 83
+**State**, 45, 57, 78, 83
 
-stop( ) function, 41, 52
+**`stop()`** function, 41, 52
 
-Syntax, 7 
+**Syntax**, 7 
 
 # T 
 
-TRIVIA[ ] list, 28-30 
+**`TRIVIA[]`** list, 28-30 
 
-Trivia.txt file, 28, 30, 34-35
+**Trivia.txt** file, 28, 30, 34-35
 
-True keyword, 30, 79-82 
+**True** keyword, 30, 79-82 
 
-turtle module, 6-9 
+**turtle** module, 6-9 
 
-turtle.color( ) function, 7 
+**`turtle.color()`** function, 7 
 
-turtle.Screen( ) function, 6 
+**`turtle.Screen()`** function, 6 
 
-turtle.setx( ) function, 8 
+**`turtle.setx()`** function, 8 
 
-turtle.sety( ) function, 8 
+**`turtle.sety()`** function, 8 
 
-turtle.shape( ) function, 7 
+**`turtle.shape()`** function, 7 
 
-TurtleMap.py file, 7 
+**TurtleMap.py** file, 7 
 
 # U 
-update( ) function, 41, 52, 64, 80
+**`update()`** function, 41, 52, 64, 80
 
 # V 
-Value, 28-29
+**Value**, 28-29
 
-Variable, 17-22, 28-31, 34, 53-56, 66, 68, 76-77 
+**Variable**, 17-22, 28-31, 34, 53-56, 66, 68, 76-77 
 
 # W 
-while keyword, 20, 30 
+**while** keyword, 20, 30 
 
-While loop, 20, 30, 41
+**While loop**, 20, 30, 41
 
-while running: statement, 30 
+**`while running:`** statement, 30 
 
 # X 
-X axis, 8 
+**X axis**, 8 
 
 # Y 
-Y axis, 8 
+**Y axis**, 8 
 
 # Next Steps
 
