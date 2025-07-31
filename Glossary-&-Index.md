@@ -159,7 +159,7 @@ At the back of _**IncrediCoders**_, you’ll find a helpful Glossary and Index t
 
 **SpaceWars.py** file, 40-41, 45
 
-**start() **method, 79
+**start()** method, 79
 
 **State**, 45, 57, 78, 83
 
