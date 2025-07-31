@@ -16,134 +16,134 @@ At the back of _**IncrediCoders**_, you’ll also find a Character Glossary and 
 **Annie Conda**, 13-14, 16, 25-36, 38, 48, 50-51, 59, 61-64, 71-76, 78, 82, 87, 100 
 
 # B 
-Bayo Wolf, 13-14, 19, 22, 26-27, 37-39, 42, 47-49, 61-62, 71-74, 87, 100
+**Bayo Wolf**, 13-14, 19, 22, 26-27, 37-39, 42, 47-49, 61-62, 71-74, 87, 100
 
 # C 
-Captain Javo, 13-14, 16, 19, 27, 48-49, 74 
+**Captain Javo**, 13-14, 16, 19, 27, 48-49, 74 
 
-Cody Codebruh, 74-75 
+**Cody Codebruh**, 74-75 
 
-Cringy, 38
+**Cringy**, 38
 
-Cryptic Creeper, 47, 49, 59-60, 63, 71, 73, 86-87 
+**Cryptic Creeper**, 47, 49, 59-60, 63, 71, 73, 86-87 
 
 # D 
-David Hisselhoff, 12, 30, 36 
+**David Hisselhoff**, 12, 30, 36 
 
-Doa Deer, 14-16, 48, 74-75 
+**Doa Deer**, 14-16, 48, 74-75 
 
 # E 
-Ellie Fantasy, 14, 74-75 
+**Ellie Fantasy,** 14, 74-75 
 
-Emily Air-Heart, 16, 48, 74 
+**Emily Air-Heart**, 16, 48, 74 
 
 # F 
-Frappuccino, 16, 48, 74 
+**Frappuccino**, 16, 48, 74 
 
 # G 
-Grafika Turtle, 1, 5-12, 14, 16, 18, 25-27, 36, 38, 48, 50-51, 59, 61-63, 71-84, 87 
+**Grafika Turtle**, 1, 5-12, 14, 16, 18, 25-27, 36, 38, 48, 50-51, 59, 61-63, 71-84, 87 
 
-Grandpa, 5
+**Grandpa**, 5
 
 # H 
-Hardcore Corgi, 14, 16, 74 
+**Hardcore Corgi**, 14, 16, 74 
 
 # I 
-IncrediCoders Academy, 1, 6, 10, 12, 14-16, 18, 26-27, 29, 36, 38-39, 48-51, 74-75
+**IncrediCoders Academy**, 1, 6, 10, 12, 14-16, 18, 26-27, 29, 36, 38-39, 48-51, 74-75
 
-Intelli-Scents, 6, 10, 12, 14-16, 26-27, 38, 47-48, 50-58, 65, 74
+**Intelli-Scents**, 6, 10, 12, 14-16, 26-27, 38, 47-48, 50-58, 65, 74
 
 # J 
-Java Lynn, 14, 16, 19, 25-27, 39, 48-49, 57, 60-61, 74 
+**Java Lynn**, 14, 16, 19, 25-27, 39, 48-49, 57, 60-61, 74 
 
-Jitter Bug, 14, 25, 48, 74 
+**Jitter Bug**, 14, 25, 48, 74 
 
-Jumping Bean, 16, 48, 74 
+**Jumping Bean**, 16, 48, 74 
 
-Justin Timbersnake, 12, 38 
+**Justin Timbersnake**, 12, 38 
 
 # L 
-Lady BaaBaa, 26 
+**Lady BaaBaa**, 26 
 
-LAN-Lord, 1-2, 48, 74, 100
+**LAN-Lord**, 1-2, 48, 74, 100
 
-Library Anne, 48, 74 
+**Library Anne**, 48, 74 
 
 # M 
-Maximus Muskox, 4 
+**Maximus Muskox**, 4 
 
-Mecha Pig, 36, 38, 51, 70, 74-75, 85 
+**Mecha Pig**, 36, 38, 51, 70, 74-75, 85 
 
-Misty Muskox, 4 
+**Misty Muskox**, 4 
 
-Molecute, 36
+**Molecute**, 36
 
-Monty Python, 1, 3-6, 9, 36 
+**Monty Python**, 1, 3-6, 9, 36 
 
-Mr. Kodu, 38, 74 
+**Mr. Kodu**, 38, 74 
 
-Mr. Mutt, 14-15, 37, 39 
+**Mr. Mutt**, 14-15, 37, 39 
 
-Mrs. Codala, 2-3, 13-16, 25-27, 31, 33-34, 74-75 
+**Mrs. Codala**, 2-3, 13-16, 25-27, 31, 33-34, 74-75 
 
-Mrs. Scratcher, 2, 13-24, 74 
+**Mrs. Scratcher**, 2, 13-24, 74 
 
 # P 
-Pablo Pigcasso, 18
+**Pablo Pigcasso**, 18
 
-Paul Python, 1-6, 8-9, 12-14, 16, 25-27, 29-30, 36-40, 42, 44, 47-51, 57, 59-61, 63, 71, 73-75, 78,  82-83, 87, 100 
+**Paul Python,** 1-6, 8-9, 12-14, 16, 25-27, 29-30, 36-40, 42, 44, 47-51, 57, 59-61, 63, 71, 73-75, 78,  82-83, 87, 100 
 
-Pigxar Ball, 36
+**Pigxar Ball**, 36
 
-Principal Coda, 2, 13-15, 37-40, 42, 44, 48, 63, 74 
+**Principal Coda,** 2, 13-15, 37-40, 42, 44, 48, 63, 74 
 
 # Q 
-Quackintosh, 16, 27, 48, 74 
+**Quackintosh**, 16, 27, 48, 74 
 
-Queen Cobra, 2, 13-15, 50-51, 59, 64-70, 74, 87, 100 
+**Queen Cobra**, 2, 13-15, 50-51, 59, 64-70, 74, 87, 100 
 
 # R 
-RAM, 16, 26, 50-51, 74 
+**RAM**, 16, 26, 50-51, 74 
 
-Rattle-Touille, 36, 38 
+**Rattle-Touille**, 36, 38 
 
-ROM, 16-17, 25, 50-51, 74 
+**ROM**, 16-17, 25, 50-51, 74 
 
-Ryan Gooseling, 26, 39, 74 
+**Ryan Gooseling**, 26, 39, 74 
 
 # S 
-SB Turtle, 14, 48, 74 
+**SB Turtle**, 14, 48, 74 
 
-SideWinder, 14, 17, 19, 25-27, 36-48, 50-51, 59, 61-63, 71-75, 78, 86-87, 100 
+**SideWinder**, 14, 17, 19, 25-27, 36-48, 50-51, 59, 61-63, 71-75, 78, 86-87, 100 
 
-Snake on a Glider, 36
+**Snake on a Glider**, 36
 
-SpaceWars Monarch & Nocturn, 12, 36, 38-39, 42, 48
+**SpaceWars Monarch & Nocturn**, 12, 36, 38-39, 42, 48
 
-Sylvester Stallion, 36 
+**Sylvester Stallion**, 36 
 
-Syntax Turtle, 5-6, 10, 13-14, 16, 36, 48, 71, 74-84 
+**Syntax Turtle**, 5-6, 10, 13-14, 16, 36, 48, 71, 74-84 
 
 # T 
-Taran Tula, 1-2, 16, 74 
+**Taran Tula**, 1-2, 16, 74 
 
-Terrier Ted, 13-15, 74-75 
+**Terrier Ted**, 13-15, 74-75 
 
-Toto Garland, 36 
+**Toto Garland**, 36 
 
-Turtle House, 5-6, 10, 36 
+**Turtle House**, 5-6, 10, 36 
 
-Turtlebots, 62-63, 72-75, 87 
+**Turtlebots**, 62-63, 72-75, 87 
 
 # V 
-ViralMuto, 87  
+**ViralMuto**, 87  
 
-Virobotica, 49, 61-62, 71-72 
+**Virobotica**, 49, 61-62, 71-72 
 
-Virobots, 49, 59-63, 71-72 
+**Virobots**, 49, 59-63, 71-72 
 
 # W 
-Woodchuck Norris, 39
+**Woodchuck Norris**, 39
 
 # Next Steps
 
