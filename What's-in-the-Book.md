@@ -94,3 +94,9 @@ TBD
 TBD
 
 **Details**: Level 7: IncrediCards (p.71) expands on what you learned by assigning a type list variable, with multiple values assigned in the one variable (p.76-77). Grafika Turtle defines a _Class_ as an object where you can set it up like a template with methods and variables that you can use later (p.78). Syntax Turtle defines _Dictionary_ as a collection of data that’s organized into a key and value, where you use the key to identify or look up the value (p.83). 
+
+# Next Steps
+
+We hope you took all that to heart, and you're ready to learn (or to continue learning)! Let's get back to the book! And you should probably also check  out the rest of our resources, at [IncrediCoders: Python Adventures - All Online Resources](https://github.com/CodaKids/Python1/wiki).
+
+And you can take a gander at all the rest of our [Big Book Buddies](https://github.com/IncrediCoders/Python1/wiki#big-book-buddies), which are pages we have on the Wiki that help out as buddies of the book!
