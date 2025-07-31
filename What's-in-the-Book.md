@@ -13,7 +13,7 @@ This page explains what's in each Level: The story summaries, what you'll learn,
 **Story**: Paul Python wins the online Mega Mechs tournament and wins a scholarship to the prestigious IncrediCoders Academy. Two weeks later, Paul and his father pick up Grafika Turtle on the way to the school. Grafika shows Paul Turtle Graphics to help Paul's father, Monty, chart a course to the school.
 
 **Template File**:
-* [Level1/TurtleMap.py](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level1/TurtleMap.py)
+* [Level 1/TurtleMap.py](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level1/TurtleMap.py)
 
 **Lessons Learned**:
 * Importing Modules
@@ -28,7 +28,7 @@ This page explains what's in each Level: The story summaries, what you'll learn,
 **Story**: TBD
 
 **Template File**:
-* [Level2/ClassIntroductions.py](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level2/ClassIntroductions.py)
+* [Level 2/ClassIntroductions.py](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level2/ClassIntroductions.py)
 
 **Lessons Learned**:
 TBD
@@ -40,7 +40,7 @@ TBD
 **Story**: TBD
 
 **Template File**:
-* [Level3/ClassroomQuiz.py](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level3/ClassroomQuiz.py)
+* [Level 3/ClassroomQuiz.py](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level3/ClassroomQuiz.py)
 
 **Lessons Learned**:
 TBD
@@ -49,20 +49,48 @@ TBD
 
 ### Level 4 - Space Wars
 
+**Story**: TBD
+
+**Template File**:
+* [Level 4/SpaceWars.py](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level4/SpaceWars.py)
+
 **Lessons Learned**:
-*
+TBD
+
+**Details**: Level 4: SpaceWars (p.37) defines a _For Loop_ as a loop that runs a set amount of times (p.41). After SideWinder has you code more events, he explains that an _Elif Statement_ runs if the if statement isn’t true (p.41-42). SW defines a _State_ as what the program remembers about the elements (the different parts) of your game (p.45).
 
 ### Level 5 - Creeper Chase
 
+**Story**: TBD
+
+**Template File**:
+* [Level 5/CreeperChase.py](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level5/CreeperChase.py)
+
 **Lessons Learned**:
-*
+TBD
+
+**Details**: Level 5: Creeper Chase (p.47) defines a _Function_ as a block of code that you call from another section of code (p.52). Intelli-Scents shows you how to move a character on a screen (p.53-54). She then shows you how to check for and register hit detection (or collision detection) with hazard tiles (p.55).
 
 ### Level 6 - Boss Battle
 
+**Story**: TBD
+
+**Template File**:
+* [Level 6/BossBattle.py](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level6/BossBattle.py)
+
 **Lessons Learned**:
-*
+TBD
+
+**Details**: Level 6: Boss Battle (p.59) starts out by defining _Collision_ as a process where the game checks if an object has collided with another object (p.64). Queen Cobra then shows you how to change a character’s health (p.66). She gives an example of a _Hitbox_ as an invisible area in front of a character with the range in which they can attack (p.66). She then shows you how to make a character attack and then reduce a character’s health, when attacked (p.68). And she explains the concept of character states, such as when Paul’s game character is attacking or when Paul is resting with an inactive hitbox, after he is attacked (p.68-69).
 
 ### Level 7 - Incredicards
 
+**Story**: TBD
+
+**Template File**:
+* [Level 7/Incredicards.py](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level7/IncrediCards.py)
+
 **Lessons Learned**:
-*
+TBD
+
+**Details**: Level 7: IncrediCards (p.71) expands on what you learned by assigning a type list variable, with multiple values assigned in the one variable (p.76-77). Grafika Turtle defines a _Class_ as an object where you can set it up like a template with methods and variables that you can use later (p.78). Syntax Turtle defines _Dictionary_ as a collection of data that’s organized into a key and value, where you use the key to identify or look up the value (p.83). 
