@@ -17,6 +17,7 @@ This page explains what's in each Level: The story summaries, what you'll learn,
 
 **Lessons Learned**:
 * Importing Modules
+* Understanding Syntax
 * Calling Methods
 * Running a Program
 * Turtle Graphics
