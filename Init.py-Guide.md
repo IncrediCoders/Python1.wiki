@@ -10,7 +10,7 @@ _**Paul Python** added this page on July 29, 2025_
 ## Level 1
 * [Init.py Guide File Level 1](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level1/init.py)
 
-**Note:** _The init.py file has the same contents for Main, Challenge 1, and Challenge 2._
+**Note:** _The init.py file has the same contents for Main game, Challenge 1, and Challenge 2._
 
 ## Level 2
 ## Level 3
