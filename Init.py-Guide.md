@@ -13,11 +13,40 @@ _**Paul Python** added this page on July 29, 2025_
 **Note:** _The init.py file has the same contents for Main game, Challenge 1, and Challenge 2._
 
 ## Level 2
+
+* [Main Game](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level2/init.py)
+* [Challenge 1](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level2/Challenges/Challenge1/init.py)
+* [Challenge 2](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level2/Challenges/Challenge2/init.py)
+
 ## Level 3
+
+* [Main Game](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level3/init.py)
+* [Challenge 1](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level3/Challenges/Challenge1/init.py)
+* [Challenge 2](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level3/Challenges/Challenge2/init.py)
+
 ## Level 4
+
+* [Main Game](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level4/init.py)
+* [Challenge 1](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level4/Challenges/Challenge1/init.py)
+* [Challenge 2](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level4/Challenges/Challenge2/init.py)
+
 ## Level 5
+
+* [Main Game](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level5/init.py)
+* [Challenge 1](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level5/Challenges/Challenge1/init.py)
+* [Challenge 2](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level5/Challenges/Challenge2/init.py)
+
 ## Level 6
+
+* [Main Game](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level6/init.py)
+* [Challenge 1](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level6/Challenges/Challenge1/init.py)
+* [Challenge 2](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level6/Challenges/Challenge2/init.py)
+
 ## Level 7
+
+* [Main Game](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level7/init.py)
+* [Challenge 1](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level7/Challenges/Challenge1/init.py)
+* [Challenge 2](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level7/Challenges/Challenge2/init.py)
 
 # Next Steps
 
