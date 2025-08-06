@@ -7,6 +7,8 @@ _**Paul Python** added this page on July 29, 2025_
 
 # Init.py Guide 
 
+This page contains all the links and guides for all init.py files for each level of the game.
+
 ## Level 1
 * [Init.py Guide File Level 1](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level1/init.py)
 
