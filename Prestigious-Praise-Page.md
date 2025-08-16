@@ -11,7 +11,7 @@ Here's what they had to say:
 <br>
 
 "I opened **_IncrediCoders_** expecting another well-intentioned “kids-and-code” manual; I closed it feeling I’d just binge-read a Saturday-morning graphic novel that happened to smuggle in a semester of Python fundamentals!"
-* **Adnan Masood**, Microsoft Regional Director + MVP, Author of 7 books, including _Responsible AI in the Enterprise (Packt)_
+* **Adnan Masood**, PhD, Microsoft Regional Director + MVP, Author of 7 books, including _Responsible AI in the Enterprise_ (Packt)
 
 <br>
 
