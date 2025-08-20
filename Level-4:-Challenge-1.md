@@ -49,9 +49,9 @@ On Line 14, you should see the comment, _`#TODO: Write code here to add sound wh
 
 On Line 15, write the following code:
 
-   ' python   
+   ``` python   
    pygame.mixer.music.load(get_file("Assets\LaserShoot1.wav"))
-   '
+   ```
 
 ==== I'm here
 
