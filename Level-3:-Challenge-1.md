@@ -250,6 +250,8 @@ On Line 73, set the _`running`_ variable to _`False`_ so that the program closes
 
 If Line 73 runs, the window automatically closes! Note that this is a different behavior from the main game and the Challenge 2 version. In those two versions of the game, the game ends, and you have to close the window by clicking the X/Edit button. We also have other games where you can choose to restart the game when it ends, including Level 4, SpaceWars, and Level 7, IncrediCards. We're showing you a few different ways to end the game so that you can pick the method you like the best! 
 
+On Line 74, you'll see the _`pygame.event.get()`_ function, which looks the same as your code you wrote on Line 71. One difference is that Line 74 is indented to the left one level. This function clears the event queue.
+
 On Line 75, you'll see the commented line, _`# We display the next question after an incorrect or correct answer has been chosen`_. 
 
 Line 76 checks to make sure the game is still running. 
