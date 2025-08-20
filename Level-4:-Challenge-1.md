@@ -19,35 +19,45 @@ I broke these instructions down into a few sections:
 
 # Explaining the Code
 
-On Line 1, you will see a comment, _`#Runs the Init.py file and imports the libraries`_, that describes what the next line of code will do which is importing the libraries and running the init.py file.
+On Line 1, you will see a comment, _`#Runs the Init.py file and imports the libraries`_. The next line of code imports the libraries and runs the **init.py** file.
 
-On Line 2, _`from init import *`_, initializes the program (init). This includes code that sets up the file path for the images and text file, gets the fonts ready for this game, sets the window size, and loads the images. This statement allows you to use all the information in that file, for the rest of your program.
+On Line 2, _`from init import *`_, initializes the **init.py** file. This file includes code that sets up the file path for the images, gets the fonts ready for this game, sets the window size, and loads the images. It also sets the global colors and directions, it includes some helper logic for the game, and it defines the classes that we use in this game. This statement on Line 2 allows you to use all the information in that file, for the rest of your program.
 
-On Line 4, you will see the comment, _`#The Update method checks for all the key presses and button clicks`_, that describes what the next line of code will do which is check for all key presses and button clicks.
+On Line 4, you will see the comment, _`#The Update method checks for all the key presses and button clicks`_.
 
-On Line 5, _`def update(delta_time):`_, updates each time that a key is pressed or that a button clicks and it will continue to check throughout the program.
+On Line 5, the statement _`def update(delta_time):`_ updates each time that a key is pressed (to control the ships) or a button is clicked (to restart the game or close the window), and it will continue to check throughout the program.
 
-On Line 6, _`for event in pygame.event.get():`_, starts a for loop that runs for every event in the pygame file.
+On Line 6, _`for event in pygame.event.get():`_ starts a _`for`_ loop that checks what the event was for each time that an event occurs (including button presses and mouse clicks).
 
-On Line 7, you will see the comment, _`#Checks if you click the Replay button to play again`_, which describes what the next line of code will do which is checking to see if the user clicked the replay event.
+On Line 7, you will see the comment, _`#Checks if you click the Replay button to play again`_. The next line of code checks to see if the user clicked the replay button at the end of the game.
 
-On Line 8, _`check_replay_click(event)`_, is the actual code that runs and it checks to see if the user clicked the replay button (replay_click).
+On Line 8, _`check_replay_click(event)`_ checks to see if the user clicked the replay button.
 
-On Line 9, you will see the comment, _`#Checks if you closed the window`_, which describes what the next line of code will do which is check to see if the user closed the window to the game.
+On Line 9, you will see the comment, _`#Checks if you closed the window`_. The next line of code checks to see if the user closed the window (clicked the X in the upper right) to end the game.
 
-On Line 10, _`if event.type == pygame.QUIT:`_, will check to see if the user closed the window, however, this line does not stop the program, it is just a check.
+On Line 10, _`if event.type == pygame.QUIT:`_ checks to see if the user closed the window. If the user does click the exit button on the window, then Line 11 runs...
 
-On Line 11, _`stop()`_, actually stops the program from running if the previous line's statement is true.
+On Line 11, _`stop()`_ stops the program from running and closes the window.
+
+On Line 12, you'll see the comment, _`#Fires the two ships' weapons`_. The next lines of code (the _`elif`_ block) will fire the two ships' weapons.
+
+On Line 13, _`elif key_down(event, pygame.K_SPACE):`_ checks to see if the space key has been pressed. If it has, then the program runs the indented code below this line. This is the code that we say is in this _`elif`_ block on Lines 13-17.
 
 # Write Your Own Code
 
-On Line 12, _`#Fires the two ships' weapons`_, will not run in the code, but it describes what the next lines of code will do which is fire the two ships' weapons.
+On Line 14, you should see the comment, _`#TODO: Write code here to add sound when firing the Player 1 weapon`_. On Lines 15-16, you'll write the code to add the laser sound for Player one.
 
-On Line 13, _`elif key_down(event, pygame.K_SPACE):`_, this is a check to see if the space key has been pressed, if it has, then the indented code will be run below this line.
+On Line 15, write the following code:
 
-On Line 14 and 15, you want write the code to add the laser sound for player one. In order to accomplish this, you want to look at the functions that you have and think about what objects are involved with this laser sound. For example, this laser sound is going to come from firing a bullet _`(sound_laser[random.randint(0, len(sound_laser) - 1)]`_). Then, you want to make sure that you are only writing the code for player one on this line and that this sound will play (_`.play()`_).
+   ' python   
+   pygame.mixer.music.load(get_file("Assets\LaserShoot1.wav"))
+   '
 
-On Line 16, _`elif key_down(event, pygame.K_RETURN):`_, this is a check to see if the return key has been pressed, if it has, then the indented code will be run below this line.
+==== I'm here
+
+In order to accomplish this, you want to look at the functions that you have and think about what objects are involved with this laser sound. For example, this laser sound is going to come from firing a bullet _`(sound_laser[random.randint(0, len(sound_laser) - 1)]`_). Then, you want to make sure that you are only writing the code for player one on this line and that this sound will play (_`.play()`_).
+
+On Line 18, _`elif key_down(event, pygame.K_RETURN):`_, this is a check to see if the return key has been pressed, if it has, then the indented code will be run below this line.
 
 On Line 17, you want to write out the code that fires the bullet for Player 2's ship. What from Line 14 needs to be changed to complete this?
 
