@@ -310,7 +310,9 @@ On Line 93, you'll see the comment, _`# Checks if it's the last question and dis
             
 On Line 94, the code _`running = check_if_not_last_question(line_number, running, number_of_questions)`_ includes the _`check_if_not_last_question()`_ function, which checks if your question number is less than the limit (which is 12, in our _`number_of_questions`_ variable on Line 17). If it isn't the last question (it's question 11 or lower), then _`running`_ is set to true. If this is the last question (the 12th question), then _`running`_ is set false. This sets up Lines 95-96 to end the program. If you haven't reached the 12th question yet, the program will ignore Lines 95-96 and continue on to the next question (going back up through our loop).
 
-Line 95 checks if _`running`_ is _`false`_. If it is _`false`_, Line 96 runs, which displays our end screen! An image of Mrs. Codala opens up, which tells you that you finished the game! 
+On Line 95, you'll see the _`pygame.event.get()`_ function, which looks the same as your code you wrote on Line 88. One difference is that Line 95 is indented to the left two levels. This function clears the event queue.
+
+Line 96 checks if _`running`_ is _`false`_. If it is _`false`_, Line 97 runs, which displays our end screen! An image of Mrs. Codala opens up, which tells you that you finished the game! 
 
 If you want to make (and play) a version of the game that shows you your final score, try out [Level 3: Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-3:-Challenge-1) (if you haven't yet)!
 
