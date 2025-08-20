@@ -39,7 +39,6 @@ The process of creating and opening Python EXE files includes a lot of unexpecte
     * [[Level 2, Challenge 2|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIE-AQAAAAAB0sS5WK_bS6GlAfJqhU5OlQ?e=eSsQAH]]
 * [[Level 3: Classroom Quiz - download link|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFEAQAAAAABBrKzjabCHajGjBkDBwLbeA?e=f0Nrlg]]
     * [[Level 3, Challenge 1|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFCAQAAAAAB0Fdm5b6HLBSTrvO_YNiI1Q?e=yyYajO]]
-    * [[Level 3, Challenge 1 Fix|https://1drv.ms/u/c/81d6e8e81e7cdb2c/EUWLqMFCE5dLgScSMkwZ1QQBA6_fyfx1YMbuT7yQAapJLw?e=lp9f3f]]
     * [[Level 3, Challenge 2|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFDAQAAAAABeFHNzTuWcTy5DIVcKXSsUQ?e=fanWFn]]
 * [[Level 4: SpaceWars - download link|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFGAQAAAAABLJXM0Q5zJHdAldCGztQuCQ?e=wbOFmo]]
     * [[Level 4, Challenge 1|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFIAQAAAAABbYywiQzxGRyJFJc07zdGDQ?e=NYYBjk]]
