@@ -113,13 +113,17 @@ Press the following keys to switch to the different characters:
 * Q - SideWinder
 * W - Syntax Turtle
 
-**NOTE:** Later, after you finish [Level 2: Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-2:-Challenge-1), you'll have add in two more characters to your game! The version you download here doesn't have those characters yet (it's called a challenge for a reason!). :)
+### Challenge 1
+
+Later, after you finish [Level 2: Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-2:-Challenge-1), you'll have add in two more characters to your game! The version you download here doesn't have those characters yet (it's called a challenge for a reason!). :)
 
 Here are the characters (and their keyboard keys) that you'll add in for Challenge 1:
 * E - Ram & Rom
 * R - Amphib Ian
 
 You can download the [[Level 2, Challenge 1|https://onedrive.live.com/download?resid=81D6E8E81E7CDB2C%21319&authkey=!AI3gNU4q3odjteI]] program to try it out!
+
+### Challenge 2
 
 In Challenge 2, instead of numbers, you'll use the Left and Right arrow keys to switch between your characters. Download the [[Level 2, Challenge 2|https://onedrive.live.com/download?resid=81D6E8E81E7CDB2C%21318&authkey=!ABK6uEZQSrIW7Sk]] program to try it out.
 
