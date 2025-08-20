@@ -43,25 +43,41 @@ On Line 12, you'll see the comment, _`#Fires the two ships' weapons`_. The next 
 
 On Line 13, _`elif key_down(event, pygame.K_SPACE):`_ checks to see if the space key has been pressed. If it has, then the program runs the indented code below this line. This is the code that we say is in this _`elif`_ block on Lines 13-17.
 
-# Write Your Own Code
+# Copy the Code
 
 On Line 14, you should see the comment, _`#TODO: Write code here to add sound when firing the Player 1 weapon`_. On Lines 15-16, you'll write the code to add the laser sound for Player one.
 
-On Line 15, write the following code:
+On Line 15, **_write the following code_** on the same indentation level as Line 14:
 
    ``` python   
    pygame.mixer.music.load(get_file("Assets\LaserShoot1.wav"))
    ```
+You're using the _`mixer`_ object in the _`pygame`_ module to load in your sound file. We provided the file in the **Assets** folder. 
+
+**NOTE:** Try changing the sound file! Change or create your own sound file (such as a WAV file) and then add it to the **Assets** folder. Change Line 15 to use the file name of your sound file. After you finish building this game, try it out and see what your ship's weapon sounds like!
+
+On Line 16, _**write the code**_ _`pygame.mixer.music.play()`_ at the same indentation level as Lines 14-15. This line plays the laser sound that you just loaded!
+
+On Line 17, you'll see the _`fire_bullet(1)`_ function. This line fires the projectile for Player 1.
+
+On Line 18, _`elif key_down(event, pygame.K_RETURN):`_ checks to see if the Enter/Return key has been pressed. (It's an Enter key on a PC and a Return key on a Mac.) If the key has been pressed, then the program runs the indented code below this line.
+
+On Line 19, you'll see the code comment, _`#TODO: Write code here to add sound when firing the Player 1 weapon`_.
+
+On Line 20, you'll write the code that fires the bullet for Player 2's ship. What from Line 15 needs to be changed to complete this? Give up? It's the file name! _**Write out the code from Line 15 onto this line**_.
+* Make sure this line is indented at the same level as Lines 14-17 and Line 19. 
+* Make sure you change the name of the sound file to _`LaserShoot2.wav`_ instead.
+
+On Line 21, _**type in the code from Line 16**_. It's the same line of code! Make sure you write this code at the same indentation level as Lines 14-17 and 19-20. 
+
+Line 22 fires the bullet for Player 2. The only difference from Line 17 is that the argument passed in the function is _`2`_ instead of _`1`_, which represents Player 2 instead of Player 1. 
 
 ==== I'm here
 
-In order to accomplish this, you want to look at the functions that you have and think about what objects are involved with this laser sound. For example, this laser sound is going to come from firing a bullet _`(sound_laser[random.randint(0, len(sound_laser) - 1)]`_). Then, you want to make sure that you are only writing the code for player one on this line and that this sound will play (_`.play()`_).
 
-On Line 18, _`elif key_down(event, pygame.K_RETURN):`_, this is a check to see if the return key has been pressed, if it has, then the indented code will be run below this line.
 
-On Line 17, you want to write out the code that fires the bullet for Player 2's ship. What from Line 14 needs to be changed to complete this?
 
-On Line 18, you want to fire the bullet for player 2, look back at Line 15 and see what you need to change to make it fire the bullet for Player 2 instead of Player 1. 
+
 
 # Copy the Code
 
