@@ -24,6 +24,12 @@ This page explains what's in each Level: The story summaries, what you'll learn,
 
 **Details**: Level 1: Turtle Map (p.1) shows you how to import the turtle module into Python (p.6). Grafika explains how the **init.py** file holds code that we don’t focus on (p.7). She defines _Syntax_ as the set of rules of the language (p.7). She shows you how to set your turtle’s position using x and y coordinates (p.8). She explains how to uncomment code so that it runs (p.9), and Paul’s father, Monty Python, explains modules and defines a _Method_ as prewritten code that modules use to perform tasks (p.9). Grafika then shows you how to command the turtle and run the program (p.9-10)!
 
+**Online Help**:
+* [Level 1: Help](https://github.com/CodaKids/Python1/wiki/Level-1:-Help)
+* [Level 1: Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-1:-Challenge-1)
+* [Level 1: Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-1:-Challenge-2)
+* [All Level 1 Online Resources](https://github.com/CodaKids/Python1/wiki/Level-1:-Turtle-Map:-All-Online-Resources)
+
 ### Level 2 - Class Introductions
 
 **Story**: Paul Python and Grafika Turtle are in awe as the car pulls up to IncrediCoders Academy. For years, they’ve dreamed of this moment. And their dreams were finally coming true!
