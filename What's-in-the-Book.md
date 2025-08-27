@@ -48,6 +48,12 @@ As Grafika’s brother, Syntax Turtle, arrives on his rocket-board, they slowly 
 
 **Details**: Level 2: Class Introductions (p.13) defines a _Variable_ as a word that contains information (p.17). Mrs. Scratcher explains that the **init.py file** is named after the term initialization, because it sets up your program (p.19). Scratcher defines a _While Loop_ as a statement that runs code while a condition is true, and an _Event_ as an action from the player, like a key press or click (p.20). She explains if statements and conditional logic (if something is true, then run some specific code), which leads her to define the _If Ladder_ as a sequence of if statements (p.22).
 
+**Online Help**:
+* [Level 2: Help](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Help)
+* [Level 2: Challenge 1](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Challenge-1)
+* [Level 2: Challenge 2](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Challenge-2)
+* [All Level 1 Online Resources](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Class-Introductions:-All-Online-Resources)
+
 ### Level 3 - Classroom Quiz
 
 **Story**: The first day of school is over! Now the students are going to be tested on how much they remember about their classmates.
