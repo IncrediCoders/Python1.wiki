@@ -63,6 +63,10 @@ In addition to the Wiki, we also have setup instructions for both VSC and Replit
 
 # 5. GitHub
 
+Developers around the world use GitHub to work together, solve problems, and improve their projects. At its core, GitHub is about making knowledge open and accessible so that anyone, whether a beginner or an expert, can contribute and grow. This culture of teamwork and curiosity reflects the very spirit of coding itself, where the best solutions often come from working side by side and building on each other’s ideas.
+
+For our book, we wanted to bring that same GitHub spirit into our book. That’s why we created a GitHub and Wiki filled with code templates, solutions, challenges, bonus articles, and extra resources that expand on what’s in the book. Each level in the Wiki connects directly to the book’s chapters, giving readers a place to review lessons, try extra challenges, or dive deeper into topics they’re curious about. Teachers and parents can also use these pages as talking points to guide students through the learning journey.
+
 # Next Steps
 
 We hope you took all that to heart, and you're ready to learn (or to continue learning)! Let's get back to the book! And you should probably also check  out the rest of our resources, at [IncrediCoders: Python Adventures - All Online Resources](https://github.com/CodaKids/Python1/wiki).
