@@ -50,9 +50,9 @@ As Grafika’s brother, Syntax Turtle, arrives on his rocket-board, they slowly 
 
 **Online Help**:
 * [Level 2: Help](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Help)
-* [Level 2: Challenge 1](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Challenge-1)
-* [Level 2: Challenge 2](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Challenge-2)
-* [All Level 1 Online Resources](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Class-Introductions:-All-Online-Resources)
+* [Level 2: Challenge 1](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Challenge-1)
+* [Level 2: Challenge 2](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Challenge-2)
+* [All Level 2 Online Resources](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Class-Introductions:-All-Online-Resources)
 
 ### Level 3 - Classroom Quiz
 
@@ -72,6 +72,12 @@ As the students take their seats, Paul gets a little **embarrassed**, but soon t
 
 **Details**: Level 3: Classroom Quiz (p.25) shows you how to read a TXT file in your code (p.28). Annie Conda defines a _List_ as a way to store a lot of values (p.28). Annie uses while loops and if and else statements to build out your code, which she describes as an if/else ladder (p.31). She defines an _Argument_ as information that’s passed through and used in a function (p.32). 
 
+**Online Help**:
+* [Level 3: Help](https://github.com/IncrediCoders/Python1/wiki/Level-3:-Help)
+* [Level 3: Challenge 1](https://github.com/IncrediCoders/Python1/wiki/Level-3:-Challenge-1)
+* [Level 3: Challenge 2](https://github.com/IncrediCoders/Python1/wiki/Level-3:-Challenge-2)
+* [All Level 3 Online Resources](https://github.com/IncrediCoders/Python1/wiki/Level-3:-Classroom-Quiz:-All-Online-Resources)
+
 ### Level 4 - Space Wars
 
 **Story**: Mrs. Codala and her assistant Intelli-Scents would have loved it if Bayo Wolf and SideWinder ended their rivalry while working together on their Classroom Quiz project. But the tension between this wolf and snake only gets stronger as they enter into the SpaceWars tournament.
@@ -87,6 +93,12 @@ Meanwhile, Paul Python, Annie Conda, Grafika Turtle, and SideWinder become close
 * State
 
 **Details**: Level 4: SpaceWars (p.37) defines a _For Loop_ as a loop that runs a set amount of times (p.41). After SideWinder has you code more events, he explains that an _Elif Statement_ runs if the if statement isn’t true (p.41-42). SW defines a _State_ as what the program remembers about the elements (the different parts) of your game (p.45).
+
+**Online Help**:
+* [Level 4: Help](https://github.com/IncrediCoders/Python1/wiki/Level-4:-Help)
+* [Level 4: Challenge 1](https://github.com/IncrediCoders/Python1/wiki/Level-4:-Challenge-1)
+* [Level 4: Challenge 2](https://github.com/IncrediCoders/Python1/wiki/Level-4:-Challenge-2)
+* [All Level 4 Online Resources](https://github.com/IncrediCoders/Python1/wiki/Level-4:-Space-Wars:-All-Online-Resources)
 
 ### Level 5 - Creeper Chase
 
@@ -104,6 +116,12 @@ Our old friend LAN Lord is giving a play-by-play of the final match of the tourn
 * Tiles
 
 **Details**: Level 5: Creeper Chase (p.47) defines a _Function_ as a block of code that you call from another section of code (p.52). Intelli-Scents shows you how to move a character on a screen (p.53-54). She then shows you how to check for and register hit detection (or collision detection) with hazard tiles (p.55).
+
+**Online Help**:
+* [Level 5: Help](https://github.com/IncrediCoders/Python1/wiki/Level-5:-Help)
+* [Level 5: Challenge 1](https://github.com/IncrediCoders/Python1/wiki/Level-5:-Challenge-1)
+* [Level 5: Challenge 2](https://github.com/IncrediCoders/Python1/wiki/Level-5:-Challenge-2)
+* [All Level 5 Online Resources](https://github.com/IncrediCoders/Python1/wiki/Level-5:-Creeper-Chase:-All-Online-Resources)
 
 ### Level 6 - Boss Battle
 
@@ -123,6 +141,12 @@ Join us now as we journey into the belly of a food planet. You're about to exper
 
 **Details**: Level 6: Boss Battle (p.59) starts out by defining _Collision_ as a process where the game checks if an object has collided with another object (p.64). Queen Cobra then shows you how to change a character’s health (p.66). She gives an example of a _Hitbox_ as an invisible area in front of a character with the range in which they can attack (p.66). She then shows you how to make a character attack and then reduce a character’s health, when attacked (p.68). And she explains the concept of character states, such as when Paul’s game character is attacking or when Paul is resting with an inactive hitbox, after he is attacked (p.68-69).
 
+**Online Help**:
+* [Level 6: Help](https://github.com/IncrediCoders/Python1/wiki/Level-6:-Help)
+* [Level 6: Challenge 1](https://github.com/IncrediCoders/Python1/wiki/Level-6:-Challenge-1)
+* [Level 6: Challenge 2](https://github.com/IncrediCoders/Python1/wiki/Level-6:-Challenge-2)
+* [All Level 6 Online Resources](https://github.com/IncrediCoders/Python1/wiki/Level-6:-Boss-Battle:-All-Online-Resources)
+
 ### Level 7 - Incredicards
 
 **Story**: SideWinder finally joins up with Annie Conda and Grafika Turtle, to battle Virobotica and the Virobots. Can they rescue Bayo Wolf? Meanwhile, Paul has battled his way through a thrilling throng of Virobots, and now he has cornered the Cryptic Creeper for a climatic confrontation! As their mission comes to a close, Grafika gets a startling surprise!
@@ -138,6 +162,12 @@ And then we head back to IncrediCoders Academy where Principal Coda has some ann
 * Dictionary
 
 **Details**: Level 7: IncrediCards (p.71) expands on what you learned by assigning a type list variable, with multiple values assigned in the one variable (p.76-77). Grafika Turtle defines a _Class_ as an object where you can set it up like a template with methods and variables that you can use later (p.78). Syntax Turtle defines _Dictionary_ as a collection of data that’s organized into a key and value, where you use the key to identify or look up the value (p.83). 
+
+**Online Help**:
+* [Level 7: Help](https://github.com/IncrediCoders/Python1/wiki/Level-7:-Help)
+* [Level 7: Challenge 1](https://github.com/IncrediCoders/Python1/wiki/Level-7:-Challenge-1)
+* [Level 7: Challenge 2](https://github.com/IncrediCoders/Python1/wiki/Level-7:-Challenge-2)
+* [All Level 7 Online Resources](https://github.com/IncrediCoders/Python1/wiki/Level-7:-IncrediCards:-All-Online-Resources)
 
 # Next Steps
 
