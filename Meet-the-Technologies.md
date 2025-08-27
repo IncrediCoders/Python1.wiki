@@ -59,7 +59,10 @@ In addition to the Wiki, we also have setup instructions for both VSC and Replit
 
 # 4. Replit
 
-[Set up the Replit Online Editor](https://github.com/IncrediCoders/Python1/wiki/Set-up-the-Replit-Online-Editor)
+Replit is an online coding platform that makes programming simple, accessible, and collaborative. It works directly in your web browser, so you can start writing and running code instantly without needing to download or install anything. Replit values ease of use, creativity, and inclusivity, giving coders of all skill levels the chance to build projects quickly and share them with others.
+
+More resources about Replit:
+* [Set up the Replit Online Editor](https://github.com/IncrediCoders/Python1/wiki/Set-up-the-Replit-Online-Editor)
 
 # 5. GitHub
 
