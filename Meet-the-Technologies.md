@@ -10,8 +10,8 @@ Meet the tools:
 1. **[Python](https://github.com/IncrediCoders/Python1/wiki/Meet-the-Technologies#python)**: The #1 programming language is also the best language to learn for AI development! It’s powerful yet simplifies some complex aspects of coding.
 2. **[Pygame](https://github.com/IncrediCoders/Python1/wiki/Meet-the-Technologies#2-pygame)**: This set of Python modules allows you to create videogames in Python!
 3. **[Visual Studio Code](https://github.com/IncrediCoders/Python1/wiki/Meet-the-Technologies#3-visual-studio-code)**: Microsoft’s IDE (integrated development environment) is the gold standard, cross-platform code editor. 
-4. **Replit**: This online IDE allows you to write, run, and debug code directly from your web browser!
-5. **GitHub**: This web-based platform hosts Git repositories and provides us with tools for version control and collaboration, including our Wiki!
+4. **[Replit](https://github.com/IncrediCoders/Python1/wiki/Meet-the-Technologies#4-replit)**: This online IDE allows you to write, run, and debug code directly from your web browser!
+5. **[GitHub](https://github.com/IncrediCoders/Python1/wiki/Meet-the-Technologies/_edit#5-github)**: This web-based platform hosts Git repositories and provides us with tools for version control and collaboration, including our Wiki!
 
 # 1. Python
 
