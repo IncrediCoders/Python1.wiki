@@ -10,7 +10,11 @@ Code conventions are the code styling decisions we made in the book. Each conven
 
 ## Case Styles
 
-Line Length: In the book, you will find some short lines of code and also some longer ones. A few of the long lines are shown across two printed lines so they can fit on the page. We do this on purpose to give you practice with both simple and more complex code, and to help you get comfortable reading, using, and fixing longer lines of code when you need to.
+**Line Length:** In the book, you will find some short lines of code and also some longer ones. A few of the long lines are shown across two printed lines so they can fit on the page. We do this on purpose to give you practice with both simple and more complex code, and to help you get comfortable reading, using, and fixing longer lines of code when you need to.
+
+**Initialization Files:**
+
+**Template + Solution Files:**
 
 Typically, there are a few core casing styles (also called **_casing conventions_** or simply **_casing_**) that developers use: [Snake Case VS Camel Case VS Pascal Case VS Kebab Case – What's the Difference Between Casings?](https://www.freecodecamp.org/news/snake-case-vs-camel-case-vs-pascal-case-vs-kebab-case-whats-the-difference/)
 
