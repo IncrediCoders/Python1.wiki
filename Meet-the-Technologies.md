@@ -59,6 +59,8 @@ In addition to the Wiki, we also have setup instructions for both VSC and Replit
 
 # 4. Replit
 
+[Set up the Replit Online Editor](https://github.com/IncrediCoders/Python1/wiki/Set-up-the-Replit-Online-Editor)
+
 # 5. GitHub
 
 # Next Steps
