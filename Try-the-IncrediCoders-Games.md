@@ -92,8 +92,10 @@ Things to look out for when you run the program:
 * Do you see Intelli-Scents walking out of her time machine? She's outside the IncrediCoders Academy!
 
 ### Challenge 1
-There are also no instructions for Challenge 1! The turtle takes an alternate route with your code.
+There are no instructions for Challenge 1! The turtle takes an alternate route with your code.
 
+### Challenge 2
+There are no instructions for Challenge 2! In this challenge, the turtle repeats its path in a loop in your code!
 ## Level 2: Class Introductions
 
 Download the game:
