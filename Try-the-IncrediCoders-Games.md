@@ -184,6 +184,12 @@ Click **Replay** to start again!
 
 > NOTE: There is sound when your projectile hits the other ship! To add sound for when your projectiles fire, see [Level 4: Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-4:-Challenge-1). And in Challenge 2, you'll add asteroids to the game, which you can shoot and hide behind! See [Level 4: Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-4:-Challenge-2).
 
+### Challenge 1
+In this challenge, shooting your weapons will produce a sound! Each player has a different sound for when they shoot.
+
+### Challenge 2
+In this challenge, there will be asteroids that block each player's shots and movement. You can use hide behind these asteroids and they will block your opponent's shots!
+
 ## Level 5: Creeper Chase
 
 Download the game:
