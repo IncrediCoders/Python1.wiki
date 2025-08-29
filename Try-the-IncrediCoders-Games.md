@@ -190,6 +190,8 @@ In this challenge, shooting your weapons will produce a sound! Each player has a
 ### Challenge 2
 In this challenge, there will be asteroids that block each player's shots and movement. You can use hide behind these asteroids and they will block your opponent's shots!
 
+In our code, we use collisions to determine whether or not our ship is touching an asteroid. If our code detects that we're touching an asteroid, we will not be able to move through it.
+
 ## Level 5: Creeper Chase
 
 Download the game:
