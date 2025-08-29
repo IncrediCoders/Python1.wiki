@@ -91,6 +91,9 @@ Things to look out for when you run the program:
 * Do you see Syntax Turtle? He's flying to school on his hoverboard!
 * Do you see Intelli-Scents walking out of her time machine? She's outside the IncrediCoders Academy!
 
+### Challenge 1
+There are also no instructions for Challenge 1! The turtle takes an alternate route with your code.
+
 ## Level 2: Class Introductions
 
 Download the game:
