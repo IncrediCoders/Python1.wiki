@@ -149,6 +149,12 @@ There are 10 total questions each time that you play! Keep track of your score t
 
 As an added Bonus Challenge, you can create your own quiz questions (and answers)! See [Level 3: Bonus Challenge](https://github.com/CodaKids/Python1/wiki/Level-3:-Bonus-Challenge).
 
+### Challenge 1
+For this challenge, the score will be displayed at the end of the game. There will be no gameplay changes as all the changes in this challenge are in our code.
+
+### Challenge 2
+For this challenge, there will also be no gameplay change as the code we wrote will change the color of the answer selected to be either green or red, indicating whether we got the answer right or wrong.
+
 ## Level 4: Space Wars
 
 Download the game:
