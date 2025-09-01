@@ -10,14 +10,6 @@ Code conventions are the code styling decisions we made in the book. Each conven
 
 ## Case Styles
 
-## Line Length 
-
-In the book, you will find some short lines of code and also some longer ones. A few of the long lines are shown across two printed lines so they can fit on the page. We do this on purpose to give you practice with both simple and more complex code, and to help you get comfortable reading, using, and fixing longer lines of code when you need to.
-
-**Initialization Files:**
-
-**Template + Solution Files:**
-
 Typically, there are a few core casing styles (also called **_casing conventions_** or simply **_casing_**) that developers use: [Snake Case VS Camel Case VS Pascal Case VS Kebab Case – What's the Difference Between Casings?](https://www.freecodecamp.org/news/snake-case-vs-camel-case-vs-pascal-case-vs-kebab-case-whats-the-difference/)
 
 [Dionysia Lemonaki](https://www.freecodecamp.org/news/author/dionysialemonaki/) did an amazing job writing that article that explains the different casing styles. 
@@ -38,6 +30,14 @@ We landed on using three of these casings for the book:
 * **Snake Casing**: We use snake (or underscore) casing for functions, such as _`this_is_a_function()`_. A function is basically where you call a bunch of code to do a thing. More on that later.
 * **Pascal/Camel Casing**: We use the Pascal style of camel casing (with the first letter capped) for variables and lists.
 * **All-Caps Casing**: We use all-caps casing (also called _scream casing_) for environment variables, global variables, and ENUMS which are basically just variables that don't change (we want to keep the value throughout the program) or that are used across multiple functions, modules, and even files. For example, the variable _`SCREEN`_ is in all caps, because it is an environment variable, which means that it sets up the environment. The environment includes things like the background, window, or screen.
+
+## Line Length 
+
+In the book, you will find some short lines of code and also some longer ones. A few of the long lines are shown across two printed lines so they can fit on the page. We do this on purpose to give you practice with both simple and more complex code, and to help you get comfortable reading, using, and fixing longer lines of code when you need to.
+
+## Initialization Files
+
+## Template + Solution Files
 
 ## Advanced Coding
 
