@@ -10,7 +10,9 @@ Code conventions are the code styling decisions we made in the book. Each conven
 
 ## Case Styles
 
-**Line Length:** In the book, you will find some short lines of code and also some longer ones. A few of the long lines are shown across two printed lines so they can fit on the page. We do this on purpose to give you practice with both simple and more complex code, and to help you get comfortable reading, using, and fixing longer lines of code when you need to.
+## Line Length 
+
+In the book, you will find some short lines of code and also some longer ones. A few of the long lines are shown across two printed lines so they can fit on the page. We do this on purpose to give you practice with both simple and more complex code, and to help you get comfortable reading, using, and fixing longer lines of code when you need to.
 
 **Initialization Files:**
 
