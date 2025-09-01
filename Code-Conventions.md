@@ -52,9 +52,15 @@ Full repo structure: [Repo Structure](https://github.com/IncrediCoders/Python1/w
 These advanced techniques include docstrings (which we use a little in this book; these are like comments), sets (instead of lists), exception handling (which is especially useful for programs with data entry), advanced debugging (and the logging module), f-strings for organized string formatting, and list comprehensions (which we use a little).
 
 * Docstrings
-* Sets
+* Sets 
+
+[Level 7: Sets](https://github.com/IncrediCoders/Python1/wiki/Level-7:-Sets)
 * Exception Handling
+
+Bonus Article: [Level 1: Troubleshooting & Error Handling](https://github.com/IncrediCoders/Python1/wiki/Leve-1:-Troubleshooting-&-Error-Handling)
 * Advanced Debugging
+
+Bonus Article: [Level 1: Troubleshooting & Error Handling](https://github.com/IncrediCoders/Python1/wiki/Leve-1:-Troubleshooting-&-Error-Handling)
 * F-Strings
 * List Comprehensions
 
