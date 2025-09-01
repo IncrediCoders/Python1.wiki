@@ -43,7 +43,9 @@ More resources about initialization files: [Level 2: Initialization Files](https
 
 ## Template + Solution Files
 
-[Repo Structure](https://github.com/IncrediCoders/Python1/wiki/Repo-Structure)
+Throughout the book, we have a template file for readers to fill in the missing code. We also have the full solution files, which contain all the completed code.
+
+Full repo structure: [Repo Structure](https://github.com/IncrediCoders/Python1/wiki/Repo-Structure)
 
 ## Advanced Coding
 
