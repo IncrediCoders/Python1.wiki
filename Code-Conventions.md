@@ -37,7 +37,9 @@ In the book, you will find some short lines of code and also some longer ones. A
 
 ## Initialization Files
 
-[Level 2: Initialization Files](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Initialization-Files)
+An initialization file runs automatically when your program starts. It sets up important settings, prepares data, and ensures everything is ready before the main code runs. Think of it as your program’s “morning routine." Like "packing your bag" before going to school.
+
+More resources about initialization files: [Level 2: Initialization Files](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Initialization-Files)
 
 ## Template + Solution Files
 
