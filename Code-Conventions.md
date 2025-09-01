@@ -41,6 +41,8 @@ In the book, you will find some short lines of code and also some longer ones. A
 
 ## Template + Solution Files
 
+[Repo Structure](https://github.com/IncrediCoders/Python1/wiki/Repo-Structure)
+
 ## Advanced Coding
 
 These advanced techniques include docstrings (which we use a little in this book; these are like comments), sets (instead of lists), exception handling (which is especially useful for programs with data entry), advanced debugging (and the logging module), f-strings for organized string formatting, and list comprehensions (which we use a little).
