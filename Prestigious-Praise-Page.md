@@ -10,6 +10,13 @@ Here's what they had to say:
 
 <br>
 
+"**_IncrediCoders: Python Adventures_** is not just an introduction to Python programming, it’s an invitation to explore, imagine, and create worlds and journeys of your own. This book has been brought to life through the talents of some amazing people, most of them fellow DigiPen graduates. 
+
+The creative teaching method through comics, illustration, and example, prove that learning can feel less like work and more like an adventure. It’s a reminder that code, like any other form of art, is a medium for storytelling, problem-solving, and self-expression."
+* **Christopher Comair**, Chief Operations Officer, _DigiPen Institute of Technology_
+
+<br>
+
 "I opened **_IncrediCoders_** expecting another well-intentioned “kids-and-code” manual; I closed it feeling I’d just binge-read a Saturday-morning graphic novel that happened to smuggle in a semester of Python fundamentals!"
 * **Adnan Masood**, PhD, Microsoft Regional Director + MVP, Author of 7 books, including _Responsible AI in the Enterprise_ (Packt)
 
