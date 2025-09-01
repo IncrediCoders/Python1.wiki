@@ -37,6 +37,8 @@ In the book, you will find some short lines of code and also some longer ones. A
 
 ## Initialization Files
 
+[Level 2: Initialization Files](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Initialization-Files)
+
 ## Template + Solution Files
 
 ## Advanced Coding
