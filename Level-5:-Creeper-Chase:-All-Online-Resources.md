@@ -16,7 +16,7 @@ Here are all our Level 5 online resources:
 
 * **[Level 5: Help](https://github.com/CodaKids/Python1/wiki/Level-5:-Help)** - This page will help you if you get stuck on any of the ideas in Level 5 as well as going a bit deeper on someone of the topics that we discussed in class.
 
-* **[Level 5: Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-5:-Challenge-1)** - In this challenge, you are going to write code that will add a time limit for 45 seconds for each stage of the game.
+* **[Level 5: Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-5:-Challenge-1)** - In this challenge, you are going to write code that will add a time limit for each stage of the game.
 
 * **[Level 5: Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-5:-Challenge-2)** - In this second challenge, you are going to add batteries to the game. Paul collects the batteries to regain his health.
 
