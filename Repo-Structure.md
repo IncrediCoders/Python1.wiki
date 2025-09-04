@@ -19,19 +19,38 @@ This page walks you through the structure of the GitHub repo and what you'll fin
 
 ## Code Folders
 
-* [.devcontainer](https://github.com/IncrediCoders/Python1/tree/IncrediCoders/.devcontainer)
-* [.github/ISSUE_TEMPLATE](https://github.com/IncrediCoders/Python1/tree/IncrediCoders/.github/ISSUE_TEMPLATE)
-* [.vs](https://github.com/IncrediCoders/Python1/tree/IncrediCoders/.vs)
-* [.vscode](https://github.com/IncrediCoders/Python1/tree/IncrediCoders/.vscode)
-* [Level 1: Turtle Map](https://github.com/IncrediCoders/Python1/tree/IncrediCoders/Level1) - In this folder, you will find all related files for our Level 1: Turtle Map. This contains all the template files, init.py files, and the assets files for Challenge 1 and Challenge 2.
-* [Level 2: Class Introductions](https://github.com/IncrediCoders/Python1/tree/IncrediCoders/Level2) - In this folder, you will find all related files for our Level 2: Class Introductions. This contains all the template files, init.py files, and the assets files for Challenge 1 and Challenge 2.
-* [Level 3: Classmate Quiz](https://github.com/IncrediCoders/Python1/tree/IncrediCoders/Level3) - In this folder, you will find all related files for our Level 3: Classmate Quiz. This contains all the template files, init.py files, and the assets files for Challenge 1 and Challenge 2.
-* [Level 4: Space Wars](https://github.com/IncrediCoders/Python1/tree/IncrediCoders/Level4) - In this folder, you will find all related files for our Level 4: Space Wars. This contains all the template files, init.py files, and the assets files for Challenge 1 and Challenge 2.
-* [Level 5: Creeper Chase](https://github.com/IncrediCoders/Python1/tree/IncrediCoders/Level5) - In this folder, you will find all related files for our Level 5: Creeper Chase. This contains all the template files, init.py files, and the assets files for Challenge 1 and Challenge 2.
-* [Level 6: Boss Battle](https://github.com/IncrediCoders/Python1/tree/IncrediCoders/Level6) - In this folder, you will find all related files for our Level 6: Boss Battle. This contains all the template files, init.py files, and the assets files for Challenge 1 and Challenge 2.
-* [Level 7: IncrediCards](https://github.com/IncrediCoders/Python1/tree/IncrediCoders/Level7) - In this folder, you will find all related files for our Level 7: IncrediCards. This contains all the template files, init.py files, and the assets files for Challenge 1 and Challenge 2.
-* [Solutions](https://github.com/IncrediCoders/Python1/tree/IncrediCoders/Solutions)
-* [Wiki Assets](https://github.com/IncrediCoders/Python1/tree/IncrediCoders/Wiki%20Assets)
+[.devcontainer](https://github.com/IncrediCoders/Python1/tree/IncrediCoders/.devcontainer)
+
+[.github/ISSUE_TEMPLATE](https://github.com/IncrediCoders/Python1/tree/IncrediCoders/.github/ISSUE_TEMPLATE)
+
+[.vs](https://github.com/IncrediCoders/Python1/tree/IncrediCoders/.vs)
+
+[.vscode](https://github.com/IncrediCoders/Python1/tree/IncrediCoders/.vscode)
+
+[Level 1: Turtle Map](https://github.com/IncrediCoders/Python1/tree/IncrediCoders/Level1) - In this folder, you will find all related files for our Level 1: Turtle Map. This contains all the template files, init.py files, and the assets files for Challenge 1 and Challenge 2.
+
+[Level 2: Class Introductions](https://github.com/IncrediCoders/Python1/tree/IncrediCoders/Level2) - In this folder, you will find all related files for our Level 2: Class Introductions. This contains all the template files, init.py files, and the assets files for Challenge 1 and Challenge 2.
+
+[Level 3: Classmate Quiz](https://github.com/IncrediCoders/Python1/tree/IncrediCoders/Level3) - In this folder, you will find all related files for our Level 3: Classmate Quiz. This contains all the template files, init.py files, and the assets files for Challenge 1 and Challenge 2.
+
+[Level 4: Space Wars](https://github.com/IncrediCoders/Python1/tree/IncrediCoders/Level4) - In this folder, you will find all related files for our Level 4: Space Wars. This contains all the template files, init.py files, and the assets files for Challenge 1 and Challenge 2.
+
+[Level 5: Creeper Chase](https://github.com/IncrediCoders/Python1/tree/IncrediCoders/Level5) - In this folder, you will find all related files for our Level 5: Creeper Chase. This contains all the template files, init.py files, and the assets files for Challenge 1 and Challenge 2.
+
+[Level 6: Boss Battle](https://github.com/IncrediCoders/Python1/tree/IncrediCoders/Level6) - In this folder, you will find all related files for our Level 6: Boss Battle. This contains all the template files, init.py files, and the assets files for Challenge 1 and Challenge 2.
+
+[Level 7: IncrediCards](https://github.com/IncrediCoders/Python1/tree/IncrediCoders/Level7) - In this folder, you will find all related files for our Level 7: IncrediCards. This contains all the template files, init.py files, and the assets files for Challenge 1 and Challenge 2.
+
+[Solutions](https://github.com/IncrediCoders/Python1/tree/IncrediCoders/Solutions)
+
+[Wiki Assets](https://github.com/IncrediCoders/Python1/tree/IncrediCoders/Wiki%20Assets)
+* [Level 1: Turtle Map: All Online Resources](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Turtle-Map:-All-Online-Resources)
+* [Level 2: Class Introductions: All Online Resources](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Class-Introductions:-All-Online-Resources)
+* [Level 3: Classroom Quiz: All Online Resources](https://github.com/IncrediCoders/Python1/wiki/Level-3:-Classroom-Quiz:-All-Online-Resources)
+* [Level 4: Space Wars: All Online Resources](https://github.com/IncrediCoders/Python1/wiki/Level-4:-Space-Wars:-All-Online-Resources)
+* [Level 5: Creeper Chase: All Online Resources](https://github.com/IncrediCoders/Python1/wiki/Level-5:-Creeper-Chase:-All-Online-Resources)
+* [Level 6: Boss Battle: All Online Resources](https://github.com/IncrediCoders/Python1/wiki/Level-6:-Boss-Battle:-All-Online-Resources)
+* [Level 7: IncrediCards: All Online Resources](https://github.com/IncrediCoders/Python1/wiki/Level-7:-IncrediCards:-All-Online-Resources)
 
 # Next Steps
 
