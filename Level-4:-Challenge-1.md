@@ -132,15 +132,15 @@ On Line 55, _`check_win()`_ checks the win condition, to see if anyone won the g
 
 On Line 58, _`# Registering the states`_ describes what Lines 59-60 do, which create the states needed to end the game.
 
-On Line 59, you'll see the code, _`Manager.register(sys.modules[__name__]) #The current file`_. This code registers the name of the current file and stores that in the manager module.
+On Line 59, you'll see the code, _`Manager.register(sys.modules[__name__]) #The current file`_. This code registers the current state of the game.
 
-On Line 60, _`Manager.register(GameOver)`_ tells the program that the game is over. The program will restart the program on Lines 62-63. 
+On Line 60, _`Manager.register(GameOver)`_ loads the various modules for the end of the game, such as a background cleanup.
 
 On Line 62, you'll see the comment _`# Run the game!`_ This describes what Line 63 does.
 
-On Line 63, _`Manager.run(SCREEN, WINDOW, BLACK, "CHALLENGE1")`_ resets the game back to beginning of the program, allowing the players to start over.
+On Line 63, _`Manager.run(SCREEN, WINDOW, BLACK, "CHALLENGE1")`_ runs the game.
 
-That's it! The last part of the code (in this "Explaining the Code" section) just explains what the code does. Hopefully, that was a good review for you, since you already created this game in Level 4 in the book.
+That's it! The last part of the code (in this "Explaining the Code" section) just explains what the code does. Hopefully, that was a helpful review for you, since you already created this game in Level 4 in the book!
 
 # The Final Code
 
