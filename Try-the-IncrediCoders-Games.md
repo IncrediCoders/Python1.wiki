@@ -92,9 +92,11 @@ Things to look out for when you run the program:
 * Do you see Intelli-Scents walking out of her time machine? She's outside the IncrediCoders Academy!
 
 ### Challenge 1
+
 There are no instructions for Challenge 1! The turtle takes an alternate route with your code.
 
 ### Challenge 2
+
 There are no instructions for Challenge 2! In this challenge, the turtle repeats its path in a loop in your code!
 ## Level 2: Class Introductions
 
@@ -120,7 +122,7 @@ Press the following keys to switch to the different characters:
 
 ### Challenge 1
 
-Later, after you finish [Level 2: Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-2:-Challenge-1), you'll have add in two more characters to your game! The version you download here doesn't have those characters yet (it's called a challenge for a reason!). :)
+Later, in [Level 2: Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-2:-Challenge-1), you'll add in two more characters to your game! The version you download here doesn't have those characters yet (it's called a challenge for a reason!). :)
 
 Here are the characters (and their keyboard keys) that you'll add in for Challenge 1:
 * E - Ram & Rom
@@ -150,10 +152,12 @@ There are 10 total questions each time that you play! Keep track of your score t
 As an added Bonus Challenge, you can create your own quiz questions (and answers)! See [Level 3: Bonus Challenge](https://github.com/CodaKids/Python1/wiki/Level-3:-Bonus-Challenge).
 
 ### Challenge 1
-For this challenge, the score will be displayed at the end of the game. There will be no gameplay changes as all the changes in this challenge are in our code.
+
+For this challenge, the score will be displayed at the end of the game. Try to get all the questions right! There are no other changes to the game in this challenge.
 
 ### Challenge 2
-For this challenge, there will also be no gameplay change as the code we wrote will change the color of the answer selected to be either green or red, indicating whether we got the answer right or wrong.
+
+For this challenge, there will also be no gameplay change. You will change the color of the answer selected to be either green or red, indicating whether you got the answer right or wrong.
 
 ## Level 4: Space Wars
 
@@ -185,12 +189,14 @@ Click **Replay** to start again!
 > NOTE: There is sound when your projectile hits the other ship! To add sound for when your projectiles fire, see [Level 4: Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-4:-Challenge-1). And in Challenge 2, you'll add asteroids to the game, which you can shoot and hide behind! See [Level 4: Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-4:-Challenge-2).
 
 ### Challenge 1
-In this challenge, shooting your weapons will produce a sound! Each player has a different sound for when they shoot.
+
+In this challenge, you'll hear a sound whenever you shoot your weapons! Each player has a different sound for when they shoot.
 
 ### Challenge 2
-In this challenge, there will be asteroids that block each player's shots and movement. You can use hide behind these asteroids and they will block your opponent's shots!
 
-In our code, we use collisions to determine whether or not our ship is touching an asteroid. If our code detects that we're touching an asteroid, we will not be able to move through it.
+In this challenge, there will be asteroids that block each player's shots and movement. You can hide behind these asteroids, and they will block your opponent's shots! 
+
+In our code, we use collisions to determine whether or not our ship is touching an asteroid. If our code detects that we're touching an asteroid, we will not be able to move through it. That means your ship will stop moving when it runs into an asteroid. You can purposefully move quickly into an asteroid to stop your movement and surprise the other player.
 
 ## Level 5: Creeper Chase
 
