@@ -7,7 +7,7 @@ _**Paul Python** added this page on July 29, 2025_
 For this _**IncrediCoders**_ book, we selected some key professional technologies for you to learn! We could teach the next generation of coders tools designed for kids, but if they learn professional tools, then they can be trained like a college graduate before they even get to middle school! 
 
 Meet the tools:
-1. **[Python](https://github.com/IncrediCoders/Python1/wiki/Meet-the-Technologies#python)**: The #1 programming language is also the best language to learn for AI development! It’s powerful yet simplifies some complex aspects of coding.
+1. **[Python](https://github.com/IncrediCoders/Python1/wiki/Meet-the-Technologies#1-python)**: The #1 programming language is also the best language to learn for AI development! It’s powerful yet simplifies some complex aspects of coding.
 2. **[Pygame](https://github.com/IncrediCoders/Python1/wiki/Meet-the-Technologies#2-pygame)**: This set of Python modules allows you to create videogames in Python!
 3. **[Visual Studio Code](https://github.com/IncrediCoders/Python1/wiki/Meet-the-Technologies#3-visual-studio-code)**: Microsoft’s IDE (integrated development environment) is the gold standard, cross-platform code editor. 
 4. **[Replit](https://github.com/IncrediCoders/Python1/wiki/Meet-the-Technologies#4-replit)**: This online IDE allows you to write, run, and debug code directly from your web browser!
