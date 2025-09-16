@@ -70,6 +70,9 @@ Developers around the world use GitHub to work together, solve problems, and imp
 
 For our book, we wanted to bring that same GitHub spirit into our book. That’s why we created a GitHub and Wiki filled with code templates, solutions, challenges, bonus articles, and extra resources that expand on what’s in the book. Each level in the Wiki connects directly to the book’s chapters, giving readers a place to review lessons, try extra challenges, or dive deeper into topics they’re curious about. Teachers and parents can also use these pages as talking points to guide students through the learning journey.
 
+We provide the Repo Structure article to go into details of all the files you'll find on our GitHub repo:
+* [Repo Structure](https://github.com/IncrediCoders/Python1/wiki/Repo-Structure#code-folders)
+
 # Next Steps
 
 We hope you took all that to heart, and you're ready to learn (or to continue learning)! Let's get back to the book! And you should probably also check  out the rest of our resources, at [IncrediCoders: Python Adventures - All Online Resources](https://github.com/CodaKids/Python1/wiki).
