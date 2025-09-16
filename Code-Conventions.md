@@ -53,15 +53,13 @@ These advanced techniques include docstrings (which we use a little in this book
 
 * **Docstrings**: Explanation
 * **Sets**: Explanation
-     * For more information, see [Level 7: Sets](https://github.com/IncrediCoders/Python1/wiki/Level-7:-Sets).
-* Exception Handling
-
-Bonus Article: [Level 1: Troubleshooting & Error Handling](https://github.com/IncrediCoders/Python1/wiki/Leve-1:-Troubleshooting-&-Error-Handling)
-* Advanced Debugging
-
-Bonus Article: [Level 1: Troubleshooting & Error Handling](https://github.com/IncrediCoders/Python1/wiki/Leve-1:-Troubleshooting-&-Error-Handling)
-* F-Strings
-* List Comprehensions
+     * For more information, see the Bonus Article: [Level 7: Sets](https://github.com/IncrediCoders/Python1/wiki/Level-7:-Sets).
+* **Exception Handling**: Explanation
+     * For more information see the Bonus Article: [Level 1: Troubleshooting & Error Handling](https://github.com/IncrediCoders/Python1/wiki/Leve-1:-Troubleshooting-&-Error-Handling)
+* Advanced Debugging: Explanation
+     * For more information, see the Bonus Article: Bonus Article: [Level 1: Troubleshooting & Error Handling](https://github.com/IncrediCoders/Python1/wiki/Leve-1:-Troubleshooting-&-Error-Handling)
+* **F-Strings**: Explanation
+* **List Comprehensions**: Explanation
 
 # Next Steps
 
