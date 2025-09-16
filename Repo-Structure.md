@@ -12,7 +12,7 @@ This page walks you through the structure of the GitHub repo and what you'll fin
 
 ## Tabs 
 
-* [Code](https://github.com/IncrediCoders/Python1) - Python files, image files, etc. 
+* [Code](https://github.com/IncrediCoders/Python1) - Python files, image files, etc. In the [Code Folders]() section below, we describe what you'll find in each folder in this tab.
 * [Issues](https://github.com/IncrediCoders/Python1/issues) - Drop any issues you find in the book or games. 
 * [Discussions](https://github.com/IncrediCoders/Python1/discussions) - Please share any ideas, questions, or comments. 
 * [Wiki](https://github.com/IncrediCoders/Python1/wiki) - More helpful information about the book, games, and lessons learned. 
