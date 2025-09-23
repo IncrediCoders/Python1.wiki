@@ -17,6 +17,8 @@ This page contains all the links and guides for all init.py files for each level
 ## Level 2
 
 * [Main Game](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level2/init.py)
+  * Part 1: Imports dependencies and assigns the global variables.
+    * Imports the file path, the _`pygame`_ module, and the _`textwrap`_ module.
 * [Challenge 1](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level2/Challenges/Challenge1/init.py)
 * [Challenge 2](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level2/Challenges/Challenge2/init.py)
 
