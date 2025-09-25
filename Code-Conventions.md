@@ -8,6 +8,16 @@ What are code conventions? We're glad you asked!
 
 Code conventions are the code styling decisions we made in the book. Each convention and decision was made for various reasons, so let's get into it!
 
+## Table of Contents:
+* [Case Styles](https://github.com/IncrediCoders/Python1/wiki/Code-Conventions#case-styles)
+* [Line Length](https://github.com/IncrediCoders/Python1/wiki/Code-Conventions#line-length)
+* [Initialization Files](https://github.com/IncrediCoders/Python1/wiki/Code-Conventions#initialization-files)
+* [Template + Solution Files](https://github.com/IncrediCoders/Python1/wiki/Code-Conventions#template--solution-files)
+* [Advanced Coding](https://github.com/IncrediCoders/Python1/wiki/Code-Conventions#advanced-coding)
+
+
+
+
 ## Case Styles
 
 Typically, there are a few core casing styles (also called **_casing conventions_** or simply **_casing_**) that developers use: [Snake Case VS Camel Case VS Pascal Case VS Kebab Case – What's the Difference Between Casings?](https://www.freecodecamp.org/news/snake-case-vs-camel-case-vs-pascal-case-vs-kebab-case-whats-the-difference/)
