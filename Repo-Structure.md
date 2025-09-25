@@ -51,6 +51,9 @@ This page walks you through the structure of the GitHub repo and what you'll fin
 * [Level 5: Creeper Chase: All Online Resources](https://github.com/IncrediCoders/Python1/wiki/Level-5:-Creeper-Chase:-All-Online-Resources)
 * [Level 6: Boss Battle: All Online Resources](https://github.com/IncrediCoders/Python1/wiki/Level-6:-Boss-Battle:-All-Online-Resources)
 * [Level 7: IncrediCards: All Online Resources](https://github.com/IncrediCoders/Python1/wiki/Level-7:-IncrediCards:-All-Online-Resources)
+* [Set Up the Files](https://github.com/IncrediCoders/Python1/wiki/Set-up-the-files)
+* [Try the IncrediCoders Games](https://github.com/IncrediCoders/Python1/wiki/Try-the-IncrediCoders-Games)
+
 
 # Next Steps
 
