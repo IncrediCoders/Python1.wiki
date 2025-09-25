@@ -28,6 +28,18 @@ This page contains all the links and guides for all init.py files for each level
 ## Level 3
 
 * [Main Game](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level3/init.py)
+  * Part 1: Imports dependencies and assigns the global variables.
+    * Imports the file path, the _`sys`_ module, the _`pygame`_ module, the _`random`_ module, and the _`time`_ module from the import path.
+  * Part 2: Create a framework of general classes and methods.
+    * Grab the image files from your folder.
+    * Put the txt file into the file variable.
+  * Part 3: Set-up for the classroom quiz game.
+    * Pick the text style and size.
+    * Set the window size for our game.
+    * Load the images and put them in the variables.
+    * Randomly shuffle the answers so that the player doesn't know the correct answer.
+    * Loads and displays the new question.
+    * Shows the image of Mrs. Codala telling you the game is done.
 * [Challenge 1](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level3/Challenges/Challenge1/init.py)
 * [Challenge 2](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level3/Challenges/Challenge2/init.py)
 
