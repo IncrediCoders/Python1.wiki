@@ -20,8 +20,12 @@ This page contains all the links and guides for all init.py files for each level
   * Part 1: Imports dependencies and assigns the global variables.
     * Imports the file path, the _`pygame`_ module, and the _`textwrap`_ module.
   * Part 2: Create a framework of general classes and methods.
-    * Grab the image files from your folder.
-  * Part 3: Set-up for the class introduction game.
+    * _`load_file(fileName):`_ Grabs the image files from your folder.
+    * _`display_text(screen, current_text):`_ Displays text to the screen. It also wraps the text for formatting.
+  * Part 3: Set-up for the Class Introductions game.
+    * Initializes Pygame, the font object, and the window's title.
+    * Sets up the screen.
+    * _`display(background, current_text, current_character):`_ Displays a character to the screen
 * [Challenge 1](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level2/Challenges/Challenge1/init.py)
 * [Challenge 2](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level2/Challenges/Challenge2/init.py)
 
