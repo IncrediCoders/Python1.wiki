@@ -19,10 +19,10 @@ This page contains all the links and guides for all init.py files for each level
 * [Main Game](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level2/init.py)
   * Part 1: Imports dependencies and assigns the global variables.
     * Imports the file path, the _`pygame`_ module, and the _`textwrap`_ module.
-  * Part 2: Create a framework of general classes and methods.
+  * Part 2: Creates a framework of general classes and methods.
     * _`load_file(fileName):`_ Grabs the image files from your folder.
     * _`display_text(screen, current_text):`_ Displays text to the screen. It also wraps the text for formatting.
-  * Part 3: Set-up for the Class Introductions game.
+  * Part 3: Sets up for the Class Introductions game.
     * Initializes Pygame, the font object, and the window's title.
     * Sets up the screen.
     * _`display(background, current_text, current_character):`_ Displays a character to the screen
@@ -35,15 +35,20 @@ This page contains all the links and guides for all init.py files for each level
   * Part 1: Imports dependencies and assigns the global variables.
     * Imports the file path, the _`sys`_ module, the _`pygame`_ module, the _`random`_ module, and the _`time`_ module from the import path.
   * Part 2: Create a framework of general classes and methods.
-    * Grab the image files from your folder.
-    * Put the txt file into the file variable.
-  * Part 3: Set-up for the classroom quiz game.
-    * Pick the text style and size.
-    * Set the window size for our game.
-    * Load the images and put them in the variables.
-    * Randomly shuffle the answers so that the player doesn't know the correct answer.
+    * _`get_file(fileName):`_ Grabs the image files from your folder.
+    * _`read_file(fileName):`_ Puts the TXT file into the _`file`_ variable.
+  * Part 3: Sets up the Classroom Quiz game.
+    * Draws a border around our answer rectangles so the user can see exactly where to click.
+    * Picks the text style and size.
+    * Sets the window size for our game.
+    * Loads the images (sprites) and puts them in the variables (assigns to variables).
+    * Randomly shuffles the answers so that the player doesn't know the correct answer.
+    * Displays the image of Mrs. Codala telling you if the choice is correct.
     * Loads and displays the new question.
     * Shows the image of Mrs. Codala telling you the game is done.
+    * _`check_game_started():`_ Checks if the player clicks the text to start the game.
+    * Loads the introduction screen to start a new game.
+    * Exits the game if the player clicks the Close button.
 * [Challenge 1](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level3/Challenges/Challenge1/init.py)
 * [Challenge 2](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level3/Challenges/Challenge2/init.py)
 
