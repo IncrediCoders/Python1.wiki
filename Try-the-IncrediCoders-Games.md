@@ -75,7 +75,11 @@ On my computer I will type:
 
 <img width="678" height="375" alt="Screenshot 2025-10-08 at 9 20 03 PM" src="https://github.com/user-attachments/assets/ed1e1fd6-3365-4f65-a730-e1d4f1e06fc1" />
 
+To run the game, I will type the command `python TurtleMap_Solution.py` and press Enter. (Keep in mind I'm running the first level, if you are running a different level you will need to insert the correct name of the file you are trying to run)
 
+<img width="727" height="370" alt="Screenshot 2025-10-08 at 9 24 01 PM" src="https://github.com/user-attachments/assets/c363a862-ab19-477c-bbe3-17b28d319b2e" />
+
+Congratulations! You have now run the Incredicoders game directly!
 
 
 # Installation Instructions
