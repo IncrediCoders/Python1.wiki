@@ -61,6 +61,13 @@ For Mac and other operating systems (such as Linux), we offer the Replit apps, w
 
 See [How to Run the Games in Replit](https://github.com/IncrediCoders/Python1/wiki/Set-up-the-Replit-online-editor#how-to-run-the-games).
 
+## Direct Execution
+If you want to directly execute the Incredicoders game you can use Terminal on Mac or Command Prompt on Windows to run the games.
+
+After you've downloaded and unzipped the files from this github, we'll open a Terminal/Command Prompt window. In this case I'm on a Mac and have opened a Terminal window as shown below:
+
+<img width="572" height="375" alt="Screenshot 2025-10-08 at 9 11 38 PM" src="https://github.com/user-attachments/assets/a4edd2c7-5f06-48c2-914d-cc59cff553c3" />
+
 # Installation Instructions
 
 ## Windows Instructions
