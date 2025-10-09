@@ -71,7 +71,10 @@ After you've downloaded and unzipped the files from this github, we'll open a Te
 From here I'm going to navigate to where I've unzipped and saved my Incredicoders files. From this directory I can pick which level and solution file I want to run. Ive chosen Level 1 as my example. 
 
 On my computer I will type:
-`cd Incredicoders/Python1/Solutions/Level1`
+`cd Incredicoders/Python1/Solutions/Level1` and press Enter
+
+<img width="678" height="375" alt="Screenshot 2025-10-08 at 9 20 03 PM" src="https://github.com/user-attachments/assets/ed1e1fd6-3365-4f65-a730-e1d4f1e06fc1" />
+
 
 
 
