@@ -9,7 +9,7 @@ Let's begin your first challenge for Level 4!
 
 You are going to add the sounds of the bullet for both Player 1 and Player 2 in the Space Wars game!
 
-To find the Level 4 Challenge 1 code template, open the **Level 4** folder, the **Challenges** folder, and then the **Challenge 1** folder. You should already have the files downloaded onto your computer (see [Load the IncrediCoders Files](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files)). Open the [SpaceWarsChallenge1.py](https://github.com/CodaKids/Python1/blob/IncrediCoders/Level4/Challenges/Challenge1/SpaceWarsChallenge1.py) file in Visual Studio Code to build the program by following along with my instructions below!
+To find the Level 4 Challenge 1 code template, open the **Level 4** folder, the **Challenges** folder, and then the **Challenge 1** folder. You should already have the files downloaded onto your computer (see [Load the IncrediCoders Files](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files)). Open the [SpaceWarsChallenge1.py](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level4/Challenges/Challenge1/SpaceWars_Challenge1.py) file in Visual Studio Code to build the program by following along with my instructions below!
 
 I broke these instructions down into a few sections:
 
