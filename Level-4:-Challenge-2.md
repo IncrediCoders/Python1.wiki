@@ -19,41 +19,45 @@ I broke these instructions down into a few sections:
 
 # Explaining the Code
 
-On Line 1, you will see a comment, _`#Runs the Init.py file and imports the libraries`_, that describes what the next line of code will do which is importing the libraries and running the init.py file.
+On Line 1, you will see the comment, _`#Runs the init.py file and imports the libraries`_. This tells you what Line 2 does.
 
-On Line 2, _`from init import *`_, initializes the program (init). This includes code that sets up the file path for the images and text file, gets the fonts ready for this game, sets the window size, and loads the images. This statement allows you to use all the information in that file, for the rest of your program.
+On Line 2, _`from init import *`_, initializes the program with the **init.py** file. This includes code that sets up the file path for the images and text file, gets the fonts ready for this game, sets the window size, and loads the images. It also imports a few different modules into the program, including _`pygame`_, _`sys`_, _`match`_, _`time`_, _`random`_, _`path`_, and _`os`_. It sets the global color valuables and the global variables (like the direction variables). It also creates a framework for the general classes and functions that the game uses.
 
-On Line 4, you will see the comment, _`#The Update method checks for all the key presses and button clicks`_, that describes what the next line of code will do which is check for all key presses and button clicks.
+This Line 2 statement allows you to use all the code in that file, for the rest of your program.
 
-On Line 5, _`def update(delta_time):`_, updates each time that a key is pressed or that a button clicks and it will continue to check throughout the program.
+**NEW CODE**: On Line 4, you'll find the code definition, _`def update_asteroids(delta_time):`_ You're going to write this block of code (Lines 6-13) to define the _`update_asteroids()`_ function. You'll use the _`delta_time`_ argument to update the position of the asteroids in your game window. See the next section, "Write Your Own Code", for guidance.
 
-On Line 6, _`for event in pygame.event.get():`_, starts a for loop that runs for every event in the pygame file.
+On Line 15, you'll see the comment, _`#The Update method checks for all the key presses and button clicks`_. That's what most of the rest of the game code does! Lines 16-67 check for all your key presses and button clicks. It then takes action, based on the mouse and keyboard input.
 
-On Line 7, you will see the comment, _`#Checks if you click the Replay button to play again`_, which describes what the next line of code will do which is checking to see if the user clicked the replay event.
+On Line 16, _`def update(delta_time):`_ updates each time that a user presses a key or clicks a button with the mouse. 
 
-On Line 8, _`check_replay_click(event)`_, is the actual code that runs and it checks to see if the user clicked the replay button (replay_click).
+On Line 17, _`for event in pygame.event.get():`_ starts a _`for`_ loop that runs for every event (keyboard press or mouse click) in this program file.
 
-On Line 9, you will see the comment, _`#Checks if you closed the window`_, which describes what the next line of code will do which is check to see if the user closed the window to the game.
+On Line 18, you'll see the comment, _`#Checks if you click the Replay button to play again`_.
 
-On Line 10, _`if event.type == pygame.QUIT:`_, will check to see if the user closed the window, however, this line does not stop the program, it is just a check.
+On Line 19, _`check_replay_click(event)`_ checks to see if the user clicked the Replay button after the game ends.
 
-On Line 11, _`stop()`_, actually stops the program from running if the previous line's statement is true.
+On Line 20, you'll see the comment, _`#Checks if you closed the window`_. This comment describes Lines 21.
 
-# Write Your Own Code
+On Line 21, _`if event.type == pygame.QUIT:`_ checks to see if the user clicked the Exit button (a red X on PCs) to close the window. If so, then Line 22 runs.
 
-On Line 12, _`#Fires the two ships' weapons`_, will not run in the code, but it describes what the next lines of code will do which is fire the two ships' weapons.
+On Line 22, _`stop()`_ stops the program from running. Line 22 only runs if the previous Line 21 is true.
 
-On Line 13, _`elif key_down(event, pygame.K_SPACE):`_, this is a check to see if the space key has been pressed, if it has, then the indented code will be run below this line.
+On Line 23, the code comment, _`#Fires the two ships' weapons`_, explains that Lines 24-31 contain the code that checks if the attack buttons are pressed (Spacebar and Return), and then the code loads the related sound effects, plays them, and then fires the projectiles.
 
-On Line 14 and 15, you want write the code to add the laser sound for player one. In order to accomplish this, you want to look at the functions that you have and think about what objects are involved with this laser sound. For example, this laser sound is going to come from firing a bullet _`(sound_laser[random.randint(0, len(sound_laser) - 1)]`_). Then, you want to make sure that you are only writing the code for player one on this line and that this sound will play (_`.play()`_).
+On Line 24, _`elif key_down(event, pygame.K_SPACE):`_ checks to see if the space key has been pressed. If it has, then the program runs the indented code in this _`elif`_ block (Lines 25-27).
 
-On Line 16, _`elif key_down(event, pygame.K_RETURN):`_, this is a check to see if the return key has been pressed, if it has, then the indented code will be run below this line.
+On Line 25, the code _`pygame.mixer.music.load("Solutions/Level4/Challenges/Assets/LaserShoot1.wav")`_ runs if the user presses the Spacebar on the keyboard. This line loads **LaserShoot1.wav** sound file for the program to use.
 
-On Line 17, you want to write out the code that fires the bullet for Player 2's ship. What from Line 14 needs to be changed to complete this?
+On Line 26, _`pygame.mixer.music.play()`_ plays the sound that the program loaded.
+
+On Line 27, _`fire_bullet(1)`_ fires the projectile for Player 1.
+
+On Line 28, _`elif key_down(event, pygame.K_RETURN):`_ checks to see if the player presses the Return key. If so, then the program runs the indented code on Lines 29-31.
+
+Line 29 is almost the exact same as Line 25. The code pygame.mixer.music.load("Solutions/Level4/Challenges/Assets/LaserShoot2.wav") loads the **LaserShoot2.wav** file for Player 2's attack. The only difference is the file name. The two files sound the same, but we kept them separate for a reason. You can skip ahead to Bonus Challenge for a little challenge to come up with your own projectile sounds!
 
 On Line 18, you want to fire the bullet for player 2, look back at Line 15 and see what you need to change to make it fire the bullet for Player 2 instead of Player 1. 
-
-# Copy the Code
 
 On Line 22, _`#Rotates the Player 1 ship`_, describes what the next lines of code will do which is rotate Player 1's ship.    
 
@@ -127,6 +131,11 @@ On Line 68, _`#run the game!`_, is a commented out line that describes that Line
 
 On Line 69, _`Manager.run(SCREEN, WINDOW, BLACK)`_, resets the game back to beginning of the program, allowing the player, or players to play again.
 
+
+# Write Your Own Code
+
+To write the new instructions here.
+
 You did it! You have successfully made the Space Wars game for two players!"
 
 # The Final Code
@@ -136,6 +145,16 @@ I included a solution file for Level 4, Challenge 2. This file has all the code 
 * [Space Wars Challenge 2 - Solution file](https://github.com/CodaKids/Python1/blob/IncrediCoders/Solutions/Level4/SpaceWarsChallenge2_Solution.py)
 
 > **IMPORTANT:** Please don't cheat yourself! Finish the game first!
+
+# Bonus Challenge: Customizing the Laser Sounds
+
+We have yet another challenge for you! This is just to play with the code a little to get familiar with it and to see how you can make the game your own!
+
+We mentioned earlier that we load the sound file on Line 25 (for Player 1's attack) and Line 29 (for Player 2's attack). The sound files (LaserShoot1.wav and LaserShoot2.wav are actually two copies of the same file! 
+
+Your challenge is to look online and see if you can find a sound file that you like better for each of the ships (the Monarch and the Nocturn). If the files are both WAV files, then in the **Level4/Challenges/Challenge2/Assets** folder (on your computer), rename your files to "LaserShoot1.wav" (for Player 1's attack sound) and "LaserShoot2.wav" (for Player 2's attack sound). Drop them in the **Assets** folder and save over the other files. Then, run the game and listen to your new sounds!
+
+Or, if they aren't WAV files (or if you don't want to save over them), then save the files in the **Assets** folder, using whatever file name you want. Then update the name of the Player 1 sound file on Line 25 (replace _`LaserShoot1.wav`_ with the name of your sound file) and update the name of the Player 2 sound file on Line 29 (replace _`LaserShoot2.wav`_ with the name of your sound file). Then run the code and listen to your new sounds!
 
 # Next Steps
 
