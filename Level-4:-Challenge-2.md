@@ -9,7 +9,7 @@ Let's begin your second challenge for Level 4!
 
 You are going to write code that will add asteroids to the game. You can even hide behind the asteroids and use them as a shield!!
 
-To find the Level 4 Challenge 2 code template, open the **Level 4** folder, the **Challenges** folder, and then the **Challenge 2** folder. You should already have the files downloaded onto your computer (see [Load the IncrediCoders Files](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files)). Open the [SpaceWarsChallenge2.py](https://github.com/CodaKids/Python1/blob/IncrediCoders/Level4/Challenges/Challenge2/SpaceWarsChallenge2.py) file in Visual Studio Code to build the program by following along with my instructions below!
+To find the Level 4 Challenge 2 code template, open the **Level 4** folder, the **Challenges** folder, and then the **Challenge 2** folder. You should already have the files downloaded onto your computer (see [Load the IncrediCoders Files](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files)). Open the [SpaceWarsChallenge2.py](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level4/Challenges/Challenge2/SpaceWars_Challenge2.py) file in Visual Studio Code to build the program by following along with my instructions below!
 
 I broke these instructions down into a few sections:
 
