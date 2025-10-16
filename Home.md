@@ -44,7 +44,7 @@ What we call the Big Book Buddies are the extra pages that are resources, acting
 
 * **[What's the Big Idea?](https://github.com/CodaKids/Python1/wiki/What's-the-Big-Idea%3F)**: Why did we make this book?
 * **[Prestigious Praise Page](https://github.com/IncrediCoders/Python1/wiki/Prestigious-Praise-Page)**: The beginning of the book includes some of our top testimonials... and here are the rest!
-* **[Meet the Technologies](https://github.com/IncrediCoders/Python1/wiki/Meet-the-Technologies)**: Learn more about Python, Pygame, Microsoft Visual Studio Code, Replit, and GitHub, and why we chose to showcase those tools and technologies!
+* **[Meet the Technologies](https://github.com/IncrediCoders/Python1/wiki/Meet-the-Technologies)**: Learn more about Python, Pygame, Microsoft Visual Studio Code, and GitHub, and why we chose to showcase those tools and technologies!
 * **[Code Conventions](https://github.com/IncrediCoders/Python1/wiki/Code-Conventions)**: Why we made the decisions we made for the code concepts, conventions, styles, and formatting that we use in this repo and in the book.  
 * **[Repo Structure](https://github.com/IncrediCoders/Python1/wiki/Repo-Structure)**: Where to find all the files in this GitHub repo, how to navigate to all the resources (including on this Wiki), and even why we made the decisions we made to organize the folders and files. 
 * **[Init.py Guide](https://github.com/IncrediCoders/Python1/wiki/Init.py-Guide)**
