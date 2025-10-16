@@ -52,9 +52,7 @@ If you have any suggestions to improve any of those pages, leave a comment and l
 
 We found that VSC is an industry standard and can offer some advanced features, a lot of customization, and a large ecosystem of technologies, as developers continue to learn. Some interesting technologies you can use with VSC include EduBlocks (and other block-based learning tools) and notebooks for data science!
 
-We noted that VSC might be too ambitious for some learners (especially if they don't have adults or others to help), so we also offer Replit apps for all our template and solution files. We found that Replit uses a simpler interface, you don't have to load the files and folders, and you can use it with an online browser (so you don't have to download or install any software). We also have a [setup page for using Replit](https://github.com/IncrediCoders/Python1/wiki/Set-up-the-Replit-online-editor). Also, please let us know if you have suggestions about that setup process.
-
-In addition to the Wiki, we also have setup instructions for both VSC and Replit in the book, but the more detailed information is here, on the GitHub Wiki, so that we can more easily add to it and keep it up to date.
+In addition to the Wiki, we also have setup instructions for VSC in the book, but the more detailed information is here, on the GitHub Wiki, so that we can more easily add to it and keep it up to date. Head to the [setup page](https://github.com/IncrediCoders/Python1/wiki/IncrediCoders:-Install-Visual-Studio-Code,-Python,-and-Pygame) to get started!
 
 # 4. GitHub
 
