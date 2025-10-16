@@ -7,7 +7,7 @@ Here is a bonus article that will tell you more about Functions.
 
 # Learn About Functions
 
-A function is a reusable piece of code that does something specific. You can give it a name and then use it anytime you need that action again like pressing a button.
+A function is a reusable piece of code that does something specific. You can give it a name and then use it anytime you need that action again, like when pressing a button.
 
 Instead of writing the same steps over and over, you just call the function. It helps you keep your code organized, clean, and easy to read.
 
