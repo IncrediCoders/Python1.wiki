@@ -20,7 +20,9 @@ Here are some additional Visual Studio Code resources for you to check out:
 
 **Other IDEs**
 
-We landed on using Microsoft Visual Studio Code because it's a free professional IDE (integrated developer environment), which is the application that you use to write, edit, and run code. It's compatible with most all operating systems, and it has the most capabilities. Because it's a professional tool and industry standard, students set themselves up for success better by learning it sooner. If you find that the interface is too overwhelming (too many options), or you just want to start with a simpler interface (for any reason), a good Python IDE with a simpler interface is Thonny:
+We landed on using Microsoft Visual Studio Code because it's a free professional IDE (integrated developer environment), which is the application that you use to write, edit, and run code. It's compatible with most all operating systems, and it has the most capabilities. Because it's a professional tool and industry standard, students set themselves up for success better by learning it sooner. If you find that the interface is too overwhelming (too many options), or you just want to start with a simpler interface (for any reason), a good Python IDE with a simpler interface is Thonny.
+
+Thonny is a minimal IDE, but it still has basic code completion and debugging features. You can learn about, download, and install Thonny from their site:
 
 * [Thonny](https://thonny.org)
 * Installation instructions: [Windows](https://github.com/thonny/thonny/wiki/Windows) and [Mac](https://github.com/thonny/thonny/wiki/MacOSX)
