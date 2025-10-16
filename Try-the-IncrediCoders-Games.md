@@ -34,6 +34,7 @@ The process of creating and opening Python EXE files includes a lot of unexpecte
 * [[Level 1: Turtle Map - download link|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIE7AQAAAAABD7COhmkiwp2dZ9DbIE00vg?e=pnDHvv]]
     * [[Level 1, Challenge 1|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIE8AQAAAAABijDFsBOJmPKlX21S1Rb7Jg?e=y73U2K]]
     * [[Level 1, Challenge 2|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIE6AQAAAAABGRwQBKOYsR8QnM8JCYTgwA?e=WNSbMC]]
+ 
 * [[Level 2: Class Introductions - download link|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFAAQAAAAABVOe1_6jG6NygCkHUcbNpXA?e=a6Ub3a]]
     * [[Level 2, Challenge 1|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIE_AQAAAAABkxDhOe6BsrBg3IWe80BZdg?e=CzE9Xp]]
     * [[Level 2, Challenge 2|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIE-AQAAAAAB0sS5WK_bS6GlAfJqhU5OlQ?e=eSsQAH]]
@@ -52,6 +53,16 @@ The process of creating and opening Python EXE files includes a lot of unexpecte
 * [[Level 7: IncrediCards - download link|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFSAQAAAAABH4QSDkpiZFA2FdRB3_JhqA?e=X1AALw]]
     * [[Level 7, Challenge 1|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFTAQAAAAAB0vc2VIM5bQg5QomIfwrfvg?e=dmdbst]]
     * [[Level 7, Challenge 2|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFUAQAAAAABOxQXeN0eHpEvj-Je7R7lkg?e=WtRVvc]]
+
+### Windows Installation Instructions
+
+Follow these steps to download the programs and try them out:
+
+1. Download the EXE applications to your computer. (The links are above.)
+2. You will see an EXE file with the level name (such as "TurtleMap_Solution" for the Windows version of the Level 1 program, "Turtle Map").
+3. Open the EXE file to run/play the game.
+
+> **NOTE:** In the Microsoft Edge browser, you may see a warning and have to click the option "Keep" and then "Show More" > "Keep anyway", in order to begin downloading the file. If a Microsoft Defender screen appears and says, "Windows protected your PC", click "More info" and "Run anyway". This is a limitation with PyInstaller.
 
 ## For Mac
 
@@ -79,19 +90,6 @@ To run the game, I will type the command `python TurtleMap_Solution.py` and pres
 <img width="727" height="370" alt="Screenshot 2025-10-08 at 9 24 01 PM" src="https://github.com/user-attachments/assets/c363a862-ab19-477c-bbe3-17b28d319b2e" />
 
 Congratulations! You have now run the Incredicoders game directly!
-
-
-# Installation Instructions
-
-## Windows Instructions
-
-Follow these steps to download the programs and try them out:
-
-1. Download the EXE applications to your computer. (The links are above.)
-2. You will see an EXE file with the level name (such as "TurtleMap_Solution" for the Windows version of the Level 1 program, "Turtle Map").
-3. Open the EXE file to run/play the game.
-
-> **NOTE:** In the Microsoft Edge browser, you may see a warning and have to click the option "Keep" and then "Show More" > "Keep anyway", in order to begin downloading the file. If a Microsoft Defender screen appears and says, "Windows protected your PC", click "More info" and "Run anyway". This is a limitation with PyInstaller.
 
 # Game Instructions
 
