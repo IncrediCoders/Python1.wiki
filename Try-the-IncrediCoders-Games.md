@@ -210,7 +210,7 @@ Click **Replay** to start again!
 
 ### Challenge 1
 
-In this challenge, you'll hear a sound whenever you shoot your weapons! Each player has a different sound for when they shoot.
+In this challenge, you'll hear a sound whenever you shoot your weapons! Each player has a different sound file for when they shoot, but it's the same sound in both files. For this challenge, we include a bonus challenge for you to change the sound files and make them different.
 
 ### Challenge 2
 
