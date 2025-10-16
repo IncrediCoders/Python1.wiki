@@ -18,6 +18,13 @@ Here are some additional Visual Studio Code resources for you to check out:
 * [Tips and tricks for using Visual Studio Code](https://github.com/CodaKids/Python1/wiki/Tips-and-Tricks-for-Visual-Studio-Code)
 * [Updating Your Software](https://github.com/CodaKids/Python1/wiki/Updating-Your-Software)
 
+**Other IDEs**
+
+We landed on using Microsoft Visual Studio Code because it's a free professional IDE (integrated developer environment, which is the code management application). It's compatible on about all operating systems, and it has the most capabilities. Because it's a professional tool and industry standard, students set themselves up for success better by learning it sooner. If you find that the interface is too overwhelming (too many options), or you just want to start with a simpler interface (for any reason), a good Python IDE with a simpler interface is Thonny:
+
+* [Thonny](https://thonny.org)
+* Installation instructions: [Windows](https://github.com/thonny/thonny/wiki/Windows) and [Mac](https://github.com/thonny/thonny/wiki/MacOSX)
+
 **Try Out the Games**
 
 Try out the games before you build them:
