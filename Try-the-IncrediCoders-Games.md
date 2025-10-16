@@ -238,7 +238,10 @@ There are a total of 6 levels, each with a different challenge and scene. Avoid 
 
 Finish all 6 levels, and there will be an animation screen telling you that you won! Also, you can click in the game window to play again. If you're done, click the exit button (a red "X" in the upper right, on Windows) to close the game.
 
-**Note:** On Windows, there is a compatibility issue between Pygame and Windows Operating System. If you move the window by the header bar at the top, the Paul Python game character stays in the fixed position on the screen, and so he can fall down through the floor or fall off the map and off the screen. If this happens, and Paul is still on the screen, you can keep playing. If Paul falls off the screen, restart the game. (You'll need to click the exit button ("**X**") in the upper=right corner, to close the window. Then re-open the game file to start over.)
+### Known Issue
+
+On Windows, there is a compatibility issue between Pygame and Windows Operating System. If you move the window by the header bar at the top, the Paul Python game character stays in the fixed position on the screen, and so he can fall down through the floor or fall off the map and off the screen. If this happens, and Paul is still on the screen, you can keep playing. If Paul falls off the screen, restart the game. (You'll need to click the exit button ("**X**") in the upper=right corner, to close the window. Then re-open the game file to start over.)
+
 * This issue is for Windows OS, and it doesn't seem to be the case for the Mac.
 
 ## Level 6: Boss Battle
