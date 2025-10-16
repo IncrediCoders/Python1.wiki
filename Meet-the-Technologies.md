@@ -10,8 +10,7 @@ Meet the tools:
 1. **[Python](https://github.com/IncrediCoders/Python1/wiki/Meet-the-Technologies#1-python)**: The #1 programming language is also the best language to learn for AI development! It’s powerful yet simplifies some complex aspects of coding.
 2. **[Pygame](https://github.com/IncrediCoders/Python1/wiki/Meet-the-Technologies#2-pygame)**: This set of Python modules allows you to create videogames in Python!
 3. **[Visual Studio Code](https://github.com/IncrediCoders/Python1/wiki/Meet-the-Technologies#3-visual-studio-code)**: Microsoft’s IDE (integrated development environment) is the gold standard, cross-platform code editor. 
-4. **[Replit](https://github.com/IncrediCoders/Python1/wiki/Meet-the-Technologies#4-replit)**: This online IDE allows you to write, run, and debug code directly from your web browser!
-5. **[GitHub](https://github.com/IncrediCoders/Python1/wiki/Meet-the-Technologies#5-github)**: This web-based platform hosts Git repositories and provides us with tools for version control and collaboration, including our Wiki!
+4. **[GitHub](https://github.com/IncrediCoders/Python1/wiki/Meet-the-Technologies#5-github)**: This web-based platform hosts Git repositories and provides us with tools for version control and collaboration, including our Wiki!
 
 # 1. Python
 
@@ -57,14 +56,7 @@ We noted that VSC might be too ambitious for some learners (especially if they d
 
 In addition to the Wiki, we also have setup instructions for both VSC and Replit in the book, but the more detailed information is here, on the GitHub Wiki, so that we can more easily add to it and keep it up to date.
 
-# 4. Replit
-
-Replit is an online coding platform that makes programming simple, accessible, and collaborative. It works directly in your web browser, so you can start writing and running code instantly without needing to download or install anything. Replit values ease of use, creativity, and inclusivity, giving coders of all skill levels the chance to build projects quickly and share them with others.
-
-More resources about Replit:
-* [Set up the Replit Online Editor](https://github.com/IncrediCoders/Python1/wiki/Set-up-the-Replit-Online-Editor)
-
-# 5. GitHub
+# 4. GitHub
 
 Developers around the world use GitHub to work together, solve problems, and improve their projects. At its core, GitHub is about making knowledge open and accessible so that anyone, whether a beginner or an expert, can contribute and grow. This culture of teamwork and curiosity reflects the very spirit of coding itself, where the best solutions often come from working side by side and building on each other’s ideas.
 
