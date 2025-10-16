@@ -8,9 +8,9 @@ You can try out the IncrediCoders games and programs (Levels 1-7), in order to s
 
 On this page:
 * [Download the IncrediCoders Games and Programs](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games#download-the-incredicoders-games-and-programs)
-    * [For Windows]()
-    * [For Mac]()
-    * [Direct Execution]()
+    * [For Windows](https://github.com/IncrediCoders/Python1/wiki/Try-the-IncrediCoders-Games#for-windows)
+    * [For Mac](https://github.com/IncrediCoders/Python1/wiki/Try-the-IncrediCoders-Games#for-mac)
+    * [Direct Execution](https://github.com/IncrediCoders/Python1/wiki/Try-the-IncrediCoders-Games#direct-execution)
 * [Game Instructions](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games#game-instructions)
     * [Level 1: Turtle Map](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games#level-1-turtle-map)
     * [Level 2: Class Introductions](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games#level-2-class-introductions)
