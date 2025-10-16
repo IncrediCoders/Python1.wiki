@@ -28,7 +28,9 @@ Put some random obstacles around the room (things that are knee height or a litt
 
 Line everybody up in a row (you'll need a lot of room if it's a lot of people). Have each person roll the dice. Depending on what they roll, depends on how they can move. If they are walking or running, they'll need to go around the objects, but if they roll a 6, they can jump over it.
 
-Roll the dice…
+While walking, you can rotate in any direction. But you only have a set number of steps you can take per turn!
+
+Roll the dice to see how many steps you can take…
 - 1 or 2 you can't move.
 - 3 or 4 you can walk for 5 steps.
 - 5 you can run for 5 steps.
