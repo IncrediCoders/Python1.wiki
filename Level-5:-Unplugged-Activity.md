@@ -10,9 +10,9 @@ I'm going to cover more details about the Creeper Chase Unplugged Activity that 
 
 # Unplugged Activity: Velocity - Walk, jump, stand still
 
-This Unplugged Activity helps reinforce the lessons we learned in Level 5, Creeper Chase. You'll get a chance to review and practice key events and how they interact with the creeper.
+This Unplugged Activity helps reinforce the lessons we learned in Level 5, Creeper Chase. You'll get a chance to review and practice key events and how they interact with the Cryptic Creeper.
 
-This unplugged activity teaches the game's logic used, because it has to think about:
+This unplugged activity teaches the game's logic used, because the game has to process:
 1. How many steps Paul Python takes. Likewise, the students will count their steps.
 2. Whether Paul is walking, running, or jumping, and where the velocity (speed in a given direction) takes the character. In this case, it's how far the velocity moves the students toward the end line.
 
