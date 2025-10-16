@@ -55,13 +55,12 @@ The process of creating and opening Python EXE files includes a lot of unexpecte
 
 ## For Mac
 
-For Mac and other operating systems (such as Linux), we offer the Replit apps, which you can run in a web browser. 
+For Mac and other operating systems (such as Linux), we recommend that you directly execute your games using a Terminal on Mac or Command Prompt on Windows. See [Direct Execution]()  below.
 
 (You can also run all the files through Visual Studio Code and other IDEs on Mac computers.)
 
-See [How to Run the Games in Replit](https://github.com/IncrediCoders/Python1/wiki/Set-up-the-Replit-online-editor#how-to-run-the-games).
-
 ## Direct Execution
+
 If you want to directly execute the Incredicoders game you can use Terminal on Mac or Command Prompt on Windows to run the games.
 
 After you've downloaded and unzipped the files from this github, we'll open a Terminal/Command Prompt window. In this case I'm on a Mac and have opened a Terminal window as shown below:
