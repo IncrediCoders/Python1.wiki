@@ -12,11 +12,9 @@ Code conventions are the code styling decisions we made in the book. Each conven
 * [Case Styles](https://github.com/IncrediCoders/Python1/wiki/Code-Conventions#case-styles)
 * [Line Length](https://github.com/IncrediCoders/Python1/wiki/Code-Conventions#line-length)
 * [Initialization Files](https://github.com/IncrediCoders/Python1/wiki/Code-Conventions#initialization-files)
-* [Template + Solution Files](https://github.com/IncrediCoders/Python1/wiki/Code-Conventions#template--solution-files)
+* [Displaying Text](https://github.com/IncrediCoders/Python1/wiki/Code-Conventions#displaying-text)
+* [Code Files](https://github.com/IncrediCoders/Python1/wiki/Code-Conventions#code-files)
 * [Advanced Coding](https://github.com/IncrediCoders/Python1/wiki/Code-Conventions#advanced-coding)
-
-
-
 
 ## Case Styles
 
@@ -41,7 +39,7 @@ We landed on using three of these casings for the book:
 * **Pascal/Camel Casing**: We use the Pascal style of camel casing (with the first letter capped) for variables and lists.
 * **All-Caps Casing**: We use all-caps casing (also called _scream casing_) for environment variables, global variables, and ENUMS which are basically just variables that don't change (we want to keep the value throughout the program) or that are used across multiple functions, modules, and even files. For example, the variable _`SCREEN`_ is in all caps, because it is an environment variable, which means that it sets up the environment. The environment includes things like the background, window, or screen.
 
-## Line Length 
+## Line Length
 
 In the book, you will find some short lines of code and also some longer ones. A few of the long lines are shown across two printed lines so they can fit on the page. We do this on purpose to give you practice with both simple and more complex code, and to help you get comfortable reading, using, and fixing longer lines of code when you need to.
 
@@ -51,7 +49,11 @@ An initialization file runs automatically when your program starts. It sets up i
 
 More resources about initialization files: [Level 2: Initialization Files](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Initialization-Files)
 
-## Template + Solution Files
+## Displaying Text
+
+Because we’re displaying text in game windows, we draw the text to the screen. We don’t use the _`print()`_ function, which prints to a text console.
+
+## Code Files
 
 Throughout the book, we have a template file for readers to fill in the missing code. We also have the full solution files, which contain all the completed code.
 
