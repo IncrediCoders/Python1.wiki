@@ -157,6 +157,8 @@ _DigiPen Institute of Technology_
 Author Ed Price crafts an engaging narrative, following the adventures of characters that children are bound to love. The illustrators have done a fantastic job with their playful depictions of the characters. All in all, I enjoyed the book and highly recommend parents introduce it to their kids.” (5/5 Stars)
 * **Pikasho Deka**, _Readers Favorite_
 
+<br>
+
 # Next Steps
 
 We hope you took all that to heart, and you're ready to learn (or to continue learning)! Let's get back to the book! And you should probably also check  out the rest of our resources, at [IncrediCoders: Python Adventures - All Online Resources](https://github.com/CodaKids/Python1/wiki).
