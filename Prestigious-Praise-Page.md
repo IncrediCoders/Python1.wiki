@@ -14,9 +14,7 @@ There is some overlap between these groups, so I'm going to list them in the gro
 * Professionals
 * Reviewers 
 
-Here's what they had to say:
-
-<br>
+Here's what they had to say!
 
 ## Authors
 
