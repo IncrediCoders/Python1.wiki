@@ -39,22 +39,28 @@ Here's what they had to say!
 <br>
 
 “I love how **_IncrediCoders_** blends comic illustrations, storytelling, and humor to help young learners get started with coding. Who better to learn Python with than an actual talking Python?! The characterization was really well done; they came to life and told the story. It’s the first coding book I’ve ever seen with a “post-credits” scene! This is exactly the type of book I’d have enjoyed taking home from the library. And I hope it inspires another generation of developers.”
-- **Craig Steel**, Author of 16 books, including _Coding Projects in Python_ (DK)
+* **Craig Steel**, Author of 16 books, including _Coding Projects in Python_ (DK)
 
 <br>
 
 "**_IncrediCoders_** is visually engaging and well-structured. I read it three times, and I believe it's one of the best presentations for a book about the Python programming language."  
-* **Dr. Gaurav Aroraa**, Author of 22 books, including _Python Programming Demystified_
+* **Dr. Gaurav Aroraa**, Lead Solutions Architect, _IBM_; Author of 22 books, including _Python Programming Demystified_ (Arcchie)
 
 <br>
 
 “Ed Price and the **_IncrediCoders_** team have done an amazing job integrating comics storytelling and video games to teach kids how to program! They've created not just a book but an entire learning system that captivates kids and invites them into a learning adventure!"
-* **Dr. Johnny Lin**, Associate Teaching Professor, Computing and Software Systems, University of Washington Bothell. Lead author of "_An Introduction to Python Programming for Scientists and Engineers_"
+* **Dr. Johnny Lin**, Associate Teaching Professor, Computing and Software Systems, _University of Washington Bothell_; Lead Author of _An Introduction to Python Programming for Scientists and Engineers_
+
+<br>
+
+“I've taught programming languages to thousands of adults, but guiding children through learning is a whole different challenge—far beyond my expertise! Starting early with coding is easier and more strategic, but you need the right motivation and tools, which _**IncrediCoders**_ delivers perfectly. Don't miss out on this opportunity!"
+* **Marco Russo**, Founder of _SQLBI_; Author of 20+ books on data analytics, including 
+_The Definitive Guide to DAX: Business Intelligence with Power BI, SQL Server, and Excel_
 
 <br>
 
 "**_IncrediCoders: Python Adventures_** is a fun way for younger audiences to learn the Python programming language. I enjoyed the colorful illustrations and how they mixed in everyday activities with relevant Python code."
-- **Michael Driscoll**, Contributor to _Real Python_ and _The Mouse VS The Python_; author of _Python 101_, _Python 201_, and _Automating Excel with Python_
+* **Michael Driscoll**, Contributor to _Real Python_ and _The Mouse VS The Python_; author of _Python 101_, _Python 201_, and _Automating Excel with Python_
 
 <br>
 
@@ -70,6 +76,11 @@ Here's what they had to say!
 
 “Programming is fun, but it's often a challenge to engage young readers in a way that doesn't come across as goofy or out of touch. Nevertheless, Ed Price manages to pull off this difficult feat with ease. **_IncrediCoders_** is engaging and leads readers on a fun adventure. The illustration is beautiful and callouts are useful. I wish this had been around when I was a kid!”
 - **Robert Oliver**, Author of _Python QuickStart Guide_
+
+<br>
+
+“_**IncrediCoders**_ is an entertaining and engaging way to teach coding to children and, more importantly, to make them want to learn to code. I wish I had this for my kids.”
+- **Dr. Wayne Winston*, College Professor; Author of 30+ books on data analytics, including _Mathletics_ (Princeton University Press) and _Marketing Analytics_ (Wiley)
 
 ## Professionals
 
@@ -95,8 +106,19 @@ The creative teaching method through comics, illustration, and example, prove th
 
 <br>
 
+“A comic-style coding adventure where kids laugh, learn, and turn math and logic into play, one bite-size challenge at a time. _**IncrediCoders**_ lets kids “boss around” a Python turtle and see instant results. This kids’ programming book stands out for its framework and parent-friendly tips.”
+* **Dr. Ola Amayri**, Associate Professor and Computer Science Department Chair, 
+_DigiPen Institute of Technology_
+
+<br>
+
 "**_IncrediCoders_** is well-structured, engaging, and educational. It provides a good balance of theory and hands-on coding, making it accessible for different levels of learners. The examples used are relevant. The book is a strong resource with a well-organized structure and engaging examples. The narrative of the story keeps things very engaging, and the challenges at the end of the chapters help readers think beyond and push their boundaries in learning."
 * **Prabhu Rajendran**, Data Scientist and Pricing Analysis/Strategy Manager
+
+<br>
+
+“Having worked in STEM education for more than 30 years, I can see the thought and care that’s gone into _**IncrediCoders**_. The clear, engaging lessons and playful comic book–style illustrations (shout out to the DigiPen BFA grads involved!) make learning to code feel fun and approachable. If you’re a parent hoping to spark your child’s interest in coding, this is the kind of book that can inspire curiosity and build skills that last a lifetime.”
+* **Raymond Yan**, Senior Executive Vice President, _DigiPen Institute of Technology_ 
 
 ## Reviewers
 
