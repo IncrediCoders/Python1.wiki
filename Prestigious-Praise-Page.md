@@ -101,7 +101,7 @@ _The Definitive Guide to DAX: Business Intelligence with Power BI, SQL Server, a
 <br>
 
 “_**IncrediCoders**_ is an entertaining and engaging way to teach coding to children and, more importantly, to make them want to learn to code. I wish I had this for my kids.”
-* **Dr. Wayne Winston*, College Professor; Author of 30+ books on data analytics, including _Mathletics_ (Princeton University Press) and _Marketing Analytics_ (Wiley)
+* **Dr. Wayne Winston**, College Professor; Author of 30+ books on data analytics, including _Mathletics_ (Princeton University Press) and _Marketing Analytics_ (Wiley)
 
 ## Professionals
 
@@ -140,6 +140,9 @@ _DigiPen Institute of Technology_
 
 “Having worked in STEM education for more than 30 years, I can see the thought and care that’s gone into _**IncrediCoders**_. The clear, engaging lessons and playful comic book–style illustrations (shout out to the DigiPen BFA grads involved!) make learning to code feel fun and approachable. If you’re a parent hoping to spark your child’s interest in coding, this is the kind of book that can inspire curiosity and build skills that last a lifetime.”
 * **Raymond Yan**, Senior Executive Vice President, _DigiPen Institute of Technology_ 
+
+“Remember dry textbooks?  Well, forget about them! _**IncrediCoders**_ is an explosion of imagination and creativity. The cartoons and adorable characters are magical, turning complex coding concepts into something fun, and easy to learn.  It's the perfect formula for helping not only kids, but adults, to learn how to code."
+* **Scott Surovich**, Principal Cloud Engineer
 
 ## Reviewers
 
