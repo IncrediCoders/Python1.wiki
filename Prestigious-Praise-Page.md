@@ -10,8 +10,8 @@ Authors, educators, professional developers, and reviewers from around the world
 
 There is some overlap between these groups, so I'm going to list them in the groups of Authors, Professionals, and Reviewers. (Even in these groups, some of them could be multiple groups, so we picked the one that makes the most sense.) In each of those groups, we are listing the testimonials alphabetically by first name:
 
-* Authors
-* Professionals
+* [Authors](https://github.com/IncrediCoders/Python1/wiki/Prestigious-Praise-Page#authors)
+* [Professionals](https://github.com/IncrediCoders/Python1/wiki/Prestigious-Praise-Page#professionals)
 * Reviewers 
 
 Here's what they had to say!
@@ -82,6 +82,8 @@ _The Definitive Guide to DAX: Business Intelligence with Power BI, SQL Server, a
 
 ”I love the illustrations in this book! The idea of the rewards page and the character designs is a great way to encourage students to learn, and the Turtle Award badge is adorable beyond words! This book makes me want to collect 3D printed figurines of the characters! So much great work has been put into the art and design of **_IncrediCoders_**!"
 * **Nikki Slaugher**, AI & Emerging Tech Specialist; Illustrator of _Sasquatch Loves Bacon Day_
+
+(Note that we wanted to include a great illustrator just to review the art!)
 
 <br>
 
