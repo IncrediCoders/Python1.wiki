@@ -103,6 +103,8 @@ _The Definitive Guide to DAX: Business Intelligence with Power BI, SQL Server, a
 “_**IncrediCoders**_ is an entertaining and engaging way to teach coding to children and, more importantly, to make them want to learn to code. I wish I had this for my kids.”
 * **Dr. Wayne Winston**, College Professor; Author of 30+ books on data analytics, including _Mathletics_ (Princeton University Press) and _Marketing Analytics_ (Wiley)
 
+<br>
+
 ## Professionals
 
 "**_IncrediCoders: Python Adventures_** is not just an introduction to Python programming, it’s an invitation to explore, imagine, and create worlds and journeys of your own. This book has been brought to life through the talents of some amazing people, most of them fellow DigiPen graduates. 
@@ -146,12 +148,14 @@ _DigiPen Institute of Technology_
 “Remember dry textbooks?  Well, forget about them! _**IncrediCoders**_ is an explosion of imagination and creativity. The cartoons and adorable characters are magical, turning complex coding concepts into something fun, and easy to learn.  It's the perfect formula for helping not only kids, but adults, to learn how to code."
 * **Scott Surovich**, Principal Cloud Engineer
 
+<br>
+
 ## Reviewers
 
-“_**IncrediCoders: Python Adventures**_ is an engrossing graphic novel for kids with an educational twist. Author Ed Price covers the fundamentals of Python programming, Visual Studio Code setup, and more, with an absorbing story that follows the adventures of young Paul Python and his Power Posse. Entertaining and educational in equal measure, this book will instill an interest in computer programming among kids, teaching them the basics of Python programming and how to use tools such as Visual Studio Code and GitHub. Author Ed Price crafts an engaging narrative, following the adventures of characters that children are bound to love. The illustrators have done a fantastic job with their playful depictions of the characters. All in all, I enjoyed the book and highly recommend parents introduce it to their kids.” (5/5 Stars)
+“_**IncrediCoders: Python Adventures**_ is an engrossing graphic novel for kids with an educational twist. Author Ed Price covers the fundamentals of Python programming, Visual Studio Code setup, and more, with an absorbing story that follows the adventures of young Paul Python and his Power Posse. Entertaining and educational in equal measure, this book will instill an interest in computer programming among kids, teaching them the basics of Python programming and how to use tools such as Visual Studio Code and GitHub. 
+
+Author Ed Price crafts an engaging narrative, following the adventures of characters that children are bound to love. The illustrators have done a fantastic job with their playful depictions of the characters. All in all, I enjoyed the book and highly recommend parents introduce it to their kids.” (5/5 Stars)
 * **Pikasho Deka**, _Readers Favorite_
-
-
 
 # Next Steps
 
