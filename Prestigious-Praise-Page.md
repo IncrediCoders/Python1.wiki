@@ -19,7 +19,7 @@ Here's what they had to say!
 ## Authors
 
 “Making programming fun and easy at the same time ... that's what **_IncrediCoders_** has accomplished with this book. The book feels like reading a comic, playing with friends, and learning coding, all at once. Difficult concepts like using while loops are made as easy as brushing your teeth. It is clear that a lot of creativity and strenuous effort has been put into this book. QR codes are provided to delve into details, and they are placed playfully such that they blend easily into the flow of the story.”
-- **Abhay Joshi**, Author of _Advanced Scratch Programming_
+* **Abhay Joshi**, Author of _Advanced Scratch Programming_
 
 <br>
 
@@ -48,6 +48,17 @@ Here's what they had to say!
 
 <br>
 
+"**_IncrediCoders_** is visually engaging and well-structured. I read it three times, and I believe it's one of the best presentations for a book about the Python programming language."  
+* **Jeff Chilberto*, Azure Software Architect and Game Developer; Author of 
+_Hands-On Design Patterns with C# and .NET Core_ (Packt)
+
+<br>
+
+"**_IncrediCoders_** is visually engaging and well-structured. I read it three times, and I believe it's one of the best presentations for a book about the Python programming language."  
+* **Jiadong Chen*, _Microsoft_ Azure AI MVP; Author of _Game Development with Unity for .NET Developers_ (Packt)
+
+<br>
+
 “Ed Price and the **_IncrediCoders_** team have done an amazing job integrating comics storytelling and video games to teach kids how to program! They've created not just a book but an entire learning system that captivates kids and invites them into a learning adventure!"
 * **Dr. Johnny Lin**, Associate Teaching Professor, Computing and Software Systems, _University of Washington Bothell_; Lead Author of _An Introduction to Python Programming for Scientists and Engineers_
 
@@ -65,12 +76,17 @@ _The Definitive Guide to DAX: Business Intelligence with Power BI, SQL Server, a
 <br>
 
 “Join Paul Python and his friends as they guide you through Python programming! This fun and engaging book is perfect for kids who want to learn how to code. As an author of technical books for children, I highly recommend it. **_IncrediCoders_** covers everything from basic editing and fundamental programming concepts to object-oriented programming—all the way to creating simple video games! Plus, the comic-style illustrations are absolutely amazing.”
-* **Dr. Michiro Negishi**, Author of _MY CELL PHONE CAN THINK: A Textbook on AI_
+* **Dr. Michiro Negishi**, Computational Neuroscientist and CEO, _Neuroverb_; Author of _MY CELL PHONE CAN THINK: A Textbook on AI_
 
 <br>
 
 ”I love the illustrations in this book! The idea of the rewards page and the character designs is a great way to encourage students to learn, and the Turtle Award badge is adorable beyond words! This book makes me want to collect 3D printed figurines of the characters! So much great work has been put into the art and design of **_IncrediCoders_**!"
-* **Nikki Slaugher**, AI & Emerging Tech Specialist, Illustrator of _Sasquatch Loves Bacon Day_
+* **Nikki Slaugher**, AI & Emerging Tech Specialist; Illustrator of _Sasquatch Loves Bacon Day_
+
+<br>
+
+”_**IncrediCoders**_ is a creative and engaging way to introduce kids to Python–a great language for beginners and especially for those interested in AI! Clever wordplay makes learning fun, while bright cartoon illustrations keep readers hooked. Core programming concepts are broken into simple, bite-sized steps, and each small project offers a satisfying sense of accomplishment as lessons naturally build on one another."
+* **Paul Schroeder**, Senior Software Engineer, _Microsoft_; Author of _Visual Studio: Tricks and Techniques_ (Packt)
 
 <br>
 
@@ -79,8 +95,13 @@ _The Definitive Guide to DAX: Business Intelligence with Power BI, SQL Server, a
 
 <br>
 
-“_**IncrediCoders**_ is an entertaining and engaging way to teach coding to children and, more importantly, to make them want to learn to code. I wish I had this for my kids.”
-- **Dr. Wayne Winston*, College Professor; Author of 30+ books on data analytics, including _Mathletics_ (Princeton University Press) and _Marketing Analytics_ (Wiley)
+“Remember Saturday morning cartoons like Schoolhouse Rock that made learning genuinely fun? Well, this book captures that spirit perfectly! _**IncrediCoders**_ is a secret stealth learning tool. Thanks to the cartoon storytelling, kids won't just learn about coding - they will have fun with the characters, adventure and humor in every chapter. They will pick up essential coding concepts in a fun and natural way, forgetting that the fun they're having is actually providing them with valuable computer science skills.”
+- **Scott Surovich*, Principal Cloud Engineer; Co-Author of _Kubernetes: An Enterprise Guide_ (Packt)
+
+<br>
+
+“Remember Saturday morning cartoons like Schoolhouse Rock that made learning genuinely fun? Well, this book captures that spirit perfectly! _**IncrediCoders**_ is a secret stealth learning tool. Thanks to the cartoon storytelling, kids won't just learn about coding - they will have fun with the characters, adventure and humor in every chapter. They will pick up essential coding concepts in a fun and natural way, forgetting that the fun they're having is actually providing them with valuable computer science skills.”
+- **Scott Surovich*, Principal Cloud Engineer; Co-Author of _Kubernetes: An Enterprise Guide_ (Packt)
 
 ## Professionals
 
@@ -97,12 +118,12 @@ The creative teaching method through comics, illustration, and example, prove th
 <br>
 
 "The material on GitHub is great! I especially like the way "unplugged" activities are included as something parents and teachers can use to spark the learning and "aha" moments!"
-* **Eric Jarvi**, Senior Security Software Security Engineer at Microsoft
+* **Eric Jarvi**, Senior Security Software Security Engineer at Halo Studios, _Microsoft_
 
 <br>
 
 “**_IncrediCoders_** looks fantastic! I particularly love how children are guided to follow the code to help the characters while also being introduced to tools like GitHub. It’s a brilliant way to make learning engaging while familiarizing them with professional tools they’ll use in the future. This is truly a valuable resource for young learners!”
-* **Josep Ferrer**, Python educator and founder of _DataBites_
+* **Josep Ferrer**, Python educator; Founder of _DataBites_
 
 <br>
 
@@ -122,7 +143,8 @@ _DigiPen Institute of Technology_
 
 ## Reviewers
 
-
+“_**IncrediCoders: Python Adventures**_ is an engrossing graphic novel for kids with an educational twist. Author Ed Price covers the fundamentals of Python programming, Visual Studio Code setup, and more, with an absorbing story that follows the adventures of young Paul Python and his Power Posse. Entertaining and educational in equal measure, this book will instill an interest in computer programming among kids, teaching them the basics of Python programming and how to use tools such as Visual Studio Code and GitHub. Author Ed Price crafts an engaging narrative, following the adventures of characters that children are bound to love. The illustrators have done a fantastic job with their playful depictions of the characters. All in all, I enjoyed the book and highly recommend parents introduce it to their kids.” (5/5 Stars)
+* **Pikasho Deka**, _Readers Favorite_
 
 
 
