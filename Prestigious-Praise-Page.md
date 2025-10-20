@@ -4,17 +4,24 @@ _**Paul Python** added this page on July 29, 2025_
 
 <br/>
 
-I'm excited to share some of the amazing feedback that the book publishers have received about our book, _**IncrediCoders**_! Authors, educators, professional developers, and reviewers from around the world have shared their thoughts on how this unique blend of storytelling, comics, and coding is inspiring the next generation of programmers. There is some overlap between these groups, so we're going to list them in the groups of Authors, Professional Developers, and Reviewers. In each of those groups, we are listing them alphabetically by first name. We appreciate and value all the amazing feedback we've received. 
+I'm excited to share some of the amazing positive feedback that the book publishers have received about our book, _**IncrediCoders**_! (We've also had many technical reviewers and reviewers who critique our curriculum style, art, and narrative story. We take all the feedback we receive to heart!)
 
+Authors, educators, professional developers, and reviewers from around the world have shared their thoughts on how this unique blend of storytelling, comics, and coding is inspiring the next generation of programmers. We appreciate and value all the amazing feedback we've received! 
+
+There is some overlap between these groups, so I'm going to list them in the groups of Authors, Professionals, and Reviewers. (Even in these groups, some of them could be multiple groups, so we picked the one that makes the most sense.) In each of those groups, we are listing the testimonials alphabetically by first name:
+
+* Authors
+* Professionals
+* Reviewers 
 
 Here's what they had to say:
 
 <br>
 
-"**_IncrediCoders: Python Adventures_** is not just an introduction to Python programming, it’s an invitation to explore, imagine, and create worlds and journeys of your own. This book has been brought to life through the talents of some amazing people, most of them fellow DigiPen graduates. 
+## Authors
 
-The creative teaching method through comics, illustration, and example, prove that learning can feel less like work and more like an adventure. It’s a reminder that code, like any other form of art, is a medium for storytelling, problem-solving, and self-expression."
-* **Christopher Comair**, Chief Operations Officer, _DigiPen Institute of Technology_
+“Making programming fun and easy at the same time ... that's what **_IncrediCoders_** has accomplished with this book. The book feels like reading a comic, playing with friends, and learning coding, all at once. Difficult concepts like using while loops are made as easy as brushing your teeth. It is clear that a lot of creativity and strenuous effort has been put into this book. QR codes are provided to delve into details, and they are placed playfully such that they blend easily into the flow of the story.”
+* **Abhay Joshi**, Author of _Advanced Scratch Programming_
 
 <br>
 
@@ -23,43 +30,8 @@ The creative teaching method through comics, illustration, and example, prove th
 
 <br>
 
-"**_IncrediCoders: Python Adventures_** is a fun way for younger audiences to learn the Python programming language. I enjoyed the colorful illustrations and how they mixed in everyday activities with relevant Python code."
-- **Michael Driscoll**, Contributor to _Real Python_ and _The Mouse VS The Python_; author of _Python 101_, _Python 201_, and _Automating Excel with Python_
-
-<br>
-
-“I love how **_IncrediCoders_** blends comic illustrations, storytelling, and humor to help young learners get started with coding. Who better to learn Python with than an actual talking Python?! The characterization was really well done; they came to life and told the story. It’s the first coding book I’ve ever seen with a “post-credits” scene! This is exactly the type of book I’d have enjoyed taking home from the library. And I hope it inspires another generation of developers.”
-- **Craig Steel**, Author of 16 books, including _Coding Projects in Python_ (DK)
-
-<br>
-
-“Programming is fun, but it's often a challenge to engage young readers in a way that doesn't come across as goofy or out of touch. Nevertheless, Ed Price manages to pull off this difficult feat with ease. **_IncrediCoders_** is engaging and leads readers on a fun adventure. The illustration is beautiful and callouts are useful. I wish this had been around when I was a kid!”
-- **Robert Oliver**, Author of _Python QuickStart Guide_
-
-<br>
-
-“**_IncrediCoders_** is an excellent introduction to Python programming for young learners. The engaging illustrations, story, and characters present a technical topic in a fun and conversational way that is approachable for all ages!”
-* **Emily Kirby**, Vice President of K12 Summer Programs, _DigiPen Institute of Technology_ 
-
-<br>
-
-"**_IncrediCoders_** is visually engaging and well-structured. I read it three times, and I believe it's one of the best presentations for a book about the Python programming language."  
-* **Dr. Gaurav Aroraa**, Author of 22 books, including _Python Programming Demystified_
-
-<br>
-
-“Making programming fun and easy at the same time ... that's what **_IncrediCoders_** has accomplished with this book. The book feels like reading a comic, playing with friends, and learning coding, all at once. Difficult concepts like using while loops are made as easy as brushing your teeth. It is clear that a lot of creativity and strenuous effort has been put into this book. QR codes are provided to delve into details, and they are placed playfully such that they blend easily into the flow of the story.”
-* **Abhay Joshi**, Author of _Advanced Scratch Programming_
-
-<br>
-
-“Ed Price and the **_IncrediCoders_** team have done an amazing job integrating comics storytelling and video games to teach kids how to program! They've created not just a book but an entire learning system that captivates kids and invites them into a learning adventure!"
-* **Dr. Johnny Lin**, Associate Teaching Professor, Computing and Software Systems, University of Washington Bothell. Lead author of "_An Introduction to Python Programming for Scientists and Engineers_"
-
-<br>
-
-“Join Paul Python and his friends as they guide you through Python programming! This fun and engaging book is perfect for kids who want to learn how to code. As an author of technical books for children, I highly recommend it. **_IncrediCoders_** covers everything from basic editing and fundamental programming concepts to object-oriented programming—all the way to creating simple video games! Plus, the comic-style illustrations are absolutely amazing.”
-* **Dr. Michiro Negishi**, Author of _MY CELL PHONE CAN THINK: A Textbook on AI_
+“**_IncrediCoders_** is an imaginative and captivating graphic novel that beautifully blends creativity with coding concepts. A must-read for curious minds eager to explore technology through storytelling!”
+* **Ashutosh Shashi**, Author of _Python Programming for Students and Beginners_
 
 <br>
 
@@ -68,13 +40,55 @@ The creative teaching method through comics, illustration, and example, prove th
 
 <br>
 
-“**_IncrediCoders_** is an imaginative and captivating graphic novel that beautifully blends creativity with coding concepts. A must-read for curious minds eager to explore technology through storytelling!”
-* **Ashutosh Shashi**, Author of _Python Programming for Students and Beginners_
+“I love how **_IncrediCoders_** blends comic illustrations, storytelling, and humor to help young learners get started with coding. Who better to learn Python with than an actual talking Python?! The characterization was really well done; they came to life and told the story. It’s the first coding book I’ve ever seen with a “post-credits” scene! This is exactly the type of book I’d have enjoyed taking home from the library. And I hope it inspires another generation of developers.”
+- **Craig Steel**, Author of 16 books, including _Coding Projects in Python_ (DK)
+
+<br>
+
+"**_IncrediCoders_** is visually engaging and well-structured. I read it three times, and I believe it's one of the best presentations for a book about the Python programming language."  
+* **Dr. Gaurav Aroraa**, Author of 22 books, including _Python Programming Demystified_
+
+<br>
+
+“Ed Price and the **_IncrediCoders_** team have done an amazing job integrating comics storytelling and video games to teach kids how to program! They've created not just a book but an entire learning system that captivates kids and invites them into a learning adventure!"
+* **Dr. Johnny Lin**, Associate Teaching Professor, Computing and Software Systems, University of Washington Bothell. Lead author of "_An Introduction to Python Programming for Scientists and Engineers_"
+
+<br>
+
+"**_IncrediCoders: Python Adventures_** is a fun way for younger audiences to learn the Python programming language. I enjoyed the colorful illustrations and how they mixed in everyday activities with relevant Python code."
+- **Michael Driscoll**, Contributor to _Real Python_ and _The Mouse VS The Python_; author of _Python 101_, _Python 201_, and _Automating Excel with Python_
+
+<br>
+
+“Join Paul Python and his friends as they guide you through Python programming! This fun and engaging book is perfect for kids who want to learn how to code. As an author of technical books for children, I highly recommend it. **_IncrediCoders_** covers everything from basic editing and fundamental programming concepts to object-oriented programming—all the way to creating simple video games! Plus, the comic-style illustrations are absolutely amazing.”
+* **Dr. Michiro Negishi**, Author of _MY CELL PHONE CAN THINK: A Textbook on AI_
 
 <br>
 
 ”I love the illustrations in this book! The idea of the rewards page and the character designs is a great way to encourage students to learn, and the Turtle Award badge is adorable beyond words! This book makes me want to collect 3D printed figurines of the characters! So much great work has been put into the art and design of **_IncrediCoders_**!"
 * **Nikki Slaugher**, AI & Emerging Tech Specialist, Illustrator of _Sasquatch Loves Bacon Day_
+
+<br>
+
+“Programming is fun, but it's often a challenge to engage young readers in a way that doesn't come across as goofy or out of touch. Nevertheless, Ed Price manages to pull off this difficult feat with ease. **_IncrediCoders_** is engaging and leads readers on a fun adventure. The illustration is beautiful and callouts are useful. I wish this had been around when I was a kid!”
+- **Robert Oliver**, Author of _Python QuickStart Guide_
+
+## Professionals
+
+"**_IncrediCoders: Python Adventures_** is not just an introduction to Python programming, it’s an invitation to explore, imagine, and create worlds and journeys of your own. This book has been brought to life through the talents of some amazing people, most of them fellow DigiPen graduates. 
+
+The creative teaching method through comics, illustration, and example, prove that learning can feel less like work and more like an adventure. It’s a reminder that code, like any other form of art, is a medium for storytelling, problem-solving, and self-expression."
+* **Christopher Comair**, Chief Operations Officer, _DigiPen Institute of Technology_
+
+<br>
+
+“**_IncrediCoders_** is an excellent introduction to Python programming for young learners. The engaging illustrations, story, and characters present a technical topic in a fun and conversational way that is approachable for all ages!”
+* **Emily Kirby**, Vice President of K12 Summer Programs, _DigiPen Institute of Technology_ 
+
+<br>
+
+"The material on GitHub is great! I especially like the way "unplugged" activities are included as something parents and teachers can use to spark the learning and "aha" moments!"
+* **Eric Jarvi**, Senior Security Software Security Engineer at Microsoft
 
 <br>
 
@@ -86,10 +100,11 @@ The creative teaching method through comics, illustration, and example, prove th
 "**_IncrediCoders_** is well-structured, engaging, and educational. It provides a good balance of theory and hands-on coding, making it accessible for different levels of learners. The examples used are relevant. The book is a strong resource with a well-organized structure and engaging examples. The narrative of the story keeps things very engaging, and the challenges at the end of the chapters help readers think beyond and push their boundaries in learning."
 * **Prabhu Rajendran**, Data Scientist and Pricing Analysis/Strategy Manager
 
-<br>
+## Reviewers
 
-"The material on GitHub is great! I especially like the way "unplugged" activities are included as something parents and teachers can use to spark the learning and "aha" moments!"
-* **Eric Jarvi**, Senior Security Software Security Engineer at Microsoft
+
+
+
 
 # Next Steps
 
