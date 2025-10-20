@@ -150,6 +150,8 @@ _DigiPen Institute of Technology_
 “Remember dry textbooks?  Well, forget about them! _**IncrediCoders**_ is an explosion of imagination and creativity. The cartoons and adorable characters are magical, turning complex coding concepts into something fun, and easy to learn.  It's the perfect formula for helping not only kids, but adults, to learn how to code."
 * **Scott Surovich**, Principal Cloud Engineer
 
+(Note that Scott provided us with two amazing reviews, so we're including both!)
+
 <br>
 
 ## Reviewers
