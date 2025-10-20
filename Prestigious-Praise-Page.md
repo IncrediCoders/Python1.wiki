@@ -19,7 +19,7 @@ Here's what they had to say!
 ## Authors
 
 “Making programming fun and easy at the same time ... that's what **_IncrediCoders_** has accomplished with this book. The book feels like reading a comic, playing with friends, and learning coding, all at once. Difficult concepts like using while loops are made as easy as brushing your teeth. It is clear that a lot of creativity and strenuous effort has been put into this book. QR codes are provided to delve into details, and they are placed playfully such that they blend easily into the flow of the story.”
-* **Abhay Joshi**, Author of _Advanced Scratch Programming_
+- **Abhay Joshi**, Author of _Advanced Scratch Programming_
 
 <br>
 
