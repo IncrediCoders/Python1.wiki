@@ -49,7 +49,7 @@ Here's what they had to say!
 <br>
 
 "**_IncrediCoders_** is visually engaging and well-structured. I read it three times, and I believe it's one of the best presentations for a book about the Python programming language."  
-* **Jeff Chilberto*, Azure Software Architect and Game Developer; Author of 
+* **Jeff Chilberto**, Azure Software Architect and Game Developer; Author of 
 _Hands-On Design Patterns with C# and .NET Core_ (Packt)
 
 <br>
