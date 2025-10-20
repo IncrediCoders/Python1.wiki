@@ -55,7 +55,7 @@ _Hands-On Design Patterns with C# and .NET Core_ (Packt)
 <br>
 
 "**_IncrediCoders_** is visually engaging and well-structured. I read it three times, and I believe it's one of the best presentations for a book about the Python programming language."  
-* **Jiadong Chen*, _Microsoft_ Azure AI MVP; Author of _Game Development with Unity for .NET Developers_ (Packt)
+* **Jiadong Chen**, _Microsoft_ Azure AI MVP; Author of _Game Development with Unity for .NET Developers_ (Packt)
 
 <br>
 
@@ -91,17 +91,17 @@ _The Definitive Guide to DAX: Business Intelligence with Power BI, SQL Server, a
 <br>
 
 “Programming is fun, but it's often a challenge to engage young readers in a way that doesn't come across as goofy or out of touch. Nevertheless, Ed Price manages to pull off this difficult feat with ease. **_IncrediCoders_** is engaging and leads readers on a fun adventure. The illustration is beautiful and callouts are useful. I wish this had been around when I was a kid!”
-- **Robert Oliver**, Author of _Python QuickStart Guide_
+* **Robert Oliver**, Author of _Python QuickStart Guide_
 
 <br>
 
 “Remember Saturday morning cartoons like Schoolhouse Rock that made learning genuinely fun? Well, this book captures that spirit perfectly! _**IncrediCoders**_ is a secret stealth learning tool. Thanks to the cartoon storytelling, kids won't just learn about coding - they will have fun with the characters, adventure and humor in every chapter. They will pick up essential coding concepts in a fun and natural way, forgetting that the fun they're having is actually providing them with valuable computer science skills.”
-*- **Scott Surovich**, Principal Cloud Engineer; Co-Author of _Kubernetes: An Enterprise Guide_ (Packt)
+* **Scott Surovich**, Principal Cloud Engineer; Co-Author of _Kubernetes: An Enterprise Guide_ (Packt)
 
 <br>
 
 “_**IncrediCoders**_ is an entertaining and engaging way to teach coding to children and, more importantly, to make them want to learn to code. I wish I had this for my kids.”
-8 **Dr. Wayne Winston*, College Professor; Author of 30+ books on data analytics, including _Mathletics_ (Princeton University Press) and _Marketing Analytics_ (Wiley)
+* **Dr. Wayne Winston*, College Professor; Author of 30+ books on data analytics, including _Mathletics_ (Princeton University Press) and _Marketing Analytics_ (Wiley)
 
 ## Professionals
 
