@@ -12,7 +12,7 @@ There is some overlap between these groups, so I'm going to list them in the gro
 
 * [Authors](https://github.com/IncrediCoders/Python1/wiki/Prestigious-Praise-Page#authors)
 * [Professionals](https://github.com/IncrediCoders/Python1/wiki/Prestigious-Praise-Page#professionals)
-* Reviewers 
+* [Reviewers](https://github.com/IncrediCoders/Python1/wiki/Prestigious-Praise-Page#reviewers)
 
 Here's what they had to say!
 
