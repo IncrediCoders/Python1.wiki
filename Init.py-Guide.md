@@ -8,8 +8,6 @@ We initialize the code by tucking some of it away in the init.py files. This all
 
 So, this page provides a list of all the input.py files we have for this book! That's for each level and for all the challenges (potentially 21 init.py files)! And then we link to them (so you can check them out), and we provide a summary of the code that's in each file.
 
-## Table of Contents
-
 Pick a level to see what's in its init.py files:
 * [Level 1](https://github.com/IncrediCoders/Python1/wiki/Init.py-Guide#level-1)
 * [Level 2](https://github.com/IncrediCoders/Python1/wiki/Init.py-Guide#level-2)
