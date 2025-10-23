@@ -29,33 +29,32 @@ Here's what they had to say!
 <br>
 
 “**_IncrediCoders_** is an imaginative and captivating graphic novel that beautifully blends creativity with coding concepts. A must-read for curious minds eager to explore technology through storytelling!”
-* **Ashutosh Shashi**, Author of _Python Programming for Students and Beginners_
+* **[Ashutosh Shashi](https://www.linkedin.com/in/ashutoshshashi)**, Author of _[Python Programming for Students and Beginners](https://www.amazon.com/Python-Programming-Students-Beginners-programmers-ebook/dp/B0DHR8MDZ8)_
 
 <br>
 
 "**_IncrediCoders_** is FANTASTIC! It is everything I would hope that kids could learn and have fun with these days. I had nothing of this sort while growing up, and I really wish that I had. The fact that kids can be immersed in this fun-natured learning environment is absolutely thrilling! I have taught many programming classes to kids, but none of the content was this rich and exciting. I would highly recommend this for kids and even adults that are trying to ease into programming."
-* **Caitlin Schmocker**, Lead Full Stack Developer and author of _Harold the Misfit_
+* **[Caitlin Schmocker](https://www.linkedin.com/in/caitlin-schmocker)**, Lead Full Stack Developer and author of _[Harold the Misfit](https://www.amazon.com/Harold-Misfit-Caitlin-Finn-ebook/dp/B0792RN3X4)_
 
 <br>
 
 “I love how **_IncrediCoders_** blends comic illustrations, storytelling, and humor to help young learners get started with coding. Who better to learn Python with than an actual talking Python?! The characterization was really well done; they came to life and told the story. It’s the first coding book I’ve ever seen with a “post-credits” scene! This is exactly the type of book I’d have enjoyed taking home from the library. And I hope it inspires another generation of developers.”
-* **Craig Steel**, Author of 16 books, including _Coding Projects in Python_ (DK)
+* **[Craig Steel](https://www.linkedin.com/in/craig88)**, Author of 16 books, including _[Coding Projects in Python](https://www.amazon.com/Coding-Projects-Python-DK/dp/1465461884)_ and _[Coding Games in Python](https://www.amazon.com/Coding-Games-Python-DK/dp/1465473610)_ (DK)
 
 <br>
 
 "**_IncrediCoders_** is visually engaging and well-structured. I read it three times, and I believe it's one of the best presentations for a book about the Python programming language."  
-* **Dr. Gaurav Aroraa**, Lead Solutions Architect, _IBM_; Author of 22 books, including _Python Programming Demystified_ (Arcchie)
+* **[Dr. Gaurav Aroraa](https://www.linkedin.com/in/drgauravaroraa)**, Lead Solutions Architect, _IBM_; TEDx Speaker; Author of 22 books, including _[Python Programming Demystified](https://www.amazon.com/Python-Programming-Demystified-Gaurav-Aroraa-ebook/dp/B0D7M1T8HF)_, _[Prompt Engineering for Beginners](https://www.amazon.com/Prompt-Engineering-Beginners-Comprehensive-Guide-ebook/dp/B0D87DSZVN)_, (Arcchie), _[Cloud Debugging and Profiling in Microsoft Azure](https://www.amazon.com/Cloud-Debugging-Profiling-Microsoft-Azure-ebook/dp/B086ZT2WQ8)_ (Apress), and _[Hands-On Design Patterns with C# and .NET Core](https://www.amazon.com/Hands-Design-Patterns-NET-Core-ebook/dp/B07CSKCRNM)_ (Packt)
 
 <br>
 
 "**_IncrediCoders_** is visually engaging and well-structured. I read it three times, and I believe it's one of the best presentations for a book about the Python programming language."  
-* **Jeff Chilberto**, Azure Software Architect and Game Developer; Author of 
-_Hands-On Design Patterns with C# and .NET Core_ (Packt)
+* **[Jeff Chilberto](https://www.linkedin.com/in/jeff-chilberto-2a89a84)**, Azure Software Architect and Game Developer; Author of _[Hands-On Design Patterns with C# and .NET Core](https://www.amazon.com/Hands-Design-Patterns-NET-Core-ebook/dp/B07CSKCRNM)_ and _[ASP.NET Core 5 for Beginners](https://www.amazon.com/ASP-NET-Core-Beginners-step-step-ebook/dp/B08LVLNKFV)_ (Packt)
 
 <br>
 
 "**_IncrediCoders_** is visually engaging and well-structured. I read it three times, and I believe it's one of the best presentations for a book about the Python programming language."  
-* **Jiadong Chen**, _Microsoft_ Azure AI MVP; Author of _Game Development with Unity for .NET Developers_ (Packt)
+* **[Jiadong Chen](https://www.linkedin.com/in/chenjd)**, _Microsoft_ Azure AI MVP; Author of _[Game Development with Unity for .NET Developers](https://www.amazon.com/Game-Development-Unity-NET-Developers-ebook/dp/B09P5R4QPS)_ (Packt)
 
 <br>
 
