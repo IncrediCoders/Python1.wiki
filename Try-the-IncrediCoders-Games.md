@@ -244,6 +244,13 @@ On Windows, there is a compatibility issue between Pygame and Windows Operating 
 
 * This issue is for Windows OS, and it doesn't seem to be the case for the Mac.
 
+### Challenge 1
+
+For this challenge, you will have to play Creeper Chase levels with a countdown timer! Some levels will have different times for the timer. When the timer gets to 0, you will have to restart from Level 1 all over again!
+
+### Challenge 2
+For Level 5 Challenge 2, you will have lives at the top of your screen. If you lose all your lives, you will have to restart to Level 1. To help with your limited lives, there will be batteries scattered across the levels that will replenish your lives. It is possible to complete Challenge 2 with more lives than you started off with!
+
 ## Level 6: Boss Battle
 
 Download the game:
@@ -265,6 +272,14 @@ The Creeper has more health than you, because his health bar goes down slower. (
 Based on the result of the battle, you will see a "GAME OVER" losing animation screen, with an option to Play Again. Or, if you win, you'll see a "YOU WIN" animation screen, also with the option to Play Again.
 
 Keep trying this battle to win the game, and then to see how little health you can lose before defeating the boss!
+
+### Challenge 1
+
+This challenge has no gameplay changes, but there will be sound for when Paul gets hit or hits the Cryptic Creeper.
+
+### Challenge 2
+
+In this challenge, there will be a projectile that moves around Cryptic Creeper and will damage Paul if you collide with it. Make sure to avoid this extra projectile while attacking Cryptic Creeper!
 
 ## Level 7: IncrediCards
 
@@ -334,6 +349,14 @@ These TechTypes (named after programming languages) have the following resistanc
 * Bash
   * Weakness: Python
   * Resistance: Small Basic
+
+### Challenge 1
+
+In this first challenge, you are going to add two more cards to each player's deck, so that you can switch between five cards (instead of three cards).
+
+### Challenge 2
+
+In this second challenge, you are going to add a second attack option, the Coded Attack (which has special abilities, like to get an extra turn).
 
 # Next Steps
 
