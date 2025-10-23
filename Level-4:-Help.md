@@ -82,7 +82,7 @@ This section provides you hints on how to write your own code!
 
 First, we'll go back over the code that you copied from the book.
 
-**Important:** When you finish adding in your line of code, do not press Enter in your IDE/editor (such as Visual Studio Code and Replit). If you press Enter in the editor, then you will add lines to the template, and the template numbering will be off from the Line number system used in the book and in these help pages!
+**Important:** When you finish adding in your line of code, do not press Enter in your IDE/editor (such as Visual Studio Code). If you press Enter in the editor, then you will add lines to the template, and the template numbering will be off from the Line number system used in the book and in these help pages!
 
 Line 22 is an _`elif`_ statement that checks if Player 1 presses the D key:
 * Make sure you're aligned at the same indentation level as Line 21. 
