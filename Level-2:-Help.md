@@ -7,7 +7,7 @@ _**Mrs. Scratcher** added this page on March 14, 2025_
 
 Hello, class! This page is to help you, in case you get stuck with the instructions that I gave you during class. My class notes are in the book, so please refer to that first.
 
-You'll want to make sure that your Level 2 files are loaded in Visual Studio Code. If you have any problems, please read the instructions at [Load the IncrediCoders Files](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files). Or see [Set up the Replit online editor](https://github.com/IncrediCoders/Python1/wiki/Set-up-the-Replit-online-editor).
+You'll want to make sure that your Level 2 files are loaded in Visual Studio Code. If you have any problems, please read the instructions at [Load the IncrediCoders Files](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files).
 
 Here are the different sections on this page to help you out with your Class Introductions:
 
