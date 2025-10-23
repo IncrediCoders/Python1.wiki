@@ -2,6 +2,8 @@
 
 _**Paul Python** added this page on July 29, 2025_
 
+**NOTE**: We decided against using Replit for the book, due to issues in getting Pygame code to run. For setup instructions, see [Set Up the Files](https://github.com/IncrediCoders/Python1/wiki/Set-up-the-files).
+
 <br/>
 
 Replit is very easy to set up! You're going to need an internet connection to use it. On this page, I show you how to:
