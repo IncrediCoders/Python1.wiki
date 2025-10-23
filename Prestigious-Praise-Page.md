@@ -59,30 +59,30 @@ Here's what they had to say!
 <br>
 
 “Ed Price and the **_IncrediCoders_** team have done an amazing job integrating comics storytelling and video games to teach kids how to program! They've created not just a book but an entire learning system that captivates kids and invites them into a learning adventure!"
-* **Dr. Johnny Lin**, Associate Teaching Professor, Computing and Software Systems, _University of Washington Bothell_; Lead Author of _An Introduction to Python Programming for Scientists and Engineers_
+* **[Dr. Johnny Lin](https://www.linkedin.com/in/jwblin)**, Associate Teaching Professor, Computing and Software Systems, _University of Washington Bothell_; Lead Author of _[An Introduction to Python Programming for Scientists and Engineers](https://www.amazon.com/Introduction-Python-Programming-Scientists-Engineers-ebook/dp/B09YLM55N9)_ (Cambridge University Press)
 
 <br>
 
 “I've taught programming languages to thousands of adults, but guiding children through learning is a whole different challenge—far beyond my expertise! Starting early with coding is easier and more strategic, but you need the right motivation and tools, which _**IncrediCoders**_ delivers perfectly. Don't miss out on this opportunity!"
-* **Marco Russo**, Founder of _SQLBI_; Author of 20+ books on data analytics, including 
-_The Definitive Guide to DAX: Business Intelligence with Power BI, SQL Server, and Excel_
+* **[Marco Russo](https://www.linkedin.com/in/sqlbi)**, Founder of _SQLBI_; Author of 20+ books on data analytics, including 
+_[The Definitive Guide to DAX: Business Intelligence with Power BI, SQL Server, and Excel](https://www.amazon.com/Definitive-Guide-DAX-intelligence-Microsoft-ebook/dp/B0DFZM2N3Y)_ and _[Programming Microsoft LINQ in .NET Framework](https://www.amazon.com/Programming-Microsoft-Framework-Developer-Reference-ebook/dp/B00JDMPCW2)_ (Microsoft Press)
 
 <br>
 
 "**_IncrediCoders: Python Adventures_** is a fun way for younger audiences to learn the Python programming language. I enjoyed the colorful illustrations and how they mixed in everyday activities with relevant Python code."
-* **Michael Driscoll**, Contributor to _Real Python_ and _The Mouse VS The Python_; author of _Python 101_, _Python 201_, and _Automating Excel with Python_
+* **[Michael Driscoll](https://www.linkedin.com/in/driscollis)**, Contributor to _[Real Python](https://realpython.com)_ and _[The Mouse VS The Python](https://www.blog.pythonlibrary.org)_; Author of 15 books, including _[Python 101](https://www.amazon.com/Python-101-2nd-Michael-Driscoll-ebook/dp/B08GZTFCRF)_, _[Python 201](https://www.amazon.com/Python-201-Intermediate-Michael-Driscoll-ebook/dp/B01LMUAYSO)_, _[Automating Excel with Python](https://www.amazon.com/Automating-Excel-Python-Processing-Spreadsheets-ebook/dp/B09MG2SC9V)_, _[Python Logging](https://www.amazon.com/stores/Michael-Driscoll/author/B00KQZVUHG)_, and _[Creating GUI Applications with wxPython](https://www.amazon.com/Creating-Applications-wxPython-Michael-Driscoll-ebook/dp/B07R4FV2PN)_
 
 <br>
 
 “Join Paul Python and his friends as they guide you through Python programming! This fun and engaging book is perfect for kids who want to learn how to code. As an author of technical books for children, I highly recommend it. **_IncrediCoders_** covers everything from basic editing and fundamental programming concepts to object-oriented programming—all the way to creating simple video games! Plus, the comic-style illustrations are absolutely amazing.”
-* **Dr. Michiro Negishi**, Computational Neuroscientist and CEO, _Neuroverb_; Author of _MY CELL PHONE CAN THINK: A Textbook on AI_
+* **[Dr. Michiro Negishi](https://www.linkedin.com/in/michiro-negishi-0287b730)**, Computational Neuroscientist and CEO, _Neuroverb_; Author of _(MY CELL PHONE CAN THINK: A Textbook on Artificial Intelligence](https://www.amazon.com/CELL-PHONE-CAN-THINK-Intelligence-ebook/dp/B0DSTC231X)_
 
 <br>
 
 ”I love the illustrations in this book! The idea of the rewards page and the character designs is a great way to encourage students to learn, and the Turtle Award badge is adorable beyond words! This book makes me want to collect 3D printed figurines of the characters! So much great work has been put into the art and design of **_IncrediCoders_**!"
-* **Nikki Slaugher**, AI & Emerging Tech Specialist; Illustrator of _Sasquatch Loves Bacon Day_
+* **[Nikki Slaughter](https://www.linkedin.com/in/nslaughter)**, AI & Emerging Tech Specialist; Illustrator of _[Sasquatch Loves Bacon Day](https://www.linkedin.com/feed/update/urn:li:activity:7093697440125521920)_
 
-(Note that we wanted to include a great illustrator just to review the art!)
+(Note that we wanted to include a great illustrator just to review the art! It's a bonus that Nikki is an AI specialist!)
 
 <br>
 
