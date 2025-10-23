@@ -75,7 +75,7 @@ _[The Definitive Guide to DAX: Business Intelligence with Power BI, SQL Server, 
 <br>
 
 “Join Paul Python and his friends as they guide you through Python programming! This fun and engaging book is perfect for kids who want to learn how to code. As an author of technical books for children, I highly recommend it. **_IncrediCoders_** covers everything from basic editing and fundamental programming concepts to object-oriented programming—all the way to creating simple video games! Plus, the comic-style illustrations are absolutely amazing.”
-* **[Dr. Michiro Negishi](https://www.linkedin.com/in/michiro-negishi-0287b730)**, Computational Neuroscientist and CEO, _Neuroverb_; Author of _(MY CELL PHONE CAN THINK: A Textbook on Artificial Intelligence](https://www.amazon.com/CELL-PHONE-CAN-THINK-Intelligence-ebook/dp/B0DSTC231X)_
+* **[Dr. Michiro Negishi](https://www.linkedin.com/in/michiro-negishi-0287b730)**, Computational Neuroscientist and CEO, _Neuroverb_; Author of _[MY CELL PHONE CAN THINK: A Textbook on Artificial Intelligence](https://www.amazon.com/CELL-PHONE-CAN-THINK-Intelligence-ebook/dp/B0DSTC231X)_
 
 <br>
 
