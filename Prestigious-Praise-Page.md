@@ -87,17 +87,17 @@ _[The Definitive Guide to DAX: Business Intelligence with Power BI, SQL Server, 
 <br>
 
 ”_**IncrediCoders**_ is a creative and engaging way to introduce kids to Python–a great language for beginners and especially for those interested in AI! Clever wordplay makes learning fun, while bright cartoon illustrations keep readers hooked. Core programming concepts are broken into simple, bite-sized steps, and each small project offers a satisfying sense of accomplishment as lessons naturally build on one another."
-* **Paul Schroeder**, Senior Software Engineer, _Microsoft_; Author of _Visual Studio: Tricks and Techniques_ (Packt)
+* **[Paul Schroeder](https://www.linkedin.com/in/realpaulschroeder/)**, Senior Software Engineer, _Microsoft_; Author of _[Visual Studio: Tricks and Techniques](https://www.amazon.com/Visual-Studio-2019-Tricks-Techniques-ebook/dp/B08LVL1C1P)_ (Packt)
 
 <br>
 
 “Programming is fun, but it's often a challenge to engage young readers in a way that doesn't come across as goofy or out of touch. Nevertheless, Ed Price manages to pull off this difficult feat with ease. **_IncrediCoders_** is engaging and leads readers on a fun adventure. The illustration is beautiful and callouts are useful. I wish this had been around when I was a kid!”
-* **Robert Oliver**, Author of _Python QuickStart Guide_
+* **[Robert Oliver](https://www.linkedin.com/in/robertoliver)**, DevOps Manager; Author of _[Python QuickStart Guide](https://www.amazon.com/Python-QuickStart-Guide-Hands-Applications/dp/163610035X)_ and _[JavaScript QuickStart Guide](https://www.amazon.com/JavaScript-QuickStart-Guide-Functionality-Hands-ebook/dp/B0DMTP2HQP)_
 
 <br>
 
 “Remember Saturday morning cartoons like Schoolhouse Rock that made learning genuinely fun? Well, this book captures that spirit perfectly! _**IncrediCoders**_ is a secret stealth learning tool. Thanks to the cartoon storytelling, kids won't just learn about coding - they will have fun with the characters, adventure and humor in every chapter. They will pick up essential coding concepts in a fun and natural way, forgetting that the fun they're having is actually providing them with valuable computer science skills.”
-* **Scott Surovich**, Principal Cloud Engineer; Co-Author of _Kubernetes: An Enterprise Guide_ (Packt)
+* **[Scott Surovich](https://www.linkedin.com/in/scottsurovich)**, Principal Cloud Engineer; Co-Author of _[Kubernetes: An Enterprise Guide](https://www.amazon.com/Kubernetes-Enterprise-Effectively-containerize-applications-ebook/dp/B0CT8M958T)_ (Packt)
 
 <br>
 
