@@ -102,7 +102,7 @@ _[The Definitive Guide to DAX: Business Intelligence with Power BI, SQL Server, 
 <br>
 
 “_**IncrediCoders**_ is an entertaining and engaging way to teach coding to children and, more importantly, to make them want to learn to code. I wish I had this for my kids.”
-* **Dr. Wayne Winston**, College Professor; Author of 30+ books on data analytics, including _Mathletics_ (Princeton University Press) and _Marketing Analytics_ (Wiley)
+* **[Dr. Wayne Winston](https://www.linkedin.com/in/dr-wayne-winston)**, College Professor; Author of 30+ books on data analytics, including _[Mathletics](https://www.amazon.com/Mathletics-Gamblers-Managers-Mathematics-Sports-ebook/dp/B09KP3ZCVL)_ (Princeton University Press), _[Marketing Analytics: Data-Driven Techniques with Microsoft Excel](https://www.amazon.com/Marketing-Analytics-Data-Driven-Techniques-Microsoft-ebook/dp/B00HSIJAH6)_ (Wiley), __[Business Analytics](https://www.amazon.com/Business-Analytics-Analysis-Decision-MindTap-ebook/dp/B07Q56GJV8)__, and _[Microsoft Excel Data Analysis and Business Modeling](https://www.amazon.com/Microsoft-Analysis-Business-Modeling-Office-ebook/dp/B09HTJXSY1)_ (Microsoft Press)
 
 <br>
 
@@ -111,43 +111,42 @@ _[The Definitive Guide to DAX: Business Intelligence with Power BI, SQL Server, 
 "**_IncrediCoders: Python Adventures_** is not just an introduction to Python programming, it’s an invitation to explore, imagine, and create worlds and journeys of your own. This book has been brought to life through the talents of some amazing people, most of them fellow DigiPen graduates. 
 
 The creative teaching method through comics, illustration, and example, prove that learning can feel less like work and more like an adventure. It’s a reminder that code, like any other form of art, is a medium for storytelling, problem-solving, and self-expression."
-* **Christopher Comair**, Chief Operations Officer, _DigiPen Institute of Technology_
+* **[Christopher Comair](https://www.linkedin.com/in/comair)**, Chief Operations Officer, _[DigiPen Institute of Technology](https://www.digipen.edu/)_
 
 <br>
 
 “**_IncrediCoders_** is an excellent introduction to Python programming for young learners. The engaging illustrations, story, and characters present a technical topic in a fun and conversational way that is approachable for all ages!”
-* **Emily Kirby**, Vice President of K12 Summer Programs, _DigiPen Institute of Technology_ 
+* **[Emily Kirby](https://www.linkedin.com/in/emily-kirby-874b55132)**, Vice President of K12 Summer Programs and [OpenWorld](https://discoveropenworld.com/), _[DigiPen Institute of Technology](https://www.digipen.edu/)_ 
 
 <br>
 
 "The material on GitHub is great! I especially like the way "unplugged" activities are included as something parents and teachers can use to spark the learning and "aha" moments!"
-* **Eric Jarvi**, Senior Security Software Security Engineer at Halo Studios, _Microsoft_
+* **[Eric Jarvi](https://www.linkedin.com/in/ericjarvi)**, Senior Security Software Security Engineer at Halo Studios, _Microsoft_
 
 <br>
 
 “**_IncrediCoders_** looks fantastic! I particularly love how children are guided to follow the code to help the characters while also being introduced to tools like GitHub. It’s a brilliant way to make learning engaging while familiarizing them with professional tools they’ll use in the future. This is truly a valuable resource for young learners!”
-* **Josep Ferrer**, Python educator; Founder of _DataBites_
+* **[Josep Ferrer](https://www.linkedin.com/in/iamjosepferrer)**, Python educator; Founder of _[DataBites](https://www.databites.tech)_
 
 <br>
 
 “A comic-style coding adventure where kids laugh, learn, and turn math and logic into play, one bite-size challenge at a time. _**IncrediCoders**_ lets kids “boss around” a Python turtle and see instant results. This kids’ programming book stands out for its framework and parent-friendly tips.”
-* **Dr. Ola Amayri**, Associate Professor and Computer Science Department Chair, 
-_DigiPen Institute of Technology_
+* **[Dr. Ola Amayri](https://www.linkedin.com/in/ola-amayri)**, Associate Professor and Computer Science Department Chair, _[DigiPen Institute of Technology](https://www.digipen.edu/)_ 
 
 <br>
 
 "**_IncrediCoders_** is well-structured, engaging, and educational. It provides a good balance of theory and hands-on coding, making it accessible for different levels of learners. The examples used are relevant. The book is a strong resource with a well-organized structure and engaging examples. The narrative of the story keeps things very engaging, and the challenges at the end of the chapters help readers think beyond and push their boundaries in learning."
-* **Prabhu Rajendran**, Data Scientist and Pricing Analysis/Strategy Manager
+* **[Prabhu Rajendran](https://www.linkedin.com/in/prab1)**, Data Scientist and Pricing Analysis/Strategy Manager
 
 <br>
 
 “Having worked in STEM education for more than 30 years, I can see the thought and care that’s gone into _**IncrediCoders**_. The clear, engaging lessons and playful comic book–style illustrations (shout out to the DigiPen BFA grads involved!) make learning to code feel fun and approachable. If you’re a parent hoping to spark your child’s interest in coding, this is the kind of book that can inspire curiosity and build skills that last a lifetime.”
-* **Raymond Yan**, Senior Executive Vice President, _DigiPen Institute of Technology_ 
+* **[Raymond Yan](https://www.linkedin.com/in/raymond-yan888)**, Senior Executive Vice President, _[DigiPen Institute of Technology](https://www.digipen.edu/)_
 
 <br>
 
 “Remember dry textbooks?  Well, forget about them! _**IncrediCoders**_ is an explosion of imagination and creativity. The cartoons and adorable characters are magical, turning complex coding concepts into something fun, and easy to learn.  It's the perfect formula for helping not only kids, but adults, to learn how to code."
-* **Scott Surovich**, Principal Cloud Engineer
+* **[Scott Surovich](https://www.linkedin.com/in/scottsurovich)**, Principal Cloud Engineer
 
 (Note that Scott provided us with two amazing reviews, so we're including both!)
 
@@ -160,7 +159,7 @@ _DigiPen Institute of Technology_
 “_**IncrediCoders: Python Adventures**_ is an engrossing graphic novel for kids with an educational twist. Ed Price covers the fundamentals of Python programming, Visual Studio Code setup, and more, with an absorbing story that follows the adventures of young Paul Python and his Power Posse. Entertaining and educational in equal measure, this book will instill an interest in computer programming among kids, teaching them the basics of Python programming and how to use tools such as Visual Studio Code and GitHub. 
 
 Author Ed Price crafts an engaging narrative, following the adventures of characters that children are bound to love. The illustrators have done a fantastic job with their playful depictions of the characters. All in all, I enjoyed the book and highly recommend parents introduce it to their kids.” (5/5 Stars)
-* **Pikasho Deka**, _Readers' Favorite_
+* **Pikasho Deka**, _[Readers' Favorite](https://readersfavorite.com)_
 
 <br>
 
