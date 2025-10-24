@@ -102,7 +102,7 @@ _[The Definitive Guide to DAX: Business Intelligence with Power BI, SQL Server, 
 <br>
 
 “_**IncrediCoders**_ is an entertaining and engaging way to teach coding to children and, more importantly, to make them want to learn to code. I wish I had this for my kids.”
-* **[Dr. Wayne Winston](https://www.linkedin.com/in/dr-wayne-winston)**, College Professor; Author of 30+ books on data analytics, including _[Mathletics](https://www.amazon.com/Mathletics-Gamblers-Managers-Mathematics-Sports-ebook/dp/B09KP3ZCVL)_ (Princeton University Press), _[Marketing Analytics: Data-Driven Techniques with Microsoft Excel](https://www.amazon.com/Marketing-Analytics-Data-Driven-Techniques-Microsoft-ebook/dp/B00HSIJAH6)_ (Wiley), __[Business Analytics](https://www.amazon.com/Business-Analytics-Analysis-Decision-MindTap-ebook/dp/B07Q56GJV8)__, and _[Microsoft Excel Data Analysis and Business Modeling](https://www.amazon.com/Microsoft-Analysis-Business-Modeling-Office-ebook/dp/B09HTJXSY1)_ (Microsoft Press)
+* **[Dr. Wayne Winston](https://www.linkedin.com/in/dr-wayne-winston)**, College Professor; Author of 30+ books on data analytics, including _[Mathletics](https://www.amazon.com/Mathletics-Gamblers-Managers-Mathematics-Sports-ebook/dp/B09KP3ZCVL)_ (Princeton University Press), _[Marketing Analytics: Data-Driven Techniques with Microsoft Excel](https://www.amazon.com/Marketing-Analytics-Data-Driven-Techniques-Microsoft-ebook/dp/B00HSIJAH6)_ (Wiley), _[Business Analytics](https://www.amazon.com/Business-Analytics-Analysis-Decision-MindTap-ebook/dp/B07Q56GJV8)_, and _[Microsoft Excel Data Analysis and Business Modeling](https://www.amazon.com/Microsoft-Analysis-Business-Modeling-Office-ebook/dp/B09HTJXSY1)_ (Microsoft Press)
 
 <br>
 
