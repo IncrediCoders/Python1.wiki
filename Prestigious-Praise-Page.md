@@ -24,7 +24,7 @@ Here's what they had to say!
 <br>
 
 "I opened **_IncrediCoders_** expecting another well-intentioned “kids-and-code” manual; I closed it feeling I’d just binge-read a Saturday-morning graphic novel that happened to smuggle in a semester of Python fundamentals!"
-* **[Adnan Masood](https://www.linkedin.com/in/adnano)**, PhD, Microsoft Regional Director + MVP, Author of 7 books, including _[Responsible AI in the Enterprise](https://www.amazon.com/Responsible-Enterprise-management-explainable-hyperscalers/dp/1803230525)_ (Packt)
+* **[Adnan Masood](https://www.linkedin.com/in/adnano)**, PhD, Microsoft Regional Director + MVP; Author of 7 books, including _[Responsible AI in the Enterprise](https://www.amazon.com/Responsible-Enterprise-management-explainable-hyperscalers/dp/1803230525)_ (Packt)
 
 <br>
 
@@ -34,7 +34,7 @@ Here's what they had to say!
 <br>
 
 "**_IncrediCoders_** is FANTASTIC! It is everything I would hope that kids could learn and have fun with these days. I had nothing of this sort while growing up, and I really wish that I had. The fact that kids can be immersed in this fun-natured learning environment is absolutely thrilling! I have taught many programming classes to kids, but none of the content was this rich and exciting. I would highly recommend this for kids and even adults that are trying to ease into programming."
-* **[Caitlin Schmocker](https://www.linkedin.com/in/caitlin-schmocker)**, Lead Full Stack Developer and author of _[Harold the Misfit](https://www.amazon.com/Harold-Misfit-Caitlin-Finn-ebook/dp/B0792RN3X4)_
+* **[Caitlin Schmocker](https://www.linkedin.com/in/caitlin-schmocker)**, Lead Full Stack Developer; Author of _[Harold the Misfit](https://www.amazon.com/Harold-Misfit-Caitlin-Finn-ebook/dp/B0792RN3X4)_
 
 <br>
 
