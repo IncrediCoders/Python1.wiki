@@ -108,7 +108,7 @@ _[The Definitive Guide to DAX: Business Intelligence with Power BI, SQL Server, 
 
 ## Professionals
 
-"**_IncrediCoders: Python Adventures_** is not just an introduction to Python programming, it’s an invitation to explore, imagine, and create worlds and journeys of your own. This book has been brought to life through the talents of some amazing people, most of them fellow DigiPen graduates. 
+"**_IncrediCoders: Python Adventures_** is not just an introduction to Python programming; it’s an invitation to explore, imagine, and create worlds and journeys of your own. This book has been brought to life through the talents of some amazing people, most of them fellow DigiPen graduates. 
 
 The creative teaching method through comics, illustration, and example, prove that learning can feel less like work and more like an adventure. It’s a reminder that code, like any other form of art, is a medium for storytelling, problem-solving, and self-expression."
 * **[Christopher Comair](https://www.linkedin.com/in/comair)**, Chief Operations Officer, _[DigiPen Institute of Technology](https://www.digipen.edu/)_
