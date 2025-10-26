@@ -187,6 +187,8 @@ Ed Price and team created a book that a reader can look back on and smile. It's 
 
 * **Vanessa M**, _[Entrada Publishing](https://www.entradapublishing.com)_
 
+<br>
+
 # Next Steps
 
 We hope you took all that to heart, and you're ready to learn (or to continue learning)! Let's get back to the book! And you should probably also check  out the rest of our resources, at [IncrediCoders: Python Adventures - All Online Resources](https://github.com/CodaKids/Python1/wiki).
