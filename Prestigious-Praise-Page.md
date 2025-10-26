@@ -163,7 +163,7 @@ Author Ed Price crafts an engaging narrative, following the adventures of charac
 
 <br>
 
-<img src="https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Wiki%20Assets/Big_Book_Buddies/Entrada_Publishing_5_Rating.png" alt="Entrada Publishing 5 Rating" width="200"/>
+<img src="https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Wiki%20Assets/Big_Book_Buddies/Entrada_Publishing_5_Rating.png" alt="Entrada Publishing 5 Rating" width="180"/>
 
 "The Introduction in IncrediCoders sets the foundation for adults to know what their role would be if their child or student gets stuck and needs clarification. The breakdown of the vocabulary, Digital Leaps, and templates are life savers in case the reader needs to press the panic button. This creates an environment where both the adult and the child can have a fun learning experience when the first day of school starts at IncrediCoders Academy! The Setup section was amazing. The explanations of where to go and what each step accomplished gives the reader confidence to click on the links, expand their curiosity, and become familiar with that part of the internet. 
 
