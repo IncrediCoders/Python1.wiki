@@ -169,15 +169,11 @@ Author Ed Price crafts an engaging narrative, following the adventures of charac
 
 I enjoyed the introduction to Paul so much! The excitement of the chapter set the tone for the rest of the story. Paul Python exudes child-like excitement, and it is a contagious feeling. The introduction for the teachers and additional characters is fun and engaging. It was an exciting first day of school. I like how the reader gets to delve deeper into the characters’ personalities. Being able to watch how each character reacts to the other helps familiarize the reader with all the classmates.
 
-Grafika Turtle and her mobile house are super cool, but it was the shared excitement between Paul and Grafika that made me smile as the learning began. The teachers did a great job of teaching in the background while the kids focused on enjoying learning. This is a fun school, where everyone wants to be. A big thing that stood out to me was that the teachers had to redirect students when they got off-topic, and it was relatable.
-
-The sorting hat had me laughing.
+Grafika Turtle and her mobile house are super cool, but it was the shared excitement between Paul and Grafika that made me smile as the learning began. The teachers did a great job of teaching in the background while the kids focused on enjoying learning. This is a fun school, where everyone wants to be. A big thing that stood out to me was that the teachers had to redirect students when they got off-topic, and it was relatable. The sorting hat had me laughing.
 
 Throughout the story, we see the characters interacting in the hallway and other places outside the classroom. I think these scene changes give the reader a fun break to enjoy the personalities of the characters, creating a sense of familiarity. Rather than the reader standing outside looking in, they are in the hallways and in the games. Details of the character facial illustrations convey not only happiness but also unease, excitement, and stress. 
 
-From the daunting task of standing up in front of everyone to hoping you have a nice partner, the topics do a good job of creating just enough tension to feel real on the first day of school. The story progresses in an organic and realistic way. The transitions are smooth, and each topic does a great job of tying into the next. The pacing is well done, and the comic dialogue is just awesome. It shows the students' and teachers' personalities together. 
-
-My favorite character is Ryan Gooseling. When he said, "I'm all ears,” it just won me over.
+From the daunting task of standing up in front of everyone to hoping you have a nice partner, the topics do a good job of creating just enough tension to feel real on the first day of school. The story progresses in an organic and realistic way. The transitions are smooth, and each topic does a great job of tying into the next. The pacing is well done, and the comic dialogue is just awesome. It shows the students' and teachers' personalities together. My favorite character is Ryan Gooseling. When he said, "I'm all ears,” it just won me over.
 
 Each chapter leaves the reader wanting more! Another bonus was that the readers receive cool rewards at the end of every chapter. Who doesn't love rewards? 
 
