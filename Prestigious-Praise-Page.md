@@ -163,6 +163,36 @@ Author Ed Price crafts an engaging narrative, following the adventures of charac
 
 <br>
 
+"The Introduction in IncrediCoders sets the foundation for adults to know what their role would be if their child or student gets stuck and needs clarification. The breakdown of the vocabulary, Digital Leaps, and templates are life savers in case the reader needs to press the panic button. This creates an environment where both the adult and the child can have a fun learning experience when the first day of school starts at IncrediCoders Academy! The Setup section was amazing. The explanations of where to go and what each step accomplished gives the reader confidence to click on the links, expand their curiosity, and become familiar with that part of the internet. 
+
+I enjoyed the introduction to Paul so much! The excitement of the chapter set the tone for the rest of the story. Paul Python exudes child-like excitement, and it is a contagious feeling. The introduction for the teachers and additional characters is fun and engaging. It was an exciting first day of school. I like how the reader gets to delve deeper into the characters’ personalities. Being able to watch how each character reacts to the other helps familiarize the reader with all the classmates.
+
+Grafika Turtle and her mobile house are super cool, but it was the shared excitement between Paul and Grafika that made me smile as the learning began. The teachers did a great job of teaching in the background while the kids focused on enjoying learning. This is a fun school, where everyone wants to be. A big thing that stood out to me was that the teachers had to redirect students when they got off-topic, and it was relatable.
+
+The sorting hat had me laughing.
+
+Throughout the story, we see the characters interacting in the hallway and other places outside the classroom. I think these scene changes give the reader a fun break to enjoy the personalities of the characters, creating a sense of familiarity. Rather than the reader standing outside looking in, they are in the hallways and in the games. Details of the character facial illustrations convey not only happiness but also unease, excitement, and stress. 
+
+From the daunting task of standing up in front of everyone to hoping you have a nice partner, the topics do a good job of creating just enough tension to feel real on the first day of school. The story progresses in an organic and realistic way. The transitions are smooth, and each topic does a great job of tying into the next. The pacing is well done, and the comic dialogue is just awesome. It shows the students' and teachers' personalities together. 
+
+My favorite character is Ryan Gooseling. When he said, "I'm all ears,” it just won me over.
+
+Each chapter leaves the reader wanting more! Another bonus was that the readers receive cool rewards at the end of every chapter. Who doesn't love rewards? 
+
+This story is super unique! The writing is high quality and does a wonderful job of showing rather than telling. I had to read it three times because not only did I have fun with the comic-style dialogue, but also because there was a desire to learn more. When I am trying to learn something, it can feel like a dreaded task to have to go back over what I have read to make sure that I understood the information, but in this story, it did not feel like that. In fact, it gives the reader an opportunity to enjoy the comic scenes again and the coding references if they wanted to.
+
+The plot twist was my absolute favorite! The story does a continuous job of tying things all together to show why learning Python is important and how it connects to a bigger picture without feeling overwhelming. 
+
+I was not a person who grew up using computers or cell phones on a daily basis. So, coming from a parent who has the urge to equip their children for the future, I enjoyed the ease of the story so I could grasp it. This is the type of literature I would want my own children to have. Even better, if I wanted to help my children with this, the author pulls out all the stops with easy-to-define concepts and how those definitions correlate with the goals in the story, like winning the SpaceWars tournament!
+
+Ed Price and team created a book that a reader can look back on and smile. It's a solid reference, a fun manual that a parent or student can refer to, but in a fond way because the illustrations and story line are just plain good. It is creative and encourages the reader to want to read it again."
+
+Story: 5/5
+* **Vanessa M**, _[Entrada Publishing](https://www.entradapublishing.com)_
+
+
+
+
 # Next Steps
 
 We hope you took all that to heart, and you're ready to learn (or to continue learning)! Let's get back to the book! And you should probably also check  out the rest of our resources, at [IncrediCoders: Python Adventures - All Online Resources](https://github.com/CodaKids/Python1/wiki).
