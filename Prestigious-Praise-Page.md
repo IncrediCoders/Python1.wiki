@@ -179,7 +179,7 @@ Each chapter leaves the reader wanting more! Another bonus was that the readers 
 
 This story is super unique! The writing is high quality and does a wonderful job of showing rather than telling. I had to read it three times because not only did I have fun with the comic-style dialogue, but also because there was a desire to learn more. When I am trying to learn something, it can feel like a dreaded task to have to go back over what I have read to make sure that I understood the information, but in this story, it did not feel like that. In fact, it gives the reader an opportunity to enjoy the comic scenes again and the coding references if they wanted to.
 
-The plot twist was my absolute favorite! The story does a continuous job of tying things all together to show why learning Python is important and how it connects to a bigger picture without feeling overwhelming. 
+The plot twist is my absolute favorite! The story does a continuous job of tying things all together to show why learning Python is important and how it connects to a bigger picture without feeling overwhelming. 
 
 I was not a person who grew up using computers or cell phones on a daily basis. So, coming from a parent who has the urge to equip their children for the future, I enjoyed the ease of the story so I could grasp it. This is the type of literature I would want my own children to have. Even better, if I wanted to help my children with this, the author pulls out all the stops with easy-to-define concepts and how those definitions correlate with the goals in the story, like winning the SpaceWars tournament!
 
