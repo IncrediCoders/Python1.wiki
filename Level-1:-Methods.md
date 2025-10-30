@@ -51,6 +51,10 @@ Jumping up!
 
 Each method (`wave`, `jump`) is something the robot knows how to do. You can tell it to do those things any time.
 
+### Methods VS Functions
+
+[To explain the difference. Most functions used in Python are methods.]
+
 ### Comparing Programming Languages
 
 Methods work similarly across most programming languages, but the way you write them (syntax) is a little different.
