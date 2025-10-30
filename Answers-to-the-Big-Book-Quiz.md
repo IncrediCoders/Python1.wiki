@@ -8,7 +8,7 @@ On page 87 in the book, we test your knowledge with the Big Book Quiz! Here are 
 
 ## The Answers
 
-1.	The command _`setx`_ adjusts the position of the sprite on the x-axis, or the horizontal line on the program. The command _`sety`_ adjusts the position of the sprite on the y-axis, or the vertical line on the program.
+1.	The function _`setx`_ adjusts the position of the sprite on the x-axis, or the horizontal line on the program. The function _`sety`_ adjusts the position of the sprite on the y-axis, or the vertical line on the program.
 2.	The part of the code, _`turtle.right(180)`_, that is the method is "right" since it is the built-in method that has code behind it but can be represented by just one code command.
 3.	There is no difference in what _`==`_ and _`=`_ check for which is if the value to the left of either sign is equal to value of what is on the right side of that sign.
 4.	A while loop runs code forever until the condition in the while statement is false. The keyboard key that you press to indent the lines below a while loop is the tab key, and this has to be done for each line until you want to write code that is outside of the while loop. 
