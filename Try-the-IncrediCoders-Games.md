@@ -122,7 +122,7 @@ There are no instructions for Challenge 2! In this challenge, the turtle repeats
 ### Known Issues
 
 Challenge 2:
-* The program throws an exception/error message if you exit the program window before the loop finishes running.
+* The program throws an exception/error message if you exit the program window before the loop finishes running. This is due to a bug with the Turtle module.
 
 ## Level 2: Class Introductions
 
@@ -191,7 +191,9 @@ For this challenge, there will also be no gameplay change. You will change the c
 
 ### Known Issues
 
-On all three versions of the game, when you start the game, there sometimes is a 2-3 second delay before you can click the screen to start the game, when the screen says, "Click here to start."
+* On all three versions of the game, when you start the game, there sometimes is a 2-3 second delay before you can click the screen to start the game, when the screen says, "Click here to start."
+
+* In the main game (not in Challenges 1 or 2), you can rapidly click an answer and "click through" to the answer in the next question. We left this bug in to fix it in Challenges 1 and 2, as part of the learning journey to show you how to fix bugs like this. You can check out [Challenge 1](https://github.com/IncrediCoders/Python1/wiki/Level-3:-Challenge-1) to learn more about the fix we made!
 
 ## Level 4: Space Wars
 
