@@ -258,7 +258,7 @@ Finish all 6 levels, and there will be an animation screen telling you that you 
 
 On Windows, there is a compatibility issue between Pygame and Windows Operating System. If you move the window by the header bar at the top, the Paul Python game character stays in the fixed position on the screen, and so he can fall down through the floor or fall off the map and off the screen. If this happens, and Paul is still on the screen, you can keep playing. If Paul falls off the screen, restart the game. (You'll need to click the exit button ("**X**") in the upper=right corner, to close the window. Then re-open the game file to start over.)
 
-* This issue is for Windows OS, and it doesn't seem to be the case for the Mac.
+* This issue is for Windows OS and all three versions of the game. It doesn't seem to be a problem for the Mac.
 
 ### Challenge 1
 
