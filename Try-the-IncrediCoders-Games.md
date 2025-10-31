@@ -91,7 +91,7 @@ To run the game, I will type the command `python TurtleMap_Solution.py` and pres
 
 <img width="727" height="370" alt="Screenshot 2025-10-08 at 9 24 01 PM" src="https://github.com/user-attachments/assets/c363a862-ab19-477c-bbe3-17b28d319b2e" />
 
-Congratulations! You have now run the Incredicoders game directly!
+Congratulations! You have now run the IncrediCoders game directly!
 
 # Game Instructions
 
