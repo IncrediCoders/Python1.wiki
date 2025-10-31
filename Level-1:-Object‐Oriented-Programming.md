@@ -68,7 +68,7 @@ This shows how Object-Oriented Programming helps group things together—Bubbles
 
 ### Comparing Programming Languages
 
-Most modern programming languages use Object-Oriented Programming. The way objects are made can look different, but the goal is the same: break your program into smaller parts that do specific jobs.
+Most modern programming languages use Object-Oriented Programming (OOP). The way objects are made can look different, but the goal is the same: break your program into smaller parts that do specific jobs.
 
 Imagine a game character who has a name and can jump. Let’s compare how different languages handle that object’s data and action:
 
