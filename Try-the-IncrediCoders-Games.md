@@ -191,8 +191,7 @@ For this challenge, there will also be no gameplay change. You will change the c
 
 ### Known Issues
 
-* On all three versions of the game, when you start the game, there sometimes is a 2-3 second delay before you can click the screen to start the game, when the screen says, "Click here to start."
-* 
+On all three versions of the game, when you start the game, there sometimes is a 2-3 second delay before you can click the screen to start the game, when the screen says, "Click here to start."
 
 ## Level 4: Space Wars
 
