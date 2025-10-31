@@ -12,7 +12,7 @@ Do you have a question that's not in the FAQ? Or do you have a bug or issue to r
 
 Here are some options to communicate with us and share your feedback:
 
-1. GitHub Issues
+1. [GitHub Issues](https://github.com/IncrediCoders/Python1/wiki/The-Feedback-Loop#github-issues)
 
 2. GitHub Discussions
 
