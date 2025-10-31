@@ -33,6 +33,10 @@ In programming, we do the same thing. We use one method name, like _`draw()`_. T
 
 * **Inheritance uses features from one class in another.** It helps make programs easier to build and maintain by allowing one class to reuse features from another, instead of rewriting the same code. For example, think about Paul Python and his father—they are both very similar in appearance and structure, and that’s because Paul inherits some of his physical body features from his father, like the color of his body. That’s inheritance—one object receiving built-in traits from another. In programming, we create a parent class with common features, and other classes inherit those features automatically, keeping the code clean, reusable, and easy to work with. 
 
+### Is Python truly object oriented?
+
+[All about the debate as to whether or not Python is object oriented.]
+
 ### Python Example
 
 You can think of an object as something in your program that has a name and can do things. Let’s create an object that represents a pet and let it say hello.
