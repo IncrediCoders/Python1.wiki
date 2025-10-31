@@ -68,7 +68,7 @@ Follow these steps to download the programs and try them out:
 
 ## For Mac
 
-For Mac and other operating systems (such as Linux), we recommend that you directly execute your games using a Terminal on Mac or Command Prompt on Windows. See [Direct Execution]()  below.
+For Mac and other operating systems (such as Linux), we recommend that you directly execute your games using a Terminal on Mac. You can also do this by using a Command Prompt on Windows. See [Direct Execution]()  below.
 
 (You can also run all the files through Visual Studio Code and other IDEs on Mac computers.)
 
