@@ -20,8 +20,8 @@ On page 87 in the book, we test your knowledge with the Big Book Quiz! Here are 
 10.	A function is a block of code that you can call from another section of your code. You can pass _arguments_ into your functions. For example, _`key_held_down(pygame.K_LEFT)`_ is a function that is used to register whether the _Left_ key on the keyboard is held down by the player.
 11.	The statement _`MY.player_health -= 1`_ subtracts one from the variable _`MY.player_health`_ and saves the new value back into the variable. This is like saying My.player_health is equal to My.player_health minus one. For example, if a player's character has 5 health points and is then hit by a projectile, then this code is run to remove one health point. The player's character now has 4 health points.
 12.	Collision is the process where your game checks whether an object has collided with another object. For example, in one of the Python programs, we check if Paul Python has collided with the walls.
-13.	A hitbox is the invisible box-like area in front of a character that shows the range they can attack. For example, in the Level 6 Python program, Boss Battle, the hitbox represents the range in front of Paul Python, where he can hit the Creeper with a melee attack.
-14.	The _`.append()`_ function adds something to the end of a list, for example in one of the Python programs, DECK.append(annie_conda) appended her information to the end of the character list.
+13.	A hitbox is the invisible box-like area in front of a character that shows the range they can attack. For example, in the Level 6 Python game, Boss Battle, the hitbox represents the range in front of Paul Python, where he can hit the Creeper with a melee attack.
+14.	The _`.append()`_ function adds something to the end of a list. For example, in the Level 7 Python game, IncrediCards, _`DECK.append(annie_conda)`_ appended her information to the end of the character list.
 15.	The _`start()`_ method initiates or executes a certain line of code that is in the parentheses. In Level 7, we use the _`start()`_ method to draw all the elements on the screen.
 
 ## Next Steps
