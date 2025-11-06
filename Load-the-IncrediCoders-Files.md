@@ -15,7 +15,7 @@ We also provide two alternatives to load your files into Visual Studio Code:
 * [Download GitHub Files Directly Through VSC](https://github.com/IncrediCoders/Python1/wiki/Load-the-IncrediCoders-Files#download-github-files-directly-through-vsc)
 * [Clone a GitHub Repository Via Git Bash](https://github.com/IncrediCoders/Python1/wiki/Load-the-IncrediCoders-Files#clone-a-github-repository-via-git-bash)
 
-**NOTE:** If you're logged into a GitHub account or are cloning a GitHub repo, then you might see errors due to not being able to send Pull Requests back to the IncrediCoders GitHub repo. We don't have a working tree and only have one main branch to our repo, because we control the access to the code. You can't check out a working tree for our repo. 
+**NOTE:** If you're logged into a GitHub account or are cloning the IncrediCoders GitHub repo, then you might see errors due to not being able to send Pull Requests back to the IncrediCoders GitHub repo. We don't have a working tree and only have one main branch to our repo, because we control the access to the code. You can't check out a working tree for our repo. 
 
 ## **1. Download the IncrediCoders Files**
 
