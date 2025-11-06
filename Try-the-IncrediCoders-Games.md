@@ -119,7 +119,7 @@ There are no instructions for Challenge 1! The turtle takes an alternate route w
 
 There are no instructions for Challenge 2! In this challenge, the turtle repeats its path in a loop in your code!
 
-### Known Issues
+### Known Issue
 
 Challenge 2:
 * The program throws an exception/error message if you exit the program window before the loop finishes running. This is due to a bug with the Turtle module.
@@ -162,7 +162,7 @@ In Challenge 2, instead of numbers, you'll use the Left and Right arrow keys to 
 
 ### Known Issue
 
-On all versions of the program (the main version, Challenge 1, and Challenge 2), it could be possible (with some screen display settings) for the top bar to be off the top of the screen, so that you can't see the Minimize and Exit buttons. This is because of the large size of the program window and background image. If you see this issue, you should be able to drag the window down enough to see and use those buttons.
+Top bar is off the screen: On all versions of the program (the main version, Challenge 1, and Challenge 2), it could be possible (with some screen display settings) for the top bar to be off the top of the screen, so that you can't see the Minimize and Exit buttons. This is because of the large size of the program window and background image. If you see this issue, you should be able to drag the window down enough to see and use those buttons.
 
 ## Level 3: Classroom Quiz
 
