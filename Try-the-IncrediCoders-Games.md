@@ -374,6 +374,12 @@ In this first challenge, you are going to add two more cards to each player's de
 
 In this second challenge, you are going to add a second attack option, the Coded Attack (which has special abilities, like to get an extra turn).
 
+### Known Issues
+
+* When entering your name, if you press the Numpad Enter button on a keyboard, it enters a rectangular box instead of progressing to the next screen. You'll need to press the Enter button on the main keyboard to progress the screen.
+* When entering your name, the game won't accept all non-English letters and characters. We use the default Pygame font. Some scripts (like Cyrillic or Asian languages) might show as blank squares.
+* When entering your name, you can enter a very long name that goes outside the window. When playing the game, it will only show the first 15 characters of your name, including spaces.
+
 # Next Steps
 
 Now it's time to head back to the level you're on, to continue your programming journey:
