@@ -24,7 +24,7 @@ On Line 2, _`from init import *`_, initializes the program with the **init.py** 
 
 This Line 2 statement allows you to use all the code in that file, for the rest of your program.
 
-**NEW CODE**: On Line 4, you'll find the code definition, _`def update_asteroids(delta_time):`_ You're going to write this block of code (Lines 6-13) to define the _`update_asteroids()`_ function. You'll use the _`delta_time`_ argument to update the position of the asteroids in your game window. See the next section, "Write Your Own Code", for guidance.
+**NEW CODE**: On Line 4, you'll find the code definition, _`def update_asteroids(delta_time):`_ Line 5 explains with the comment, _`#TODO: Write code to update the position of the asteroids in the game window`_. You're going to write this block of code (Lines 6-13) to define the _`update_asteroids()`_ function. You'll use the _`delta_time`_ argument to update the position of the asteroids in your game window. See the next section, "Write Your Own Code", for guidance.
 
 On Line 15, you'll see the comment, _`#The Update method checks for all the key presses and button clicks`_. That's what most of the rest of the game code does! Lines 16-67 check for all your key presses and button clicks. It then takes action, based on the mouse and keyboard input.
 
@@ -108,7 +108,7 @@ On Line 60, you'll see the comment, _`#Checks if bullets have been fired and upd
 
 On Line 61, _`update_bullets(delta_time)`_ checks if the bullets have been fired and updates the behavior of those bullets.
 
-**NEW CODE**: On Line 63, you'll see the code comment, _`#TODO: Call the method that updates the position of the asteroids in the game window`_. Since this is related to the new asteroids feature that we added into the game, you're going to write a new line of code on Line 64. See the next section, "Write Your Own Code", for guidance.
+**NEW CODE**: On Line 63, you'll see the code comment, _`#TODO: Call the method that updates the position of the asteroids in the game window`_. Since this is related to the new asteroids feature that we added into the game for Challenge 2, you're going to write a new line of code on Line 64. See the next section, "Write Your Own Code", for guidance.
 
 On Line 66, _`# Checks win condition`_ describes Line 67. It's going to show you which of the players won the game.
 
@@ -128,7 +128,11 @@ On Line 75, _`Manager.run(SCREEN, WINDOW, BLACK, "CHALLENGE2")`_ resets the game
 
 # Write Your Own Code
 
-To write the new instructions here.
+First, you're going to write the new code for Lines 6-13. See the code comment on Line 5, _`#TODO: Write code to update the position of the asteroids in the game window`_. You're adding the asteroids to the game for Challenge 2! The players are stopped by these asteroids, and they can hide behind the asteroids, to block the projectile attacks from the other player. They can't destroy or take damage from the asteroids. 
+
+On Line 6, you're going to start with a _`for`_ statement. Type in the code, _`for asteroid in MY.asteroids:`_ This _`for`_ statement runs the _`for`_ block loop for each asteroid. The _`for`_ block (Lines 6-13) makes sure the asteroids are on the screen (wrapping to the other side), and it checks to see if the players run into the asteroids.
+
+TO WRITE INSTRUCTIONS FOR LINES 7-13 AND THEN ALSO LINE 64.
 
 You did it! You have successfully made the Space Wars game for two players!"
 
