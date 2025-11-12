@@ -18,7 +18,7 @@ Here's what they had to say!
 
 ## Authors
 
-[A](https://github.com/IncrediCoders/Python1/wiki/Prestigious-Praise-Page#a)  |  [C](https://github.com/IncrediCoders/Python1/wiki/Prestigious-Praise-Page#c)  |  [G](https://github.com/IncrediCoders/Python1/wiki/Prestigious-Praise-Page#g) | [J](https://github.com/IncrediCoders/Python1/wiki/Prestigious-Praise-Page#j) | [M](https://github.com/IncrediCoders/Python1/wiki/Prestigious-Praise-Page#m) | [N](https://github.com/IncrediCoders/Python1/wiki/Prestigious-Praise-Page#n) | [P](https://github.com/IncrediCoders/Python1/wiki/Prestigious-Praise-Page#p) | [R](https://github.com/IncrediCoders/Python1/wiki/Prestigious-Praise-Page#r) | [S](https://github.com/IncrediCoders/Python1/wiki/Prestigious-Praise-Page#s) | [W](https://github.com/IncrediCoders/Python1/wiki/Prestigious-Praise-Page#w)
+[A](https://github.com/IncrediCoders/Python1/wiki/Prestigious-Praise-Page#a) | [C](https://github.com/IncrediCoders/Python1/wiki/Prestigious-Praise-Page#c) | [G](https://github.com/IncrediCoders/Python1/wiki/Prestigious-Praise-Page#g) | [J](https://github.com/IncrediCoders/Python1/wiki/Prestigious-Praise-Page#j) | [M](https://github.com/IncrediCoders/Python1/wiki/Prestigious-Praise-Page#m) | [N](https://github.com/IncrediCoders/Python1/wiki/Prestigious-Praise-Page#n) | [P](https://github.com/IncrediCoders/Python1/wiki/Prestigious-Praise-Page#p) | [R](https://github.com/IncrediCoders/Python1/wiki/Prestigious-Praise-Page#r) | [S](https://github.com/IncrediCoders/Python1/wiki/Prestigious-Praise-Page#s) | [W](https://github.com/IncrediCoders/Python1/wiki/Prestigious-Praise-Page#w)
 
 ### A
 
@@ -111,6 +111,8 @@ _[The Definitive Guide to DAX: Business Intelligence with Power BI, SQL Server, 
 <br>
 
 ## Professionals
+
+[C]() | [E]()
 
 "**_IncrediCoders: Python Adventures_** is not just an introduction to Python programming; it’s an invitation to explore, imagine, and create worlds and journeys of your own. This book has been brought to life through the talents of some amazing people, most of them fellow DigiPen graduates. 
 
