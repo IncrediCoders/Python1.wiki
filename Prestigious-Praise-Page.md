@@ -112,7 +112,7 @@ _[The Definitive Guide to DAX: Business Intelligence with Power BI, SQL Server, 
 
 ## Professionals
 
-[C](https://github.com/IncrediCoders/Python1/wiki/Prestigious-Praise-Page#c-1) | [E](https://github.com/IncrediCoders/Python1/wiki/Prestigious-Praise-Page#e) | [J](https://github.com/IncrediCoders/Python1/wiki/Prestigious-Praise-Page#j-1) | [O]() | [P]() | [R]() | [S]()
+[C](https://github.com/IncrediCoders/Python1/wiki/Prestigious-Praise-Page#c-1) | [E](https://github.com/IncrediCoders/Python1/wiki/Prestigious-Praise-Page#e) | [J](https://github.com/IncrediCoders/Python1/wiki/Prestigious-Praise-Page#j-1) | [O](https://github.com/IncrediCoders/Python1/wiki/Prestigious-Praise-Page#o) | [P](https://github.com/IncrediCoders/Python1/wiki/Prestigious-Praise-Page#p-1) | [R](https://github.com/IncrediCoders/Python1/wiki/Prestigious-Praise-Page#r-1) | [S](https://github.com/IncrediCoders/Python1/wiki/Prestigious-Praise-Page#s-1)
 
 ### C
 
@@ -164,7 +164,7 @@ The creative teaching method through comics, illustration, and example, prove th
 
 ## Reviewers
 
-[P]() | [V]()
+[P](https://github.com/IncrediCoders/Python1/wiki/Prestigious-Praise-Page#p-2) | [V](https://github.com/IncrediCoders/Python1/wiki/Prestigious-Praise-Page#v)
 
 ### P
 
