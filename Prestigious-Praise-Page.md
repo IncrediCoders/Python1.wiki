@@ -18,7 +18,7 @@ Here's what they had to say!
 
 ## Authors
 
-[A]() | [C]() | [G]() | [J]() | [M]() | [N]() | [P]() | [R]() | [S]() | [W]()
+[A](https://github.com/IncrediCoders/Python1/wiki/Prestigious-Praise-Page#a)  |  [C](https://github.com/IncrediCoders/Python1/wiki/Prestigious-Praise-Page#c)  |  [G](https://github.com/IncrediCoders/Python1/wiki/Prestigious-Praise-Page#g) | [J](https://github.com/IncrediCoders/Python1/wiki/Prestigious-Praise-Page#j) | [M](https://github.com/IncrediCoders/Python1/wiki/Prestigious-Praise-Page#m) | [N](https://github.com/IncrediCoders/Python1/wiki/Prestigious-Praise-Page#n) | [P](https://github.com/IncrediCoders/Python1/wiki/Prestigious-Praise-Page#p) | [R](https://github.com/IncrediCoders/Python1/wiki/Prestigious-Praise-Page#r) | [S](https://github.com/IncrediCoders/Python1/wiki/Prestigious-Praise-Page#s) | [W](https://github.com/IncrediCoders/Python1/wiki/Prestigious-Praise-Page#w)
 
 ### A
 
@@ -44,8 +44,6 @@ Here's what they had to say!
 
 “I love how **_IncrediCoders_** blends comic illustrations, storytelling, and humor to help young learners get started with coding. Who better to learn Python with than an actual talking Python?! The characterization was really well done; they came to life and told the story. It’s the first coding book I’ve ever seen with a “post-credits” scene! This is exactly the type of book I’d have enjoyed taking home from the library. And I hope it inspires another generation of developers.”
 * **[Craig Steel](https://www.linkedin.com/in/craig88)**, Author of 16 books, including _[Coding Projects in Python](https://www.amazon.com/Coding-Projects-Python-DK/dp/1465461884)_ and _[Coding Games in Python](https://www.amazon.com/Coding-Games-Python-DK/dp/1465473610)_ (DK)
-
-<br>
 
 ### G
 
