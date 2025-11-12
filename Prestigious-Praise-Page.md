@@ -35,14 +35,12 @@ Here's what they had to say!
 “**_IncrediCoders_** is an imaginative and captivating graphic novel that beautifully blends creativity with coding concepts. A must-read for curious minds eager to explore technology through storytelling!”
 * **[Ashutosh Shashi](https://www.linkedin.com/in/ashutoshshashi)**, Author of _[Python Programming for Students and Beginners](https://www.amazon.com/Python-Programming-Students-Beginners-programmers-ebook/dp/B0DHR8MDZ8)_
 
-<br>
+### C
 
 "**_IncrediCoders_** is FANTASTIC! It is everything I would hope that kids could learn and have fun with these days. I had nothing of this sort while growing up, and I really wish that I had. The fact that kids can be immersed in this fun-natured learning environment is absolutely thrilling! I have taught many programming classes to kids, but none of the content was this rich and exciting. I would highly recommend this for kids and even adults that are trying to ease into programming."
 * **[Caitlin Schmocker](https://www.linkedin.com/in/caitlin-schmocker)**, Lead Full Stack Developer; Author of _[Harold the Misfit](https://www.amazon.com/Harold-Misfit-Caitlin-Finn-ebook/dp/B0792RN3X4)_
 
 <br>
-
-### C
 
 “I love how **_IncrediCoders_** blends comic illustrations, storytelling, and humor to help young learners get started with coding. Who better to learn Python with than an actual talking Python?! The characterization was really well done; they came to life and told the story. It’s the first coding book I’ve ever seen with a “post-credits” scene! This is exactly the type of book I’d have enjoyed taking home from the library. And I hope it inspires another generation of developers.”
 * **[Craig Steel](https://www.linkedin.com/in/craig88)**, Author of 16 books, including _[Coding Projects in Python](https://www.amazon.com/Coding-Projects-Python-DK/dp/1465461884)_ and _[Coding Games in Python](https://www.amazon.com/Coding-Games-Python-DK/dp/1465473610)_ (DK)
@@ -53,8 +51,6 @@ Here's what they had to say!
 
 "**_IncrediCoders_** is visually engaging and well-structured. I read it three times, and I believe it's one of the best presentations for a book about the Python programming language."  
 * **[Dr. Gaurav Aroraa](https://www.linkedin.com/in/drgauravaroraa)**, Lead Solutions Architect, _IBM_; TEDx Speaker; Author of 22 books, including _[Python Programming Demystified](https://www.amazon.com/Python-Programming-Demystified-Gaurav-Aroraa-ebook/dp/B0D7M1T8HF)_, _[Prompt Engineering for Beginners](https://www.amazon.com/Prompt-Engineering-Beginners-Comprehensive-Guide-ebook/dp/B0D87DSZVN)_, (Arcchie), _[Cloud Debugging and Profiling in Microsoft Azure](https://www.amazon.com/Cloud-Debugging-Profiling-Microsoft-Azure-ebook/dp/B086ZT2WQ8)_ (Apress), and _[Hands-On Design Patterns with C# and .NET Core](https://www.amazon.com/Hands-Design-Patterns-NET-Core-ebook/dp/B07CSKCRNM)_ (Packt)
-
-<br>
 
 ### J
 
@@ -70,8 +66,6 @@ Here's what they had to say!
 
 “Ed Price and the **_IncrediCoders_** team have done an amazing job integrating comics storytelling and video games to teach kids how to program! They've created not just a book but an entire learning system that captivates kids and invites them into a learning adventure!"
 * **[Dr. Johnny Lin](https://www.linkedin.com/in/jwblin)**, Associate Teaching Professor, Computing and Software Systems, _University of Washington Bothell_; Lead Author of _[An Introduction to Python Programming for Scientists and Engineers](https://www.amazon.com/Introduction-Python-Programming-Scientists-Engineers-ebook/dp/B09YLM55N9)_ (Cambridge University Press)
-
-<br>
 
 ### M
 
@@ -89,8 +83,6 @@ _[The Definitive Guide to DAX: Business Intelligence with Power BI, SQL Server, 
 “Join Paul Python and his friends as they guide you through Python programming! This fun and engaging book is perfect for kids who want to learn how to code. As an author of technical books for children, I highly recommend it. **_IncrediCoders_** covers everything from basic editing and fundamental programming concepts to object-oriented programming—all the way to creating simple video games! Plus, the comic-style illustrations are absolutely amazing.”
 * **[Dr. Michiro Negishi](https://www.linkedin.com/in/michiro-negishi-0287b730)**, Computational Neuroscientist and CEO, _Neuroverb_; Author of _[MY CELL PHONE CAN THINK: A Textbook on Artificial Intelligence](https://www.amazon.com/CELL-PHONE-CAN-THINK-Intelligence-ebook/dp/B0DSTC231X)_
 
-<br>
-
 ### N
 
 ”I love the illustrations in this book! The idea of the rewards page and the character designs is a great way to encourage students to learn, and the Turtle Award badge is adorable beyond words! This book makes me want to collect 3D printed figurines of the characters! So much great work has been put into the art and design of **_IncrediCoders_**!"
@@ -98,28 +90,20 @@ _[The Definitive Guide to DAX: Business Intelligence with Power BI, SQL Server, 
 
 (Note that we wanted to include a great illustrator just to review the art! It's a bonus that Nikki is an AI specialist!)
 
-<br>
-
 ### P
 
 ”_**IncrediCoders**_ is a creative and engaging way to introduce kids to Python–a great language for beginners and especially for those interested in AI! Clever wordplay makes learning fun, while bright cartoon illustrations keep readers hooked. Core programming concepts are broken into simple, bite-sized steps, and each small project offers a satisfying sense of accomplishment as lessons naturally build on one another."
 * **[Paul Schroeder](https://www.linkedin.com/in/realpaulschroeder/)**, Senior Software Engineer, _Microsoft_; Author of _[Visual Studio: Tricks and Techniques](https://www.amazon.com/Visual-Studio-2019-Tricks-Techniques-ebook/dp/B08LVL1C1P)_ (Packt)
-
-<br>
 
 ### R
 
 “Programming is fun, but it's often a challenge to engage young readers in a way that doesn't come across as goofy or out of touch. Nevertheless, Ed Price manages to pull off this difficult feat with ease. **_IncrediCoders_** is engaging and leads readers on a fun adventure. The illustration is beautiful and callouts are useful. I wish this had been around when I was a kid!”
 * **[Robert Oliver](https://www.linkedin.com/in/robertoliver)**, DevOps Manager; Author of _[Python QuickStart Guide](https://www.amazon.com/Python-QuickStart-Guide-Hands-Applications/dp/163610035X)_ and _[JavaScript QuickStart Guide](https://www.amazon.com/JavaScript-QuickStart-Guide-Functionality-Hands-ebook/dp/B0DMTP2HQP)_
 
-<br>
-
 ### S
 
 “Remember Saturday morning cartoons like Schoolhouse Rock that made learning genuinely fun? Well, this book captures that spirit perfectly! _**IncrediCoders**_ is a secret stealth learning tool. Thanks to the cartoon storytelling, kids won't just learn about coding - they will have fun with the characters, adventure and humor in every chapter. They will pick up essential coding concepts in a fun and natural way, forgetting that the fun they're having is actually providing them with valuable computer science skills.”
 * **[Scott Surovich](https://www.linkedin.com/in/scottsurovich)**, Principal Cloud Engineer; Co-Author of _[Kubernetes: An Enterprise Guide](https://www.amazon.com/Kubernetes-Enterprise-Effectively-containerize-applications-ebook/dp/B0CT8M958T)_ (Packt)
-
-<br>
 
 ### W
 
