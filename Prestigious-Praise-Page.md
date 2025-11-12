@@ -112,7 +112,7 @@ _[The Definitive Guide to DAX: Business Intelligence with Power BI, SQL Server, 
 
 ## Professionals
 
-[C]() | [E]()
+[C](https://github.com/IncrediCoders/Python1/wiki/Prestigious-Praise-Page#c-1) | [E](https://github.com/IncrediCoders/Python1/wiki/Prestigious-Praise-Page#e) | [J](https://github.com/IncrediCoders/Python1/wiki/Prestigious-Praise-Page#j-1) | [O]() | [P]() | [R]() | [S]()
 
 ### C
 
@@ -133,27 +133,27 @@ The creative teaching method through comics, illustration, and example, prove th
 "The material on GitHub is great! I especially like the way "unplugged" activities are included as something parents and teachers can use to spark the learning and "aha" moments!"
 * **[Eric Jarvi](https://www.linkedin.com/in/ericjarvi)**, Senior Security Software Security Engineer at Halo Studios, _Microsoft_
 
-<br>
+### J
 
 “**_IncrediCoders_** looks fantastic! I particularly love how children are guided to follow the code to help the characters while also being introduced to tools like GitHub. It’s a brilliant way to make learning engaging while familiarizing them with professional tools they’ll use in the future. This is truly a valuable resource for young learners!”
 * **[Josep Ferrer](https://www.linkedin.com/in/iamjosepferrer)**, Python educator; Founder of _[DataBites](https://www.databites.tech)_
 
-<br>
+### O
 
 “A comic-style coding adventure where kids laugh, learn, and turn math and logic into play, one bite-size challenge at a time. _**IncrediCoders**_ lets kids “boss around” a Python turtle and see instant results. This kids’ programming book stands out for its framework and parent-friendly tips.”
 * **[Dr. Ola Amayri](https://www.linkedin.com/in/ola-amayri)**, Associate Professor and Computer Science Department Chair, _[DigiPen Institute of Technology](https://www.digipen.edu/)_ 
 
-<br>
+### P
 
 "**_IncrediCoders_** is well-structured, engaging, and educational. It provides a good balance of theory and hands-on coding, making it accessible for different levels of learners. The examples used are relevant. The book is a strong resource with a well-organized structure and engaging examples. The narrative of the story keeps things very engaging, and the challenges at the end of the chapters help readers think beyond and push their boundaries in learning."
 * **[Prabhu Rajendran](https://www.linkedin.com/in/prab1)**, Data Scientist and Pricing Analysis/Strategy Manager
 
-<br>
+### R
 
 “Having worked in STEM education for more than 30 years, I can see the thought and care that’s gone into _**IncrediCoders**_. The clear, engaging lessons and playful comic book–style illustrations (shout out to the DigiPen BFA grads involved!) make learning to code feel fun and approachable. If you’re a parent hoping to spark your child’s interest in coding, this is the kind of book that can inspire curiosity and build skills that last a lifetime.”
 * **[Raymond Yan](https://www.linkedin.com/in/raymond-yan888)**, Senior Executive Vice President, _[DigiPen Institute of Technology](https://www.digipen.edu/)_
 
-<br>
+### S
 
 “Remember dry textbooks?  Well, forget about them! _**IncrediCoders**_ is an explosion of imagination and creativity. The cartoons and adorable characters are magical, turning complex coding concepts into something fun, and easy to learn.  It's the perfect formula for helping not only kids, but adults, to learn how to code."
 * **[Scott Surovich](https://www.linkedin.com/in/scottsurovich)**, Principal Cloud Engineer
@@ -164,6 +164,10 @@ The creative teaching method through comics, illustration, and example, prove th
 
 ## Reviewers
 
+[P]() | [V]()
+
+### P
+
 ![Readers Favorite 5-Star Review](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Wiki%20Assets/Big_Book_Buddies/Readers_Favorite_5_Star_Review.png?raw=true)
 
 “_**IncrediCoders: Python Adventures**_ is an engrossing graphic novel for kids with an educational twist. Ed Price covers the fundamentals of Python programming, Visual Studio Code setup, and more, with an absorbing story that follows the adventures of young Paul Python and his Power Posse. Entertaining and educational in equal measure, this book will instill an interest in computer programming among kids, teaching them the basics of Python programming and how to use tools such as Visual Studio Code and GitHub. 
@@ -171,7 +175,7 @@ The creative teaching method through comics, illustration, and example, prove th
 Author Ed Price crafts an engaging narrative, following the adventures of characters that children are bound to love. The illustrators have done a fantastic job with their playful depictions of the characters. All in all, I enjoyed the book and highly recommend parents introduce it to their kids.” Rating: 5/5 Stars
 * **Pikasho Deka**, _[Readers' Favorite](https://readersfavorite.com)_
 
-<br>
+### V
 
 <img src="https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Wiki%20Assets/Big_Book_Buddies/Entrada_Publishing_5_Rating.png" alt="Entrada Publishing 5 Rating" width="150"/>
 
