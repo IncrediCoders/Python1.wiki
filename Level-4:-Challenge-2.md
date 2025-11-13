@@ -148,7 +148,9 @@ On Line 13, _**write the code that stops the Player 2 ship from moving**_. This 
 
 Next, you're going to go down to Line 64. On Line 64, make sure you're aligned at the same indentation level as the comment on Line 63. Then, _**type in**_ the _`update_asteroids()`_ function. In the parentheses, _**type in**_ the _`delta_time`_ variable as the argument. Just like Line 58 updates the player ships on the screen (with each movement) and Line 61 updates the projectiles on the screen, Line 64 updates the asteroids on the screen, also after each movement and collision.
 
-You did it! You have successfully added asteroids to the Space Wars game! Try it out, and note how the game is different. Now you get stopped by the asteroids. You can use asteroids as shields (to block the other player's projectiles, or you can even use an asteroid to slow down if you're going fast!
+You did it! You have successfully added asteroids to the Space Wars game! Try it out, and note how the game is different. Now you get stopped by the asteroids. You can use asteroids as shields (to block the other player's projectiles, or you can even use an asteroid to slow down if you're going fast! 
+
+Also, the game has the sounds you added in Challenge 1, so you might be surprised by the sounds if your volume is turned up. 
 
 # The Final Code
 
