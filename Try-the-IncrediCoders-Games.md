@@ -72,7 +72,7 @@ For Mac and other operating systems (such as Linux), we recommend that you direc
 
 (You can also run all the files through Visual Studio Code and other IDEs on Mac computers.)
 
-Level 2 is available online: [Level 2: Classroom Discussion](https://incredicoders.itch.io/incredicoders)
+Level 2 is available online: [Level 2: Class Introductions](https://incredicoders.itch.io/incredicoders)
 
 ## Direct Execution
 
