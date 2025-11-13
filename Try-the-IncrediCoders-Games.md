@@ -37,7 +37,7 @@ The process of creating and opening Python EXE files includes a lot of unexpecte
     * [[Level 1, Challenge 1|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIE8AQAAAAABijDFsBOJmPKlX21S1Rb7Jg?e=y73U2K]]
     * [[Level 1, Challenge 2|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIE6AQAAAAABGRwQBKOYsR8QnM8JCYTgwA?e=WNSbMC]]
  
-* [[Level 2: Class Introductions - download link|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFAAQAAAAABVOe1_6jG6NygCkHUcbNpXA?e=a6Ub3a]]
+* [[Level 2: Class Introductions - download link|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFAAQAAAAABVOe1_6jG6NygCkHUcbNpXA?e=a6Ub3a]] | [Online version](https://incredicoders.itch.io/incredicoders)
     * [[Level 2, Challenge 1|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIE_AQAAAAABkxDhOe6BsrBg3IWe80BZdg?e=CzE9Xp]]
     * [[Level 2, Challenge 2|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIE-AQAAAAAB0sS5WK_bS6GlAfJqhU5OlQ?e=eSsQAH]]
 * [[Level 3: Classroom Quiz - download link|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFEAQAAAAABBrKzjabCHajGjBkDBwLbeA?e=f0Nrlg]]
