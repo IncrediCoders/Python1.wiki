@@ -138,11 +138,17 @@ On Line 8, make sure the code is indented at the same level as Line 7 (so that i
 
 On Line 9, at the same indentation level, _**type in**_ the _`screen_wrap()`_ function. _**Type in the arguments**_ _`asteroid`_ and _`My.window`_ in the parentheses. _**Add a comma after the asteroid variable**_, to separate the two arguments. In this argument, the _`screen_wrap()`_ function moves the asteroid to the other side of the screen when it goes off screen.
 
-On Line 10, 
+On Line 10, _**write an _`if`_ statement**_ that just checks if the _`My.player1.collides_with()`_ function is true. After you write the if keyword, _**add a space**_, and then _**type in the function**_. Inside the parentheses, _**type in**_ the _`asteroid`_ variable as the argument. After the end parenthesis, _**type in**_ the _`:`_ colon symbol. This if statement checks to see if Player 1 flies into the asteroid. If so, then the function returns True to the program, and the program runs Line 11.
 
-TO WRITE INSTRUCTIONS FOR LINES 10-13 AND THEN ALSO LINE 64.
+On Line 11, _**type in**_ the _`My.player1.velocity`_ variable. Then, _**add a space**_, _**type in**_ the _`=`_ symbol, and _**add another space**_. Next, _**type in**_ the _`pygame.math.Vector2()`_ function. _**Add the arguments**_ _`0, 0`_ in the parentheses. As I mentioned, this line only runs if Line 10 is true, which means that Player 1 ran into the asteroid. This line of code stops the Player 1 ship from moving. The _`pygame.math.Vector2(0, 0)`_ code on the right of the _`=`_ symbol, is going to change the Player 1's ship movement to 0 in both the X and Y axes. This value is then set into the _`MY.player1.velocity`_ variable to the left of the _`=`_ symbol, so that the ship stops moving. 
 
-You did it! You have successfully made the Space Wars game for two players!"
+On Line 12, _**write the code that checks if Player 2 collided with the asteroid**_. This is the same code as Line 10 (which checks if the Player 1 ship ran into the asteroid), but you'll replace the _`1`_ with a _`2`_ instead. So, the function is _`MY.player2.collides_with()`_ instead. Both functions use the same _`asteroid`_ variable as the argument (inside the parentheses). Just like Line 10, if this function is true, then the lines in the _`if`_ block run. In this case, if Line 12 is true, then Line 13 runs.
+
+On Line 13, _**write the code that stops the Player 2 ship from moving**_. This is the same code as Line 11 (which stops the Player 1 ship from moving), but you'll replace the _`1`_ with a _`2`_ instead. So, the variable on the left is _`MY.player2.velocity`_ instead. This line only runs if Line 12 is true, which means that Player 2 ran into the asteroid. This line of code stops the Player 2 ship from moving. The _`pygame.math.Vector2(0, 0)`_ code on the right of the _`=`_ symbol, is going to change the Player 2's ship movement to 0 in both the X and Y axes. This value is then set into the _`MY.player2.velocity`_ variable to the left of the _`=`_ symbol, so that the ship stops moving. 
+
+Next, you're going to go down to Line 64. On Line 64, make sure you're aligned at the same indentation level as the comment on Line 63. Then, _**type in**_ the _`update_asteroids()`_ function. In the parentheses, _**type in**_ the _`delta_time`_ variable as the argument. Just like Line 58 updates the player ships on the screen (with each movement) and Line 61 updates the projectiles on the screen, Line 64 updates the asteroids on the screen, also after each movement and collision.
+
+You did it! You have successfully added asteroids to the Space Wars game! Try it out, and note how the game is different. Now you get stopped by the asteroids. You can use asteroids as shields (to block the other player's projectiles, or you can even use an asteroid to slow down if you're going fast!
 
 # The Final Code
 
