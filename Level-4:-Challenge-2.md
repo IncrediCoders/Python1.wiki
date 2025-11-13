@@ -130,9 +130,17 @@ On Line 75, _`Manager.run(SCREEN, WINDOW, BLACK, "CHALLENGE2")`_ resets the game
 
 First, you're going to write the new code for Lines 6-13. See the code comment on Line 5, _`#TODO: Write code to update the position of the asteroids in the game window`_. You're adding the asteroids to the game for Challenge 2! The players are stopped by these asteroids, and they can hide behind the asteroids, to block the projectile attacks from the other player. They can't destroy or take damage from the asteroids. 
 
-On Line 6, you're going to start with a _`for`_ statement. Type in the code, _`for asteroid in MY.asteroids:`_ This _`for`_ statement runs the _`for`_ block loop for each asteroid. The _`for`_ block (Lines 6-13) makes sure the asteroids are on the screen (wrapping to the other side), and it checks to see if the players run into the asteroids.
+On Line 6, you're going to start with a _`for`_ statement. _**Type in the code**_, _`for asteroid in MY.asteroids:`_ This _`for`_ statement runs the _`for`_ block loop for each asteroid. The _`for`_ block (Lines 6-13) makes sure the asteroids are on the screen (wrapping to the other side), and it checks to see if the players run into the asteroids.
 
-TO WRITE INSTRUCTIONS FOR LINES 7-13 AND THEN ALSO LINE 64.
+On Line 7, you'll see the comment, _`# Updates the state of each asteroid`_. This comment explains to the developer what the next lines of code do. Comments like these help developers understand the logic used in your code files.
+
+On Line 8, make sure the code is indented at the same level as Line 7 (so that it runs as part of the _`for`_ block that starts on Line 6).  _**Type in**_ the _`asteroid.update()`_ function. Inside the parentheses, _**type in**_ the _`delta_time`_ variable as the argument for the function. This function checks all the events that happen with each asteroid (such as movement and collisions) and makes sure the asteroid is displayed correctly.
+
+On Line 9, at the same indentation level, _**type in**_ the _`screen_wrap()`_ function. _**Type in the arguments**_ _`asteroid`_ and _`My.window`_ in the parentheses. _**Add a comma after the asteroid variable**_, to separate the two arguments. In this argument, the _`screen_wrap()`_ function moves the asteroid to the other side of the screen when it goes off screen.
+
+On Line 10, 
+
+TO WRITE INSTRUCTIONS FOR LINES 10-13 AND THEN ALSO LINE 64.
 
 You did it! You have successfully made the Space Wars game for two players!"
 
