@@ -164,11 +164,21 @@ I included a solution file for Level 4, Challenge 2. This file has all the code 
 
 We have yet another challenge for you! This is just to play with the code a little to get familiar with it and to see how you can make the game your own!
 
-We mentioned earlier that we load the sound file on Line 25 (for Player 1's attack) and Line 29 (for Player 2's attack). The sound files (LaserShoot1.wav and LaserShoot2.wav are actually two copies of the same file! 
+We mentioned earlier that we load the sound file on Line 25 (for Player 1's attack) and Line 29 (for Player 2's attack). The sound files (_`LaserShoot1.wav`_ and _`LaserShoot2.wav`_ are actually two copies of the same file! 
 
-Your challenge is to look online and see if you can find a sound file that you like better for each of the ships (the Monarch and the Nocturn). If the files are both WAV files, then in the **Level4/Challenges/Challenge2/Assets** folder (on your computer), rename your files to "LaserShoot1.wav" (for Player 1's attack sound) and "LaserShoot2.wav" (for Player 2's attack sound). Drop them in the **Assets** folder and save over the other files. Then, run the game and listen to your new sounds!
+Your challenge is to: 
+1. Look online and see if you can find a sound file that you like better for each of the ships (the Monarch and the Nocturn). _**Download the files**_.
+2. If the files are both WAV files, then in the **Level4/Challenges/Challenge2/Assets** folder (on your computer), _**rename your new sound files**_ to "LaserShoot1.wav" (for Player 1's attack sound) and "LaserShoot2.wav" (for Player 2's attack sound). 
+3. _**Add the new sound files**_ to the **Assets** folder and save over the other files. (You can find the original files on GitHub still, if you want them back.) 
+4. Then, _**run the game**_ and listen to your new sounds!
 
-Or, if they aren't WAV files (or if you don't want to save over them), then save the files in the **Assets** folder, using whatever file name you want. Then update the name of the Player 1 sound file on Line 25 (replace _`LaserShoot1.wav`_ with the name of your sound file) and update the name of the Player 2 sound file on Line 29 (replace _`LaserShoot2.wav`_ with the name of your sound file). Then run the code and listen to your new sounds!
+Or, if they aren't WAV files (or if you don't want to save over them), then: 
+1. _**Save the audio files**_ in the **Assets** folder, using whatever file name you want. 
+2. Then _**update the name of the files in your code**_. 
+   * Update the name of the Player 1 sound file on Line 25. Replace _`LaserShoot1.wav`_ with the name of your sound file. 
+   * Update the name of the Player 2 sound file on Line 29. Replace _`LaserShoot2.wav`_ with the name of your sound file.
+   * Make sure the code still includes the quotes and parentheses as part of the argument in the function.
+3. Then _**run the code**_ and listen to your new sounds!
 
 # Next Steps
 
