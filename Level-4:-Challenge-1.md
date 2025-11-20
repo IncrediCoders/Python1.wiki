@@ -43,7 +43,7 @@ On Line 12, you'll see the comment, _`# Fires the two ships' weapons`_. This hap
 
 On Line 13, _`elif key_down(event, pygame.K_SPACE):`_ checks to see if the space key has been pressed. If it has, then the program runs the indented code below this line, on Lines 14-17.
 
-# Copy the Code
+# Write Your Own Code
 
 On Line 14, you should see the comment, _`#TODO: Write code here to add sound when firing the Player 1 weapon`_. On Lines 15-16, you'll write the code to add the laser sound for Player 1.
 
