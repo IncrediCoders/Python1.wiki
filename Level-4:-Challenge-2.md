@@ -169,8 +169,8 @@ We mentioned earlier that we load the sound file on Line 25 (for Player 1's atta
 
 Your challenge is to: 
 1. Look online and see if you can find a sound file that you like better for each of the ships (the Monarch and the Nocturn). _**Download the files**_.
-2. If the files are both WAV files, then in the **Level4/Challenges/Challenge2/Assets** folder (on your computer), _**rename your new sound files**_ to "LaserShoot1.wav" (for Player 1's attack sound) and "LaserShoot2.wav" (for Player 2's attack sound). 
-3. _**Add the new sound files**_ to the **Assets** folder and save over the other files. (You can find the original files on GitHub still, if you want them back.) 
+2. If the files are both WAV files, then _**rename your new sound files**_ to "LaserShoot1.wav" (for Player 1's attack sound) and "LaserShoot2.wav" (for Player 2's attack sound). 
+3. _**Add the new sound files**_ to the **Level4/Challenges/Challenge2/Assets** folder (on your computer) and save over the other files. (You can find the original files on GitHub still, if you want them back.) 
 4. Then, _**run the game**_ and listen to your new sounds!
 
 Or, if they aren't WAV files (or if you don't want to save over them), then: 
