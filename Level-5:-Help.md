@@ -21,7 +21,7 @@ Here are the different sections on this page to help you out with your Class Int
 
 In this Creeper Chase game, you can run the game to see what the finished game looks like before you build it (or while you're building it). You can see the full instructions on how to download and run the game at [Try the IncrediCoders Games](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games). 
 
-In this game we will create a simulator to help Paul track down the Cryptic Creeper. Paul will need to chase the Creeper through the portals and across the planets of Lavash and Foodera. This simulator will show Paul how to navigate the terrain and how to use his jetpack to jump and float down to the ground (for the first three levels), and then how to fly in levels 4-6!
+In this game we will create a simulator to help Paul track down the Cryptic Creeper. Paul will need to chase the Creeper through the portals and across the planets of Lavash and Foodera. This simulator will show Paul how to navigate the terrain and how to use his jetpack to jump and float down to the ground (for the first three stages of the game), and then how to fly in stages 4-6!
 
 You can run the program to see what the finished program looks like, before you build it (or while you're building it). You can see the full instructions on how to download and run the program at [Try the IncrediCoders Games](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games).
 
@@ -59,7 +59,7 @@ Let's start with some definitions so that you understand all the words that I me
 
 8. **`elif key_down(event, " ")`**: Also on Line 9, this statement checks if the player presses the spacebar. The quotes, with the blank space in it, tell the Python programming language that the spacebar was pressed.
 
-8. **`(My.grounded or MY.level_num > 3)`**: At the end of Line 9, this statement checks if Paul is on the ground or if he's on level 4 or higher. If he's on the ground, then he can jump, by using his jetpack. If he's in the air, but he's on level 4 or higher, then he can use his jetpack to fly even higher.
+8. **`(My.grounded or MY.level_num > 3)`**: At the end of Line 9, this statement checks if Paul is on the ground or if he's on stage 4 or higher. If he's on the ground, then he can jump, by using his jetpack. If he's in the air, but he's on stage 4 or higher, then he can use his jetpack to fly even higher.
 
 8. **`My.player.velocity.y`**: On Line 10, this variable controls the speed that Paul is going up. (The _y_ axis is up and down.) The top of the window is 0 in the y-axis. Below the y-axis, the numbers are positive. So, we subtract from Paul's y-axis velocity to send him up. That's why the number is negative (-700)... it sends Paul up into the air!
 
@@ -98,29 +98,46 @@ First, you need to uncomment the code on Lines 15-16:
 #MY.player.sprite = MY.paul_run_left
 ```
 
-These lines of code track the speed of Paul moving, as he accelerates to his top speed. **`MY.paul_run_left`** makes sure we're showing the correct sprite animation of Paul running (to the left, in this case). 
+To uncomment the code, delete the **`#`** symbol at the front (left) of Lines 15-16.
 
-The variable, **`sprite`**, saves the animation so that we can use it later. A _sprite_ is a computer term to describe an image or animation in your game or program.
+These lines of code track the speed of Paul moving, as he accelerates to his top speed. 
+* On Line 15, the x part of the MY.player.velocity.x just tracks that this is for the X axis (horizontal movement to the left and right). The Y axis movement (up and down) is managed for the jetpack stages on Lines 9-12. 
+* On Line 16, **`MY.paul_run_left`** makes sure we're showing the correct sprite animation of Paul running (to the left, in this case). 
+
+The variable, **`My.player.sprite`**, saves the animation so that we can use it later. A _sprite_ is a computer term to describe an image or animation in your game or program.
 
 Next, we'll go over the code that you copied from the book. 
 
-First, you copied Line 18, to check if the player holds down the Right Arrow key on the keyboard. This is similar to Line 13. You'll want to use the **`K_RIGHT`** parameter instead of **`K_LEFT`**. 
+First, you copied Line 18, to check if the player holds down the Right Arrow key on the keyboard. This is similar to Line 13, but it's an **`elif`** statement, and you'll need to use the **`K_RIGHT`** parameter instead of **`K_LEFT`**. Here's how the code should look:
 
-Like I mentioned in the book, make sure Line 18 is lined up with the line above it!
+```python
+elif key_held_down(pygame.K_RIGHT):
+```
 
-Then on Line 20, you copied more code. You set **`MY.player.velocity.x`** to the **`min()`** function. As I mentioned, this line of code is similar to Line 15. This time, we add the acceleration argument (PLAYER_ACCEL) instead of subtracting it, like we did on Line 15. The reason is because Paul is moving to the right instead of to the left.
+Like I mentioned in the book, make sure Line 18 is lined up with the code comment on Line 17!
+
+Next, you'll see the code comment on Line 19: **`#TODO: Copy the code here to set Paul's velocity`**.
+
+Then on Line 20, you copied more code. You set the **`MY.player.velocity.x`** variable to the lower velocity that you got from the **`min()`** function. As I mentioned, this line of code is similar to Line 15. This time, we add the acceleration argument (**`PLAYER_ACCEL`**) instead of subtracting it, like we did on Line 15. Similarly, this time the **`PLAYER_MAX_SPEED`** isn't negative. The reason is because Paul is moving to the right instead of to the left. Make sure your code is at the same indentation level as Lines 19 and 21. 
 
 Next, you'll see the code comment on Line 21, **`#TODO: Write the code here to set Paul's righthand movement animation`**. 
 
-Under that line, on Line 22, you copy the code I sent you. You can see the book, to review the texts I sent. The code's similar to Line 16. You just change the Paul running variable from **`paul_run_left`** to **`paul_run_right`** instead (because we're animating Paul running to our right).
+Under that line, on Line 22, you copy the code I sent you. You can see the book, to review the texts I sent you. The code's similar to Line 16. You just change the Paul running variable from **`paul_run_left`** to **`paul_run_right`** instead (because we're animating Paul running to our right).
 
-Starting on Line 23 and going through Line 31, these are the deceleration statements to stop Paul after the player stops pressing the arrow keys. On Line 25, you'll find the comment, **`#TODO: Copy the code here to track and control velocity when grounded`**. By _velocity_, we mean the speed Paul is moving, where he slows down and speeds up a little, to make it feel more realistic.
+Starting on Line 23 and going through Line 31, these are the deceleration statements to stop Paul after the player stops pressing the arrow keys. 
 
-In the text messages, and the book, I sent you the code for Lines 26-31. Line 26 starts an **`if`** statement, to check if Paul's directional movement (**`MY.player.velocity.x`**) is greater than zero (whether he's facing to the right or to the left). If Paul is facing to the right, then Line 27 slows Paul down, and Line 28 plays Paul's standing/idling animation, where he's facing to the right.
+On Line 25, you'll find the comment, **`#TODO: Copy the code here to track and control velocity when grounded`**. By _velocity_, we mean the speed Paul is moving, where he slows down and speeds up a little, to make it feel more realistic.
 
-Similarly, on Line 29, we check if Paul is facing to the left. If he is, then we slow him down (on Line 30). On Line 31, we play his standing/idling animation, where he's facing to the left.
+In the text messages, and the book, I sent you the code for Lines 26-31. 
+* Line 26 starts an **`if`** statement, to check if Paul's directional movement (**`MY.player.velocity.x`**) is greater than zero (whether he's facing to the right or to the left). If it's greater than zero, then that means Paul is facing to the right. Make sure Line 26 is indented at the same level as the code comment on Line 25.
+* If Paul is facing to the right, then Line 27 slows Paul down. Line 27 should be indented one level to the right of Line 26 (to be part of the **`if`** block). You're setting the velocity from the **`max()`** function (to the right of the **`=`** operator) to the **`My.player.velocity.x`** variable that's on the left side of the operator.
+* Then Line 28 plays Paul's standing/idling animation, where he's facing to the right. This line should be at the same indentation level as Line 27. You're assigning Paul's right idle animation to the player sprite variable.
 
-Next, the code comment on Line 32 is **`#TODO: Write the code here to track and control velocity when flying`**. This is the part of the game (levels 4-6), where Paul flies around with his jetpack!
+Similarly, on Line 29, we check if Paul is facing to the left. This time you start with an **`elif`** statement. 
+* If he is facing left, then we slow him down on Line 30, by using the **`min()`** function again (like we did back on Line 20). 
+* On Line 31, we play his standing/idling animation, where he's facing to the left. We set the **`MY.player.sprite`** variable to his left idle animation.
+
+Next, the code comment on Line 32 is **`#TODO: Write the code here to track and control velocity when flying`**. This is the part of the game (stages 4-6), where Paul flies around with his jetpack!
 
 On Line 33, type **`else:`** Back on Line 24, we had the statement, **`if MY.grounded:`** So this else statement runs if Paul isn't on the ground. Line 33 should be at the same indentation level as the comment on Line 32.
 
@@ -143,7 +160,7 @@ Then, you copy the code to start a new **`if`** statement that begins on Line 40
 
 Make sure you align the indentation of Line 40 with the comment on Line 39 above it. This **`if`** block goes through Line 44.
 
-In the Level 5 text messages, I shared what to type on Lines 41-44. Make sure you indent to the right, under the **`if`** statement on Line 40. 
+In the Level 5 text messages (which you can find in our book), I shared what to type on Lines 41-44. Make sure you indent to the right, under the **`if`** statement on Line 40. 
 
 Line 40 checks if Paul is in the air. Line 41 checks if Paul is moving to the right. Line 42 then displays the animation of Paul flying to the right. Line 43 checks if Paul is flying to the left. And Line 44 displays the animation of Paul flying to the left.
 
@@ -157,7 +174,7 @@ Then, Line 47 sets the gravity to determine how fast Paul moves. This line is al
 
 Next, Lines 50-58 will check if Paul collides with the hazard tiles. Basically, it's whether or not Paul touches the lava tiles (when on Planet Lav-ash) or the pepper tiles (on Planet Foodera).
 
-Find the code comment, `#TODO: Write the code here to check for hazard collisions`, on Line 49. You're going to write on the line below that...
+Find the code comment, **`#TODO: Write the code here to check for hazard collisions`**, on Line 49. You're going to write on the line below that...
 
 On Line 50, create a **`for`** loop to check if Paul is touching a hazard tile:
 
@@ -165,39 +182,39 @@ On Line 50, create a **`for`** loop to check if Paul is touching a hazard tile:
 for hazard in MY.hazards:
 ```
 
-On Line 51, we're going to embed an `if` statement, to run if Paul collides with a hazard tile (the lava tile on planet Lav-ash and the pepper tile on planet Foodera). Be sure to indent to the right of the `for` statement (on Line 50). 
+On Line 51, we're going to embed an **`if`** statement, to run if Paul collides with a hazard tile (the lava tile on planet Lav-ash and the pepper tile on planet Foodera). Be sure to indent to the right of the **`for`** statement (on Line 50). 
 
-After the `if` keyword, add a space, and then type `MY.player.collides_with(hazard):` This function detects that the player collides with an object. In this case, we put the `hazard` variable in the parentheses, so it's detecting whether Paul collided with a hazard tile. 
+After the **`if`** keyword, add a space, and then type **`MY.player.collides_with(hazard):`** This function detects that the player collides with an object. In this case, we put the `hazard` variable in the parentheses, so it's detecting whether Paul collided with a hazard tile. 
 
-We end the line with a colon (`:`) as part of the `if` statement. If the statement is true (if Paul collided with a hazard tile), then the rest of the `if` block runs, starting with Line 52.
+We end the line with a colon (**`:`**) as part of the **`if`** statement. If the statement is true (if Paul collided with a hazard tile), then the rest of the `if` block runs, starting with Line 52.
 
-On Line 52, you're going to subtract one health point from Paul's total health. Start by typing in the `MY.player_health` variable that represents Paul's health. Add a space, and then type in `-= 1` to subtract one health. 
+On Line 52, you're going to subtract one health point from Paul's total health. Start by typing in the **`MY.player_health`** variable that represents Paul's health. Add a space, and then type in **`-= 1`** to subtract one health. 
 
-The `-=` operator symbol subtracts one and then sets the new value to the `MY.player_health` variable. 
+The **`-=`** operator symbol subtracts one and then sets the new value to the `MY.player_health` variable. 
 
-On Line 53, you check if Paul's health has been reduced down to zero. In the regular game (that you're building now), Paul only has one health. So, this `if` statement runs when Paul touches one hazard tile. (Challenge 2 shows you how to add batteries and gain more than just one health point.)
+On Line 53, you check if Paul's health has been reduced down to zero. In the regular game (that you're building now), Paul only has one health. So, this **`if`** statement runs when Paul touches one hazard tile. (Challenge 2 shows you how to add batteries and gain more than just one health point.)
 
-Since it's an `if` statement, you start Line 53 with the `if` keyword. Next, add a space, and then type in the variable for Paul's health, `MY.player_health` (this is the same variable that you used on Line 52). Then type in the `==` equals operator, followed by a space, the number `0` and a colon.
+Since it's an **`if`** statement, you start Line 53 with the **`if`** keyword. Next, add a space, and then type in the variable for Paul's health, **`MY.player_health`** (this is the same variable that you used on Line 52). Then type in the **`==`** equals operator, followed by a space, the number `0` and a colon.
 
 As mentioned, this line determines if Paul is out of health.
 
-The final code on Line 53 will look like this: `if MY.player_health == 0:`
+The final code on Line 53 will look like this: `**if MY.player_health == 0:`**
 
-Line 54 runs if Paul is out of health. Be sure to indent to the right of the `if` statement on Line 53. Type in the function, `restart_level(MY.level_num)` (this code restarts the level over, and the player has to try again). The good news is that if the player dies, they don't have to start the whole game over again... just the level.
+Line 54 runs if Paul is out of health. Be sure to indent to the right of the **`if`** statement on Line 53. Type in the function, **`restart_level(MY.level_num)`** (this code restarts the current stage over, and the player has to try again). The good news is that if the player dies, they don't have to start the whole game over again... just the stage that they're on.
 
-On Line 55, make sure you're at the same indentation level as Line 53 (the `if` statement). Type in `else:` to tell Python what to run next, if the `if` condition (from Line 53) isn't met. Your program will then run the code on Lines 56-58. This block of code resets Paul after he gets hurt.
+On Line 55, make sure you're at the same indentation level as Line 53 (the **`if`** statement). Type in **`else:`** to tell Python what to run next, if the **`if`** condition (from Line 53) isn't met. Your program will then run the code on Lines 56-58. This block of code resets Paul after he gets hurt.
 
-On Line 56, make sure you're indented to the right of Line 55. (Line up the indentation level with Line 54.) Type the variable `MY.player.sprite` first. Then add a space, an equal sign (`=`), and another space. Next, type in the `MY.paul_pain_right` variable. 
+On Line 56, make sure you're indented to the right of Line 55. (Line up the indentation level with Line 54.) Type the variable `MY.player.sprite` first. Then add a space, an equal sign (`=`), and another space. Next, type in the **`MY.paul_pain_right`** variable. 
 
-The final line of code on Line 56 is `MY.player.sprite = MY.paul_pain_right` (to set the animation of Paul in pain while facing to your right).
+The final line of code on Line 56 is **`MY.player.sprite = MY.paul_pain_right`** (to set the animation of Paul in pain while facing to your right).
 
-On Line 57, you're going to reset Paul to the player's starting position on that game stage. At the same indentation level as Line 56, start by typing in the `MY.player.location` variable. Just like on Line 56, you'll add a space, an equal sign (`=`), and another space. Then type in the `MY.player_start_position` variable.
+On Line 57, you're going to reset Paul to the player's starting position on that game stage. At the same indentation level as Line 56, start by typing in the **`MY.player.location`** variable. Just like on Line 56, you'll add a space, an equal sign (**`=`**), and another space. Then type in the `MY.player_start_position` variable.
 
-The final line of code on Line 57 is `MY.player.location = MY.player_start_position` (to move Paul back to the starting point of the level).
+The final line of code on Line 57 is **`MY.player.location = MY.player_start_position`** (to move Paul back to the starting point of the current stage).
 
-Finally, on Line 58, stay at the same indentation level as Lines 56-57. Type in the `MY.player.set_velocity()` function. Next, type in the `0, 0` parameters into the function parentheses. Make sure you use a comma between the two numbers. The first `0` sets the horizontal velocity (sideways movement), and the second `0` sets the vertical velocity (moving up and down). This sets Paul back to a state where he's not moving.
+Finally, on Line 58, stay at the same indentation level as Lines 56-57. Type in the **`MY.player.set_velocity()`** function. Next, type in the **`0, 0`** parameters into the function parentheses. Make sure you use a comma between the two numbers. The first **`0`** sets the horizontal velocity (sideways movement), and the second **`0`** sets the vertical velocity (moving up and down). This sets Paul back to a state where he's not moving.
 
-The final line of code on Line 58 is `MY.player.set_velocity(0, 0)` (to make sure Paul is no longer moving, after he is repositioned to the beginning of the level).
+The final line of code on Line 58 is **`MY.player.set_velocity(0, 0)`** (to make sure Paul is no longer moving, after he is repositioned to the beginning of the stage).
 
 # 4. The Final Code
 
@@ -217,7 +234,7 @@ Next, you can take on the two extra challenges to chase the Creeper and learn mo
 
 2. **[Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-5:-Challenge-2):** In this challenge, you are going to add batteries to the game. Paul collects the batteries to regain his health.
 
-3. **[Bonus Challenge](https://github.com/CodaKids/Python1/wiki/Level-5:-Bonus-Challenge):** In this extra challenge, you'll see how to make your own levels for Paul to run and jump (and fly) through! Practice your game design skills!
+3. **[Bonus Challenge](https://github.com/CodaKids/Python1/wiki/Level-5:-Bonus-Challenge):** In this extra challenge, you'll see how to make your own stages for Paul to run and jump (and fly) through! Practice your game design skills!
 
 ## More Level 5 Resources
 
@@ -233,6 +250,6 @@ After you're completely done with Level 5 (did you do the challenges?), then it'
 
 * [Level 6: Boss Battle - All Online Resources](https://github.com/CodaKids/Python1/wiki/Level-6:-Boss-Battle:-All-Online-Resources)
 
-I hope you had fun learning about the Creeper Chase!
+I hope you had fun learning about the Creeper Chase game! We didn't catch the Creeper, of course, but he didn't lose us! Overall, I think this was a very helpful simulator for Paul to use on his mission! If you haven't noticed in the game, when each stage starts, you can see a quick animation of the Creeper jumping into the portal at the end of each stage!
 
 -- 
