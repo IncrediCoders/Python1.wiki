@@ -93,10 +93,10 @@ This section provides you more hints and details on how to write the code that I
 
 First, you need to uncomment the code on Lines 15-16:
 
-    ```python
-    #MY.player.velocity.x = max(MY.player.velocity.x - PLAYER_ACCEL, -PLAYER_MAX_SPEED)
-    #MY.player.sprite = MY.paul_run_left
-    ```
+```python
+#MY.player.velocity.x = max(MY.player.velocity.x - PLAYER_ACCEL, -PLAYER_MAX_SPEED)
+#MY.player.sprite = MY.paul_run_left
+```
 
 These lines of code track the speed of Paul moving, as he accelerates to his top speed. **`MY.paul_run_left`** makes sure we're showing the correct sprite animation of Paul running (to the left, in this case). 
 
