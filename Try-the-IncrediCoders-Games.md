@@ -119,7 +119,11 @@ There are no instructions for Challenge 1! The turtle takes an alternate route w
 
 ### Challenge 2
 
-There are no instructions for Challenge 2! In this challenge, the turtle repeats its path in a loop in your code!
+There are no instructions for Challenge 2! In this challenge, the turtle repeats its path in a loop in your code, going back and forth to the school, back to the Turtle House, and back to the school (in five full loops)!
+
+### Nerdy Notes
+
+Check out Syntax Turtle on the map! Just like in the book, he's taking off on his hover board to fly to school! You can see Intelli-Scents on the map as well! She's to the right of the school and down a little (southeast). She's standing just outside of her time machine, which she took to school! It's the same time machine that's on the cover of "The Time Machine" book by H.G. Gills. You can see that cover in the background of Intelli-Scents' page in the Level 2 program that you'll build (or already did build). You'll also find a full image of the book cover in the Level 2 Rewards, once you complete Level 2! The time machine is also designed and drawn on the whiteboard behind Intelli-Scents in the Level 2 program! And she mentions the book in her introduction. 
 
 ### Known Issue
 
@@ -128,7 +132,7 @@ Challenge 2:
 
 ## Level 2: Class Introductions
 
-Download the game:
+Download the program:
 * [[Level 2 for Windows|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFAAQAAAAABVOe1_6jG6NygCkHUcbNpXA?e=a6Ub3a]]
 
 In this program, you press keys on your keyboard to switch to different students at IncrediCoders Academy! Learn more about the students, including their names, where they live, and some of their favorite things. 
@@ -150,17 +154,21 @@ Press the following keys to switch to the different characters:
 
 ### Challenge 1
 
-Later, in [Level 2: Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-2:-Challenge-1), you'll add in two more characters to your game! The version you download here doesn't have those characters yet (it's called a challenge for a reason!). :)
+Later, in [Level 2: Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-2:-Challenge-1), you'll add in two more characters to the program! The version you download here doesn't have those characters yet (it's called a challenge for a reason!). :)
 
 Here are the characters (and their keyboard keys) that you'll add in for Challenge 1:
 * E - Ram & Rom
 * R - Amphib Ian
 
-You can download the [[Level 2, Challenge 1|https://onedrive.live.com/download?resid=81D6E8E81E7CDB2C%21319&authkey=!AI3gNU4q3odjteI]] program to try it out!
+You can download the [[Level 2, Challenge 1|https://onedrive.live.com/download?resid=81D6E8E81E7CDB2C%21319&authkey=!AI3gNU4q3odjteI]] program to try it out, with the new characters and pages!
 
 ### Challenge 2
 
 In Challenge 2, instead of numbers, you'll use the Left and Right arrow keys to switch between your characters. Download the [[Level 2, Challenge 2|https://onedrive.live.com/download?resid=81D6E8E81E7CDB2C%21318&authkey=!ABK6uEZQSrIW7Sk]] program to try it out.
+
+### Nerdy Notes
+
+**Annie Conda**'s background has a poster of Justin Timbersnake. You'll also find that poster in the book, rolled up in her locker (Page 36), and as she shows it to Grafika Turtle on Page 38. It's a signed copy that she got from an *In-Sink concert! You can find a bigger image of the poster in the Level 2 Rewards, when you complete Level 2! Annie also drew herself on the chalkboard! Annie says she's from Sanfran-Hissco. She has a picture of the Sanfran-Hissco Golden Snake Bridge in her locker on Page 36! She mentions she's partial to the musician, Hissy Elliott. You can find a Hissy CD (you can ask your parents what a CD is) in the left side of the top shelf of her locker on Page 36. And she says that her favorite Pigxar movie is Rattle-touille. She has a Rattle-touille mini-poster in her locker (Page 36 again) and an awesome Pigxar sticker on the inside of her locker! She says her favorite games are trivia games and word puzzles (and you can find a book for each of those in her locker as well). **Bayo Wolf** has a poster of Grendel in his background! Grendel is the name of his Mega Mech that he uses in that game! You'll also see a drawing of his Hrunting sword on the blackboard behind him. (A blackboard is what schools had before whiteboards. You use chalk to write on it.) You can find his Hrunting blade in the book, on Pages 13-14, 26-27, 37-39, 47, and 71. He also mentions it on Page 72. Check out his introduction for some of his favorite movies (like Dogfather, Jurassic Bark, and Citizen Canine) and actors (like Brad Pitbull, Howly Berry, and Sandra Bulldog). **SideWinder**'s background features a poster of his favorite band, Nine-Inch Snails. You can also find this poster on two pages in the book: a larger print of the poster is on Page 26, and a small version of the poster is in SW's locker on Page 36. That's a popular poster! Plus, the Nine-Inch Snails are also listed as some of Jitter Bug's favorite musicians (on her page in the Level 2 program, Class Introductions). 
 
 ### Known Issue
 
