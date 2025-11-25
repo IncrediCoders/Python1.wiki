@@ -129,10 +129,10 @@ In the text messages, I had you copy Lines 34-37. This is similar to Lines 26-31
 Here is the code that you'll need to type in,on Lines 34-37:
 
 ```python
-     if MY.player.velocity.x > 0:
-         MY.player.velocity.x = max(0, MY.player.velocity.x - PLAYER_AIR_DECEL)
-     elif MY.player.velocity.x < 0:
-        MY.player.velocity.x = min(0, MY.player.velocity.x + PLAYER_AIR_DECEL)
+if MY.player.velocity.x > 0:
+   MY.player.velocity.x = max(0, MY.player.velocity.x - PLAYER_AIR_DECEL)
+elif MY.player.velocity.x < 0:
+   MY.player.velocity.x = min(0, MY.player.velocity.x + PLAYER_AIR_DECEL)
 ```
  
 You'll notice that we use the variable **`PLAYER_AIR_DECEL`** on Lines 35 and 37, instead of **`PLAYER_DECEL`** (like we do on Lines 27 and 30). This is because Paul is falling through the air and not on the ground. You'll also notice that we have fewer lines of code for the air deceleration. This is because we aren't displaying Paul's idle animation, like we did on Lines 28 and 31.
@@ -149,7 +149,9 @@ Line 40 checks if Paul is in the air. Line 41 checks if Paul is moving to the ri
 
 Here is all of Line 44 (because I gave it to you in pieces in the text message):
 
-    `MY.player.sprite = MY.paul_jetpack_left`
+```python
+MY.player.sprite = MY.paul_jetpack_left
+```
 
 Then, Line 47 sets the gravity to determine how fast Paul moves. This line is already written in your **CreeperChase.py** template file.
 
@@ -159,7 +161,9 @@ Find the code comment, `#TODO: Write the code here to check for hazard collision
 
 On Line 50, create a **`for`** loop to check if Paul is touching a hazard tile:
 
-     `for hazard in MY.hazards:`
+```python
+for hazard in MY.hazards:
+```
 
 On Line 51, we're going to embed an `if` statement, to run if Paul collides with a hazard tile (the lava tile on planet Lav-ash and the pepper tile on planet Foodera). Be sure to indent to the right of the `for` statement (on Line 50). 
 
