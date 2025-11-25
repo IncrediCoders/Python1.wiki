@@ -33,7 +33,7 @@ Here are the instructions on how to play the Level 5 game: [Level 5 Instructions
  
 # 2. Glossary of Terms
 
-Let's start with some definitions so that you understand all the words that I've been telling you during class. These help define and explain the code and terms that I used in our text conversations (which can be found in the book):
+Let's start with some definitions so that you understand all the words that I mentioned to you while walking you through this project. These help define and explain the code and terms that I used in our text conversations (which can be found in the book):
 
 1. **State**: In this game, we're going to update the state of Paul's health, movement, and location. The state includes everything that the computer knows about the variables and the objects in your game, at a specific point in time.
 
@@ -89,13 +89,14 @@ Let's start with some definitions so that you understand all the words that I've
 
 # 3. Advice on Writing the Code
 
-This section provides you hints on how to write your own code!
+This section provides you more hints and details on how to write the code that I went over in the book!
 
 First, you need to uncomment the code on Lines 15-16:
 
-        `#MY.player.velocity.x = max(MY.player.velocity.x - PLAYER_ACCEL, -PLAYER_MAX_SPEED)`
-        `#MY.player.sprite = MY.paul_run_left`
-
+    ```python
+    #MY.player.velocity.x = max(MY.player.velocity.x - PLAYER_ACCEL, -PLAYER_MAX_SPEED)
+    #MY.player.sprite = MY.paul_run_left
+    ```
 These lines of code track the speed of Paul moving, as he accelerates to his top speed. **`MY.paul_run_left`** makes sure we're showing the correct sprite animation of Paul running (to the left, in this case). 
 
 The variable, **`sprite`**, saves the animation so that we can use it later. A _sprite_ is a computer term to describe an image or animation in your game or program.
