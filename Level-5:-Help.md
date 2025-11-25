@@ -97,6 +97,7 @@ First, you need to uncomment the code on Lines 15-16:
     #MY.player.velocity.x = max(MY.player.velocity.x - PLAYER_ACCEL, -PLAYER_MAX_SPEED)
     #MY.player.sprite = MY.paul_run_left
     ```
+
 These lines of code track the speed of Paul moving, as he accelerates to his top speed. **`MY.paul_run_left`** makes sure we're showing the correct sprite animation of Paul running (to the left, in this case). 
 
 The variable, **`sprite`**, saves the animation so that we can use it later. A _sprite_ is a computer term to describe an image or animation in your game or program.
