@@ -265,7 +265,7 @@ For Level 5 Challenge 2, you will have lives at the top of your screen. If you l
 
 ### Known Issue
 
-On Windows, there is a compatibility issue between Pygame and Windows Operating System. If you move the window by the header bar at the top, the Paul Python game character falls down through the floor or falls off the map and off the screen. If this happens, and Paul is still on the screen, you can keep playing. If Paul falls off the screen, you'll need to restart the game. (To restart, close the window. Click the exit button ("**X**") in the upper-right corner (or a red circle on a Mac). Then re-open the game file to start over.)
+On Windows, there is a compatibility issue between Pygame and Windows Operating System. If you move the window by the header bar at the top, the Paul Python game character falls down through the floor or falls off the map and off the screen. If this happens, and Paul is still on the screen, you can keep playing. If Paul falls off the screen, you'll need to restart the game. (To restart, close the window. Click the exit button ("**X**") in the upper-right corner. Then re-open the game file to start over.)
 
 * This issue is for Windows OS in all three versions of the game. It doesn't seem to be a problem for the Mac.
 
