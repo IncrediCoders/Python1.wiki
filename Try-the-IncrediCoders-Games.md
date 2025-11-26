@@ -388,7 +388,7 @@ In this second challenge, you are going to add a second attack option, the Coded
 
 * When entering your name, if you press the Numpad Enter button on a keyboard, it enters a rectangular box instead of progressing to the next screen. You'll need to press the Enter button on the main keyboard to progress the screen.
 * When entering your name, the game won't accept all non-English letters and characters. We use the default Pygame font. Some scripts (like Cyrillic or Asian languages) might show as blank squares.
-* When entering your name, you can enter a very long name that goes outside the window. When playing the game, it will only show the first 15 characters of your name, including spaces.
+* When entering your name, you can enter a very long name that goes outside the window. When playing the game, it will only show the first 15 characters of your name, including spaces. Rather than limit the number of characters that you can enter, we limit the number of characters that show up on the screen, to what fits on the screen. (We truncate the name to permanently reduce the name down to 15 characters.)
 
 # Next Steps
 
