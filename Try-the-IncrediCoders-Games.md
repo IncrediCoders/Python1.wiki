@@ -406,7 +406,7 @@ In this first challenge, you are going to add two more cards to each player's de
 
 In this second challenge, you are going to add a second attack option, the Coded Attack (which has special abilities, like to get an extra turn).
 
-Here are the different abilities (if you get Heads on the coin flip):
+Here are the different Coded Attack abilities (if you get Heads on the coin flip):
 * Do 1 more damage:
   * Cryptic Creeper
   * Intelli-Scents
@@ -414,9 +414,10 @@ Here are the different abilities (if you get Heads on the coin flip):
   * ViralMuto
 * Make the opponent lose 1 turn:
   * Grafika Turtle
-  * Queen Cobra: Class Lecture
+  * Queen Cobra
 * Make the opponent flip tails:
   * Bayo Wolf
+  * Java Lynn
   * Captain Javo
   * Virobotica
   * Justin Timbersnake
@@ -428,8 +429,9 @@ Here are the different abilities (if you get Heads on the coin flip):
 * Take another turn:
   * Syntax Turtle
   * RAM and ROM
-* Give anyone an extra turn: 
-  * Java Lynn
+  * Jitter Bug
+
+Note that an opponent losing a turn and you getting an extra turn are basically the same thing.
 
 ### Nerdy Notes
 
@@ -480,9 +482,9 @@ The IncrediCards themselves are pretty interesting, so let's go over them:
     * TechType Attack: Turtle Graphics
     * Quote: "When I phone home, my house answers."
   * Syntax Turtle
-    * Coded Attack: 
-    * TechType Attack: 
-    * Quote: 
+    * Coded Attack: Board Slam
+    * TechType Attack: Drone Drain - The rays drone on and on.
+    * Quote: "I'm not into Skate or Die. I prefer Skate and Flyi!"
   * Emily Air-Heart
     * Coded Attack: Helmet Headbutt - Emily gets ahead.
     * TechType Attack: Fighter Jet
@@ -521,6 +523,8 @@ The IncrediCards themselves are pretty interesting, so let's go over them:
     * Coded Attack: Cape Whip
     * TechType Attack: Techsplosion - iBoom
     * Quote: "You get an A for effort, but I'll get a V for victory!"
+
+When the game ends, you see Paul Python's Power Posse playing IncrediCards outside! The game art was by Trinity and Maria Becerra.
 
 ### Known Issues
 
