@@ -19,7 +19,8 @@ This page walks you through the structure of the GitHub repo and what you'll fin
 
 ## Code Folders
 
-[.devcontainer](https://github.com/IncrediCoders/Python1/tree/IncrediCoders/.devcontainer)
+[.devcontainer](https://github.com/IncrediCoders/Python1/tree/IncrediCoders/.devcontainer) - The devcontainer.json file is the configuration file that defines a development container, which is a portable, reproducible environment for coding. It’s used by tools like Visual Studio Code (VS Code) Remote Containers to set up a consistent dev environment inside Docker.
+
 
 [.github/ISSUE_TEMPLATE](https://github.com/IncrediCoders/Python1/tree/IncrediCoders/.github/ISSUE_TEMPLATE)
 
