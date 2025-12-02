@@ -21,12 +21,11 @@ This page walks you through the structure of the GitHub repo and what you'll fin
 
 [.devcontainer](https://github.com/IncrediCoders/Python1/tree/IncrediCoders/.devcontainer) - The devcontainer.json file is the configuration file that defines a development container, which is a portable, reproducible environment for coding. It’s used by tools like Visual Studio Code (VS Code) Remote Containers to set up a consistent dev environment inside Docker.
 
+[.github/ISSUE_TEMPLATE](https://github.com/IncrediCoders/Python1/tree/IncrediCoders/.github/ISSUE_TEMPLATE) - These are the templates that you can choose between in the [Issues](https://github.com/IncrediCoders/Python1/issues) tab. You click the green Issues button and then choose a template.
 
-[.github/ISSUE_TEMPLATE](https://github.com/IncrediCoders/Python1/tree/IncrediCoders/.github/ISSUE_TEMPLATE)
+[.vs](https://github.com/IncrediCoders/Python1/tree/IncrediCoders/.vs) - These are framework and navigation files for Visual Studio Code to use.
 
-[.vs](https://github.com/IncrediCoders/Python1/tree/IncrediCoders/.vs)
-
-[.vscode](https://github.com/IncrediCoders/Python1/tree/IncrediCoders/.vscode)
+[.vscode](https://github.com/IncrediCoders/Python1/tree/IncrediCoders/.vscode) - This file updates the Visual Studio Code settings to use the files.
 
 [Level 1: Turtle Map](https://github.com/IncrediCoders/Python1/tree/IncrediCoders/Level1) - In this folder, you will find all related files for our Level 1: Turtle Map. This contains all the template files, init.py files, and the assets files for Challenge 1 and Challenge 2.
 
@@ -42,9 +41,9 @@ This page walks you through the structure of the GitHub repo and what you'll fin
 
 [Level 7: IncrediCards](https://github.com/IncrediCoders/Python1/tree/IncrediCoders/Level7) - In this folder, you will find all related files for our Level 7: IncrediCards. This contains all the template files, init.py files, and the assets files for Challenge 1 and Challenge 2.
 
-[Solutions](https://github.com/IncrediCoders/Python1/tree/IncrediCoders/Solutions)
+[Solutions](https://github.com/IncrediCoders/Python1/tree/IncrediCoders/Solutions) - The Solutions folder includes all the completed code files for all the programs in the book. This includes completed code files for all the Challenges as well (a total of 21 completed programs across the 7 levels in the book (that's 3 versions for each level). 
 
-[Wiki Assets](https://github.com/IncrediCoders/Python1/tree/IncrediCoders/Wiki%20Assets)
+[Wiki Assets](https://github.com/IncrediCoders/Python1/tree/IncrediCoders/Wiki%20Assets) - These are the image files for all of our Wiki pages. Each Level has a page that acts as an introduction and list of contents:
 * [Level 1: Turtle Map: All Online Resources](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Turtle-Map:-All-Online-Resources)
 * [Level 2: Class Introductions: All Online Resources](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Class-Introductions:-All-Online-Resources)
 * [Level 3: Classroom Quiz: All Online Resources](https://github.com/IncrediCoders/Python1/wiki/Level-3:-Classroom-Quiz:-All-Online-Resources)
