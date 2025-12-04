@@ -118,51 +118,47 @@ Like I mentioned in the book, make sure Line 18 is lined up with the code commen
 
 Next, you'll see the code comment on Line 19: **`#TODO: Copy the code here to set Paul's velocity`**.
 
-Then on Line 20, you copied more code. You set the **`MY.player.velocity.x`** variable to the lower velocity that you got from the **`min()`** function. As I mentioned, this line of code is similar to Line 15. This time, we add the acceleration argument (**`PLAYER_ACCEL`**) instead of subtracting it, like we did on Line 15. Similarly, this time the **`PLAYER_MAX_SPEED`** isn't negative. The reason is because Paul is moving to the right instead of to the left. Make sure your code is at the same indentation level as Lines 19 and 21. 
+Then on Line 20, you copied another line of code. You set the **`MY.player.velocity.x`** variable to the lower velocity that you got from the **`min()`** function. As I mentioned, this line of code is similar to Line 15. This time, we add the acceleration argument (**`PLAYER_ACCEL`**) instead of subtracting it, like we did on Line 15. Similarly, this time the **`PLAYER_MAX_SPEED`** isn't negative. The reason is because Paul is moving to the right instead of to the left. Make sure your code is at the same indentation level as Lines 19 and 21. 
 
 Next, you'll see the code comment on Line 21, **`#TODO: Write the code here to set Paul's righthand movement animation`**. 
 
-Under that line, on Line 22, you copy the code I sent you. You can see the book, to review the texts I sent you. The code's similar to Line 16. You just change the Paul running variable from **`paul_run_left`** to **`paul_run_right`** instead (because we're animating Paul running to our right).
+Under that line, on Line 22, you copy the code I sent you. You can see this code on Page 53 in the book, to review the texts I sent you. The code's similar to Line 16. You just change the Paul running variable from **`My.paul_run_left`** to **`My.paul_run_right`** instead (because we're animating Paul running to our right).
 
-Starting on Line 23 and going through Line 31, these are the deceleration statements to stop Paul after the player stops pressing the arrow keys. 
+Lines 24-31 are an **`if`** block, which includes deceleration statements that stop Paul after the player stops pressing the arrow keys. In other words, the code slows Paul down.
 
 On Line 25, you'll find the comment, **`#TODO: Copy the code here to track and control velocity when grounded`**. By _velocity_, we mean the speed Paul is moving, where he slows down and speeds up a little, to make it feel more realistic.
 
-In the text messages, and the book, I sent you the code for Lines 26-31. 
+In the text messages that I sent you in the book, I included the code for Lines 26-31: 
 * Line 26 starts an **`if`** statement, to check if Paul's directional movement (**`MY.player.velocity.x`**) is greater than zero (whether he's facing to the right or to the left). If it's greater than zero, then that means Paul is facing to the right. Make sure Line 26 is indented at the same level as the code comment on Line 25.
 * If Paul is facing to the right, then Line 27 slows Paul down. Line 27 should be indented one level to the right of Line 26 (to be part of the **`if`** block). You're setting the velocity from the **`max()`** function (to the right of the **`=`** operator) to the **`My.player.velocity.x`** variable that's on the left side of the operator.
-* Then Line 28 plays Paul's standing/idling animation, where he's facing to the right. This line should be at the same indentation level as Line 27. You're assigning Paul's right idle animation to the player sprite variable.
+* Then Line 28 plays Paul's standing/idling animation, where he's facing to the right. This line should be at the same indentation level as Line 27. You're assigning Paul's right idle animation to the **`MY.player.sprite`** variable.
 
-Similarly, on Line 29, we check if Paul is facing to the left. This time you start with an **`elif`** statement. 
-* If he is facing left, then we slow him down on Line 30, by using the **`min()`** function again (like we did back on Line 20). 
+Similarly, on Line 29, we check if Paul is facing to the left. This time you start with an **`elif`** statement. If so, then the program runs Lines 30-31:
+* If he is facing left, then we slow him down on Line 30, by using the **`min()`** function again. 
 * On Line 31, we play his standing/idling animation, where he's facing to the left. We set the **`MY.player.sprite`** variable to his left idle animation.
 
-Next, the code comment on Line 32 is **`#TODO: Write the code here to track and control velocity when flying`**. This is the part of the game (stages 4-6), where Paul flies around with his jetpack!
+Next, the code comment on Line 32 is **`#TODO: Write the code here to track and control velocity when falling`**. This is the part of the game (stages 1-3), where Paul uses the jetpack to jump high and then float back down safely when he's falling.
 
-On Line 33, type **`else:`** Back on Line 24, we had the statement, **`if MY.grounded:`** So this else statement runs if Paul isn't on the ground. Line 33 should be at the same indentation level as the comment on Line 32.
+On Line 33, we had you type in **`else:`** Line 33 should be at the same indentation level as the comment on Line 32. Back on Line 24, we had the statement, **`if MY.grounded:`** This **`else`** statement is a new code block that runs if Paul isn't on the ground. 
 
-In the text messages, I had you copy Lines 34-37. This is similar to Lines 26-31. Instead of slowing Paul down on the ground, you're slowing down his forward movement so that he stops and falls. Lines 34-35 stop Paul if he's facing to the right, and Lines 36-37 stop Paul if he's facing to the left.
-
-Here is the code that you'll need to type in,on Lines 34-37:
-
-```python
-if MY.player.velocity.x > 0:
-   MY.player.velocity.x = max(0, MY.player.velocity.x - PLAYER_AIR_DECEL)
-elif MY.player.velocity.x < 0:
-   MY.player.velocity.x = min(0, MY.player.velocity.x + PLAYER_AIR_DECEL)
-```
+In the text messages, I had you copy Lines 34-37 on Page 54 in the book. This is similar to Lines 26-31, but this time we don't have the idle animations for when Paul stops, because that code runs when he's on the ground. Instead of slowing Paul down on the ground, you're ending his downward movement so that he stops and falls. Lines 34-35 stop Paul if he's facing to the right, and Lines 36-37 stop Paul if he's facing to the left.
  
-You'll notice that we use the variable **`PLAYER_AIR_DECEL`** on Lines 35 and 37, instead of **`PLAYER_DECEL`** (like we do on Lines 27 and 30). This is because Paul is falling through the air and not on the ground. You'll also notice that we have fewer lines of code for the air deceleration. This is because we aren't displaying Paul's idle animation, like we did on Lines 28 and 31.
+You'll notice that we use the variable **`PLAYER_AIR_DECEL`** on Lines 35 and 37, instead of **`PLAYER_DECEL`** (like we do on Lines 27 and 30). This is because Paul is falling through the air and not on the ground. As I mentioned, you'll also notice that we have fewer lines of code for the air deceleration. This is because we aren't displaying Paul's idle animation, like we did on Lines 28 and 31.
+
+Next, the code comment on Line 39 is **`#TODO: Write the code here to track and control velocity when flying`**. This is the part of the game (stages 4-6), where Paul flies around with his jetpack!
 
 Then, you copy the code to start a new **`if`** statement that begins on Line 40:
 
-    `if not MY.grounded:`
+    ```python
+    if not MY.grounded:
+    ```
 
 Make sure you align the indentation of Line 40 with the comment on Line 39 above it. This **`if`** block goes through Line 44.
 
-In the Level 5 text messages (which you can find in our book), I shared what to type on Lines 41-44. Make sure you indent to the right, under the **`if`** statement on Line 40. 
-
-Line 40 checks if Paul is in the air. Line 41 checks if Paul is moving to the right. Line 42 then displays the animation of Paul flying to the right. Line 43 checks if Paul is flying to the left. And Line 44 displays the animation of Paul flying to the left.
+In the Level 5 text messages (which you can find in our book, on Page 55), I shared what to type on Lines 41-44. Make sure you indent to the right, under the **`if`** statement on Line 40. 
+I AM HERE
+* Line 40 checks if Paul is in the air. The word **`not`** is a logical operator in Python to check if something isn't true.
+* Line 41 checks if Paul is moving to the right. Line 42 then displays the animation of Paul flying to the right. Line 43 checks if Paul is flying to the left. And Line 44 displays the animation of Paul flying to the left.
 
 Here is all of Line 44 (because I gave it to you in pieces in the text message):
 
