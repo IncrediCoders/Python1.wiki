@@ -35,12 +35,10 @@ On Line 9, _`SCREEN.bgpic(get_file("Assets/Background.gif"))`_ sets up our backg
 
 To review, here are Lines 6-9 again, which set up the window, the title of the window, set the size of the window, and put the background image in the window:
 
-'''python
-SCREEN = turtle.Screen()
-SCREEN.title("Mapster Spacebook")
-SCREEN.setup(1280, 800)
-SCREEN.bgpic(get_file("Assets/Background.gif"))
-'''
+`SCREEN = turtle.Screen()`
+`SCREEN.title("Mapster Spacebook")`
+`SCREEN.setup(1280, 800)`
+`SCREEN.bgpic(get_file("Assets/Background.gif"))`
 
 # Moving the Turtle
 
@@ -58,19 +56,20 @@ On Line 19, _`turtle.pendown()`_ puts the pen back down on the window, so that w
 
 To review, here are Lines 12-19 that edit and move the sprite:
 
-> `turtle.shape("turtle")`
-
-> `turtle.color("green")`
-
-> `turtle.penup()`
-
-> `turtle.setx(460)`
-
-> `turtle.sety(-275)`
-
-> `turtle.pendown()`
+```python
+turtle.shape("turtle")
+turtle.color("green")
+turtle.penup()
+turtle.setx(460)
+turtle.sety(-275)
+turtle.pendown()
+```
 
 # Write Your Own Code
+
+On Line 21, you'll see the code _`#The try block catches any exception if we end the game before the loop ends`_. The _`try`_ block goes from Lines 23-51.
+
+On Line 22, you'll see the command _`try:`_ This is the first step in a _`try`_ and _`except`_ command combination that runs all the code in the _`try`_ block. Later, the except command runs to provide an exception for when you can exit the _`try`_ block.  That will be on Lines 54-55. We leave the _`try`_ block when the user exits the program. This allows the program to close during the game loop (while the turtle is looping) without throwing an error (exception message).
 
 On Line 21, you'll see the code _`#TODO: Write a loop to go back and forth 5 times`_. You're going to add a loop that runs the same code five times. This line does not need to be uncommented because it is the instructions, not a part of the code. So, what's this loop I'm talking about?
 
