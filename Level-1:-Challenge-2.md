@@ -35,13 +35,12 @@ On Line 9, _`SCREEN.bgpic(get_file("Assets/Background.gif"))`_ sets up our backg
 
 To review, here are Lines 6-9 again, which set up the window, the title of the window, set the size of the window, and put the background image in the window:
 
-> `SCREEN = turtle.Screen()`
-
-> `SCREEN.title("Mapster Spacebook")`
-
-> `SCREEN.setup(1280, 800)`
-
-> `SCREEN.bgpic(get_file("Assets/Background.gif"))`
+''' python
+SCREEN = turtle.Screen()
+SCREEN.title("Mapster Spacebook")
+SCREEN.setup(1280, 800)
+SCREEN.bgpic(get_file("Assets/Background.gif"))
+'''
 
 # Moving the Turtle
 
