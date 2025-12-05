@@ -4,7 +4,7 @@ _**Paul Python** added this page on July 29, 2025_
 
 <br/>
 
-You can try out the IncrediCoders games and programs (Levels 1-7), in order to see what they're like, before you build them (or while you're still in progress of developing your programs). 
+You can try out the IncrediCoders games and programs (Levels 1-7 and all 14 challenges), in order to see what they're like, before you build them (or while you're still in progress of developing your programs). 
 
 On this page:
 * [Download the IncrediCoders Games and Programs](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games#download-the-incredicoders-games-and-programs)
