@@ -78,18 +78,25 @@ Level 2 is available online: [Level 2: Class Introductions](https://incredicoder
 
 If you want to directly execute the Incredicoders game you can use Terminal on Mac or Command Prompt on Windows to run the games.
 
-After you've downloaded and unzipped the files from this github, we'll open a Terminal/Command Prompt window. In this case I'm on a Mac and have opened a Terminal window as shown below:
+After you've downloaded and unzipped the files from this GitHub, _**open up a Terminal/Command Prompt window**_. In this case I'm on a Mac and have opened a Terminal window as shown below:
 
 <img width="572" height="375" alt="Screenshot 2025-10-08 at 9 11 38 PM" src="https://github.com/user-attachments/assets/a4edd2c7-5f06-48c2-914d-cc59cff553c3" />
 
-From here I'm going to navigate to where I've unzipped and saved my Incredicoders files. From this directory I can pick which level and solution file I want to run. Ive chosen Level 1 as my example. 
+From here, _**navigate to where you've unzipped and saved your IncrediCoders files**_. From this directory, you can pick which level and solution file that you want to run. I've chosen Level 1 as my example. 
 
-On my computer I will type:
-`cd Incredicoders/Python1/Solutions/Level1` and press Enter
+In your Terminal window, _**type**_:
+`cd Incredicoders/Python1/Solutions/Level1` 
+
+And then _**press Enter**_. This opens the directory/folder. Here's how it looks for me:
 
 <img width="678" height="375" alt="Screenshot 2025-10-08 at 9 20 03 PM" src="https://github.com/user-attachments/assets/ed1e1fd6-3365-4f65-a730-e1d4f1e06fc1" />
 
-To run the game, I will type the command `python TurtleMap_Solution.py` and press Enter. (Keep in mind I'm running the first level, if you are running a different level you will need to insert the correct name of the file you are trying to run)
+To run the game, _**type this command**_: 
+`python TurtleMap_Solution.py` 
+
+And then _**press Enter**_. (Keep in mind I'm running the first level. If you're running a different level, you'll need to insert the correct name of the file that you're trying to run.)
+
+Here's how that looks for me:
 
 <img width="727" height="370" alt="Screenshot 2025-10-08 at 9 24 01 PM" src="https://github.com/user-attachments/assets/c363a862-ab19-477c-bbe3-17b28d319b2e" />
 
