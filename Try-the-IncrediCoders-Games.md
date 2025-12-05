@@ -85,14 +85,16 @@ After you've downloaded and unzipped the files from this GitHub, _**open up a Te
 From here, _**navigate to where you've unzipped and saved your IncrediCoders files**_. From this directory, you can pick which level and solution file that you want to run. I've chosen Level 1 as my example. 
 
 In your Terminal window, _**type**_:
-`cd Incredicoders/Python1/Solutions/Level1` 
+
+   `cd Incredicoders/Python1/Solutions/Level1` 
 
 And then _**press Enter**_. This opens the directory/folder. Here's how it looks for me:
 
 <img width="678" height="375" alt="Screenshot 2025-10-08 at 9 20 03 PM" src="https://github.com/user-attachments/assets/ed1e1fd6-3365-4f65-a730-e1d4f1e06fc1" />
 
 To run the game, _**type this command**_: 
-`python TurtleMap_Solution.py` 
+
+   `python TurtleMap_Solution.py` 
 
 And then _**press Enter**_. (Keep in mind I'm running the first level. If you're running a different level, you'll need to insert the correct name of the file that you're trying to run.)
 
