@@ -91,7 +91,9 @@ Console.WriteLine("Hello");
 * Python is more forgiving for beginners. No semicolon `;` needed.
 * In Java and C#, they expect every detail to be just right. It’s important to read error messages carefully and check your code line by line.
 
-### Exception Handling
+### Advanced Concepts
+
+#### Exception Handling
 
 When you know that something can happen outside of your intended use, you'll want to plan for what happens in case that exception happens. You want to catch the exception and have a solution for it, so that it doesn't crash or otherwise cause issues with your program. 
 
@@ -122,6 +124,10 @@ try:
 except:
     print("Ended early")
 ```
+
+#### Logging Module
+
+TBD
 
 ### Learn More
 
