@@ -110,7 +110,7 @@ except ValueError:
     print("Invalid input! Please enter an integer.")
 ```
 
-In our second example, in our Level 1, Challenge 2 version of Turtle Map, the _`try`_ block catches any exception if we end the game before the loop ends. In this case, the _`except`_ command captures the exception and does something with it (in this case, printing it to the console), to avoid an error message.
+In our second example, in our Level 1, Challenge 2 version of Turtle Map, the _`try`_ block catches an exception if we end the game before the loop ends. (If the user closes the window while the turtle is going to IncrediCoders Academy and back to the Turtle House in a loop for five times.) In this case, the _`except`_ command captures the exception and does something with it, to avoid the error message. (In this case, the program prints to the console, and the error message never displays.)
 
 Example 2:
 
