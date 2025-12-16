@@ -43,12 +43,12 @@ print("Paul Python is going to school!")
 
 **Indentation Error:** In Python, the spacing matters. Forgetting to indent can cause an error.
 
-* Example:
+* Example of an indentation error:
 ```python
 if True:
 print("Hello")
 ```
-Instead of:
+Instead of the way it should be indented:
 ```python
 if True:
     print("Hello")
@@ -90,6 +90,38 @@ Console.WriteLine("Hello");
 ### What’s the Difference?
 * Python is more forgiving for beginners. No semicolon `;` needed.
 * In Java and C#, they expect every detail to be just right. It’s important to read error messages carefully and check your code line by line.
+
+### Exception Handling
+
+When you know that something can happen outside of your intended use, you'll want to plan for what happens in case that exception happens. You want to catch the exception and have a solution for it, so that it doesn't crash or otherwise cause issues with your program. 
+
+We use exception handling in Level, Challenge 2, when the user wants to exit the program/window before the loop finishes running. You would add a _`try-except`_ block to address these exceptions, when user input or file operations are involved.
+
+In our first example, you're building a program where you ask the user to enter a number. But in this case, the user enters a different character.
+
+Example 1:
+
+```python
+try:
+    num = int(input("Enter a number: "))
+except ValueError:
+    print("Invalid input! Please enter an integer.")
+```
+
+In our second example, in our Level 1, Challenge 2 version of Turtle Map, the _`try`_ block catches any exception if we end the game before the loop ends. In this case, the _`except`_ command captures the exception and does something with it (in this case, printing it to the console), to avoid an error message.
+
+Example 2:
+
+* Line 22:
+```python
+try: 
+```
+
+* Lines 54-55:
+```python
+except:
+    print("Ended early")
+```
 
 ### Learn More
 
