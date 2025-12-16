@@ -1,5 +1,3 @@
-
-
 <img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Ch1_pg8_border_03_flipped_paul.png" alt="paul_ch1_avatar" width="200"/>
 
 _**Paul Python** added this page on July 29, 2025_
@@ -19,13 +17,7 @@ This page walks you through the structure of the GitHub repo and what you'll fin
 
 ## Code Folders
 
-[.devcontainer](https://github.com/IncrediCoders/Python1/tree/IncrediCoders/.devcontainer) - The devcontainer.json file is the configuration file that defines a development container, which is a portable, reproducible environment for coding. It’s used by tools like Visual Studio Code (VS Code) Remote Containers to set up a consistent dev environment inside Docker.
-
 [.github/ISSUE_TEMPLATE](https://github.com/IncrediCoders/Python1/tree/IncrediCoders/.github/ISSUE_TEMPLATE) - These are the templates that you can choose between in the [Issues](https://github.com/IncrediCoders/Python1/issues) tab. You click the green Issues button and then choose a template.
-
-[.vs](https://github.com/IncrediCoders/Python1/tree/IncrediCoders/.vs) - These are framework and navigation files for Visual Studio Code to use.
-
-[.vscode](https://github.com/IncrediCoders/Python1/tree/IncrediCoders/.vscode) - This file updates the Visual Studio Code settings to use the files.
 
 [Level 1: Turtle Map](https://github.com/IncrediCoders/Python1/tree/IncrediCoders/Level1) - In this folder, you will find all related files for our Level 1: Turtle Map. This contains all the template files, init.py files, and the assets files for Challenge 1 and Challenge 2.
 
@@ -53,8 +45,6 @@ This page walks you through the structure of the GitHub repo and what you'll fin
 * [Level 7: IncrediCards: All Online Resources](https://github.com/IncrediCoders/Python1/wiki/Level-7:-IncrediCards:-All-Online-Resources)
 * [Set Up the Files](https://github.com/IncrediCoders/Python1/wiki/Set-up-the-files)
 * [Try the IncrediCoders Games](https://github.com/IncrediCoders/Python1/wiki/Try-the-IncrediCoders-Games)
-
-[.gitignore](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/.gitignore) - This file allows the compiler to ignore different IDEs that might create error messages.
 
 [README.md](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/README.md) - The Readme file that explains what is in the repo. Also, the Readme Markdown file displays at the bottom of the [main Code page](https://github.com/IncrediCoders/Python1), below the folders.
 
