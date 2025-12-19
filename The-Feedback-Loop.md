@@ -4,7 +4,7 @@ _**Paul Python** added this page on July 29, 2025_
 
 <br/>
 
-Welcome to the Feedback Loop! Just like a loop in code takes you full circle back to the beginning again (to run the code again), the concept of a feedback loop takes you full circle through the process! We make the thing (the book), then you provide feedback. We address the feedback (including making updates to the book or Wiki content, as needed). And then we start the process again when you have more feedback!
+**Welcome to the Feedback Loop**! Just like a loop in code takes you full circle back to the beginning again (to run the code again), the concept of a feedback loop takes you full circle through the process! We make the thing (the book), then you provide feedback. We address the feedback (including making updates to the book or Wiki content, as needed). And then we start the process again when you have more feedback!
 
 **So, what's the feedback?**
 
