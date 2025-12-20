@@ -4,6 +4,8 @@ _**Paul Python** added this page on July 29, 2025_
 
 <br/>
 
+We already included some basic, summarized instructions in the book. These instructions are far more detailed. They are for anyone who gets stuck or simply needs more details or clarity.
+
 ## Getting Started
 
 Before we get started, make sure you have permission from a parent (or teacher/trusted adult) to download applications on your computer, or better yet, **ask the adult go through these instructions with you**. 
