@@ -27,7 +27,7 @@ The first program you will download is Visual Studio Code (VSC). VSC is a code e
  
 ![visual studio welcome page](https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/Installation/Installing_VSC/welcome.png)
 
-> NOTE: This image shows the folders already loaded into Visual Studio Code. After you install the software, the next step is to [load the IncrediCoders files into Visual Studio Code](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files).
+> **NOTE**: This image shows the folders already loaded into Visual Studio Code. After you install the software, the next step is to [load the IncrediCoders files into Visual Studio Code](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files).
 
 ## **2. Install Python and Python Extension in VSC**
 You can code in Python directly from Visual Studio Code (VSC). You will need to install both **Python** (which includes the Python Interpreter) and the **Python Extension for VSC**.
@@ -37,7 +37,7 @@ You can code in Python directly from Visual Studio Code (VSC). You will need to 
 #### For Windows
 We'll be installing the latest version of Python, from python.org. The Windows operating system is already selected when you see the **Download Python** button. Follow these steps: 
 1. [Click here to download Python from python.org](https://www.python.org/downloads/).
-> **Notes:** You will need admin access (in Windows) in order to download Python this way. If you don't have admin access, you'll need to download Python from the [Microsoft Store](https://www.microsoft.com/en-us/search?q=Python). Make sure you download the latest version of Python (the highest number). We've experienced some issues, where the Download button doesn't always directly download the file. If you experience this, refresh the page and try again.
+> **NOTES:** You will need admin access (in Windows) in order to download Python this way. If you don't have admin access, you'll need to download Python from the [Microsoft Store](https://www.microsoft.com/en-us/search?q=Python). Make sure you download the latest version of Python (the highest number). We've experienced some issues, where the Download button doesn't always directly download the file. If you experience this, refresh the page and try again.
 2. In the Python Setup installer, make sure the option _Add Python X to PATH_ is selected (where _X_ is the version number). This is needed for Pygame to work with your code. See the checkbox at the bottom of the [Python Setup image](https://github.com/CodaKids/Python1/blob/master/Wiki%20Assets/Installation/Installing_Python_WIN/step%201.png).
 3. Verify the Python installation by using the instructions in the **Verifying Python Installation** section below.
 
@@ -48,10 +48,11 @@ In order to install Python for macOS, we'll be using [Homebrew](https://brew.sh/
 
     `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
 
-    **Note:** [Click here](https://brew.sh/) for more details about installing Homebrew. 
+    > **NOTE:** [Click here](https://brew.sh/) for more details about installing Homebrew. 
+
 2. In the VSC Terminal prompt, use the command `brew install python3`. For help with the VSC Terminal, see **Using the Terminal** below.
 
-    **Note:** For later versions of Python (such as Python 4), your brew command should specify the later version instead.
+    > **NOTE:** For later versions of Python (such as Python 4), your brew command should specify the later version instead.
 
 3. Verify the Python installation by following the **Verifying Python Installation** instructions below.
 
@@ -62,7 +63,7 @@ You should install Pip3, for Pygame and package installation. Run the following 
 
 * `sudo apt-get install pip3`
 
-> NOTE: As newer versions are released, you may need to check if the command needs to be updated, such as updating "`pip3`" to "`pip4`".
+> **NOTE**: As newer versions are released, you may need to check if the command needs to be updated, such as updating "`pip3`" to "`pip4`".
 
 #### Using the Terminal
 At the bottom of the VSC window, there should be a tab called **Terminal** (see the red box in the image below). 
@@ -78,13 +79,14 @@ Once Python is downloaded, go back to VSC. We want to verify that it successfull
 When you see the line that lists the version(s) of Python (such as `Installed Pythons found by py Launcher...`), we know that Python is on your computer. (If you have multiple versions of Python and are experiencing setup issues, see [Updating Your Software](https://github.com/CodaKids/Python1/wiki/Updating-Your-Software).)
 
 ### **Install the Python Extension in VSC**
+
 You can install extensions for different coding languages directly in VSC. The Python Extension set that we will install is created by Microsoft and is free to use. It includes a linter, debugging, IntelliSense, and other helpful features for writing code. 
 1. Within VSC, click the **Extensions** tab on the far left sidebar. (It's on the bottom, and the symbol is four squares.)
 2. Search for "python" in the search bar. Click the first/top result (the one from Microsoft), called "Python." Verify it's the extension from Microsoft. (There are more extensions for Python, created by the community. You're welcome to explore them to see if you want any additional features.)
 3. Click **Install**.
 * Alternatively, you can find the Python extension in the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=ms-python.python). Click the green **Install** button, which will take you back into VSC, to the page for the Python extension. You'll also need to click **Install** on this page, inside VSC.
 
-**NOTE**: If you don't install Python before this point, then VSC will let you know that Python is not installed and will ask you if you'd like to install it. Then it will send you to the official Python download page.
+> **NOTE**: If you don't install Python before this point, then VSC will let you know that Python is not installed and will ask you if you'd like to install it. Then it will send you to the official Python download page.
 
 ## **3. Install Pygame**
 
@@ -100,7 +102,7 @@ In the Terminal window of VSC, enter the following command (for help with the VS
 #### For MacOS and Linux
 * `python3 -m pip install -U pygame --user`
 
-> **Notes:** Like when we downloaded Python, you will need admin access (in your OS) to download Pygame. For later versions of Python (such as Python 4), your pip command should specify the later version instead (such as `python4` instead of `python3`). If you're using Linux, make sure you installed Pip first (you run `sudo apt-get install pip3` in the Terminal).
+> **NOTES:** Like when we downloaded Python, you will need admin access (in your OS) to download Pygame. For later versions of Python (such as Python 4), your pip command should specify the later version instead (such as `python4` instead of `python3`). If you're using Linux, make sure you installed Pip first (you run `sudo apt-get install pip3` in the Terminal).
 
 #### Installing Pygame from Pypi.org
 
