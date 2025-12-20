@@ -84,6 +84,8 @@ You can install extensions for different coding languages directly in VSC. The P
 3. Click **Install**.
 * Alternatively, you can find the Python extension in the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=ms-python.python). Click the green **Install** button, which will take you back into VSC, to the page for the Python extension. You'll also need to click **Install** on this page, inside VSC.
 
+**NOTE**: If you don't install Python before this point, then VSC will let you know that Python is not installed and will ask you if you'd like to install it. Then it will send you to the official Python download page.
+
 ## **3. Install Pygame**
 
 > **NOTE:** You should have already installed Python and the Python Extension for VSC. If you haven't installed the extension, then when you open Visual Studio Code, you'll be prompted to install the Python Extension and to select the Python Interpreter (which version of Python you're using).
