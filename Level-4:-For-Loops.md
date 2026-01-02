@@ -65,6 +65,24 @@ for (int i = 0; i < 5; i++) {
 * Java and C# need to create a counting variable `(int i = 0)` and update it.
 * All three languages can repeat actions, but they just say it differently.
 
+### Advanced Concept
+
+#### List Comprehensions
+
+Some for loops can be converted into list comprehensions for better readability.
+
+Instead of:
+```python
+squares = []
+for x in range(10):
+   squares.append(x ** 2)
+
+Use:
+squares = [x ** 2 for x in range(10)]
+```
+
+This is a Python-specific syntax where you can reduce the lines of code to create a cleaner experience. We didn't use list comprehensions in the book, as it is a more advanced method to use the _`for`_ command.
+
 ### Learn More
 TBD
 
