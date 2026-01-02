@@ -46,7 +46,7 @@ This page walks you through the structure of the GitHub repo and what you'll fin
 * [Set Up the Files](https://github.com/IncrediCoders/Python1/wiki/Set-up-the-files)
 * [Try the IncrediCoders Games](https://github.com/IncrediCoders/Python1/wiki/Try-the-IncrediCoders-Games)
 
-[.gitignore](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/.gitignore) - This file allows the compiler to ignore different IDEs that might create error messages, as well as ignore the automatic creation of various unnecessary project files, including **pycache**, **build**, **dist**, and **spec** folders and files.
+[.gitignore](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/.gitignore) - This file tells the IDE to not add specific files to our codebase on GitHub, so that we don't generate some unnecessary files.
 
 [README.md](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/README.md) - The Readme file that explains what is in the repo. Also, the Readme Markdown file displays at the bottom of the [main Code page](https://github.com/IncrediCoders/Python1), below the folders.
 
