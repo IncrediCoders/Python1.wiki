@@ -88,6 +88,27 @@ In all three languages, the idea is the same: check a condition and do one thing
 
 Even though the syntax is different, If-Then-Else works the same everywhere, it helps your program make smart decisions!
 
+### Advanced Concept
+
+#### Sets
+
+If you're frequently checking whether a certain item exists in a list, an advanced method is to use a set instead of a list. 
+
+**Instead of**
+```python
+if value in my_list
+    ...
+```
+
+**Consider:**
+```python
+my_set = set(my_list)
+if value in my_set:
+   ...
+```
+
+Sets aren't in order, like lists, and they don't include any duplicate values. To learn more about sets, see [Level 7: Sets](https://github.com/IncrediCoders/Python1/wiki/Level-7:-Sets).
+
 ### Learn More
 
 TBD
