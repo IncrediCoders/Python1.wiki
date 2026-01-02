@@ -88,7 +88,8 @@ Because you must add the semicolon `;` too in C#
 Console.WriteLine("Hello");
 ```
 
-#### What’s the Difference?
+**What’s the Difference?**
+
 * Python is more forgiving for beginners. No semicolon `;` needed.
 * In Java and C#, they expect every detail to be just right. It’s important to read error messages carefully and check your code line by line.
 
