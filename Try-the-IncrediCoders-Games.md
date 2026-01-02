@@ -134,10 +134,7 @@ There are no instructions for Challenge 2! In this challenge, the turtle repeats
 
 Check out **Syntax Turtle** on the map! Just like in the book, he's taking off on his hover board to fly to school! You can see **Intelli-Scents** on the map as well! She's to the right of the school and down a little (southeast). She's standing just outside of her time machine, which she took to school! It's the same time machine that's on the cover of "The Time Machine" book by H.G. Gills. You can see that cover in the background of Intelli-Scents' page in the Level 2 program that you'll build (or already did build). You'll also find a full image of the book cover in the Level 2 Rewards, once you complete Level 2! The time machine is also designed and drawn on the whiteboard behind Intelli-Scents in the Level 2 program! And she mentions the book in her introduction. The map art is by Grace Howard, Sophia Abouzeid, and Brenna Johnson.
 
-### Known Issue
-
-Challenge 2:
-* The program throws an exception/error message if you exit the program window before the loop finishes running. This is due to a bug with the Turtle module.
+There are currently no known issues with the three Level 1 versions.
 
 ## Level 2: Class Introductions
 
@@ -267,6 +264,8 @@ In our code, we use collisions to determine whether or not our ship is touching 
 
 The Player 1 ship is called **Nocturn**. Its name, design, and projectile (echo waves) are based on a bat. The Player 2 ship is called **Monarch**. Its name, design, and projectile (pollen) are based on a butterfly. In the book, you'll find the SpaceWars ships on Pages 12 (on Paul's tournament flyer), 36 (banner on the wall, the ship models in SW's locker, the same flyer, a mini poster on the inside of SW's locker door, and a Nocturn doodle on a sticky note), 38 (the banner again), 39 (on the chalkboard), 42 (the sprites for the game), and 48 (in the tournament)! The game art is by Maria Becerra. When the game ends, we see the tournament winner scene, which ties into the book, in Level 5. This screen's art is by Trinity.
 
+There are currently no known issues with the three Level 4 versions.
+
 ## Level 5: Creeper Chase
 
 Download the game:
@@ -337,6 +336,8 @@ In this challenge, there will be a projectile that moves around Cryptic Creeper 
 ### Nerdy Notes
 
 In the background of the game, you'll see some damaged **Virobots** on the ground (with animated sparks). This ties into Page 63, when Paul is about to fight the Virobots. Also in the game, you'll see the torch (animated), coffee pot, and Employee Breakroom sign that are also on Page 63. Also in the background, you'll see **Paul's Posse**, Grafika Turtle, Annie Conda, and SideWinder, along with the recently rescued Bayo Wolf. This ties into the scene on Page 73. Also in the game, Bayo's shiny white **cone of shame** can be seen on the ground. It's also on the ground on Page 87 in the book. The game art is by Maria Becerra. When the game ends, you see a scene of **Paul Python** playing the simulator (the game you just played), to get good at battling the Cryptic Creeper. You can also see the damaged Virobots on the ground, and he's next to the same Employee Breakroom sign. This image was designed by Grace Howard.
+
+There are currently no known issues with the three Level 6 versions.
 
 ## Level 7: IncrediCards
 
