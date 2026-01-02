@@ -94,13 +94,13 @@ Even though the syntax is different, If-Then-Else works the same everywhere, it 
 
 If you're frequently checking whether a certain item exists in a list, an advanced method is to use a set instead of a list. 
 
-**Instead of**
+Instead of:
 ```python
 if value in my_list
     ...
 ```
 
-**Consider:**
+Consider:
 ```python
 my_set = set(my_list)
 if value in my_set:
