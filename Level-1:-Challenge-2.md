@@ -168,9 +168,9 @@ I left Line 49 blank to visually separate the loop from the last few lines of co
 
 The comment on Line 50 states, _`#This line stops the window from closing once we make it to the end`_. It explains that the function below the comment makes sure the window doesn't close. That code is _`turtle.done()`_ on Line 51.
 
-Next, you'll see the code comment on Line 53, _`# If the game ends early before the loop finishes, we print to the console`_. This comment explains the _`except`_ command that we mentioned earlier. It helps make sure the user can exit the program while the loop is in progress.
+Next, you'll see the code comment on Line 53, _`# If the game ends early before the loop finishes, we print to the console`_. This comment explains the _`except`_ command that we mentioned earlier. It helps make sure the user can exit the program, during the loop, without creating an error message.
 
-Line 54 runs the _`except:`_ command. Line 55 is in the _`except`_ block and prints to the console to close the window. The code _`print("Ended early")`_ is indented to the right of Line 54. That's our last line of code in the file!
+Line 54 runs the _`except:`_ command. Line 55 is in the _`except`_ block and prints to the console to avoid the error message. The code _`print("Ended early")`_ is indented to the right of Line 54. That's our last line of code in the file!
 
 Run the code and see if it works. If you are running into issues, make sure that Lines 28-47 are all tabbed (indented to the right of Line 25)! 
 
