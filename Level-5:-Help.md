@@ -149,9 +149,9 @@ Next, the code comment on Line 39 is **`#TODO: Write the code here to track and 
 
 Then, you copy the code to start a new **`if`** statement that begins on Line 40:
 
-    ```python
+    '''python
     if not MY.grounded:
-    ```
+    '''
 
 Make sure you align the indentation of Line 40 with the comment on Line 39 above it. This **`if`** block goes through Line 44.
 
