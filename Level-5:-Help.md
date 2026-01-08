@@ -217,7 +217,7 @@ Next, you write Line 55:
 Line 56 plays Paul's pain animation, facing to the right:
 * Make sure you're indented to the right of Line 55. (Line up the indentation level with Line 54.) 
 * Type the variable `MY.player.sprite` first. 
-* Then add a space, an equal sign (`=`), and another space. 
+* Then add a space, an equal sign (**`=`**), and another space. 
 * Next, type in the **`MY.paul_pain_right`** variable. 
 
 Line 56 sets the pain animation to your My.player.sprite variable to run the animation. The final line of code on Line 56 looks like this: **`MY.player.sprite = MY.paul_pain_right`**
