@@ -204,7 +204,7 @@ If Paul's health is down to 0, then he's out of health and has to start the leve
 
 The final code on Line 53 will look like this: **`if MY.player_health == 0:`**
 
-Line 54 runs if Paul is out of health! 
+Line 54 runs if Paul is out of health. It's time to write Line 54:
 * Be sure to indent to the right of the **`if`** statement on Line 53. 
 * Type in the function, **`restart_level(MY.level_num)`** (this code restarts the current stage over, and the player has to try again). 
 
