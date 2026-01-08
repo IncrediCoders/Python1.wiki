@@ -147,7 +147,7 @@ You'll notice that we use the variable **`PLAYER_AIR_DECEL`** on Lines 35 and 37
 
 Next, the code comment on Line 39 is **`#TODO: Write the code here to track and control velocity when flying`**. This is the part of the game (stages 4-6), where Paul flies around with his jetpack!
 
-Then, you copy the code to start a new **`if`** statement that begins on Line 40:
+Then, you copied the code to start a new **`if`** statement that begins on Line 40:
 
 ```python
 if not MY.grounded:
@@ -156,9 +156,11 @@ if not MY.grounded:
 Make sure you align the indentation of Line 40 with the comment on Line 39 above it. This **`if`** block goes through Line 44.
 
 In the Level 5 text messages (which you can find in our book, on Page 55), I shared what to type on Lines 41-44. Make sure you indent to the right, under the **`if`** statement on Line 40. 
-I AM HERE
-* Line 40 checks if Paul is in the air. The word **`not`** is a logical operator in Python to check if something isn't true.
-* Line 41 checks if Paul is moving to the right. Line 42 then displays the animation of Paul flying to the right. Line 43 checks if Paul is flying to the left. And Line 44 displays the animation of Paul flying to the left.
+* Line 40 checks whether the **`MY.grounded`** variable is true. If not, that means that Paul is in the air. The word **`not`** is a logical operator in Python to check whether something isn't true. If so (Paul is in the air), then the program runs Line 41. If not (Paul isn't in the air), then we skip the **`if`** block of code (Lines 41-44), and the program continues running on Line 46.
+* Line 41 checks if Paul is moving to the right. This is similar to an X axis, where positive movement is on the right side of the grid. 
+   * If he's moving to the right, Line 42 then displays the animation of Paul flying to the right. 
+* Line 43 checks if Paul is flying to the left. Similar to the X axis on a grid, a negative number means that Paul is moving left.
+   * If he is moving left, then Line 44 displays the animation of Paul flying to the left.
 
 Here is all of Line 44 (because I gave it to you in pieces in the text message):
 
@@ -168,49 +170,70 @@ MY.player.sprite = MY.paul_jetpack_left
 
 Then, Line 47 sets the gravity to determine how fast Paul moves. This line is already written in your **CreeperChase.py** template file.
 
-Next, Lines 50-58 will check if Paul collides with the hazard tiles. Basically, it's whether or not Paul touches the lava tiles (when on Planet Lav-ash) or the pepper tiles (on Planet Foodera).
+Next, Lines 50-58 will check if Paul collides with the hazard tiles. Basically, it's whether or not Paul touches the lava tiles (when on planet Lav-ash) or the pepper tiles (on planet Foodera).
 
-Find the code comment, **`#TODO: Write the code here to check for hazard collisions`**, on Line 49. You're going to write on the line below that...
+On Line 49, you'll find the code comment, **`#TODO: Write the code here to check for hazard collisions`**. You're going to write on the line below that...
 
-On Line 50, create a **`for`** loop to check if Paul is touching a hazard tile:
+On Line 50, you create a **`for`** loop to check if Paul is touching a hazard tile:
 
 ```python
 for hazard in MY.hazards:
 ```
 
-On Line 51, we're going to embed an **`if`** statement, to run if Paul collides with a hazard tile (the lava tile on planet Lav-ash and the pepper tile on planet Foodera). Be sure to indent to the right of the **`for`** statement (on Line 50). 
+This statement checks every hazard tile to see if Paul collides with it.
 
-After the **`if`** keyword, add a space, and then type **`MY.player.collides_with(hazard):`** This function detects that the player collides with an object. In this case, we put the `hazard` variable in the parentheses, so it's detecting whether Paul collided with a hazard tile. 
+On Line 51, we're going to embed an **`if`** statement, to run if Paul collides with a hazard tile (the lava tile on planet Lav-ash and the pepper tile on planet Foodera). Be sure to indent to the right of the **`for`** statement (on Line 50). Line 51 should be lined up with Line 43.
 
-We end the line with a colon (**`:`**) as part of the **`if`** statement. If the statement is true (if Paul collided with a hazard tile), then the rest of the `if` block runs, starting with Line 52.
+* After the **`if`** keyword, add a space, and then type **`MY.player.collides_with(hazard):`** This function detects that the player collides with an object. In this case, we put the **`hazard`** variable in the parentheses (our argument), so it's detecting whether Paul collided with a hazard tile. 
 
-On Line 52, you're going to subtract one health point from Paul's total health. Start by typing in the **`MY.player_health`** variable that represents Paul's health. Add a space, and then type in **`-= 1`** to subtract one health. 
+* We end the line with a colon (**`:`**) as part of the **`if`** statement. If the statement is true (if Paul collided with a hazard tile), then the rest of the **`if`** block runs, starting with Line 52.
 
-The **`-=`** operator symbol subtracts one and then sets the new value to the `MY.player_health` variable. 
+On Line 52, you're going to subtract one health point from Paul's total health. 
+* Start by typing in the **`MY.player_health`** variable that represents Paul's health. 
+* Add a space, and then type in **`-= 1`** to subtract one health. 
 
-On Line 53, you check if Paul's health has been reduced down to zero. In the regular game (that you're building now), Paul only has one health. So, this **`if`** statement runs when Paul touches one hazard tile. (Challenge 2 shows you how to add batteries and gain more than just one health point.)
+The **`-=`** operator symbol subtracts a number value (in this case, **`1`**) and then sets the new value to the **`MY.player_health`** variable. 
 
-Since it's an **`if`** statement, you start Line 53 with the **`if`** keyword. Next, add a space, and then type in the variable for Paul's health, **`MY.player_health`** (this is the same variable that you used on Line 52). Then type in the **`==`** equals operator, followed by a space, the number `0` and a colon.
+On Line 53, you check if Paul's health has been reduced down to zero. Paul only has one health in this game. So, this **`if`** statement runs when Paul touches one hazard tile. (Challenge 2 shows you how to add batteries, so Paul can gain more than just one health point.)
 
-As mentioned, this line determines if Paul is out of health.
+* Since it's an **`if`** statement, you start Line 53 with the **`if`** keyword. 
+* Next, add a space, and then type in the variable for Paul's health, **`MY.player_health`** (this is the same variable that you used on Line 52). 
+* Then you type in the **`==`** equals operator, followed by a space, the number **`0`** and a colon.
+
+If Paul's health is down to 0, then he's out of health and has to start the level over!
 
 The final code on Line 53 will look like this: `**if MY.player_health == 0:`**
 
-Line 54 runs if Paul is out of health. Be sure to indent to the right of the **`if`** statement on Line 53. Type in the function, **`restart_level(MY.level_num)`** (this code restarts the current stage over, and the player has to try again). The good news is that if the player dies, they don't have to start the whole game over again... just the stage that they're on.
+Line 54 runs if Paul is out of health! 
+* Be sure to indent to the right of the **`if`** statement on Line 53. 
+* Type in the function, **`restart_level(MY.level_num)`** (this code restarts the current stage over, and the player has to try again). 
 
-On Line 55, make sure you're at the same indentation level as Line 53 (the **`if`** statement). Type in **`else:`** to tell Python what to run next, if the **`if`** condition (from Line 53) isn't met. Your program will then run the code on Lines 56-58. This block of code resets Paul after he gets hurt.
+The good news is that if the player dies, they don't have to start the whole game over again... just the stage that they're on!
 
-On Line 56, make sure you're indented to the right of Line 55. (Line up the indentation level with Line 54.) Type the variable `MY.player.sprite` first. Then add a space, an equal sign (`=`), and another space. Next, type in the **`MY.paul_pain_right`** variable. 
+Next, you write Line 55:
+* On Line 55, make sure you're at the same indentation level as Line 53 (the **`if`** statement). 
+* Type in **`else:`** to tell Python what to run next. Your program will then run the code on Lines 56-58. This block of code animates and resets Paul after he gets hurt.
 
-The final line of code on Line 56 is **`MY.player.sprite = MY.paul_pain_right`** (to set the animation of Paul in pain while facing to your right).
+Line 56 plays Paul's pain animation, facing to the right:
+* Make sure you're indented to the right of Line 55. (Line up the indentation level with Line 54.) 
+* Type the variable `MY.player.sprite` first. 
+* Then add a space, an equal sign (`=`), and another space. 
+* Next, type in the **`MY.paul_pain_right`** variable. 
 
-On Line 57, you're going to reset Paul to the player's starting position on that game stage. At the same indentation level as Line 56, start by typing in the **`MY.player.location`** variable. Just like on Line 56, you'll add a space, an equal sign (**`=`**), and another space. Then type in the `MY.player_start_position` variable.
+Line 56 sets the pain animation to your My.player.sprite variable to run the animation. The final line of code on Line 56 looks like this: **`MY.player.sprite = MY.paul_pain_right`**
 
-The final line of code on Line 57 is **`MY.player.location = MY.player_start_position`** (to move Paul back to the starting point of the current stage).
+On Line 57, you're going to reset Paul to the player's starting position on that game stage. 
+* At the same indentation level as Line 56, start by typing in the **`MY.player.location`** variable. 
+* Just like on Line 56, you'll add a space, an equal sign (**`=`**), and another space. * Then type in the **`MY.player_start_position`** variable.
 
-Finally, on Line 58, stay at the same indentation level as Lines 56-57. Type in the **`MY.player.set_velocity()`** function. Next, type in the **`0, 0`** parameters into the function parentheses. Make sure you use a comma between the two numbers. The first **`0`** sets the horizontal velocity (sideways movement), and the second **`0`** sets the vertical velocity (moving up and down). This sets Paul back to a state where he's not moving.
+Line 57 moves Paul back to the starting point of the current stage. The final line of code on Line 57 looks like this: **`MY.player.location = MY.player_start_position`**
 
-The final line of code on Line 58 is **`MY.player.set_velocity(0, 0)`** (to make sure Paul is no longer moving, after he is repositioned to the beginning of the stage).
+Line 58 sets Paul back to a state where he's not moving.
+* On Line 58, stay at the same indentation level as Lines 56-57. 
+* Type in the **`MY.player.set_velocity()`** function. 
+* Next, type in the **`0, 0`** parameters into the function parentheses. Make sure you use a comma between the two numbers. The first **`0`** sets the horizontal velocity (sideways movement), and the second **`0`** sets the vertical velocity (moving up and down). 
+
+Line 58 sets Paul so that he is not moving up or to the left/right, after he is repositioned to the beginning of the stage. The final line of code looks like this: **`MY.player.set_velocity(0, 0)`** 
 
 # 4. The Final Code
 
