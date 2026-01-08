@@ -202,7 +202,7 @@ On Line 53, you check if Paul's health has been reduced down to zero. Paul only 
 
 If Paul's health is down to 0, then he's out of health and has to start the level over!
 
-The final code on Line 53 will look like this: `**if MY.player_health == 0:`**
+The final code on Line 53 will look like this: **`if MY.player_health == 0:`**
 
 Line 54 runs if Paul is out of health! 
 * Be sure to indent to the right of the **`if`** statement on Line 53. 
