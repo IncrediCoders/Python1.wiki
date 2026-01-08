@@ -6,7 +6,7 @@ _**Intelli-Scents** added this page on March 14, 2025_
 
 <br/>
 
-Hello, Paul Python's posse! I'm your friendly teacher's aide, Intelli-Scents. This page is to help you, in case you get stuck with the instructions that I gave you, while you were hunting down Bayo Wolf and the Virobots! My text messages are all archived in the Python Adventures book, so please refer to that first. For this level, you're going to build a simulator to help Paul Python chase down the Cryptic Creeper!
+Hello, Paul Python's posse! I'm your friendly teacher's aide, Intelli-Scents. This page is to help you, in case you get stuck with the instructions that I gave you, while you were hunting down Bayo Wolf and the Virobots! My text messages are all archived in the Python Adventures book, so please refer to the book first. For this level, you're going to build a simulator to help Paul Python chase down the Cryptic Creeper!
 
 You'll want to make sure that your Level 5 files are loaded in your editor, Visual Studio Code. If you have any problems, please read the instructions at [Set up the files](https://github.com/CodaKids/Python1/wiki/Set-up-the-files) and [Load the IncrediCoders Files](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files).
 
@@ -108,7 +108,7 @@ The variable, **`My.player.sprite`**, saves the animation so that we can use it 
 
 Next, we'll go over the code that you copied from the book. 
 
-First, you copied Line 18, to check if the player holds down the Right Arrow key on the keyboard. This is similar to Line 13, but it's an **`elif`** statement, and you'll need to use the **`K_RIGHT`** parameter instead of **`K_LEFT`**. Here's how the code should look:
+You copied Line 18, to check if the player holds down the Right Arrow key on the keyboard. This is similar to Line 13, but it's an **`elif`** statement, and you'll need to use the **`K_RIGHT`** parameter instead of **`K_LEFT`**. Here's how the code should look:
 
 ```python
 elif key_held_down(pygame.K_RIGHT):
