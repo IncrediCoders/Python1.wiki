@@ -27,7 +27,7 @@ Here is the download to run the Level 5 program - Creeper Chase:
 
 * [Creeper Chase for Windows](https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21145&authkey=ADjlAQ2NYyFzusM)
 
-Here are the instructions on how to play the Level 5 game: [Level 5 Instructions](https://github.com/IncrediCoders/Python1/wiki/Try-the-IncrediCoders-Games#level-5-creeper-chase). We also include the Known Issue about how moving the window makes Paul drop down.
+Here are the instructions on how to play the Level 5 game: [Level 5 Instructions](https://github.com/IncrediCoders/Python1/wiki/Try-the-IncrediCoders-Games#level-5-creeper-chase). We also include the game's Nerdy Notes (factoids) and the Known Issue about how moving the window makes Paul drop down.
  
 # 2. Glossary of Terms
 
