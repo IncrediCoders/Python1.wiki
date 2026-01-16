@@ -172,7 +172,7 @@ Then, Line 47 sets the gravity to determine how fast Paul moves. This line is al
    * It adds the player's vertical (up and down) velocity (speed of movement) and the acceleration together. That's the first argument that's passed to the **`min()`** function.
    * It then passes the vertical terminal velocity (the limit) to the function as well.
    * The function then returns the lower number (the minimum number). 
-* The program sets the results to the MY.player.velocity.y variable, which is the speed that Paul is moving vertically.
+* The program sets the results to the **`MY.player.velocity.y`** variable, which is the speed that Paul is moving vertically.
 * This is one way to make sure that Paul's vertical movement or momentum has a max speed.
 
 Next, Lines 50-58 will check if Paul collides with the hazard tiles. Basically, it's whether or not Paul touches the lava tiles (when on planet Lav-ash) or the pepper tiles (on planet Foodera).
