@@ -8,28 +8,26 @@ _**Intelli-Scents** added this page on March 14, 2025_
 
 Hello, Paul Python's posse! I'm your friendly teacher's aide, Intelli-Scents. This page is to help you, in case you get stuck with the instructions that I gave you, while you were hunting down Bayo Wolf and the Virobots! My text messages are all archived in the Python Adventures book, so please refer to the book first. For this level, you're going to build a simulator to help Paul Python chase down the Cryptic Creeper!
 
-You'll want to make sure that your Level 5 files are loaded in your editor, Visual Studio Code. If you have any problems, please read the instructions at [Set up the files](https://github.com/CodaKids/Python1/wiki/Set-up-the-files) and [Load the IncrediCoders Files](https://github.com/CodaKids/Python1/wiki/Load-the-IncrediCoders-Files).
+You'll want to make sure that your Level 5 files are loaded in your editor, Visual Studio Code. If you have any problems, please read the instructions at [Set up the files](https://github.com/IncrediCoders/Python1/wiki/Set-up-the-files) and [Load the IncrediCoders Files](https://github.com/IncrediCoders/Python1/wiki/Load-the-IncrediCoders-Files).
 
 Here are the different sections on this page to help you out with your Class Introductions:
 
-1. **[Play the Game](https://github.com/CodaKids/Python1/wiki/Level-5:-Help#1-play-the-game)** - Download the Creeper Chase game and play it, to see what it's like before you code the game. I mentioned in my text messages that this is a simulator to help Paul practice as he chases down the Cryptic Creeper!
-1. **[Glossary of Terms](https://github.com/CodaKids/Python1/wiki/Level-5:-Help#2-glossary-of-terms)** - This list goes through the my instructions I sent you, and it explains every term and idea in depth, one topic at a time, as I bring it up in the book!
-1. **[Advice on Writing the Code](https://github.com/CodaKids/Python1/wiki/Level-5:-Help#3-advice-on-writing-the-code)** - Eventually, in the book, I ask you to write your own code. Still stuck? Well, here are some hints on how to write the code!
-1. **[The Final Code](https://github.com/CodaKids/Python1/wiki/Level-5:-Help#4-the-final-code)** - After you're done, it might not work the way you expected, or it might not work the same as our version (see Play the Game). Check out my code to see what you missed! IMPORTANT: Please don't cheat yourself! Finish the game first!
+1. **[Play the Game](https://github.com/IncrediCoders/Python1/wiki/Level-5:-Help#1-play-the-game)** - Download the Creeper Chase game and play it, to see what it's like before you code the game. I mentioned in my text messages that this is a simulator to help Paul practice as he chases down the Cryptic Creeper!
+1. **[Glossary of Terms](https://github.com/IncrediCoders/Python1/wiki/Level-5:-Help#2-glossary-of-terms)** - This list goes through the my instructions I sent you, and it explains every term and idea in depth, one topic at a time, as I bring it up in the book!
+1. **[Advice on Writing the Code](https://github.com/IncrediCoders/Python1/wiki/Level-5:-Help#3-advice-on-writing-the-code)** - Eventually, in the book, I ask you to write your own code. Still stuck? Well, here are some hints on how to write the code!
+1. **[The Final Code](https://github.com/IncrediCoders/Python1/wiki/Level-5:-Help#4-the-final-code)** - After you're done, it might not work the way you expected, or it might not work the same as our version (see Play the Game). Check out my code to see what you missed! IMPORTANT: Please don't cheat yourself! Finish the game first!
 
 # 1. Play the Game
 
-In this Creeper Chase game, you can run the game to see what the finished game looks like before you build it (or while you're building it). You can see the full instructions on how to download and run the game at [Try the IncrediCoders Games](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games). 
-
 In this game we will create a simulator to help Paul track down the Cryptic Creeper. Paul will need to chase the Creeper through the portals and across the planets of Lavash and Foodera. This simulator will show Paul how to navigate the terrain and how to use his jetpack to jump and float down to the ground (for the first three stages of the game), and then how to fly in stages 4-6!
 
-You can run the program to see what the finished program looks like, before you build it (or while you're building it). You can see the full instructions on how to download and run the program at [Try the IncrediCoders Games](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games).
+In this Creeper Chase game, you can run the program to see what the finished program looks like, before you build it (or while you're building it). You can see the full instructions on how to download and run the program at [Try the IncrediCoders Games](https://github.com/IncrediCoders/Python1/wiki/Try-the-IncrediCoders-Games).
 
 Here is the download to run the Level 5 program - Creeper Chase:
 
 * [Creeper Chase for Windows](https://onedrive.live.com/download?cid=81D6E8E81E7CDB2C&resid=81D6E8E81E7CDB2C%21145&authkey=ADjlAQ2NYyFzusM)
 
-Here are the instructions on how to play the Level 5 game: [Level 5 Instructions](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games#level-5-creeper-chase). We also include the Known Issue about how moving the window makes Paul drop down.
+Here are the instructions on how to play the Level 5 game: [Level 5 Instructions](https://github.com/IncrediCoders/Python1/wiki/Try-the-IncrediCoders-Games#level-5-creeper-chase). We also include the Known Issue about how moving the window makes Paul drop down.
  
 # 2. Glossary of Terms
 
@@ -223,7 +221,7 @@ Line 58 sets Paul so that he is not moving up or to the left/right, after he is 
 
 I included a solution file for Level 5: Creeper Chase. This file has all the code filled in, so if you run into any issues with your code (for example, it doesn't compile/run, or something isn't working correctly in your program), then you can take a look at the final code file to see what you did differently:
 
-* [Creeper Chase Solution file](https://github.com/CodaKids/Python1/blob/IncrediCoders/Solutions/Level5/CreeperChase_Solution.py)
+* [Creeper Chase Solution file](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Solutions/Level5/CreeperChase_Solution.py)
  
 > **IMPORTANT:** Please don't cheat yourself! Finish the game first!
 
@@ -233,25 +231,25 @@ Next, you can take on the two extra challenges to chase the Creeper and learn mo
 
 ## Take the Challenges!
 
-1. **[Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-5:-Challenge-1):** In this challenge, you are going to write code that will add a time limit for 45 seconds for each stage of the game.
+1. **[Challenge 1](https://github.com/IncrediCoders/Python1/wiki/Level-5:-Challenge-1):** In this challenge, you are going to write code that will add a time limit for 45 seconds for each stage of the game.
 
-2. **[Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-5:-Challenge-2):** In this challenge, you are going to add batteries to the game. Paul collects the batteries to regain his health.
+2. **[Challenge 2](https://github.com/IncrediCoders/Python1/wiki/Level-5:-Challenge-2):** In this challenge, you are going to add batteries to the game. Paul collects the batteries to regain his health.
 
-3. **[Bonus Challenge](https://github.com/CodaKids/Python1/wiki/Level-5:-Bonus-Challenge):** In this extra challenge, you'll see how to make your own stages for Paul to run and jump (and fly) through! Practice your game design skills!
+3. **[Bonus Challenge](https://github.com/IncrediCoders/Python1/wiki/Level-5:-Bonus-Challenge):** In this extra challenge, you'll see how to make your own stages for Paul to run and jump (and fly) through! Practice your game design skills!
 
 ## More Level 5 Resources
 
-* **[Level 5: Unplugged Activity](https://github.com/CodaKids/Python1/wiki/Level-5:-Unplugged-Activity)** - I wrote this page with more details than what you saw in the book. In this game,
+* **[Level 5: Unplugged Activity](https://github.com/IncrediCoders/Python1/wiki/Level-5:-Unplugged-Activity)** - I wrote this page with more details than what you saw in the book. In this game,
 
-* **[Level 5: Rewards](https://github.com/CodaKids/Python1/wiki/Level-5:-Rewards)** - If you completed the Creeper Chase program that we talked about, then I set up this page to act as a reward. You can see some illustrations of me and learn more about who I am! You'll also find the **WHAT **Award digital download, to show off your accomplishment!
+* **[Level 5: Rewards](https://github.com/IncrediCoders/Python1/wiki/Level-5:-Rewards)** - If you completed the Creeper Chase program that we talked about, then I set up this page to act as a reward. You can see some illustrations of me and learn more about who I am! You'll also find the **WHAT **Award digital download, to show off your accomplishment!
 
-* **[Level 5: Creeper Chase: All Online Articles](https://github.com/CodaKids/Python1/wiki/Level-5:-Creeper-Chase:-All-Online-Resources)** - Return back to the main Level 5 page, with all our online resources!
+* **[Level 5: Creeper Chase: All Online Articles](https://github.com/IncrediCoders/Python1/wiki/Level-5:-Creeper-Chase:-All-Online-Resources)** - Return back to the main Level 5 page, with all our online resources!
 
 ## Level 6
 
 After you're completely done with Level 5 (did you do the challenges?), then it's time to move on to Level 6! While you read through Level 6 in your book, you can check out the resources from Paul Python, as he teaches you how to build the Boss Battle program:
 
-* [Level 6: Boss Battle - All Online Resources](https://github.com/CodaKids/Python1/wiki/Level-6:-Boss-Battle:-All-Online-Resources)
+* [Level 6: Boss Battle - All Online Resources](https://github.com/IncrediCoders/Python1/wiki/Level-6:-Boss-Battle:-All-Online-Resources)
 
 I hope you had fun learning about the Creeper Chase game! We didn't catch the Creeper, of course, but he didn't lose us! Overall, I think this was a very helpful simulator for Paul to use on his mission! If you haven't noticed in the game, when each stage starts, you can see a quick animation of the Creeper jumping into the portal at the end of each stage!
 
