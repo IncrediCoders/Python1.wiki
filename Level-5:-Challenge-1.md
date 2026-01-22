@@ -19,13 +19,13 @@ I broke these instructions down into a few sections:
 
 # Explaining the Code
 
-On Line 2, `from init import *`, initializes the program (init). This includes code that sets up the file path for the images and text file, gets the fonts ready for this game, sets the window size, and loads the images. This statement allows you to use all the information in that file, for the rest of your program.
+On Line 2, _`from init import *`_ initializes the program (by importing the code from the **init.py** file). This includes code that imports other modules. It sets variables for colors, directions, and the time limit. It creates classes and functions for pressing and holding the keyboard keys, drawing shapes on the screen, getting the image files from the Assets folder, and a lot more! It also sets up the window and game screen for the Creeper Chase game. It loads the levels and tile images. This statement allows you to use all the information in your **CreeperChase_Challenge1.py** file, for the rest of your program.
 
 **NEW CODE:** On Line 5, you are going to write your own code to set the timer for 45 seconds. See the next section, "Write Your Own Code", for guidance. 
 
 On Line 8, `def update(delta_time)` updates each time a key is pressed or a button is clicked (these are called an events). This method will continuously check for these events while the game is running.
 
-On Line 9, `for event in pygame.event.get():` starts a for loop that runs for every event in the pygame file.
+On Line 9, _`for event in pygame.event.get():`_ starts a for loop that runs for every event in the pygame file.
 
 On Line 10, there is the statement `if event.type == pygame.QUIT:` which checks if the player has clicked to close the game window. 
 
