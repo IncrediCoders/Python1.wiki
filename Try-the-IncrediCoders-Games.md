@@ -110,7 +110,7 @@ Now we'll show you how to play all the games that you'll build in the book. We a
 
 ## Level 1: Turtle Map
 
-Download the game:
+Download the program:
 * [[Level 1 for Windows|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIE7AQAAAAABD7COhmkiwp2dZ9DbIE00vg?e=pnDHvv]]
 
 There are no instructions! You tell the turtle what to do in the code. The program moves the turtle along the path you chose, in the **TurtleMap.py** file.
@@ -124,9 +124,15 @@ Things to look out for when you run the program:
 
 ### Challenge 1
 
-There are no instructions for Challenge 1! The turtle takes an alternate route with your code.
+[Download Challenge 1 for Windows](https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIE8AQAAAAABijDFsBOJmPKlX21S1Rb7Jg?e=y73U2K)
+[Make Challenge 1](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Challenge-1)
+
+There are no additional instructions for Challenge 1! The turtle takes an alternate route with your code.
 
 ### Challenge 2
+
+[Download Challenge 2 for Windows](https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIE6AQAAAAABGRwQBKOYsR8QnM8JCYTgwA?e=WNSbMC)
+[Make Challenge 2](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Challenge-2)
 
 There are no instructions for Challenge 2! In this challenge, the turtle repeats its path in a loop in your code, going back and forth to the school, back to the Turtle House, and back to the school (in five full loops)!
 
@@ -160,7 +166,7 @@ Press the following keys to switch to the different characters:
 
 ### Challenge 1
 
-Later, in [Level 2: Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-2:-Challenge-1), you'll add in two more characters to the program! The version you download here doesn't have those characters yet (it's called a challenge for a reason!). :)
+In [Level 2: Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-2:-Challenge-1), you add in two more characters to the program! 
 
 Here are the characters (and their keyboard keys) that you'll add in for Challenge 1:
 * E - Ram & Rom
@@ -170,7 +176,7 @@ You can download the [[Level 2, Challenge 1|https://onedrive.live.com/download?r
 
 ### Challenge 2
 
-In Challenge 2, instead of numbers, you'll use the Left and Right arrow keys to switch between your characters. Download the [[Level 2, Challenge 2|https://onedrive.live.com/download?resid=81D6E8E81E7CDB2C%21318&authkey=!ABK6uEZQSrIW7Sk]] program to try it out.
+In [Level 2: Challenge 2](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Challenge-2), instead of numbers, you'll use the Left and Right arrow keys to switch between your characters. Download the [[Level 2, Challenge 2|https://onedrive.live.com/download?resid=81D6E8E81E7CDB2C%21318&authkey=!ABK6uEZQSrIW7Sk]] program to try it out.
 
 ### Nerdy Notes
 
@@ -201,15 +207,19 @@ As an added Bonus Challenge, you can create your own quiz questions (and answers
 
 ### Challenge 1
 
-For this challenge, the score will be displayed at the end of the game. Try to get all the questions right! There are no other changes to the game in this challenge.
+In [Level 3: Challenge 1](https://github.com/IncrediCoders/Python1/wiki/Level-3:-Challenge-1), the score will be displayed at the end of the game. Try to get all the questions right! There are no other changes to the game in this challenge.
 
 In this version, the game automatically closes when it's done showing the score.
 
+Download the [[Level 3, Challenge 1|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFCAQAAAAAB0Fdm5b6HLBSTrvO_YNiI1Q?e=yyYajO]] game to try it out!
+
 ### Challenge 2
 
-For this challenge, there will also be no gameplay change. You will change the color of the answer selected to be either green or red, indicating whether you got the answer right or wrong.
+In [Level 3: Challenge 2](https://github.com/IncrediCoders/Python1/wiki/Level-3:-Challenge-2), there will also be no gameplay change. You will change the color of the answer selected to be either green or red, indicating whether you got the answer right or wrong.
 
 Just like the main game, after you finish this quiz game, you'll need to exit and reopen it to play it again.
+
+Download the [[Level 3, Challenge 2|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFDAQAAAAABeFHNzTuWcTy5DIVcKXSsUQ?e=fanWFn]] file to try it out!
 
 ### Nerdy Notes
 
@@ -252,13 +262,17 @@ Click **Replay** to start again!
 
 ### Challenge 1
 
-In this challenge, you'll hear a sound whenever you shoot your weapons! Each player has a different sound file for when they shoot, but it's the same sound in both files. For this challenge, we include a bonus challenge for you to change the sound files and make them different.
+In [Level 4: Challenge 1](https://github.com/IncrediCoders/Python1/wiki/Level-4:-Challenge-1), you'll hear a sound whenever you shoot your weapons! Each player has a different sound file for when they shoot, but it's the same sound in both files. For this challenge, we include a bonus challenge for you to change the sound files and make them different.
+
+Download the [[Level 4, Challenge 1|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFIAQAAAAABbYywiQzxGRyJFJc07zdGDQ?e=NYYBjk]] file to try it out!
 
 ### Challenge 2
 
-In this challenge, there will be asteroids that block each player's shots and movement. You can hide behind these asteroids, and they will block your opponent's shots! 
+In [Level 4: Challenge 2](https://github.com/IncrediCoders/Python1/wiki/Level-4:-Challenge-2), there will be asteroids that block each player's shots and movement. You can hide behind these asteroids, and they will block your opponent's shots! 
 
 In our code, we use collisions to determine whether or not our ship is touching an asteroid. If our code detects that we're touching an asteroid, we will not be able to move through it. That means your ship will stop moving when it runs into an asteroid. You can purposefully move quickly into an asteroid to stop your movement and surprise the other player.
+
+Download the [[Level 4, Challenge 2|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFHAQAAAAABV6XxoZP5acbdKfEiqP718A?e=BUtePv]] file to try it out!
 
 ### Nerdy Notes
 
@@ -288,10 +302,17 @@ Finish all 6 levels, and there will be an animation screen telling you that you 
 
 ### Challenge 1
 
-For this challenge, you will have to play Creeper Chase levels with a countdown timer! Some levels will have different times for the timer. When the timer gets to 0, you will have to restart from Level 1 all over again!
+For [Level 5: Challenge 1](https://github.com/IncrediCoders/Python1/wiki/Level-5:-Challenge-1), you will play the Creeper Chase levels with a countdown timer! When you hit a hazard tile, you restart the stage (screen) you're on, just like the main game in the book. Some stages will have different times for the timer. When the timer gets to 0, you restart from Stage 1 all over again.
+
+Download [[Level 5, Challenge 1|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFLAQAAAAABKjpN0sgj5McflsceGGV2-Q?e=fggAYP]] to try it out!
 
 ### Challenge 2
-For Level 5 Challenge 2, you will have lives at the top of your screen. If you lose all your lives, you will have to restart to Level 1. To help with your limited lives, there will be batteries scattered across the levels that will replenish your lives. It is possible to complete Challenge 2 with more lives than you started off with!
+
+For [Level 5: Challenge 2](https://github.com/IncrediCoders/Python1/wiki/Level-5:-Challenge-2), you will have lives at the top of your screen. To help with your limited lives, there are batteries scattered across the stages that will replenish your lives. Each time you lose one life, you restart the stage over again. The batteries on each stage don't reappear. 
+
+If you lose all your lives, you will restart the game over again, on Stage 1. All the batteries respawn (they're all back). It's possible to complete Challenge 2 with more lives than you started off with! To make it even more of a challenge, Challenge 2 has harder stage designs for you to play through!
+
+Download the [[Level 5, Challenge 2|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFMAQAAAAABqXxK1cpa15h1l5K0MqKoRA?e=mogLzx]] file to try it out!
 
 ### Nerdy Notes
 
@@ -327,15 +348,19 @@ Keep trying this battle to win the game, and then to see how little health you c
 
 ### Challenge 1
 
-This challenge has no gameplay changes, but there will be sound for when Paul gets hit or hits the Cryptic Creeper.
+[Level 6: Challenge 1](https://github.com/IncrediCoders/Python1/wiki/Level-6:-Challenge-1) has no gameplay changes, but there will be sound for when Paul gets hit or hits the Cryptic Creeper.
+
+Download the [[Level 6, Challenge 1|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFPAQAAAAABvK-Wd4RtjAV0GwtWyJxE4Q?e=bzODVg]] file to try it out!
 
 ### Challenge 2
 
-In this challenge, there will be a projectile that moves around Cryptic Creeper and will damage Paul if you collide with it. Make sure to avoid this extra projectile while attacking Cryptic Creeper!
+In [Level 6: Challenge 2](https://github.com/IncrediCoders/Python1/wiki/Level-6:-Challenge-2), there will be a projectile that moves around Cryptic Creeper and will damage Paul if you collide with it. Make sure to avoid this extra projectile while attacking Cryptic Creeper!
+
+Download the [[Level 6, Challenge 2|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFQAQAAAAABoBEv2cmFNJsRqYp7Sa8sUg?e=7OdOcQ]] file to try it out!
 
 ### Nerdy Notes
 
-In the background of the game, you'll see some damaged **Virobots** on the ground (with animated sparks). This ties into Page 63, when Paul is about to fight the Virobots. Also in the game, you'll see the torch (animated), coffee pot, and Employee Breakroom sign that are also on Page 63. Also in the background, you'll see **Paul's Posse**, Grafika Turtle, Annie Conda, and SideWinder, along with the recently rescued Bayo Wolf. This ties into the scene on Page 73. Also in the game, Bayo's shiny white **cone of shame** can be seen on the ground. It's also on the ground on Page 87 in the book. The game art is by Maria Becerra. When the game ends, you see a scene of **Paul Python** playing the simulator (the game you just played), to get good at battling the Cryptic Creeper. You can also see the damaged Virobots on the ground, and he's next to the same Employee Breakroom sign. This image was designed by Grace Howard.
+In the background of the game, you'll see some damaged **Virobots** on the ground (with animated sparks). This ties into Page 63, when Paul is about to fight the Virobots. Also in the game, you'll see the torch (animated), coffee pot, and Employee Breakroom sign that are also on Page 63. Also in the background, you'll see **Paul's Posse**, Grafika Turtle, Annie Conda, and SideWinder, along with the recently rescued Bayo Wolf. This ties into the scene on Page 73. Also in the game, Bayo's shiny white **cone of shame** can be seen on the ground. It's also on the ground on Page 87 in the book. The game art is by Maria Becerra. When the game ends, you see a scene of **Paul Python** playing the simulator (the game you just played), to get good at battling the Cryptic Creeper. You can also see the damaged Virobots on the ground, and he's next to the same Employee Breakroom sign. This background image was created by Grace Howard.
 
 There are currently no known issues with the three Level 6 versions.
 
@@ -410,11 +435,13 @@ These TechTypes (named after programming languages) have the following resistanc
 
 ### Challenge 1
 
-In this first challenge, you are going to add two more cards to each player's deck, so that you can switch between five cards (instead of three cards).
+In [Level 7: Challenge 1](https://github.com/IncrediCoders/Python1/wiki/Level-7:-Challenge-1), you are going to add two more cards to each player's deck, so that you can switch between five cards (instead of three cards).
+
+Download the [[Level 7, Challenge 1|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFTAQAAAAAB0vc2VIM5bQg5QomIfwrfvg?e=dmdbst]] file to try it out!
 
 ### Challenge 2
 
-In this second challenge, you are going to add a second attack option, the Coded Attack (which has special abilities, like to get an extra turn).
+In this [Level 7: Challenge 2](https://github.com/IncrediCoders/Python1/wiki/Level-7:-Challenge-2), you are going to add a second attack option, the Coded Attack (which has special abilities, like to get an extra turn).
 
 Here are the different Coded Attack abilities (if you get Heads on the coin flip):
 * Do 1 more damage:
@@ -442,6 +469,8 @@ Here are the different Coded Attack abilities (if you get Heads on the coin flip
   * Jitter Bug
 
 Note that an opponent losing a turn and you getting an extra turn are basically the same thing.
+
+Download the [[Level 7, Challenge 2|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFUAQAAAAABOxQXeN0eHpEvj-Je7R7lkg?e=WtRVvc]] file to try it out!
 
 ### Nerdy Notes
 
