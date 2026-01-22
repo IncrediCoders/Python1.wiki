@@ -79,7 +79,7 @@ Let's start with some definitions so that you understand all the words that I me
 
 14. **`MY.grounded`**: On Line 24, we run this **_`if`_** block, if Paul is touching the floor.
 
-16. **`velocity`**: This is the speed that something is moving. In this level, it's the speed that Paul is moving. When the velocity gets lower, Paul slows down.
+16. **`velocity`**: This is the speed that something is moving. We use the term as a part of the **`MY.player.velocity.x`** variable that you'll find throughout this program. In this level, it's the speed that Paul is moving. When the velocity gets lower, Paul slows down.
 
 18. **`register()`**: This is the act of informing the computer about a state. "Registering" stores collected data in a state for later use. For our game, this is done on Lines 102-104.
 
@@ -192,7 +192,7 @@ On Line 51, you'll see the code comment, **`# Check if the player has touched a 
 On Line 52, you embed an **`if`** statement that runs if Paul collides with a hazard tile. (The hazard tiles are the lava tile on planet Lav-ash and the hot pepper tile on planet Foodera). Make sure that Line 52 is lined up with Line 51 (both are indented to the right of the **`for`** statement on Line 50).
 * Type in the **`if`** keyword and add a space. 
 * Then type **`MY.player.collides_with(hazard):`** This function detects that the player collides with an object. In this case, we put the **`hazard`** variable in the parentheses as our argument. It's detecting whether Paul collided with a hazard tile. 
-* We end the line with a colon (**`:`**) as part of the **`if`** statement. If the statement is true (if Paul collided with a hazard tile), then the rest of the **`if`** block runs, starting with Line 52.
+* We end the line with a colon (**`:`**) as part of the **`if`** statement. If the statement is true (if Paul collided with a hazard tile), then the rest of the **`if`** block runs, starting with Line 53.
 
 On Line 53, you'll see the code comment, **`# Show the animation for Paul getting injured`**.
 
@@ -200,7 +200,7 @@ Line 54 sets the pain animation to your **`My.player.sprite`** variable to run t
 * Make sure you're indented to the right of Line 52. (This is the same indentation level as Line 53.) 
 * Type the variable **`MY.player.sprite`** first. 
 * Then add a space, an equal sign (**`=`**), and another space. 
-* Next, type in the **`MY.paul_pain_right`** variable. Paul faces the right when he restarts the level, with the pain animation. 
+* Next, type in the **`MY.paul_pain_right`** variable. Paul faces to the right when he restarts the level, when the pain animation plays. He drops down from the starting position.
 
 The final line of code on Line 54 looks like this: **`MY.player.sprite = MY.paul_pain_right`**
 
