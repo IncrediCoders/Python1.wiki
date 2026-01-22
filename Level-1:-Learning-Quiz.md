@@ -31,7 +31,7 @@ I prepared some questions to check what you learned!
 
 # Answers
 
-Ready to check the answers to these questions? You'll find them in the Level 1 solution folder.
+Ready to check the answers to these questions? You'll find them in a Markdown file in the Level 1 solutions folder.
 
 # Next Steps
 
