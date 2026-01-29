@@ -185,14 +185,20 @@ On Line 50, you create a **`for`** loop to check if Paul is touching a hazard ti
 for hazard in MY.hazards:
 ```
 
-This statement checks every hazard tile to see if Paul collides with it. For every hazard tile, the program runs Lines 51-58.
+Make sure that Line 50 is indented at the same level as the code comment on Line 49. 
+
+This statement checks every hazard tile to see if Paul touches (or collides with) the tile. For every hazard tile, the program runs Lines 51-58.
 
 On Line 51, you'll see the code comment, **`# Check if the player has touched a hazard`**.
 
-On Line 52, you embed an **`if`** statement that runs if Paul collides with a hazard tile. (The hazard tiles are the lava tile on planet Lav-ash and the hot pepper tile on planet Foodera). Make sure that Line 52 is lined up with Line 51 (both are indented to the right of the **`for`** statement on Line 50).
+On Line 52, you nest an **`if`** statement that runs if Paul collides with a hazard tile. The **`if`** block is nested inside the **`for`** block. (The hazard tiles are the lava tile on planet Lav-ash and the hot pepper tile on planet Foodera). 
+
+Make sure that Line 52 is lined up with Line 51 (both are indented to the right of the **`for`** statement on Line 50).
+
+On Line 52:
 * Type in the **`if`** keyword and add a space. 
 * Then type **`MY.player.collides_with(hazard):`** This function detects that the player collides with an object. In this case, we put the **`hazard`** variable in the parentheses as our argument. It's detecting whether Paul collided with a hazard tile. 
-* We end the line with a colon (**`:`**) as part of the **`if`** statement. If the statement is true (if Paul collided with a hazard tile), then the rest of the **`if`** block runs, starting with Line 53.
+* We end the line with a colon (**`:`**) as part of the **`if`** statement. If the statement is true (if Paul collided with a hazard tile), then the rest of the **`if`** block runs (Lines 53-58).
 
 On Line 53, you'll see the code comment, **`# Show the animation for Paul getting injured`**.
 
