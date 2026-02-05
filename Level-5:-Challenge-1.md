@@ -71,123 +71,127 @@ On Line 38, Paul's _`MY.player.sprite`_ variable is set to face the left and inc
 
 On Line 40, this _`else:`_ statement means that Paul is falling and not yet on the ground.
 
-On Line 41, `if MY.player.velocity.x > 0:` checks if Paul is facing the right, like Line 33 does.
+On Line 41, _`if MY.player.velocity.x > 0:`_ checks if Paul is facing the right, like Line 33 does.
 
-On Line 42, which is almost identical to line 32, `MY.player.velocity.x = max(0, MY.player.velocity.x - PLAYER_AIR_DECEL)`. The only difference between the two lines is that `PLAYER_AIR_DECEL` is used rather than `PLAYER_DECEL`.
+On Line 42, the code _`MY.player.velocity.x = max(0, MY.player.velocity.x - PLAYER_AIR_DECEL)`_ is similar to Line 34. The only difference between the two lines is that the `PLAYER_AIR_DECEL` variable is used as the argument instead of `PLAYER_DECEL` on Line 34. As Paul falls through the air, he slows down at a slower rate than if he were touching the ground. This way the player can move Paul still while he's falling.
 
-On Line 41, `if MY.player.velocity.x < 0:` checks if Paul is facing the right, like Line 34 does.
+On Line 43, _`if MY.player.velocity.x < 0:`_ checks if Paul is facing the left, like Line 36 does.
 
-On Line 42, is like 35, except it replaces `PLAYER_DECEL` with `PLAYER_AIR_DECEL`, making the statement `MY.player.velocity.x = min(0, MY.player.velocity.x + PLAYER_AIR_DECEL)`.
+Line 44 is like Line 37, except it replaces the `PLAYER_DECEL` argument with _`PLAYER_AIR_DECEL`_ instead. The final statement is _`MY.player.velocity.x = min(0, MY.player.velocity.x + PLAYER_AIR_DECEL)`_ on Line 44.
 
-On Line 45, the `if not MY.grounded:` statement is entered if Paul is not on the ground (so when he is jumping or flying).
+On Line 46, the code comment, _`# Track and control velocity when flying`_, explains Lines 47-51.
 
-On Line 46, `if MY.player.velocity.x > 0:` is used to check if Paul is facing right, exactly like it is on Lines 31 and 39.
+On Line 47, _`if not MY.grounded:`_ runs Lines 48-51, if Paul is not on the ground (this is when he is jumping or flying).
 
-On Line 47, Paul's jetpack animation where he is facing the right is set by writing `MY.player.sprite = MY.paul_jetpack_right`.
+On Line 48, _`if MY.player.velocity.x > 0:`_ is used to check if Paul is facing right, exactly like it is on Lines 33 and 41.
 
-On Line 48, `elif MY.player.velocity.x < 0:` sees if Paul is facing the left, like Lines 34 and 41 do.
+On Line 49, we display Paul's jetpack animation, where he is facing the right. _`MY.player.sprite = MY.paul_jetpack_right`_ sets the new animation.
 
-On Line 49, the animation for left hand jetpack movement is set with the statement `MY.player.sprite = MY.paul_jetpack_left`.
+On Line 50, _`elif MY.player.velocity.x < 0:`_ checks if Paul is facing the left, like Lines 36 and 43 do.
 
-On Line 52, the game's gravity is calculated and set using the statement `MY.player.velocity.y = min(MY.player.velocity.y + GRAVITY_ACCEL, PLAYER_TERMINAL_VEL)`. 
+On Line 51, _`MY.player.sprite = MY.paul_jetpack_left`_ sets the sprite animation for Paul's left-hand jetpack movement.
 
-On Line 57, there is the first statement that starts the block of code that checks for hazard collision. It is `for hazard in MY.hazards:` which loops through all hazards in the level to see whether Paul has run into them.
+On Line 53, the code comment, _`# Gravity`_, implies that Line 54 sets the gravity for Paul.
 
-NOTE: Lines 58-65 will get redone to be like the Level 5 Main game (removing Lines 59-62 and expanding on the others to include code comments).
+On Line 54, _`MY.player.velocity.y = min(MY.player.velocity.y + GRAVITY_ACCEL, PLAYER_TERMINAL_VEL)`_ calculates and sets the game's gravity. 
 
-On Line 56, `if MY.player.collides_with(hazard):` is the specific statement that checks if Paul has touched a hazard tile while moving through the level.
+On Line 57, _`for hazard in MY.hazards:`_ is the first line that starts the _`for_` block of code, which checks for a hazard collision. It loops through all hazards in the level to see whether Paul has run into one of them.
 
-On Line 57, if the if statement above is true, Paul's health will be reduced by 1. This is done by `MY.player_health -= 1`.
+Line 58 contains the code comment, _`# Check if the player has touched a hazard`_. That explains what the _`if`_ statement on Line 59 does.
 
-On Line 58, checks to see if Paul's health has reached zero with the statement `if MY.player_health == 0:`.
+On Line 59, `if MY.player.collides_with(hazard):` checks if Paul has touched a hazard tile while moving through the level. If so, the program runs Lines 60-65.
 
-On Line 59, restarts the level with the method `restart_level(MY.level_num)` if Paul's health has gone down to 0.
+Line 60 contains the code comment, _`# Show the animation for Paul getting injured`_, which explains Line 61.
 
-On Line 60, the `else:` block is entered if Paul's health is greater than 0 after running into a hazard tile.
+On Line 61, _`MY.player.sprite = MY.paul_pain_right`_ displays the sprite animation that flashes, showing that Paul is hurt after he runs into the hazard tile. This is Paul's pain animation.
 
-On Line 61, to show that Paul is hurt after running into a hazard tile, his pain animation is played with the code `MY.player.sprite = MY.paul_pain_right`.
+On Line 62, you'll see the code comment, _`# Reset the location to the starting point`_, which explains Line 63.
 
-On Line 62, `MY.player.location = MY.player_start_position` moves Paul back to the entrance portal of the current level to try the level again.
+On Line 63, `MY.player.location = MY.player_start_position` moves Paul back to the entrance portal of the current stage for the player to try the stage again.
 
-On Line 63, Paul's velocity is reset with `MY.player.set_velocity(0, 0)`.
+On Line 64, you'll see the code comment, _`# Set the speed to 0 in both directions`_, which explains Line 65.
 
-On Line 66, the movement and animations of Paul are updated with the method `MY.player.update(delta_time)` which uses `delta_time` as a parameter to keep all the updates in sync.
+On Line 65, `MY.player.set_velocity(0, 0)` resets Paul's velocity back to zero. So even if Paul is moving when he touches the hazard tile, then we stop him. When Paul reappears back at the beginning of the stage he drops down and is no longer moving in either direction. 
 
-On Line 69, the boolean `touching = False ` before checking for wall collisions. Later on, if Paul does collided with a wall, this boolean will be set to True.
+The comment on Line 67, _`# Update Paul's location`_, explains Line 68.
 
-On Line 70, `for wall in MY.walls: `is a loop that checks each wall in the current level.
+On Line 68, _`MY.player.update(delta_time)`_ updates the movement and animations of Paul. The variable _`delta_time`_ is used as the parameter to keep all the updates in sync.
 
-On Line 71, if a player collides with any wall, it is caught by the statement `if MY.player.collides_with(wall):`.
+Line 71 sets the Boolean _`touching = False`_ before we check for wall collisions. Later on, if Paul does collide with a wall, this Boolean will be set to _`True`_ instead.
 
-On Line 72, `if MY.player.collision[DOWN]:` checks to see if Paul is moving downward when he collided with the wall. If he has, Line 73-75 will run.
+On Line 70, the loop _`for wall in MY.walls:`_ checks each wall in the current stage.
 
-On Line 73, the `snap_to_object_y(wall, DOWN)` method is used on `MY.player`, which makes Paul land on the floor.
+On Line 73, if a player collides with any wall, it is caught by the statement `if MY.player.collides_with(wall):`.
 
-On Line 74, Paul's vertical speed `MY.player.velocity.y = 0` to stop him from falling further.
+On Line 74, `if MY.player.collision[DOWN]:` checks to see if Paul is moving downward when he collided with the wall. If he has, Line 73-75 will run.
 
-On Line 75, to note than Paul is now on the ground and touching a tile, two corresponding booleans are set to true. This makes the statement `MY.grounded = touching = True`.
+On Line 75, the `snap_to_object_y(wall, DOWN)` method is used on `MY.player`, which makes Paul land on the floor.
 
-On Line 76, `if MY.player.collision[LEFT]:` checks if Paul has hit a wall on the left.
+On Line 76, Paul's vertical speed `MY.player.velocity.y = 0` to stop him from falling further.
 
-On Line 77, `MY.player.snap_to_object_x(wall, LEFT)` put's Paul's sprite to the left of the wall he hit.
+On Line 77, to note than Paul is now on the ground and touching a tile, two corresponding booleans are set to true. This makes the statement `MY.grounded = touching = True`.
 
-On Line 78, Paul's speed while moving horizontally is set to 0 to stop him from moving through the wall with the code `MY.player.velocity.x = 0`.
+On Line 78, `if MY.player.collision[LEFT]:` checks if Paul has hit a wall on the left.
 
-On Line 79, the boolean `touching = True` so that the game knows Paul has hit a wall.
+On Line 79, `MY.player.snap_to_object_x(wall, LEFT)` put's Paul's sprite to the left of the wall he hit.
 
-On Line 80, if `MY.player.collision[RIGHT]:` checks if Paul had collided on a wall to his right.
+On Line 80, Paul's speed while moving horizontally is set to 0 to stop him from moving through the wall with the code `MY.player.velocity.x = 0`.
 
-On Line 81, is just like Line 77 but with a different parameter, which is `RIGHT` instead of `LEFT`. `MY.player.snap_to_object_x(wall, RIGHT)` places Paul's sprite to the right of a wall when he runs into it.
+On Line 81, the boolean `touching = True` so that the game knows Paul has hit a wall.
 
-On Line 82, `MY.player.velocity.x = 0` sets his horizontal movement speed to 0 so that he does not move through the wall that he just collided with.
+On Line 82, if `MY.player.collision[RIGHT]:` checks if Paul had collided on a wall to his right.
 
-On Line 83, since Paul has now touched a wall, the boolean `touching = True` so that the game knows what' just happened.
+On Line 83, is just like Line 77 but with a different parameter, which is `RIGHT` instead of `LEFT`. `MY.player.snap_to_object_x(wall, RIGHT)` places Paul's sprite to the right of a wall when he runs into it.
 
-On Line 84, `if MY.player.collision[UP]:` checks if Paul has hit a tile above him. 
+On Line 84, `MY.player.velocity.x = 0` sets his horizontal movement speed to 0 so that he does not move through the wall that he just collided with.
 
-On Line 85, like with the other collisions, it Paul has hit the wall above the function `MY.player.snap_to_object_y(wall, UP)` is used to snap him into place on the ceiling.
+On Line 85, since Paul has now touched a wall, the boolean `touching = True` so that the game knows what' just happened.
 
-On Line 86, `MY.player.velocity.y = 0` makes sure Paul is no longer moving and doesn't go through the wall above him.
+On Line 86, `if MY.player.collision[UP]:` checks if Paul has hit a tile above him. 
 
-On Line 87, like when Paul collides with any other wall, `touching = True` so that the program can handle his movement and animations accordingly.
+On Line 87, like with the other collisions, it Paul has hit the wall above the function `MY.player.snap_to_object_y(wall, UP)` is used to snap him into place on the ceiling.
 
-On Line 88, if the `touching` boolean is `False` it will enter the `if not touching:` code block.
+On Line 88, `MY.player.velocity.y = 0` makes sure Paul is no longer moving and doesn't go through the wall above him.
 
-On Line 89, `MY.grounded = False` is set if he has not collided with anything, meaning he is in the air and not touching the ground.
+On Line 89, like when Paul collides with any other wall, `touching = True` so that the program can handle his movement and animations accordingly.
 
-**NEW CODE:** On Line 92, you will write code to make the timer count down. See the next section, "Write Your Own Code," for some guidance.
+On Line 90, if the `touching` boolean is `False` it will enter the `if not touching:` code block.
 
-**NEW CODE:** On Line 95, you will write code that checks if the timer has reached 0 and has run out. See the next section, "Write Your Own Code," for some guidance.
+On Line 91, `MY.grounded = False` is set if he has not collided with anything, meaning he is in the air and not touching the ground.
 
-**NEW CODE:** On Line 96, you will show the lose screen if the timer has run out. See the next section, "Write Your Own Code," for some guidance.
+**NEW CODE:** On Line 94, you will write code to make the timer count down. See the next section, "Write Your Own Code," for some guidance.
 
-On Line 99, `if MY.player.collides_with(MY.exit_portal):` checks if Paul has collided with the exit portal to move to the next level or win the game.
+**NEW CODE:** On Line 97, you will write code that checks if the timer has reached 0 and has run out. See the next section, "Write Your Own Code," for some guidance.
 
-On Line 100, the if statement `if MY.level_num >= 1 and MY.level_num < 6:` check if the current level is between 1 and 5. If the level is 1-5, then Paul will move to the next level.
+**NEW CODE:** On Line 98, you will show the lose screen if the timer has run out. See the next section, "Write Your Own Code," for some guidance.
 
-On Line 102, To move to the next level, first the variable `MY.level_num` is increased by one by setting it `= MY.level_num + 1`.
+On Line 101, `if MY.player.collides_with(MY.exit_portal):` checks if Paul has collided with the exit portal to move to the next level or win the game.
 
-On Line 103, Then the level name is increased by one as well, by writing `level_name_as_string = 'Level' + str(MY.level_num)`.
+On Line 102, the _`if`_ statement `if MY.level_num >= 1 and MY.level_num < 6:` check if the current level is between 1 and 5. If the level is 1-5, then Paul will move to the next level.
 
-On Line 104, the variable `tilemap` is the layout of the level and is loaded by using the `read_file()` function. This function has the file location as its parameter to load and read a file. In this case the parameter is `"Assets/" + level_name_as_string + ".txt"`.
+On Line 104, To move to the next level, first the variable `MY.level_num` is increased by one by setting it `= MY.level_num + 1`.
 
-On Line 105, the function `load_level(tilemap)` takes the level information stored in `tilemap` and updates the game to show this new level.
+On Line 105, Then the level name is increased by one as well, by writing `level_name_as_string = 'Level' + str(MY.level_num)`.
 
-**NEW CODE:** On Line 107, you will write code that resets the timer to be at 45 seconds again. See the next section, "Write Your Own Code," for some guidance.
+On Line 106, the variable `tilemap` is the layout of the level and is loaded by using the `read_file()` function. This function has the file location as its parameter to load and read a file. In this case the parameter is `"Assets/" + level_name_as_string + ".txt"`.
 
-On Line 108, if Paul is currently on the last level, number 6, and has collided with the exit portal he has won the game. We check the level number is 6 with the statement `elif MY.level_num == 6:`.
+On Line 107, the function `load_level(tilemap)` takes the level information stored in `tilemap` and updates the game to show this new level.
 
-On Line 110, shows the Win screen with the same function you used before on Line 96 to show the Lose screen. This time the parameter is `2`, making the function `change(2)`.
+**NEW CODE:** On Line 109, you will write code that resets the timer to be at 45 seconds again. See the next section, "Write Your Own Code," for some guidance.
 
-On Line 113, the function `update_level(delta_time)` updates all the animations and other information about the level according to `delta_time` which keeps all the animations on the level in sync.
+On Line 118, if Paul is currently on the last level, number 6, and has collided with the exit portal he has won the game. We check the level number is 6 with the statement `elif MY.level_num == 6:`. 
 
-On Line 116, `Manager.register(sys.modules[__name__])` registers the name of the current file and stores that in the manager module. This file runs the main game.
+On Line 120, shows the Win screen with the same function you used before on Line 98 to show the Lose screen. This time the parameter is `3`, making the function _`change(3)`_ instead. 
 
-On Line 117, `Manager.register(Lose)` registers the game state when the player loses the game.
+On Line 123, the function `update_level(delta_time)` updates all the animations and other information about the level according to the _`delta_time`_ variable, which keeps all the animations on the level in sync.
 
-On Line 118, `Manager.register(Win)` registers the game state when the player wins the game.
+On Line 127, `Manager.register(sys.modules[__name__])` registers the name of the current file and stores that in the manager module. This file runs the main game.
 
-On Line 121, `Manager.run(SCREEN, WINDOW, BLUE, "CHALLENGE1")` runs the game, with "CHALLENGE1" as one of the parameters so that it knows which challenge of Level 5 to run.
+On Line 128, `Manager.register(Lose)` registers the game state when the player loses the game.
+
+On Line 129, `Manager.register(Win)` registers the game state when the player wins the game.
+
+On Line 132, `Manager.run(SCREEN, WINDOW, BLUE, "CHALLENGE1")` runs the game, with "CHALLENGE1" as one of the parameters so that it knows which challenge of Level 5 to run.
 
 # Write Your Own Code
 
