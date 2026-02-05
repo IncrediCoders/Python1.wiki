@@ -19,59 +19,61 @@ I broke these instructions down into a few sections:
 
 # Explaining the Code
 
-On Line 2, _`from init import *`_ initializes the program (by importing the code from the **init.py** file). This includes code that imports other modules. It sets variables for colors, directions, and the time limit. It creates classes and functions for pressing and holding the keyboard keys, drawing shapes on the screen, getting the image files from the Assets folder, and a lot more! It also sets up the window and game screen for the Creeper Chase game. It loads the levels and tile images. This statement allows you to use all the information in your **CreeperChase_Challenge1.py** file, for the rest of your program.
+On Line 2, _`from init import *`_ initializes the program (by importing the code from the **init.py** file). This includes code that imports other modules. It sets variables for colors, directions, and the time limit. It creates classes and functions for pressing and holding the keyboard keys, drawing shapes on the screen, getting the image files from the Assets folder, and a lot more! It also sets up the window and game screen for the Creeper Chase game. It loads the levels and tile images. This _`import`_ statement allows you to use all the **`init.py`** code in your **CreeperChase_Challenge1.py** file, for the rest of your program.
 
 **NEW CODE:** On Line 5, you are going to write your own code to set the timer for 45 seconds. See the next section, "Write Your Own Code", for guidance. 
 
-On Line 8, `def update(delta_time)` updates each time a key is pressed or a button is clicked (these are called an events). This method will continuously check for these events while the game is running.
+On Line 10, _`def update(delta_time):`_ updates each time a key is pressed or a button is clicked (these are called _events_). This function will continuously check for these events while the game is running. 
 
-On Line 9, _`for event in pygame.event.get():`_ starts a for loop that runs for every event in the pygame file.
+In Python, the keyword _`def`_ creates (or defines) a named function object, stores it in memory, defines the function's parameters, defines the function's body (the code that runs when you call it), and allows you to reuse the code anywhere in your program.
 
-On Line 10, there is the statement `if event.type == pygame.QUIT:` which checks if the player has clicked to close the game window. 
+On Line 11, _`for event in pygame.event.get():`_ starts a _`for`_ loop that runs for every event in the Pygame file.
 
-On Line 11, if the if statement above is true, the `stop()` method closes the game window.
+On Line 12, the statement `if event.type == pygame.QUIT:` checks if the player has clicked the X in the corner (on Windows) to close the game window. 
 
-On Line 12, `elif key_down(event, " ") and (MY.grounded or MY.level_num > 3):` checks three conditions. It checks if the spacebar has been pressed and if the player is on the  ground (`MY.grounded`) or if the current level is 4 or higher (`MY.level_num > 3`). 
+On Line 13, if the _`if`_ statement above it is true (if the player clicks the exit button on the window), then the _`stop()`_ function closes the game window.
 
-On Line 13, `MY.player.velocity.y = -700` which allows Paul to use his jetpack to jump.
+On Line 14, _`elif key_down(event, " ") and (MY.grounded or MY.level_num > 3):`_ checks three conditions. It checks if the spacebar has been pressed and if the player is on the ground (_`MY.grounded`_) or if the current level (or stage) is 4 or higher (_`MY.level_num > 3`_). Basically, this checks if Paul has jumped or has flown (in stages 4-6).
 
-On Line 14, the boolean `MY.grounded = False` so that the program knows that Paul is no longer on the ground. This will effect the animations and Paul's velocity later on in the code.
+On Line 15, _`MY.player.velocity.y = -700`_ allows Paul to use his jetpack to jump. The _`-700`_ number is the distance of the jump.
 
-On Line 15, the method `jetpack_up_animation()` animates Paul's jetpack moving upward.
+On Line 16, `MY.grounded = False` lets the program know that Paul is no longer on the ground. This will affect the animations and Paul's velocity later on in the code.
 
-On Line 17, `if key_held_down(pygame.K_LEFT):` checks if the left arrow key has been pressed.
+On Line 17, the function _`jetpack_up_animation()`_ animates Paul's jetpack while he's moving through the air.
 
-On Line 19, the code `MY.player.velocity.x = max(MY.player.velocity.x - PLAYER_ACCEL, -PLAYER_MAX_SPEED)` sets Paul's velocity when he is moving to the left.
+On Line 19, _`if key_held_down(pygame.K_LEFT):`_ checks if the user presses the Left arrow key. Obviously, the user is doing this to move Paul to the left.
 
-On Line 21, `MY.player.sprite = MY.paul_run_left` sets Paul's sprite to the running to the left animation.
+On Line 21, the code _`MY.player.velocity.x = max(MY.player.velocity.x - PLAYER_ACCEL, -PLAYER_MAX_SPEED)`_ sets Paul's velocity when he is moving to the left. Paul's velocity is a combination of his acceleration and max speed to determine how fast he's moving.
 
-On Line 23, key presses are check again, this time to see if it is the right arrow. The statment `elif key_held_down(pygame.K_RIGHT):` does this.
+On Line 23, _`MY.player.sprite = MY.paul_run_left`_ sets Paul's sprite to the animation that shows Paul running to the left.
 
-On Line 25, the code `MY.player.velocity.x = max(MY.player.velocity.x - PLAYER_ACCEL, -PLAYER_MAX_SPEED)` sets Paul's velocity when he is moving to the right.
+On Line 25, key presses are checked again, this time to see if it the user is pressing the Right arrow. The statement _`elif key_held_down(pygame.K_RIGHT):`_ is an _`elif`_ statement, which means that it's the next _`if`_ statement in a sequence of checking conditions. In other words, if the player is pressing the Left arrow key (Line 19), then we set Paul's velocity to the left (Line 21), and we change his animation sprite to show him running to the left. Else if (or _`elif`_) the user presses the Right arrow key, then we run Lines 26-29. 
 
-On Line 27, `MY.player.sprite = MY.paul_run_right` is almost exactly like line 21, this time setting Paul's sprite to the running to the right animation.
+On Line 27, the code _`MY.player.velocity.x = max(MY.player.velocity.x - PLAYER_ACCEL, -PLAYER_MAX_SPEED)`_ sets Paul's velocity when he is moving to the right.
 
-On Line 28, we have an `else:` statement, which is entered if no keys have been pressed.
+On Line 29, _`MY.player.sprite = MY.paul_run_right`_ is almost exactly like Line 23; this time we set Paul's sprite to show the animation of him running to the right instead.
 
-On Line 29, we check if Paul is currently on the ground with the `if MY.grounded:` statement.
+On Line 30, we have an _`else:`_ statement, which runs if the user doesn't press the Left or Right arrow keys. As you'd expect, the code on Lines 31-44 are going to slow Paul down and stop him. And then the program will play an idle animation for Paul.
 
-On Line 31, `if MY.player.velocity.x > 0:` checks if Paul is idle and facing the right while on the ground.
+On Line 31, we check if Paul is currently on the ground with the _`if MY.grounded:`_ statement.
 
-On Line 32, the variable `MY.player.velocity.x` is Paul's speed when he is moving to the right, it is set to `max(0, MY.player.velocity.x - PLAYER_DECEL)` which means he is not moving at all.
+On Line 33, _`if MY.player.velocity.x > 0:`_ checks if Paul is idle and facing the right while on the ground.
 
-On Line 33, Paul's sprite is set to the right facing idle animation by making `MY.player.sprite = MY.paul_idle_right`.
+On Line 34, the variable _`MY.player.velocity.x`_ is Paul's speed when he is moving to the right. It is set to _`max(0, MY.player.velocity.x - PLAYER_DECEL)`_ to stop Paul from moving.
 
-On Line 34, which is just like line 31 but with a `<` rather than a `>`, we check if Paul is idle and facing the left.
+On Line 35, _`MY.player.sprite = MY.paul_idle_right`_ sets Paul's sprite to the right-facing idle animation.
 
-One Line 35, we set the velocity of Paul to be idle in a similar way as we did on line 32 but with some key changes. The variable `MY.player.velocity.x` is the same, but this time is set equal to `min(0, MY.player.velocity.x + PLAYER_DECEL)` instead. The key differences between this line and 32 is min rather than max is us, and `PLAYER_DECEL` is added rather that subtracted.
+On Line 36, which is similar to Line 33 but with a _`<`_ rather than a _`>`_, we check if Paul is idle and facing the left: _`elif MY.player.velocity.x < 0:`_
 
-On Line 36, Paul's sprite, `MY.player.sprite`, is set facing the left and idle by equaling it to `MY.paul_idle_left`.
+One Line 37, we set the velocity of Paul to be idle in a similar way as we did on Line 34, but with some key changes. The variable _`MY.player.velocity.x`_ is the same, but this time it's set equal to _`min(0, MY.player.velocity.x + PLAYER_DECEL)`_ instead. The key differences between this line and Line 34 is _`min`_ rather than _`max`_ is used, and _`PLAYER_DECEL`_ is added rather that subtracted. These changes are for stopping Paul as he moves to the left (rather than to the right, like on Line 34).
 
-On Line 38, this `else:` statement means Paul is falling and not yet on the ground.
+On Line 38, Paul's _`MY.player.sprite`_ variable is set to face the left and include an idle animation. The variable is set to be equal to the value of the _`MY.paul_idle_left`_ variable.
 
-On Line 39, `if MY.player.velocity.x > 0:` checks if Paul is facing the right, like Line 31 does.
+On Line 40, this _`else:`_ statement means that Paul is falling and not yet on the ground.
 
-On Line 40, which is almost identical to line 32, `MY.player.velocity.x = max(0, MY.player.velocity.x - PLAYER_AIR_DECEL)`. The only difference between the two lines is that `PLAYER_AIR_DECEL` is used rather than `PLAYER_DECEL`.
+On Line 41, `if MY.player.velocity.x > 0:` checks if Paul is facing the right, like Line 33 does.
+
+On Line 42, which is almost identical to line 32, `MY.player.velocity.x = max(0, MY.player.velocity.x - PLAYER_AIR_DECEL)`. The only difference between the two lines is that `PLAYER_AIR_DECEL` is used rather than `PLAYER_DECEL`.
 
 On Line 41, `if MY.player.velocity.x < 0:` checks if Paul is facing the right, like Line 34 does.
 
@@ -89,7 +91,9 @@ On Line 49, the animation for left hand jetpack movement is set with the stateme
 
 On Line 52, the game's gravity is calculated and set using the statement `MY.player.velocity.y = min(MY.player.velocity.y + GRAVITY_ACCEL, PLAYER_TERMINAL_VEL)`. 
 
-On Line 55, there is the first statement that starts the block of code that checks for hazard collision. It is `for hazard in MY.hazards:` which loops through all hazards in the level to see whether Paul has run into them.
+On Line 57, there is the first statement that starts the block of code that checks for hazard collision. It is `for hazard in MY.hazards:` which loops through all hazards in the level to see whether Paul has run into them.
+
+NOTE: Lines 58-65 will get redone to be like the Level 5 Main game (removing Lines 59-62 and expanding on the others to include code comments).
 
 On Line 56, `if MY.player.collides_with(hazard):` is the specific statement that checks if Paul has touched a hazard tile while moving through the level.
 
