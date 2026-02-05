@@ -206,7 +206,7 @@ Line 54 sets the pain animation to your **`My.player.sprite`** variable to run t
 * Make sure you're indented to the right of Line 52. (This is the same indentation level as Line 53.) 
 * Type the variable **`MY.player.sprite`** first. 
 * Then add a space, an equal sign (**`=`**), and another space. 
-* Next, type in the **`MY.paul_pain_right`** variable. Paul faces to the right when he restarts the level, when the pain animation plays. He drops down from the starting position.
+* Next, type in the **`MY.paul_pain_right`** variable. Paul faces to the right when he restarts the current stage, when the pain animation plays. He drops down from the starting position.
 
 The final line of code on Line 54 looks like this: **`MY.player.sprite = MY.paul_pain_right`**
 
