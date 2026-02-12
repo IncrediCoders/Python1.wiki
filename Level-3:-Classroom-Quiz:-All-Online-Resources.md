@@ -22,10 +22,10 @@ Here are all our Level 3 online resources:
 * **[Level 3: Bonus Challenges](https://github.com/CodaKids/Python1/wiki/Level-3:-Bonus-Challenges)** - In these three bonus challenges, you'll switch to a longer quiz we wrote for you, you'll add more questions to the quiz, and you'll learn how to make your own quiz, on any topic!
 
 * **Bonus Articles** - Check out these bonus articles to learn about these core programming concepts:
-    * **[Level 3: Lists](https://github.com/IncrediCoders/Python1/wiki/Level-3:-Lists)** 
-    * **[Level 3: File Handling](https://github.com/IncrediCoders/Python1/wiki/Level-3:-File-Handling)** 
+    * **[Level 3: Lists](https://github.com/IncrediCoders/Python1/wiki/Level-3:-Lists)** - Lists are kind of like variables, but you can have more than one value stored in a list. In other programming languages, they are called _arrays_ instead.
+    * **[Level 3: File Handling](https://github.com/IncrediCoders/Python1/wiki/Level-3:-File-Handling)** - This article shows you how to use files in your code. For Level 3, we use the Trivia.txt file to store all the quiz questions and answers.
     * **[Level 3: While Loops](https://github.com/IncrediCoders/Python1/wiki/Level-3:-While-Loops)** - Mrs. Scratcher defined While Loops during our class in Level 2, but I also expanded taught you While Loops for your Classroom Quiz game in Level 3. While loops are loops that continue as long as a condition remains true.
-    * **[Level 3: Arguments](https://github.com/IncrediCoders/Python1/wiki/Level-3:-Arguments)** 
+    * **[Level 3: Arguments](https://github.com/IncrediCoders/Python1/wiki/Level-3:-Arguments)** - Arguments are the variables that you pass in the parentheses in a function. You're basically inserting certain values into your function. 
 
 * **[Level 3: Online Articles](https://github.com/CodaKids/Python1/wiki/Level-3:-Online-Articles)** - I provided a list of articles that will you learn more about our assignment's core concepts.
 
