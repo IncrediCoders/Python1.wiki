@@ -45,12 +45,12 @@ Here are the instructions on how to play the Level 3 game: [Level 3 Instructions
 11. **`wrong_choice_1 = TRIVIA[2]`**: The variable for the first wrong answer is copied from the third value of the `TRIVIA` list.
 12. **`wrong_choice_2 = TRIVIA[3]`**: The variable for the second wrong answer is copied from the fourth value of the `TRIVIA` list.
 13. **if-else**: In if-else statements of Python conditions, the `if` statement contains the block of statements that will be executed under the `if` expression, when the expression is true. The `else` statement contains the other block of statements that will be executed under the `else` expression, when the expression is not true. The syntax is like this:
-```python
-if expression:
-   statements
-else:
-   statements
-```
+     ```python
+     if expression:
+        statements
+     else:
+        statements
+     ```
 14. **`mouse.get_pos()`**: This is a pre-defined function in the mouse module of the `pygame` package, which we use to get the mouse cursor position. 
 15. **`collidepoint()`**: This is another pre-defined function in the `pygame` package, which we use to test if a point is inside a rectangle.
 16. **`if answer_1_rect.collidepoint(mouse_position)`**: This is the `if` expression that checks whether the mouse position is inside the rectangle of the text of our first answer choice (when the player clicks the answer).
