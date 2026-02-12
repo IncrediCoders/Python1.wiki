@@ -176,7 +176,24 @@ You can download the [[Level 2, Challenge 1|https://onedrive.live.com/download?r
 
 ### Challenge 2
 
-In [Level 2: Challenge 2](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Challenge-2), instead of numbers, you'll use the Left and Right arrow keys to switch between your characters. Download the [[Level 2, Challenge 2|https://onedrive.live.com/download?resid=81D6E8E81E7CDB2C%21318&authkey=!ABK6uEZQSrIW7Sk]] program to try it out.
+In [Level 2: Challenge 2](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Challenge-2), instead of numbers, you'll use the Left and Right arrow keys to switch between your characters. Level 2: Challenge 2 includes the new characters you added in Challenge 1.
+
+You cycle through the characters in the same order as the numbers above:
+* Annie Conda
+* Bayo Wolf
+* Grafika Turtle
+* Intelli-Scents
+* Java Lynn
+* Captain Javo
+* Jitter Bug
+* Paul Python
+* Quackintosh
+* SideWinder
+* Syntax Turtle
+* Ram & Rom
+* Amphib Ian
+
+Download the [[Level 2, Challenge 2|https://onedrive.live.com/download?resid=81D6E8E81E7CDB2C%21318&authkey=!ABK6uEZQSrIW7Sk]] program to try it out.
 
 ### Nerdy Notes
 
