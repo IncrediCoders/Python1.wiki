@@ -30,7 +30,6 @@ Here are the downloads to run the Level 3 program – Classroom Quiz:
 
 Here are the instructions on how to play the Level 3 game: [Level 3 Instructions](https://github.com/CodaKids/Python1/wiki/Try-the-IncrediCoders-Games#level-3-classroom-quiz)
 
-
 # 2. Glossary of Terms
 
 1. **`ClassroomQuiz.py`**: This is the file that you'll use as your template. You should have downloaded the file and loaded it into Visual Studio Code. Here is the file on GitHub: [ClassroomQuiz.py](https://github.com/CodaKids/Python1/blob/IncrediCoders/Level3/ClassroomQuiz.py)
@@ -39,10 +38,10 @@ Here are the instructions on how to play the Level 3 game: [Level 3 Instructions
 4. **List**: This is a Python data structure that stores a collection of values, like numbers, words or variables. For example, the `TRIVIA` list below is storing the text (strings).
 5. **`TRIVIA` list**: This is the list we create for storing the questions and answers from the `Trivia.txt` file, line by line.
 6. **`TRIVIA[0]`**: This is how we get the first value from the `TRIVIA` list. `0` is an index number, and the index of every list starts from number 0.
-7. **`wrong_choice_1`**: This is the variable for the first wrong answer choice of the current question.
-8. **`wrong_choice_2`**: This is the variable for the second wrong answer choice of the current question.
 9. **`question = TRIVIA[0]`**: This is an assignment that copies the first value from the `TRIVIA` list to the variable for the current question.
 10. **`answer = TRIVIA[1]`**: This is an assignment that copies the second value from the `TRIVIA` list to the variable for the correct answer.
+7. **`wrong_choice_1`**: This is the variable for the first wrong answer choice of the current question.
+8. **`wrong_choice_2`**: This is the variable for the second wrong answer choice of the current question.
 11. **`wrong_choice_1 = TRIVIA[2]`**: The variable for the first wrong answer is copied from the third value of the `TRIVIA` list.
 12. **`wrong_choice_2 = TRIVIA[3]`**: The variable for the second wrong answer is copied from the fourth value of the `TRIVIA` list.
 13. **if-else**: In if-else statements of Python conditions, the `if` statement contains the block of statements that will be executed under the `if` expression, when the expression is true. The `else` statement contains the other block of statements that will be executed under the `else` expression, when the expression is not true. The syntax is like this:
@@ -58,6 +57,16 @@ else:
 17. **Function and its parameter(s)**: A function can be computing or executing one or more jobs. The parameter(s) can be a variable, number, or string that is passed into the function. 
 18. **`display_codala(correct_a, "correct_text")`**: `display_codala()` is a function on Line 36, which displays an image of Mrs. Codala and the text letting the player know whether the answer is correct or not, which is determined by the parameters when we call the function. In this line of code, `correct_a` is the variable for the image `CorrectAnswerA`, and "correct_text" is the string for the `if` condition that will display the text, “That is correct”. Here, we call the function with these parameters to let the player know that the answer choice is correct. (We already wrote this function in the `init.py` file.) 
 19. **`else:`** The _`else:`_ statement on Line 38 provides an alternative if the _`if`_ statement (on Line 35) isn't true. In your **ClassroomQuiz.py** template file, the line is commented out, and you'll need to delete the _`#`_ symbol to run the line. For an _`else`_ statement to run, it must be indented at the same level as the _`if`_ statement above it. In this case, the _`if`_ statement is on Line 35. If the _`else`_ statement is not indented at that level, then your code will not run properly. The code won't throw any errors about the improper indentation, so if your program isn't running like it should, you should check to make sure the _`else`_ statement is indented at the correct level.
+20. **`pygame.event.get()`**: On Line 55, this function clears the queue of mouse-click events. We need to clear the queue, because otherwise the player will be able to continue clicking through to the next question and would answer the next question without being able to see the options!
+21. **`line_number`**: On Line 57, this variable tells us the line that we're currently looking at in the **Trivia.txt** file. We originally set this variable to _`0`_ back on Line 16.
+22. **`question`**: This variable stores the current question that we display on the screen. We originally set it with the first question (from the _`TRIVIA[]`_ list) back on Line 8. 
+23. **`answer`**: This variable stores the current correct answer for the question that's displayed on the screen. The correct answer is always the first one after the question in the **Trivia.txt** file, but as part of the game, we randomize (or shuffle) the order of how the answers are displayed on the screen. That way the user won't memorize the pattern of where the correct answer lies. This is a standard quiz gameplay element to put the focus more on remembering, learning, and testing the answer to the question, rather than the order of the answer to the question.
+24. **`ANSWER_CHOICES`**: This list includes the three answer variables.
+25. **`move_to_next_question()`**: This function moves us four lines (in the **Trivia.txt** file) to the next question. All the line increments (adding the extra line numbers to move to the next question) are added to the _`line_number`_ variable. This is being done as part of this function, which is defined in the [init.py](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level3/init.py) file.
+26. **`number_of_questions`**: We use this variable to see if we ran out of questions. If we did, then we end the game. We set this variable to _`12`_ questions back on Line 17. In the [Level 3 Bonus Challenges](https://github.com/IncrediCoders/Python1/wiki/Level-3:-Bonus-Challenges), we show you how to add more questions, and write your own questions (so you can create your own quiz for Mrs. Codala to facilitate in this game). 
+27. **`check_if_not_last_question()`**: This function on Line 59 is what checks to see if you ran out of questions. If you did, then it returns a _`False`_ value, which is what Line 60 is looking for.
+28. **`if not running:`** If Line 59 returns the _`False`_ value, then this statement on Line 60 is true (running is False), and then it runs Line 61.
+29. **`display_end_screen()`**: This is the statement on Line 61. Since the game is over (we ran out of questions), it displays the end screen with Mrs. Codala informing us that the game is over. In [Challenge 1](https://github.com/IncrediCoders/Python1/wiki/Level-3:-Challenge-1), you'll learn how to add a score that displays at the end of the game!
 
 # 3. Advice on Writing the Code
 
@@ -148,9 +157,9 @@ Once you're done, Line 50 should look almost the same as Line 43. Instead of the
 
 Next, is Line 51. This is the exact same as Line 36! It's also indented at the same level as Lines 46, 44, 39, and 36. If you're wondering why Line 36 (for answer #1 being correct) uses the _`correct_a`_ variable, Line 44 (for answer #2 being correct) uses the _`correct_b`_ variable, and then Line 51 uses the _`correct_a`_ variable again, it's because the variables are alternating between two different images of Mrs. Codala that we display to the user. 
 
-Line 52 is the else statement again. You should be indented at the same level as Lines 50, 45, and 43. Don't forget to include the colon at the end of the line! This line should look the exact same as Line 45.
+Line 52 is the _`else`_ statement again. You should be indented at the same level as Lines 43, 45, and 50. Don't forget to include the colon at the end of the line! This line should look the exact same as Line 45.
 
-The last line that you're going to write is Line 53. This is the exact same as Line 39! It's also indented at the same level as Lines 51, 46, 44, and 39. Note that you don't have to include the comment after the code, which we wrote on Line 39.
+The last line that you're going to write is Line 53. This is the exact same as Line 39! It's also indented at the same level as Lines 39, 44, 46, and 51. Note that you don't have to include the comment after the code, which we wrote on Line 39.
 
 That's it! Run the code, because you just completed the game!
 
