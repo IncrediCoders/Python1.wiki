@@ -246,8 +246,6 @@ Download the [[Level 3, Challenge 2|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7
 
 * On all three versions of the game (main version, Challenge 1, and Challenge 2), when you start the game, there sometimes is a 2-3 second delay before you can close the window or click the screen to start the game, when the screen says, "Click here to start."
 
-* In the main game (not in Challenges 1 or 2), you can rapidly click an answer and "click through" to the answer in the next question. We left this bug in to fix it in Challenges 1 and 2, as part of the learning journey to show you how to fix bugs like this. You can check out [Challenge 1](https://github.com/IncrediCoders/Python1/wiki/Level-3:-Challenge-1) to learn more about the fix we made!
-
 ## Level 4: Space Wars
 
 Download the game:
