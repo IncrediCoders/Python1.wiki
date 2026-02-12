@@ -19,9 +19,9 @@ Here are all our Level 7 online resources:
 * **[Level 7: Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-7:-Challenge-2)** - In this second challenge, you are going to add a second attack option, the Coded Attack (which has special abilities, like to get an extra turn).
 
 * **Bonus Articles** - Check out these bonus articles to learn about these core programming concepts:
-    * **[Level 7: Classes](https://github.com/IncrediCoders/Python1/wiki/Level-7:-Classes)** 
-    * **[Level 7: Dictionaries](https://github.com/IncrediCoders/Python1/wiki/Level-7:-Dictionaries)** 
-    * **[Level 7: Sets](https://github.com/IncrediCoders/Python1/wiki/Level-7:-Sets)** 
+    * **[Level 7: Classes](https://github.com/IncrediCoders/Python1/wiki/Level-7:-Classes)** - Classes are a way to group data and information that you want to build into your code. 
+    * **[Level 7: Dictionaries](https://github.com/IncrediCoders/Python1/wiki/Level-7:-Dictionaries)** - Dictionaries store keys and values in your code to look up a value with a key.
+    * **[Level 7: Sets](https://github.com/IncrediCoders/Python1/wiki/Level-7:-Sets)** - Sets are groups of unique items. You use them when you aren't pulling the values out individually (like you might with lists).
    
 * **[Level 7: Online Articles](https://github.com/CodaKids/Python1/wiki/Level-7:-Online-Articles)** - I provided a list of articles that will you learn more about our assignment's core concepts.
 
