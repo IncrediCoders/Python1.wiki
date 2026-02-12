@@ -201,7 +201,7 @@ This is a long one! **Annie Conda**'s background has a poster of Justin Timbersn
 
 ### Known Issue
 
-Top bar is off the screen: On all versions of the program (the main version, Challenge 1, and Challenge 2), it could be possible (with some screen display settings) for the top bar to be off the top of the screen, so that you can't see the Minimize and Exit buttons. This is because of the large size of the program window and background image. If you see this issue, you should be able to drag the window down enough to see and use those buttons.
+**Top bar is off the screen**: On all versions of the program (the main version, Challenge 1, and Challenge 2), it could be possible (with some screen display settings) for the top bar to be off the top of the screen, so that you can't see the Minimize and Exit buttons. This is because of the large size of the program window and background image. If you see this issue, you should be able to drag the window down enough to see and use those buttons.
 
 ## Level 3: Classroom Quiz
 
@@ -242,9 +242,9 @@ Download the [[Level 3, Challenge 2|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7
 
 **Mrs. Codala** appears in this game to let you know if you got the answer right or wrong (and when the game is over). In the book on Pages 31 and 34, Annie is holding images of Mrs. Codala doing this (and then Mrs. Codala sneaks in on Page 33). The art in this game is by Trinity.
 
-### Known Issues
+### Known Issue
 
-* On all three versions of the game (main version, Challenge 1, and Challenge 2), when you start the game, there sometimes is a 2-3 second delay before you can close the window or click the screen to start the game, when the screen says, "Click here to start."
+**Delay before closing the window**: On all three versions of the game (main version, Challenge 1, and Challenge 2), when you start the game, there sometimes is a 2-3 second delay before you can close the window or click the screen to start the game, when the screen says, "Click here to start."
 
 ## Level 4: Space Wars
 
@@ -335,7 +335,7 @@ As **Paul Python** chases the Cryptic Creeper through portals, they hop across t
 
 ### Known Issue
 
-On Windows, there is a compatibility issue between Pygame and Windows Operating System. If you move the window by the header bar at the top, the Paul Python game character falls down through the floor or falls off the map and off the screen. If this happens, and Paul is still on the screen, you can keep playing. If Paul falls off the screen, you'll need to restart the game. (To restart, close the window. Click the exit button ("**X**") in the upper-right corner. Then re-open the game file to start over.)
+**Paul drops through the floor**: On Windows, there is a compatibility issue between Pygame and Windows Operating System. If you move the window by the header bar at the top, the Paul Python game character falls down through the floor or falls off the map and off the screen. If this happens, and Paul is still on the screen, you can keep playing. If Paul falls off the screen, you'll need to restart the game. (To restart, close the window. Click the exit button ("**X**") in the upper-right corner. Then re-open the game file to start over.)
 
 * This issue is for Windows OS in all three versions of the game. It doesn't seem to be a problem for the Mac.
 
@@ -582,9 +582,9 @@ When the game ends, you see Paul Python's Power Posse playing IncrediCards outsi
 
 ### Known Issues
 
-* When entering your name, if you press the Numpad Enter button on a keyboard, it enters a rectangular box instead of progressing to the next screen. You'll need to press the Enter button on the main keyboard to progress the screen.
+* **Name issue - Numpad Enter**: When entering your name, if you press the Numpad Enter button on a keyboard, it enters a rectangular box instead of progressing to the next screen. You'll need to press the Enter button on the main keyboard to progress the screen.
 * When entering your name, the game won't accept all non-English letters and characters. We use the default Pygame font. Some scripts (like Cyrillic or Asian languages) might show as blank squares.
-* When entering your name, you can enter a very long name that goes outside the window. When playing the game, it will only show the first 15 characters of your name, including spaces. Rather than limit the number of characters that you can enter, we limit the number of characters that show up on the screen, to what fits on the screen. (We truncate the name to permanently reduce the name down to 15 characters.)
+* **Name issue - Long String**: When entering your name, you can enter a very long name that goes outside the window. When playing the game, it will only show the first 15 characters of your name, including spaces. Rather than limit the number of characters that you can enter, we limit the number of characters that show up on the screen, to what fits on the screen. (We truncate the name to permanently reduce the name down to 15 characters.)
 
 # Next Steps
 
