@@ -21,9 +21,9 @@ Here are all our Level 6 online resources:
 * **[Level 6: Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-6:-Challenge-2)** - In the second challenge, you will add another plasma bolt projectile for the Cryptic Creeper to attack with!
 
 * **Bonus Articles** - Check out these bonus articles to learn about these core programming concepts:
-    * **[Level 6: Collision](https://github.com/IncrediCoders/Python1/wiki/Level-6:-Collision)** 
-    * **[Level 6: Hit Box](https://github.com/IncrediCoders/Python1/wiki/Level-6:-Hit-Box)** 
-    * **[Level 6: Audio](https://github.com/IncrediCoders/Python1/wiki/Level-6:-Audio)** 
+    * **[Level 6: Collision](https://github.com/IncrediCoders/Python1/wiki/Level-6:-Collision)** - Collision is the state of whether one object has touched another object. For example, you program collision detection to make sure a character doesn't walk through a wall or whether a character has been hit with a projectile weapon.
+    * **[Level 6: Hit Box](https://github.com/IncrediCoders/Python1/wiki/Level-6:-Hit-Box)** - The invisible box surrounding or in front of a character where a character can be hit or can hit another character. This is used in game battles or when one character talks to another one.
+    * **[Level 6: Audio](https://github.com/IncrediCoders/Python1/wiki/Level-6:-Audio)** - This article explains how to handle audio files in your code.
 
 * **[Level 6: Online Articles](https://github.com/CodaKids/Python1/wiki/Level-6:-Online-Articles)** - I provided a list of articles that will you learn more about our assignment's core concepts.
 
