@@ -117,57 +117,67 @@ The comment on Line 67, _`# Update Paul's location`_, explains Line 68.
 
 On Line 68, _`MY.player.update(delta_time)`_ updates the movement and animations of Paul. The variable _`delta_time`_ is used as the parameter to keep all the updates in sync.
 
-Line 71 sets the Boolean _`touching = False`_ before we check for wall collisions. Later on, if Paul does collide with a wall, this Boolean will be set to _`True`_ instead.
+You should see the code comment on Line 70: _`# Check for wall collisions`_. This comment explains that Lines 71-91 are going to check each wall to see if Paul's sprite collides with it.
 
-On Line 70, the loop _`for wall in MY.walls:`_ checks each wall in the current stage.
+Line 71 sets the _`touching`_ variable equal to the _`False`_ Boolean. We set _`touching = False`_ before we check for wall collisions. Later on, if Paul does collide with a wall, the _`touching`_ variable will be set to the _`True`_ Boolean instead.
 
-On Line 73, if a player collides with any wall, it is caught by the statement `if MY.player.collides_with(wall):`.
+> ### Boolean
+>   
+> In programming, a Boolean is a data type that can only hold one of two possible values: _`True`_ or _`False`_. It's a yes/no or on/off switch (also called a condition). Programs use Booleans to make decisions and control the flow of the code. We use the Boolean to say whether or not Paul is colliding with a wall. Other examples might be whether a user is logged into an application, whether a number is greater than 10, or if a player won a game.
 
-On Line 74, `if MY.player.collision[DOWN]:` checks to see if Paul is moving downward when he collided with the wall. If he has, Line 73-75 will run.
+On Line 72, the loop _`for wall in MY.walls:`_ checks each wall in the current stage.
 
-On Line 75, the `snap_to_object_y(wall, DOWN)` method is used on `MY.player`, which makes Paul land on the floor.
+On Line 73, if a player collides with any wall, it is caught by the statement, _`if MY.player.collides_with(wall):`_
 
-On Line 76, Paul's vertical speed `MY.player.velocity.y = 0` to stop him from falling further.
+On Line 74, _`if MY.player.collision[DOWN]:`_ checks to see if Paul is moving downward when he collided with the wall. If he has, Lines 75-77 will run.
 
-On Line 77, to note than Paul is now on the ground and touching a tile, two corresponding booleans are set to true. This makes the statement `MY.grounded = touching = True`.
+On Line 75, _`MY.player.snap_to_object_y(wall, DOWN)`_ is used to make Paul land on the floor.
 
-On Line 78, `if MY.player.collision[LEFT]:` checks if Paul has hit a wall on the left.
+On Line 76, _`MY.player.velocity.y = 0`_ sets Paul's vertical speed to _`0`_ to stop him from falling further.
 
-On Line 79, `MY.player.snap_to_object_x(wall, LEFT)` put's Paul's sprite to the left of the wall he hit.
+On Line 77, _`MY.grounded = touching = True`_ sets both variables to the _`True`_ Boolean, since Paul is now on the ground and touching a tile.
 
-On Line 80, Paul's speed while moving horizontally is set to 0 to stop him from moving through the wall with the code `MY.player.velocity.x = 0`.
+On Line 78, _`if MY.player.collision[LEFT]:`_ checks if Paul has hit a wall on the left.
 
-On Line 81, the boolean `touching = True` so that the game knows Paul has hit a wall.
+On Line 79, _`MY.player.snap_to_object_x(wall, LEFT)`_ places Paul's sprite up against the wall he hit.
 
-On Line 82, if `MY.player.collision[RIGHT]:` checks if Paul had collided on a wall to his right.
+On Line 80, _`MY.player.velocity.x = 0`_ sets Paul's speed to _`0`_, while he is moving horizontally. This stops him from moving through the wall.
 
-On Line 83, is just like Line 77 but with a different parameter, which is `RIGHT` instead of `LEFT`. `MY.player.snap_to_object_x(wall, RIGHT)` places Paul's sprite to the right of a wall when he runs into it.
+On Line 81, `touching = True` updates the _`touching`_ variable so that the game knows Paul has hit a wall.
 
-On Line 84, `MY.player.velocity.x = 0` sets his horizontal movement speed to 0 so that he does not move through the wall that he just collided with.
+On Line 82, if _`MY.player.collision[RIGHT]:`_ checks if Paul has collided with a wall to our right.
 
-On Line 85, since Paul has now touched a wall, the boolean `touching = True` so that the game knows what' just happened.
+On Line 83, _`MY.player.snap_to_object_x(wall, RIGHT)`_ is just like Line 79, but with a different parameter. We use the _`RIGHT`_ variable as our parameter instead of the _`LEFT`_ variable. This function snaps Paul's sprite up against the wall when he runs into it.
 
-On Line 86, `if MY.player.collision[UP]:` checks if Paul has hit a tile above him. 
+On Line 84, _`MY.player.velocity.x = 0`_ sets Paul's horizontal movement speed to _`0`_ so that he does not move through the wall that he just collided with.
 
-On Line 87, like with the other collisions, it Paul has hit the wall above the function `MY.player.snap_to_object_y(wall, UP)` is used to snap him into place on the ceiling.
+On Line 85, since Paul has now touched a wall, _`touching = True`_ updates the _`touching`_ variable so that the game knows Paul has hit a wall.
 
-On Line 88, `MY.player.velocity.y = 0` makes sure Paul is no longer moving and doesn't go through the wall above him.
+On Line 86, _`if MY.player.collision[UP]:`_ checks if Paul has hit a tile above him. If so, our program runs Lines 87-89.
 
-On Line 89, like when Paul collides with any other wall, `touching = True` so that the program can handle his movement and animations accordingly.
+On Line 87, like with the other collisions, if Paul has hit the wall above him, the function _`MY.player.snap_to_object_y(wall, UP)`_ is used to snap Paul's sprite into its proper place against the ceiling.
 
-On Line 90, if the `touching` boolean is `False` it will enter the `if not touching:` code block.
+On Line 88, _`MY.player.velocity.y = 0`_ makes sure Paul is no longer moving and doesn't go through the wall above him.
+
+On Line 89, like when Paul collides with any other wall, _`touching = True`_ lets the program know that Paul is touching a wall.
+
+On Line 90, _`if not touching:`_ checks if the _`touching`_ variable is set to the _`False`_ Boolean. If so, the program runs Line 91.
 
 On Line 91, `MY.grounded = False` is set if he has not collided with anything, meaning he is in the air and not touching the ground.
 
 **NEW CODE:** On Line 94, you will write code to make the timer count down. See the next section, "Write Your Own Code," for some guidance.
 
-**NEW CODE:** On Line 97, you will write code that checks if the timer has reached 0 and has run out. See the next section, "Write Your Own Code," for some guidance.
+**NEW CODE:** On Lines 97-98, you will write code that checks if the timer has reached _`0`_ and has run out. If so, you will display the Lose screen. See the next section, "Write Your Own Code," for some guidance.
 
-**NEW CODE:** On Line 98, you will show the lose screen if the timer has run out. See the next section, "Write Your Own Code," for some guidance.
+Line 100 shows the comment, _`# Check for exit portal collision`_. Lines 101-120 check if Paul touches the exit portal. If so, then it updates several aspects of the game.
 
-On Line 101, `if MY.player.collides_with(MY.exit_portal):` checks if Paul has collided with the exit portal to move to the next level or win the game.
+On Line 101, _`if MY.player.collides_with(MY.exit_portal):`_ checks if Paul has collided with the exit portal to move to the next level, or to win the game.
 
-On Line 102, the _`if`_ statement `if MY.level_num >= 1 and MY.level_num < 6:` check if the current level is between 1 and 5. If the level is 1-5, then Paul will move to the next level.
+On Line 102, the _`if`_ statement _`iif MY.level_num <= 2:`_ checks if the current stage is 1 or 2. If the stage is 1 or 2, then Paul will move to the next stage, as another stage where Paul runs and jumps. It's basically checking to see if Paul completed the stage and if it's before stage 4. Once you get to stage 4, the game changes to a flying game instead. That gets checked by the _`elif`_ statement on Line 110.
+
+If Line 102 is true (you just completed stage 1 or 2), then Lines 103-109 run. Several of those lines are comments.
+
+On Line 103, you'll see the comment, _`# Load and run the next level`_. Lines 104-107 load the next stage, for stages 2 and 3.
 
 On Line 104, To move to the next level, first the variable `MY.level_num` is increased by one by setting it `= MY.level_num + 1`.
 
