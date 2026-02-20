@@ -189,15 +189,15 @@ On Line 107, the function _`load_level(tilemap)`_ takes the stage information st
 
 Line 108 shows the comment, _`# Reset timer`_, to tell you what Line 109 does. Developers use comments like this a lot so that other coders know what their code does.
 
-**NEW CODE:** On Line 109, you will write code that resets the timer to be at 45 seconds again. See the next section, "Write Your Own Code," for some guidance.
+**NEW CODE:** On Line 109, you will write code that resets the timer to be at _`45`_ seconds again. See the next section, "Write Your Own Code," for some guidance.
 
-On Line 110, elif MY.level_num >= 3 and MY.level_num < 6: checks if the stage you're entering into is greater than _`3`_ and less than _`6`_, which means you'd be about to start stage 4 or 5. Also, keep in mind that this whole _`if`_ block (Lines 101-120) only runs if Paul touches an exit portal at the end of a stage.
+On Line 110, _`elif MY.level_num >= 3 and MY.level_num < 6:`_ checks if the stage you're entering into is greater than _`3`_ and less than _`6`_, which means you'd be about to start stage 4 or 5. Also, keep in mind that this whole _`if`_ block (Lines 101-120) only runs if Paul touches an exit portal at the end of a stage.
 
 On Line 111, you'll see the code comment, _`# Load and run the next stage`_. Lines 112-115 are going to do that.
 
 On Line 112, _`MY.level_num = MY.level_num + 1`_ increments the stage number by one. This is the exact same line of code as Line 104. For example, if you just finished stage 5, then it increments the stage number up to stage 6. It uses this variable in the string name in Line 113 and then the file name on Line 114, in order to load the next stage into the game screen.
 
-On Line 113, level_name_as_string = 'Level' + str(MY.level_num) uses the MY.level_num variable that you just updated (to the next stage), and then it passes that variable as a parameter into the str() function. That function turns the level number value into a string so that it can concatenate the 'Level' string in with the level number. That creates the filename that you're going to assign to a variable in Line 114.
+On Line 113, _`level_name_as_string = 'Level' + str(MY.level_num)`_ uses the _`MY.level_num`_ variable that you just updated (to the next stage), and then it passes that variable as a parameter into the str() function. That function turns the stage number value into a string so that it can concatenate the 'Level' string in with the stage number. That creates the filename that you're going to assign to a variable in Line 114.
 
 > ### Concatenate
 >   
@@ -205,7 +205,7 @@ On Line 113, level_name_as_string = 'Level' + str(MY.level_num) uses the MY.leve
 
 On Line 113, we took the _`'Level'`_ string value and concatenated the number as a string. We glued them together. So, if you were on stage 5 and moved to stage 6 (in Line 112), then Line 113 passes the number 6 through the _`str()`_ function to make it a string. The _`+`_ operator does the concatenation. And then we set that new string (_`Level6`_) into the _`level_name_as_string`_ variable. We use that variable on Line 114.
 
-On Line 114, _`tilemap = read_file("Assets/" + level_name_as_string + ".txt")`_ concatenates the file path as your parameter (for example, it might become **Assets/Level6.txt**) and passes it into the _`read_file()`_ function. In other words, you're setting the path for the next level file into the _`tilemap`_ variable. This is the exact same line of code as Line 106.
+On Line 114, _`tilemap = read_file("Assets/" + level_name_as_string + ".txt")`_ concatenates the file path as your parameter (for example, it might become **Assets/Level6.txt**) and passes it into the _`read_file()`_ function. In other words, you're setting the path for the next stage file into the _`tilemap`_ variable. This is the exact same line of code as Line 106.
 
 On Line 115, _`load_level(tilemap)`_ passes the file path into the _`load_level()`_ function to get the next stage ready to go! This is the same line of code as Line 107.
 
@@ -280,7 +280,9 @@ On Line 109, you will write code that sets the timer to 45 seconds. Look back at
 
 You can either delete the code comment that's on Line 109 or write the code to the left of the code comment. Any code to the left of a comment will still run. Any comments to the right of the code should explain the line of code. 
 
-On Line 117, you will write code that sets the timer to 23 seconds. _**Write the same line of code**_ as you did on Line 109. This time, _**change the value**_ (to the right of the equal sign) to _`23`_ instead. This makes the last three levels more difficult by giving you less time to complete them.
+On Line 117, you will write code that sets the timer to 23 seconds. _**Write the same line of code**_ as you did on Line 109. This time, _**change the value**_ (to the right of the equal sign) to _`23`_ instead. This makes the last three stages more difficult by giving you less time to complete them.
+
+Just like on Line 109, you'll either need to replace the code comment or make sure the code is to the left of the code comment (so that it runs).
 
 # The Final Code
 
