@@ -211,6 +211,8 @@ On Line 115, _`load_level(tilemap)`_ passes the file path into the _`load_level(
 
 Line 116 shows the comment, _`# Reset the timer`_. That's what you're going to write on Line 117.
 
+**NEW CODE:** On Line 117, you will write code that resets the timer to be at 23 seconds. See the next section, "Write Your Own Code," for some guidance.
+
 On Line 118, _`elif MY.level_num == 6:`_ runs only if Paul is currently on the last stage, number 6, and has collided with the exit portal. If that's the case, then he has won the game! 
 
 Line 119 displays the code comment, _`# Show the Win screen`_. This is what Line 120 does.
