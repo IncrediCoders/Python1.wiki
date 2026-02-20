@@ -19,7 +19,7 @@ I broke these instructions down into a few sections:
 
 # Explaining the Code
 
-On Line 2, _`from init import *`_ initializes the program (by importing the code from the **init.py** file). This includes code that imports other modules. It sets variables for colors, directions, and the time limit. It creates classes and functions for pressing and holding the keyboard keys, drawing shapes on the screen, getting the image files from the Assets folder, and a lot more! It also sets up the window and game screen for the Creeper Chase game. It loads the levels and tile images. This _`import`_ statement allows you to use all the **`init.py`** code in your **CreeperChase_Challenge1.py** file, for the rest of your program.
+On Line 2, _`from init import *`_ initializes the program (by importing the code from the **init.py** file). This includes code that imports other modules. It sets variables for colors, directions, and the time limit. It creates classes and functions for pressing and holding the keyboard keys, drawing shapes on the screen, getting the image files from the Assets folder, and a lot more! It also sets up the window and game screen for the Creeper Chase game. It loads the stages and tile images. This _`import`_ statement allows you to use all the **`init.py`** code in your **CreeperChase_Challenge1.py** file, for the rest of your program.
 
 **NEW CODE:** On Line 5, you are going to write your own code to set the timer for 45 seconds. See the next section, "Write Your Own Code", for guidance. 
 
@@ -33,7 +33,7 @@ On Line 12, the statement `if event.type == pygame.QUIT:` checks if the player h
 
 On Line 13, if the _`if`_ statement above it is true (if the player clicks the exit button on the window), then the _`stop()`_ function closes the game window.
 
-On Line 14, _`elif key_down(event, " ") and (MY.grounded or MY.level_num > 3):`_ checks three conditions. It checks if the spacebar has been pressed and if the player is on the ground (_`MY.grounded`_) or if the current level (or stage) is 4 or higher (_`MY.level_num > 3`_). Basically, this checks if Paul has jumped or has flown (in stages 4-6).
+On Line 14, _`elif key_down(event, " ") and (MY.grounded or MY.level_num > 3):`_ checks three conditions. It checks if the spacebar has been pressed and if the player is on the ground (_`MY.grounded`_) or if the current level (which we're calling a _stage_) is 4 or higher (_`MY.level_num > 3`_). Basically, this checks if Paul has jumped or has flown (in stages 4-6).
 
 On Line 15, _`MY.player.velocity.y = -700`_ allows Paul to use his jetpack to jump. The _`-700`_ number is the distance of the jump.
 
@@ -95,11 +95,11 @@ On Line 53, the code comment, _`# Gravity`_, implies that Line 54 sets the gravi
 
 On Line 54, _`MY.player.velocity.y = min(MY.player.velocity.y + GRAVITY_ACCEL, PLAYER_TERMINAL_VEL)`_ calculates and sets the game's gravity. 
 
-On Line 57, _`for hazard in MY.hazards:`_ is the first line that starts the _`for_` block of code, which checks for a hazard collision. It loops through all hazards in the level to see whether Paul has run into one of them.
+On Line 57, _`for hazard in MY.hazards:`_ is the first line that starts the _`for_` block of code, which checks for a hazard collision. It loops through all hazards in the stage to see whether Paul has run into one of them.
 
 Line 58 contains the code comment, _`# Check if the player has touched a hazard`_. That explains what the _`if`_ statement on Line 59 does.
 
-On Line 59, `if MY.player.collides_with(hazard):` checks if Paul has touched a hazard tile while moving through the level. If so, the program runs Lines 60-65.
+On Line 59, `if MY.player.collides_with(hazard):` checks if Paul has touched a hazard tile while moving through the stage. If so, the program runs Lines 60-65.
 
 Line 60 contains the code comment, _`# Show the animation for Paul getting injured`_, which explains Line 61.
 
@@ -169,51 +169,116 @@ On Line 91, `MY.grounded = False` is set if he has not collided with anything, m
 
 **NEW CODE:** On Lines 97-98, you will write code that checks if the timer has reached _`0`_ and has run out. If so, you will display the Lose screen. See the next section, "Write Your Own Code," for some guidance.
 
-Line 100 shows the comment, _`# Check for exit portal collision`_. Lines 101-120 check if Paul touches the exit portal. If so, then it updates several aspects of the game.
+Line 100 shows the comment, _`# Check for exit portal collision`_. Lines 101-120 make up an _`if`_ block that checks if Paul touches the exit portal. If so, then it updates several aspects of the game.
 
-On Line 101, _`if MY.player.collides_with(MY.exit_portal):`_ checks if Paul has collided with the exit portal to move to the next level, or to win the game.
+On Line 101, _`if MY.player.collides_with(MY.exit_portal):`_ checks if Paul has collided with the exit portal to move to the next stage, or to win the game.
 
-On Line 102, the _`if`_ statement _`iif MY.level_num <= 2:`_ checks if the current stage is 1 or 2. If the stage is 1 or 2, then Paul will move to the next stage, as another stage where Paul runs and jumps. It's basically checking to see if Paul completed the stage and if it's before stage 4. Once you get to stage 4, the game changes to a flying game instead. That gets checked by the _`elif`_ statement on Line 110.
+On Line 102, the _`if`_ statement _`if MY.level_num <= 2:`_ checks if the current stage is 1 or 2. If the stage is 1 or 2, then Paul will move to the next stage, as another stage where Paul runs and jumps. It's basically checking to see if Paul completed the stage and if it's before stage 4. Once you get to stage 4, the game changes to a flying game instead. That gets checked by the _`elif`_ statement on Line 110.
 
 If Line 102 is true (you just completed stage 1 or 2), then Lines 103-109 run. Several of those lines are comments.
 
 On Line 103, you'll see the comment, _`# Load and run the next level`_. Lines 104-107 load the next stage, for stages 2 and 3.
 
-On Line 104, To move to the next level, first the variable `MY.level_num` is increased by one by setting it `= MY.level_num + 1`.
+On Line 104, _`MY.level_num = MY.level_num + 1`_ increases the variable _`MY.level_num`_ by one. It increments the value of the variable, adding one to the variable each time the _`if`_ statement (on Line 102) runs.
 
-On Line 105, Then the level name is increased by one as well, by writing `level_name_as_string = 'Level' + str(MY.level_num)`.
+On Line 105, _`level_name_as_string = 'Level' + str(MY.level_num)`_ updates the number of the stage name as well, by writing .
 
-On Line 106, the variable `tilemap` is the layout of the level and is loaded by using the `read_file()` function. This function has the file location as its parameter to load and read a file. In this case the parameter is `"Assets/" + level_name_as_string + ".txt"`.
+On Line 106, the variable `tilemap` is the layout of the stage and is loaded by using the `read_file()` function. This function has the file location as its parameter to load and read a file. In this case the parameter is _`"Assets/" + level_name_as_string + ".txt"`_.
 
-On Line 107, the function `load_level(tilemap)` takes the level information stored in `tilemap` and updates the game to show this new level.
+On Line 107, the function _`load_level(tilemap)`_ takes the stage information stored in the _`tilemap`_ variable, passes it as a parameter into the function, and updates the game to show this new stage.
+
+Line 108 shows the comment, _`# Reset timer`_, to tell you what Line 109 does. Developers use comments like this a lot so that other coders know what their code does.
 
 **NEW CODE:** On Line 109, you will write code that resets the timer to be at 45 seconds again. See the next section, "Write Your Own Code," for some guidance.
 
-On Line 118, if Paul is currently on the last level, number 6, and has collided with the exit portal he has won the game. We check the level number is 6 with the statement `elif MY.level_num == 6:`. 
+On Line 110, elif MY.level_num >= 3 and MY.level_num < 6: checks if the stage you're entering into is greater than _`3`_ and less than _`6`_, which means you'd be about to start stage 4 or 5. Also, keep in mind that this whole _`if`_ block (Lines 101-120) only runs if Paul touches an exit portal at the end of a stage.
 
-On Line 120, shows the Win screen with the same function you used before on Line 98 to show the Lose screen. This time the parameter is `3`, making the function _`change(3)`_ instead. 
+On Line 111, you'll see the code comment, _`# Load and run the next stage`_. Lines 112-115 are going to do that.
 
-On Line 123, the function `update_level(delta_time)` updates all the animations and other information about the level according to the _`delta_time`_ variable, which keeps all the animations on the level in sync.
+On Line 112, _`MY.level_num = MY.level_num + 1`_ increments the stage number by one. This is the exact same line of code as Line 104. For example, if you just finished stage 5, then it increments the stage number up to stage 6. It uses this variable in the string name in Line 113 and then the file name on Line 114, in order to load the next stage into the game screen.
 
-On Line 127, `Manager.register(sys.modules[__name__])` registers the name of the current file and stores that in the manager module. This file runs the main game.
+On Line 113, level_name_as_string = 'Level' + str(MY.level_num) uses the MY.level_num variable that you just updated (to the next stage), and then it passes that variable as a parameter into the str() function. That function turns the level number value into a string so that it can concatenate the 'Level' string in with the level number. That creates the filename that you're going to assign to a variable in Line 114.
 
-On Line 128, `Manager.register(Lose)` registers the game state when the player loses the game.
+> ### Concatenate
+>   
+> In programming, concatenation is not a cat mutation serum (nice try though). It's when you essentially glue two strings together to make a new string. 
 
-On Line 129, `Manager.register(Win)` registers the game state when the player wins the game.
+On Line 113, we took the _`'Level'`_ string value and concatenated the number as a string. We glued them together. So, if you were on stage 5 and moved to stage 6 (in Line 112), then Line 113 passes the number 6 through the _`str()`_ function to make it a string. The _`+`_ operator does the concatenation. And then we set that new string (_`Level6`_) into the _`level_name_as_string`_ variable. We use that variable on Line 114.
 
-On Line 132, `Manager.run(SCREEN, WINDOW, BLUE, "CHALLENGE1")` runs the game, with "CHALLENGE1" as one of the parameters so that it knows which challenge of Level 5 to run.
+On Line 114, _`tilemap = read_file("Assets/" + level_name_as_string + ".txt")`_ concatenates the file path as your parameter (for example, it might become **Assets/Level6.txt**) and passes it into the _`read_file()`_ function. In other words, you're setting the path for the next level file into the _`tilemap`_ variable. This is the exact same line of code as Line 106.
+
+On Line 115, _`load_level(tilemap)`_ passes the file path into the _`load_level()`_ function to get the next stage ready to go! This is the same line of code as Line 107.
+
+Line 116 shows the comment, _`# Reset the timer`_. That's what you're going to write on Line 117.
+
+On Line 118, _`elif MY.level_num == 6:`_ runs only if Paul is currently on the last stage, number 6, and has collided with the exit portal. If that's the case, then he has won the game! 
+
+Line 119 displays the code comment, _`# Show the Win screen`_. This is what Line 120 does.
+
+On Line 120, shows the Win screen with the same function you used before on Line 98 to show the Lose screen. This time the parameter is _`3`_, making the function _`change(3)`_ instead. 
+
+Line 122 shows the comment, _`# Update the stage assets`_. That's what Line 123 does.
+
+On Line 123, the function _`update_level(delta_time)`_ updates all the animations and other information about the stage according to the _`delta_time`_ variable, which keeps all the animations on the stage in sync.
+
+Line 125 includes the comment, _`# Register the states`_. Lines 126-129 register the different states, which act like modes of the game.
+
+On Line 126, _`Manager.register(Intro)`_ registers the starting screen. 
+
+On Line 127, _`Manager.register(sys.modules[__name__])`_ registers the name of the current file and stores that in the manager module. This file runs the main game.
+
+On Line 128, _`Manager.register(Lose)`_ registers the game state when the player loses the game. This is the screen that says, "You Lose!" The player sees this screen if the time runs out on any stage. They then have to start the game over on stage 1 again.
+
+On Line 129, _`Manager.register(Win)`_ registers the game state when the player wins the game. This is the screen that says, "You Win!" The player sees this screen if they complete stage 6 without having run out of time on any of the stages.
+
+The comment on Line 131 says, _`# Run the game`_. The code on Line 132 runs your game!
+
+On Line 132, `Manager.run(SCREEN, WINDOW, BLUE, "CHALLENGE1")` runs the game, with "CHALLENGE1" as one of the parameters so that it knows which Level 5 challenge to run.
 
 # Write Your Own Code
 
-On Line 5, you are going to make the timer last 45 seconds. The timer variable is _`MY.timer`_ and you will want to make it equal (_`=`_) to 45 seconds which the timing in seconds is implied, so you can just write _`45`_.
+On Line 5, you are going to make the timer last 45 seconds. 
+* _**Write in**_ _`MY.timer`_ as the timer variable. 
+* _**Add a space**_, and then _**type in**_ the equal (_`=`_) operator. **Add another space**.
+* _**Write**_ _`45`_ to set the timer to 45 seconds. When you start the first stage, you have 45 seconds to complete the stage.
 
-On Line 92, you are going to write code that makes the timer count down. This is done by using _`-=`_ to subtract _`delta_time`_ from the timer variable which is represented by _`MY.timer`_. However, since _`delta_time`_ is being subtracted, you want to put that at the end after the _`-=`_. The variable _`delta_time_` is another word for milliseconds.
+On Line 6, you're going to check if the stage is 4 or more:
+* _**Type in**_ _`if`_ to begin this _`if`_ statement.
+* _**Add a space**_ and then _**type in**_ the _`MY.level_num`_ variable. 
+* _**Add another space**_ and then _**type in**_ the _`>=`_ (greater than or equal to) operator.
+* _**Add another space**_ and then _**type in**_ _`4`_ as our value.
+* _**Add a colon**_ at the end of the line. There should be no spaces between the _`4`_ and the _`:`_ symbol.
 
-On Line 95, you will write an if statement that checks if the timer has reached 0. To do this, you first want to start with _`if`_ since it is an "if" statement. Next, you want to check if the player's timer: _`MY.timer`_ is less than or equal to (_`<=`_) zero (_`0`_). Make sure to add a colon at the end of the line after the 0 since it is an "if" statment.
+You do this in order to change the timer to 23 seconds, starting on stage 4. This is to add a little more of a challenge to the game.
 
-On Line 96, you will write the same function that is on Line 110. Line 110 shows the win screen, but here you will show the lose screen. This is done by using the same _`change()`_ parameter but instead of the 2 for winning, you will use _`1`_ since this is for the losing screen.
+On Line 7, make sure you're indented to the right of Line 6. This line runs if Line 6 is true (if you're on stage 4 or higher). Here's what you'll write:
+* _**Type in**_ the _`MY.timer`_ variable.
+* _**Add a space**_, _**type in**_ the _`=`_ operator, and then _**add another space**_.
+* _**Type in**_ the number _`23`_ at the end of this line.
 
-On Line 107, you will write code that resets the timer to be at 45 seconds again. Look back at Line 5 where you set the _`MY.timer`_ variable equal to _`45`_, do the same thing for this line.
+Line 7 reduces your timer down to give you more of a challenge in the second half of the game.
+
+On Line 94, you are going to write code that makes the timer count down. 
+* _**Type in**_ the _`MY.timer`_ variable.
+* _**Add a space**_, and then _**type in**_ the _`-=`_ operator. This operator is going to subtract _`delta_time`_ from the timer variable and then save the results back into the _``MY.timer``_ variable. 
+* _**Add another space**_, and then _**type in**_ the _`delta_time`_ variable. 
+
+On Line 97, you will write an _`if`_ statement that checks if the timer has reached _0_:
+* _**Type in**_ _`if`_ to start the line. You should be at the same indentation level as Line 96. 
+* Next, _**add a space**_, and then _**type in**_ the _`MY.timer`_ variable.
+* _**Add another space**_ and then _**type in**_ the less-than-or-equal-to (_`<=`_) operator. 
+* _**Add another space**_ and _**type in**_ the number zero (_`0`_). 
+* _**Add a colon**_ at the end of the line, after the _`0`_. This is part of the Python syntax, to add a colon at the end of all _`if`_, _`elif`_, _`for`_, and _`while`_ statements. It signifies that there should be a block of code indented under (and to the right of) the statement.
+
+On Line 98, you will write the same function that is on Line 120. Line 120 shows the Win screen, but here we will show the Lose screen instead. On Line 98:
+* _**Type in**_ the _`change()`_ function. 
+* In the parentheses, _**type in**_ the number _`2`_ as your parameter. 
+
+On Line 109, you will write code that sets the timer to 45 seconds. Look back at Line 5 where you set the _`MY.timer`_ variable equal to _`45`_. Make sure your code is indented at the same level as Lines 103-108, and then _**write the same code**_ as Line 5 on this line (Line 109). 
+
+You can either delete the code comment that's on Line 109 or write the code to the left of the code comment. Any code to the left of a comment will still run. Any comments to the right of the code should explain the line of code. 
+
+On Line 117, you will write code that sets the timer to 23 seconds. _**Write the same line of code**_ as you did on Line 109. This time, _**change the value**_ (to the right of the equal sign) to _`23`_ instead. This makes the last three levels more difficult by giving you less time to complete them.
 
 # The Final Code
 
@@ -223,7 +288,6 @@ I included a solution file for Level 5: Creeper Chase Challenge 1. This file has
  
 > **IMPORTANT:** Please don't cheat yourself! Finish the game first!
 
-
 # Next Steps
 
 Next, you can take on the other challenge to chase the Creeper and learn more! When you're done, you can move on to Level 6, the Boss Battle!
@@ -232,7 +296,7 @@ Next, you can take on the other challenge to chase the Creeper and learn more! W
 
 **[Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-5:-Challenge-2):** In this challenge, you are going to add batteries to the game. Paul collects the batteries to regain his health.
 
-**[Bonus Challenge](https://github.com/CodaKids/Python1/wiki/Level-5:-Bonus-Challenge):** In this extra challenge, you'll see how to make your own levels for Paul to run and jump (and fly) through! Practice your game design skills!
+**[Bonus Challenge](https://github.com/CodaKids/Python1/wiki/Level-5:-Bonus-Challenge):** In this extra challenge, you'll see how to make your own stages for Paul to run and jump (and fly) through! Practice your game design skills!
 
 ## More Level 5 Resources
 
