@@ -193,33 +193,34 @@ On Line 116, _`Manager.run(SCREEN, WINDOW, BLUE, "CHALLENGE2")`_ runs the game, 
 # Write Your Own Code
 
 On Line 63, make sure you are indented at the same spot as the Line 62 comment. You want to create a for loop that checks each _`battery`_ object in your _`MY.batteries`_ list, so that you can see if Paul collides with it. (Batteries are what increase Paul's health points.) 
-* Start by typing the _`for`_ keyword.
-* Add a space and then type _`battery`_ on the line, which is the variable that will be assigned to the object in the _`MY.batteries`_ list.
-* Add a space and type the word _`in`_ on the line. This keyword is used to check for the assigned objects within a list.
-* Add a space and type in the _`MY.batteries`_ list. This list is like an array, and it holds each of the batteries' locations in variables that are saved in each spot or object within the list.
-* End the line with a colon, because it's a _`for`_ loop!
+* To start, _**type in**_ the _`for`_ keyword.
+* _**Add a space**_ and then _**type**_ _`battery`_ on the line, which is the variable that will be assigned to the object in the _`MY.batteries`_ list.
+* _**Add a space**_ and type the word _`in`_ on the line. This keyword is used to check for the assigned objects within a list.
+* _**Add a space**_ and _**type in**_ the _`MY.batteries`_ list. This list is like an array, and it holds each of the batteries' locations in variables that are saved in each spot or object within the list.
+* _**Add a colon**_ to end the line, because it's a _`for`_ loop!
 
 The final line of code is: _`for battery in MY.batteries:`_
 
 On Line 64, you will write an _`if`_ statement that checks to see if the player has collided with the battery. Here's how to write this statement:
 * Make sure Line 64 is indented to the right of Line 63.
-* Type in the _`if`_ keyword to build out an if statement. These kind of statements ask if something is true or not, and if it is, the code under it runs!
-* Add a space, and then type in the _`MY.player.collides_with()`_ function.
-* In the parentheses, type in the _`battery`_ variable as the argument for the function. This takes the variable and checks whether the player collided with that specific battery.
-* End the line of code with a colon, because it's an _`if`_ statement.
+* _**Type in**_ the _`if`_ keyword to build out an if statement. These kinds of statements ask if something is true or not, and if it is, the code under it runs!
+* _**Add a space**_, and then _**type in**_ the _`MY.player.collides_with()`_ function.
+* In the parentheses, _**type in**_ the _`battery`_ variable as the argument for the function. This takes the variable and checks whether the player collided with that specific battery.
+* _**Add a colon**_ to end the line of code, because it's an _`if`_ statement.
 
 Here's what that line of code is going to look like: _`if MY.player.collides_with(battery):`_
 
-On Line 65, if Paul touches a battery, then it will be removed from the _`MY.batteries`_ list, with the function _`remove()`_. Like Line 64, _`battery`_ is the argument in this function. In this case, you use the _`.`_ to once again combine _`MY.batteries`_ and _`remove(battery)`_ to form the full function code. This line of code removes the battery from the screen, because Paul just collected it!
+Line 65 runs if Paul touches a battery (which is what Line 64 checks for). Line 65 removes the battery from the _`MY.batteries`_ list, with the _`remove()`_ function. Complete this line of code:
+* Make sure Line 65 is indented to the right of Line 64. It should be indented at the same level as Lines 54, 55, and 57.
+* Type in the _`MY.batteries.remove()`_ function. This function removes the current battery from the list.
+* In the parentheses, type in the _`battery`_ variable. 
 
-The full line of code is: _`MY.batteries.remove(battery)`_
+On Line 66, you will write code to increase Paul's health by 1. Paul's health value is held in the _`MY.player_health`_ variable, and you add to his health by using the _`+=`_ operator and then typing the number _`1`_, since you are increasing his health by 1. Follow these instructions:
+* _**Type in**_ the _`My.player_health`_ variable. Make sure your code on Line 66 is aligned with the code on Line 65.
+* _**Add a space**_, and then _**type in**_ the _`+=`_ operator. That's a special operator that adds the number to the existing variable's number and then sets the variable to the new number. For example, if Paul had 5 health and touched a battery, then Paul's health would increase to 6. This line of code is the same as if your code was _`MY.player_health = MY.player_health + 1`_.
+* _**Add another space**_, and then _**type in**_ the number _`1`_ at the end of the line. 
 
-On Line 66, you will write code to increase Paul's health by 1. Paul's health value is being held in the _`MY.player_health`_ variable, and you can add to his health by using the _`+=`_ operator and then typing the number _`1`_ since you are increasing his health by 1.
-* Type in the _`My.player_health`_ variable. Make sure your code on Line 66 is aligned with the code on Line 65.
-* Add a space, and then add in the _`+=`_ operator. That's a special operator that adds the number to the existing variable's number and then sets the variable to the new number. This line of code is the same as if your code was _`MY.player_health = MY.player_health + 1`_.
-* Add another space, and then type in the number _`1`_ at the end of the line. 
-
-You're done! Run it, and make sure it works!
+You're done! Run your code, and make sure it works!
 
 # The Final Code
 
