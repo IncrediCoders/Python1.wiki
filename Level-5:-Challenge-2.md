@@ -18,59 +18,73 @@ I broke these instructions down into a few sections:
 
 # Explaining the Code
 
-On Line 2, _`from init import *`_, initializes the program (init). This includes code that sets up the file path for the images and text file, gets the fonts ready for this game, sets the window size, and loads the images. This statement allows you to use all the information in that file, for the rest of your program.
+On Line 2, _`from init import *`_ initializes the program (using the **init.py** file). This includes code that sets up the file path for the images and text file, gets the fonts ready for this game, sets the window size, and loads the images. This statement allows you to use all the information in that file, for the rest of your program.
 
-On Line 5, _`def update(delta_time):`_ updates each time a key is pressed or a button is clicked (these are called an events). This method will continuously check for these events while the game is running.
+On Line 5, _`def update(delta_time):`_ updates each time a key is pressed or a button is clicked (these are called events). This method will continuously check for these events while the game is running.
 
-On Line 6, _`for event in pygame.event.get():`_ starts a for loop that runs for every event in the pygame file.
+On Line 6, _`for event in pygame.event.get():`_ starts a _`for`_ loop that runs for every event in the Python file.
 
 On Line 7, the statement _`if event.type == pygame.QUIT:`_ checks if the player has clicked to close the game window.
 
 If the _`if`_ statement from Line 7 is true, the _`stop()`_ method (on Line 8) closes the game window.
 
-On Line 9, _`elif key_down(event, " ") and (MY.grounded or MY.level_num > 3):`_ checks compound conditions. (A "compound condition" is when there are multiple conditions grouped together nested in a single _`if`_ statement.) It checks if the spacebar has been pressed and if the player is on the ground (_`MY.grounded`_), or if the player is currently on level 4 or higher (_`MY.level_num > 3`_). 
+On Line 9, _`elif key_down(event, " ") and (MY.grounded or MY.level_num > 3):`_ checks compound conditions. (A "compound condition" is when there are multiple conditions grouped together and nested in a single _`if`_ statement.) It checks if the spacebar has been pressed and if the player is on the ground (_`MY.grounded`_), or if the player is currently on stage 4 or higher (_`MY.level_num > 3`_). Note that we're using the term "stages" in this game, because we also use the term "level" to describe the chapters (which we call Levels) in the book, as well as the indentation level of your code.
 
 On Line 10, _`MY.player.velocity.y = -700`_ makes Paul fall until the player presses the spacebar for Paul to fly upward.
 
 On Line 11, the statement _`MY.grounded = False`_ sets the _`MY.grounded`_ variable to the Boolean _`False`_, which tells the program that Paul is no longer on the ground. This will affect the animations and Paul's velocity later on in the code.
 
-On Line 12, we're calling the method _`jetpack_up_animation()`_ to animate Paul flying upward.
+On Line 12, we call the method _`jetpack_up_animation()`_ to animate Paul flying upward.
+
+Line 13 contains the code comment, _`# Controls Paul's lefthand movement`_. This comment explains what Lines 14-18 do.
 
 On Line 14, _`if key_held_down(pygame.K_LEFT):`_ checks if the left arrow key has been pressed.
+
+The comment on Line 15, _`# Set Paul's velocity`_, explains what Line 16 does.
 
 On Line 16, _`MY.player.velocity.x = max(MY.player.velocity.x - PLAYER_ACCEL, -PLAYER_MAX_SPEED)`_ sets Paul's velocity when he is moving to the left. We're setting the X velocity to the maximum of Paul's current velocity minus his acceleration, or to Paul's max speed. Basically, this sets a limitation so that Paul doesn't run too fast to the left.
 
 On Line 18, _`MY.player.sprite = MY.paul_run_left`_ sets Paul's sprite to a new animation, which shows Paul running to the left.
 
+On Line 19, the code comment, _`# Controls Pauls's righthand movement`_, describes Lines 20-24.
+
 On Line 20, key presses are checked again. The statement _`elif key_held_down(pygame.K_RIGHT):`_ checks to see if it the player is holding down the right arrow button.
 
+On Line 21, the code comment, _`# Set Paul's velocity`_, describes what Line 22 does.
+
 On Line 22, the code _`MY.player.velocity.x = min(MY.player.velocity.x + PLAYER_ACCEL, PLAYER_MAX_SPEED)`_ sets Paul's velocity when he is moving to the right. This is similar to Line 16, where it limits how fast Paul moves, but this time it's for Paul moving to the right instead of to the left.
+
+On Line 23, the comment, _`# Set Paul's righthand movement animation`_, describes Line 24.
 
 On Line 24, _`MY.player.sprite = MY.paul_run_right`_ is almost exactly like Line 18, but this time we set Paul's sprite to the animation that shows Paul running to the right.
 
 On Line 25, we have an _`else:`_ statement. The _`else:`_ block runs if no keys have been pressed.
 
-On Line 26, we check if Paul is currently on the ground with the `if MY.grounded:` statement. If Paul's on the ground, the program runs Lines 28-33.
+On Line 26, we check if Paul is currently on the ground with the _`if MY.grounded:`_ statement. If Paul's on the ground, the program runs Lines 27-33.
 
-On Line 28, _`if MY.player.velocity.x > 0:`_ checks Paul's X-axis speed, to see if he's moving to the right. If so, then Lines 29-30 run, where it slows Paul down and then runs the right-facing idle animation.
+On Line 27, the code comment, _`# Track and control velocity when grounded`_, describes Lines 28-33.
+
+On Line 28, _`if MY.player.velocity.x > 0:`_ checks Paul's X-axis speed, to see if he's moving to the right. If so, then Lines 29-30 run, where it slows Paul down (Line 29) and then runs the right-facing idle animation (Line 30).
 
 On Line 29, the variable `_MY.player.velocity.x`_ is Paul's speed when he is moving to the right. It is set to _`max(0, MY.player.velocity.x - PLAYER_DECEL)`_, which slows Paul down so that he stops moving.
 
-On Line 30, Paul's sprite is set to show the right-facing idle animation by making _`MY.player.sprite = MY.paul_idle_right`_.
+On Line 30, _`MY.player.sprite = MY.paul_idle_right`_ sets Paul's sprite variable to show the right-facing idle animation.
 
-Line 31 is just like Line 28, but with a `<` rather than a `>`. We check if Paul is moving to the left. Also, note that this is an _`elif`_ statement, which runs if Line 28 isn't true.
+Line 31 is just like Line 28, but with a _`<`_ symbol instead of a _`>`_ symbol. We check if Paul is moving to the left. Also, note that this is an _`elif`_ statement, which runs if Line 28 isn't true (which again means that Paul is moving to his leaft).
 
-One Line 32, we set the velocity of Paul to be idle in a similar way as we did on Line 29, but with some key changes. The variable _`MY.player.velocity.x`_ is the same, but this time is set equal to _`min(0, MY.player.velocity.x + PLAYER_DECEL)`_ instead. The key differences between this line and 29 is _`min`_ rather than _`max`_ is us, and _`PLAYER_DECEL`_ is added rather than subtracted. 
+One Line 32, we set the velocity of Paul to be idle in a similar way as we did on Line 29, but with some key changes. The variable _`MY.player.velocity.x`_ is the same, but this time is set equal to _`min(0, MY.player.velocity.x + PLAYER_DECEL)`_ instead. The key differences between this line and Line 29 is _`min`_ rather than _`max`_ is used, and _`PLAYER_DECEL`_ is added rather than subtracted. 
 
-This is to slow Paul down and stop him, when he's facing to the right.
+This is to slow Paul down and stop him, when he's facing to the left.
 
 On Line 33, we set Paul's _`MY.player.sprite`_ variable to the _`MY.paul_idle_left`_ variable, which switches Paul into the idle animation.
 
-On Line 35, this _`else:`_ statement means Paul is falling and not yet on the ground.
+The comment on Line 34, _`# Track and control velocity when falling`_, describes Lines 35-39.
+
+On Line 35, this _`else:`_ statement runs if Paul is falling and not yet on the ground.
 
 On Line 36, _`if MY.player.velocity.x > 0:`_ checks if Paul is facing the right while he's falling.
 
-On Line 37, which is almost identical to line 29, we have this statement:
+On Line 37, which is almost identical to Line 29, we have this statement:
 
 > _`MY.player.velocity.x = max(0, MY.player.velocity.x - PLAYER_AIR_DECEL)`_
 
@@ -96,15 +110,15 @@ Line 46 displays the jet pack animation where Paul is facing to the left. The an
 
 On Line 49, the game's gravity is calculated and set using this statement: _`MY.player.velocity.y = min(MY.player.velocity.y + GRAVITY_ACCEL, PLAYER_TERMINAL_VEL)`_
 
-Line 52 is the first statement that starts the block of code that checks for hazard collision. The code _`for hazard in MY.hazards:`_  runs a loop that checks through all the hazards in the level to see whether Paul has run into one of them.
+Line 52 is the first statement that starts the block of code that checks for hazard collision. The code _`for hazard in MY.hazards:`_  runs a loop that checks through all the hazards in the stage to see whether Paul has run into one of them.
 
-On Line 53, _`if MY.player.collides_with(hazard):`_ is the statement that checks if Paul has touched a hazard tile while he moves through the level.
+On Line 53, _`if MY.player.collides_with(hazard):`_ is the statement that checks if Paul has touched a hazard tile while he moves through the stage.
 
 If Line 53 is true, then Line 54 reduces Paul's health by 2. This is done by the _`MY.player_health -= 2`_ statement.
 
 Line 55 checks to see if Paul's health has reached zero with the _`if MY.player_health <= 0:`_ statement.
 
-Line 56 restarts the level with the method _`restart_level(MY.level_num)`_ if Paul's health has gone down to _`0`_.
+Line 56 restarts the stage with the method _`restart_level(MY.level_num)`_ if Paul's health has gone down to _`0`_.
 
 On Line 57, the _`else:`_ block runs if Paul's health is greater than _`0`_ after he collides with a hazard tile.
 
@@ -122,7 +136,7 @@ On Line 69, _`MY.player.update(delta_time)`_ updates the movement and animations
 
 On Line 72, we set _`touching = False`_ before we check for wall collisions. Later on, if Paul does collide with a wall, this statement will be set to _`True`_.
 
-On Line 73, _`for wall in MY.walls:`_ is a loop that checks each wall in the current level.
+On Line 73, _`for wall in MY.walls:`_ is a loop that checks each wall in the current stage.
 
 On Line 74, _`if MY.player.collides_with(wall):`_ checks if a player hits a wall.
 
@@ -162,23 +176,23 @@ On Line 91, if the _`touching`_ variable is _`False`_ (Paul isn't touching a til
 
 On Line 92, _`MY.grounded = False`_ is set if Paul hasn't collided with anything. In other words, Paul is in the air and not touching the ground, a wall, or the ceiling.
 
-On Line 95, _`if MY.player.collides_with(MY.exit_portal):`_ checks if Paul has collided with the exit portal to move to the next level or win the game.
+On Line 95, _`if MY.player.collides_with(MY.exit_portal):`_ checks if Paul has collided with the exit portal to move to the next stage or to win the game.
 
-On Line 96, the _`if`_ statement _`if MY.level_num >= 1 and MY.level_num < 6:`_ checks if the current level is between 1 and 5. If the level is 1-5, then Paul will move to the next level.
+On Line 96, the _`if`_ statement _`if MY.level_num >= 1 and MY.level_num < 6:`_ checks if the current stage is between 1 and 5. If the stage is between 1-5, then Paul will move to the next stage. This is because stage 6 is the last stage in the game.
 
-On Line 98, to move to the next level, the variable _`MY.level_num`_ is increased by one by setting it to _`= MY.level_num + 1`_. For example, if Paul is on level 2 and enters the portal, then he would start level 3.
+On Line 98, to move to the next stage, the variable _`MY.level_num`_ is increased by one by setting it to _`= MY.level_num + 1`_. For example, if Paul is on stage 2 and enters the portal, then he would start stage 3.
 
-On Line 99, _`level_name_as_string = 'Level' + str(MY.level_num)`_ increases the level name by one as well.
+On Line 99, _`level_name_as_string = 'Level' + str(MY.level_num)`_ increases the stage name by one as well.
 
-On Line 100, the variable _`tilemap`_ contains the layout of the level and is loaded by using the _`read_file()`_ function. This function has the file location as its parameter to load and read a file. In this case, the parameter _`"Assets/" + level_name_as_string + ".txt"`_ is inside the function's parentheses.
+On Line 100, the variable _`tilemap`_ contains the layout of the stage and is loaded by using the _`read_file()`_ function. This function has the file location as its parameter to load and read a file. In this case, the parameter _`"Assets/" + level_name_as_string + ".txt"`_ is inside the function's parentheses.
 
-On Line 101, the function _`load_level(tilemap)`_ takes the level information stored in _`tilemap`_ and updates the game to show the new level.
+On Line 101, the function _`load_level(tilemap)`_ takes the stage information stored in _`tilemap`_ and updates the game to show the new stage.
 
-If Paul is currently on the last level, level #6, and he enters (collided with) the exit portal, then he has won the game! On Line 102, the statement _`elif MY.level_num == 6:`_ checks if the level number is 6.
+If Paul is currently on the last stage, stage 6, and he enters (collided with) the exit portal, then he has won the game! On Line 102, the statement _`elif MY.level_num == 6:`_ checks if the stage number is 6.
 
 On Line 104, the function _`change(2)`_ shows the Win screen.
 
-On Line 107, the function _`update_level(delta_time)`_ updates all the animations and other information about the level, according to the _`delta_time`_ variable. This keeps all the animations on the level in sync.
+On Line 107, the function _`update_level(delta_time)`_ updates all the animations and other information about the stage, according to the _`delta_time`_ variable. This keeps all the animations on the stage in sync.
 
 On Line 110, _`Manager.register(Intro)`_ registers the introduction of the game. This file shows the introduction screen when you start the game.
 
