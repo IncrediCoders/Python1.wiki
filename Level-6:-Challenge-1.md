@@ -149,7 +149,7 @@ On Lines 46-48, you are going to write the code that plays a sound when the Cree
     * At the same indentation level, _**type in**_ the `_mixer.music.set_volume()_` function.
     * Inside the parentheses, enter `_0.4_` as the parameter, to set the volume of our **BossHit.wav** file.
 
-On Line 48, you're going use the mixer module to play the loaded sound file: 
+* On Line 48, you're going use the mixer module to play the loaded sound file: 
     * You should be at the same indentation level as Lines 45-47.
     * _**Enter the same code**_ that you used on Line 26.
 
