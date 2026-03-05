@@ -17,9 +17,9 @@ I broke these instructions down into a few sections:
 
 # Explaining the Code
 
-On Line 2, _`from init import *`_ initializes the program by running the **init** file. This includes code that sets up the file path for the images and text file, gets the fonts ready for this game, sets the window size, and loads the images. This statement allows you to use all the information in that file, for the rest of your program.
+On Line 2, _`from init import *`_ initializes the program by running the **init.py** file. This includes code that sets up the file path for the images and text file, gets the fonts ready for this game, sets the window size, and loads the images. This statement allows you to use all the information in that file, for the rest of your program.
 
-On Line 4, _`def update(delta_time)`_ updates each time a key is pressed or a button is clicked (these are called an events). This method will continuously check for these events while the game is running.
+On Line 4, _`def update(delta_time)`_ updates each time a key is pressed or a mouse button is clicked (these are called _events_). Although the game is only played with the keyboard, we also check for mouse clicks to start the game, to play the game again (after it ends), and to close the window. This function will continuously check for these events while the game is running.
 
 The comment on Line 5 says, _`# Check if Paul collides with the walls`_. Lines 6-13 check whether or not the Paul Python sprite collides with the four walls. They make sure the Paul sprite doesn't appear inside of the walls.
 
@@ -41,31 +41,39 @@ On Line 13, _`MY.player.location.y = WINDOW_LENGTH - (MY.wall_height + 15)`_ is 
 
 On Line 15, the _`handle_pillar_collision()`_ function runs when Paul collides with a pillar. There's code in this function that checks to see the location of Paul's sprite.
 
+The comment on Line 17, _`# Paul loses health if he collides with the Creeper`_, explains that Lines 18-21 decrement Paul's health if he runs into the Creeper. In other words, it removes one of Paul's health points.
+
 On Line 18, _`if MY.player.collides_with_boss():`_ checks to see if Paul has collided with the Creeper, which is the boss. In this code block (Lines 18-21), if Paul does collide with the Creeper, then Paul's pain animation plays, he loses one health, and his hitbox isn't active for a short time (to give the player a chance to run away).
 
-On Line 19, the _`player_pain_anim()`_ function runs, if the above statement is true on Line 18. This function displays Paul's pain animation.
+On Line 19, the _`player_pain_anim()`_ function runs, if the statement is true on Line 18 (if Paul runs into the Creeper). This function displays Paul's pain animation.
 
-On Line 20, _`MY.player_health -= 1`_ subtracts one health from the player's current health, so the player's health goes down one hit point from its current value.
+On Line 20, _`MY.player_health -= 1`_ subtracts one health from the player's current health, so the player's health goes down one hit point from its current value. For example, if Paul had 5 hit points and ran into the Creeper, then he would lose one hit point and would now have 4 hit points.
 
 On Line 21, _`MY.player_hitbox.active = False`_ allows the player time to recover and move away from the boss by removing the active hitbox for a few seconds. 
 
+Next, you should see the comment on Line 23, _`#TODO: Write code here to play a sound when Paul gets hit`_.
+
 **NEW CODE**: On Lines 24-27, you're going to write your own code that plays a sound when Paul gets hit by the Creeper or the Creeper's projectiles. See the next section, "Write Your Own Code", for guidance.
+
+The comment on Line 29, _`# Add Paul's hitbox depending on his direction`_, explains what Lines 30-41 do.
 
 On Line 30, _`if MY.player_dir == UP:`_ checks to see if the direction that the player is facing up. This code block (Lines 30-32) places Paul's hit box above him, when he's facing up.
 
-On Lines 31-32,  _`MY.player_hitbox.location = pygame.math.Vector2(MY.player.location.x + 20, MY.player.location.y - 20)`_ runs. We put this on two lines code because it's a long code statement! We want to make sure each line of code is short enough, so that we can refer to it in the book. If this statement is true, then it will set the hitbox for when the player goes up.
+On Lines 31-32,  _`MY.player_hitbox.location = pygame.math.Vector2(MY.player.location.x + 20, MY.player.location.y - 20)`_ sets the hit box above Paul, since he's facing up (Line 30). We put this code on two lines because it's a long code statement! We want to make sure each line of code is short enough, so that we can refer to it in the book. 
 
-On Line 33, _`elif MY.player_dir == DOWN:`_ checks to see if the direction that the player is going is down.
+On Line 33, _`elif MY.player_dir == DOWN:`_ checks to see if the direction that the Paul sprite is facing is down.
 
-On Lines 34-35, _`MY.player_hitbox.location = pygame.math.Vector2(MY.player.location.x - 10, MY.player.location.y + 25)`_ runs if the _`if`_ statement on Line 33 is true. It sets the hitbox below the character for when the player goes down.
+On Lines 34-35, _`MY.player_hitbox.location = pygame.math.Vector2(MY.player.location.x - 10, MY.player.location.y + 25)`_ runs if the _`if`_ statement on Line 33 is true (if Paul is facing down). It sets the hitbox below the character.
 
-On Line 36, _`elif MY.player_dir == LEFT:`_ checks to see if the direction that the player is going is to the left.
+On Line 36, _`elif MY.player_dir == LEFT:`_ checks to see if the direction that the Paul sprite is facing is to the left.
 
-On Lines 37-38, _`MY.player_hitbox.location = pygame.math.Vector2(MY.player.location.x - 20, MY.player.location.y)`_ checks if Line 36 is true. It so, it sets the hitbox to the left of the player, for when the player goes to the left.
+On Lines 37-38, _`MY.player_hitbox.location = pygame.math.Vector2(MY.player.location.x - 20, MY.player.location.y)`_ checks if Line 36 is true (if Paul is facing left). It so, it sets the hitbox to the left of the Paul sprite.
 
-On Line 39, _`elif MY.player_dir == RIGHT:`_ checks to see if the direction that the player is going is to the right.
+On Line 39, _`elif MY.player_dir == RIGHT:`_ checks to see if the direction that the Paul sprite is facing is to the right.
 
-On Lines 40-41, _`MY.player_hitbox.location = pygame.math.Vector2(MY.player.location.x + 20, MY.player.location.y)`_ runs if the Line 39 is true. It sets the hitbox for when the player goes to the left.
+On Lines 40-41, _`MY.player_hitbox.location = pygame.math.Vector2(MY.player.location.x + 20, MY.player.location.y)`_ runs if Line 39 is true (if Paul is facing right). It sets the hitbox to the right of the Paul Python sprite.
+
+The comment on Line 43, _`# Reduce Creeper's health when he gets attacked`_, explains what happens on Lines 44-50.
 
 On Line 44, _`if MY.player_hitbox.active and MY.boss.collides_with_hitbox():`_ checks to see if the player attacks the Creeper (the boss). 
 
@@ -73,86 +81,116 @@ On Line 44, _`if MY.player_hitbox.active and MY.boss.collides_with_hitbox():`_ c
 
 On Line 49, _`MY.boss_health -= 1`_ runs, after the sound is played that you wrote the code for. The Creeper's health is reduced by one hit point.
 
-On Line 50, _`MY.player_hitbox.active = False`_ gives the boss time to recover. This prevents the player from hitting the Creeper a lot repeatedly, to do a lot of damage at once. 
+On Line 50, _`MY.player_hitbox.active = False`_ gives the boss time to recover. This prevents the player from hitting the Creeper repeatedly and rapidly, to do a lot of damage at once. That would make the game too easy!
 
 On Line 52, _`player_attack_update()`_ makes sure we run all of the attack animations for both the player and the Creeper. 
 
-On Line 54, _`update_assets(delta_time)`_ updates all the animations and other information about the level, according to _`delta_time`_. This keeps all the animations on the level in sync.
+On Line 54, _`update_assets(delta_time)`_ updates all the animations and other information about the level, according to the _`delta_time`_ variable. This keeps all the animations on the level in sync.
 
-On Line 56, the _`check_win()`_ function runs. It checks to see if the player has won. If so, it runs the ending code that starts on Line 66.
+On Line 56, the _`check_win()`_ function runs. It checks to see if the player has won (if the Creeper ran out of health points) and updates the game state to display the Win or Lose animated overlay. The _Win_ or _Lose_ text animates over the screen.
+
+Line 58 shows the comment, _`#TODO: Write code here to play a sound when Paul wins or loses`_.
 
 **NEW CODE**: On Lines 59-64, you're going to write your own code that plays a sound when Paul wins or loses. See the next section, "Write Your Own Code", for guidance.
 
-On Line 66, _`check_events()`_, this line will go through each of the separate coding events, and it runs each event when it come up in the game.
+On Line 66, _`check_events()`_ goes through each of the separate coding events, and it runs each event when it comes up in the game.
 
-Lines 69-72 register the game states. Line 69, _`Manager.register(sys.modules[__name__])`_ the current file. Line 70, _`Manager.register(GameOver)`_, registers the game over screen (at the end of the game). Line 71, _`Manager.register(PlayAgain)`_, registers the play again option. Line 72, `_Manager.register(Intro)_`, registers the intro screen. 
+The comment on Line 68, _`# Register the game states`_, explains Lines 69-72.
 
-On Line 74, _`Manager.run(SCREEN, WINDOW, BLACK, "CHALLENGE1")`_, runs the game and opens a new window for the game.
+Lines 69-72 register the game states. 
+* On Line 69, _`Manager.register(sys.modules[__name__])`_ registers the current file. 
+* On Line 70, _`Manager.register(GameOver)`_ registers the Game Over screen (at the end of the game). 
+* On Line 71, _`Manager.register(PlayAgain)`_, registers the Play Again option. 
+* On Line 72, `_Manager.register(Intro)_`, registers the Intro screen. This is the screen that starts the game. It shows the game title and graphic, it tells you how to play the game, and it provides the player a chance to rest and play the game when they're ready.
+
+The comment on Line 74, _`# Run the game`_, explains Line 75.
+
+On Line 75, _`Manager.run(SCREEN, WINDOW, BLACK, "CHALLENGE1")`_ runs the game and opens a new window for the game.
 
 # Write Your Own Code
 
-On Lines 23-27, you're going to write the code to play a sound when Paul gets hit:
+Head back to Line 23, where you'll see the code comment, #_`TODO: Write code here to play a sound when Paul gets hit`_.
 
-* On Line 24, start with an `_if_` statement that checks to see if Paul has collided with an object (or projectile).
-    * Use the `_MY.player.collides_with_projectile()_` function.
-    * Be sure to include a colon at the end of the statement.
+On Lines 24-27, you're going to write the code that plays a sound when Paul gets hit:
 
-* On Line 25, make sure you indent this line to the right of Line 24. If the statement from Line 24 is true, then when Paul gets hit by one of Creeper's projectiles, the mixer function loads the sound file.
-    * Use the `_mixer.music.load()_` function.
-    * In the function, call the **"Assets/PaulHit.wav"** file. Be sure to include the parentheses.
+* On Line 24: 
+    * _**Type in**_ `_if_` to start a statement that checks if Paul has collided with one of Creeper's projectiles.
+    * _**Add a space**_, and then _**type in**_ the `_MY.player.collides_with_projectile()_` function.
+    * _**Add a colon**_ at the end of the statement.
 
-* On Line 26, you also use the mixer module. (In the **init.py** file, we imported the `_mixer_` module from `_pygame_`.) You will now play the sound that you just loaded for Paul getting hit. 
+* On Line 25, you're going to load Paul's sound file. If the statement from Line 24 is true, then when Paul gets hit by one of Creeper's projectiles, the _`mixer`_ function loads the sound file. Follow these instructions: 
+    * Make sure you indent this line to the right of Line 24. 
+    * _**Type in**_ the `_mixer.music.load()_` function.
+    * In the parentheses, type in the _`get_file("Assets/PaulHit.wav")`_ function as the parameter. This points to the **"PaulHit.wav"** file. 
+    * Be sure to include both sets of parentheses.
+
+* On Line 26, you use the mixer module to play the sound that you just loaded, for Paul getting hit. (In the **init.py** file, we imported the `_mixer_` module from `_pygame_`.) Follow these instructions:
     * Make sure you're at the same indentation level as Line 25.
-    * Type `_mixer_`, a period, `_music_`, `_play_`, and end with the double parentheses (since it's a function). You don't have a parameter to include in the parentheses (so they are empty). 
+    * **Type** `_mixer_`, a period, `_music_`, another period, `_play_`, and end with the double parentheses (since it's a function). You don't have a parameter to include in the parentheses (so they are empty). 
     * The final code is `_mixer.music.play()_` on Line 26.
 
-* On Line 27, the last step is to return the value `_True_`. We return `_True_` in order to use this information (that Paul got hit) in other places in this level. You should be at the same indentation level as on Lines 25-26. Type `_return True_` on Line 27.
+* On Line 27, the last step is to set the _`MY.player_hitbox.active`_ variable to `_False_`. This will turn off Paul's hit box temporarily, so that he doesn't rapidly lose a lot of health. Follow these instructions:
+    * You should be at the same indentation level as on Lines 25-26. 
+    * Type in the MY.player_hitbox.active variable. This variable determines whether the hitbox is active, which means it set whether or not a projectile (or the Creeper) can hurt Paul during this time.
+    * _**Add a space**_, _**an equal sign**_, and _**another space**_.
+    * _**Type in**_ the _`False`_ Boolean. 
 
-On Lines 46-48, you are going to be writing the code to play a sound when the Creeper is attacked:
+Next, you should see the code comment on Line 45, _`#TODO: Write code here to play a sound when Creeper is attacked`_.
 
-* On Line 46, you are already inside an `_if_` block. The initial `_if_` statement (on Line 44) checks if the Creeper was attacked. On this line (Line 46), you'll load another sound file using the mixer module.
-    * Indent four spaces to the right (from the `_if_` statement; this should be at the same indentation level as the comment on Line 45).
-    * Type in the `_mixer.music.load()_` function, like you did on Line 25.
-    * Inside the parentheses, add the `_Assets/BossHit.wav_` file name as the parameter.
-    * Be sure to include quotation marks around the file name, inside the parentheses.
+On Lines 46-48, you are going to write the code that plays a sound when the Creeper is attacked:
 
-* On Line 47, you'll set the volume. In this case, `_0.4_` works well. We use the mixer module once again to set the volume of this sound file.
-    * At the same indentation level, type in the `_mixer.music.set_volume()_` function.
-    * Enter `_0.4_` as the parameter in the parentheses, to set the volume of our BossHit.wav file.
+* On Line 46, you are already inside an `_if_` block. The initial `_if_` statement (on Line 44) checks if the Creeper was attacked. On this line (Line 46), you'll load another sound file using the mixer module. Follow these instructions:
+    * _**Indent four spaces to the right**_ (from the `_if_` statement on Line 44; this should be at the same indentation level as the comment on Line 45).
+    * _**Type in**_ the `_mixer.music.load()_` function, like you did on Line 25.
+    * Inside the parentheses, _`type in`_ the _`get_file("Assets/BossHit.wav")`_ function as the parameter.
+    * Be sure to include quotation marks around the file name, inside the parentheses, as well as both sets of parentheses.
 
-On Line 48, you're going use the mixer module to play the loaded sound file. This is the same code that you used on Line 26.
+* On Line 47, you'll set the volume. In this case, `_0.4_` works well. We use the mixer module once again to set the volume of this sound file:
+    * At the same indentation level, _**type in**_ the `_mixer.music.set_volume()_` function.
+    * Inside the parentheses, enter `_0.4_` as the parameter, to set the volume of our **BossHit.wav** file.
+
+On Line 48, you're going use the mixer module to play the loaded sound file: 
+    * You should be at the same indentation level as Lines 45-47.
+    * _**Enter the same code**_ that you used on Line 26.
+
+We're ready to fill in our final section! Find the code comment on Line 58, _`#TODO: Write code here to play a sound when Paul wins or loses`_.
 
 On Lines 59-64, you're going to write the code to play a sound when Paul wins and a different sound when Paul loses:
 
 * On Line 59, we start by checking to see if the boss health is less than or equal to zero:
-    * Type `_if_` on the line.
-    * In this case, we're going to include the conditional statement in parentheses. This is another way to write an `_if_` statement. Type in the two parentheses right after `_if_`.
-    * Inside the parentheses, type in the `_MY.boss_health_` variable.
-    * After the variable, add a space, then type in the "less than or equal to" operator, which looks like `_<=_` in the code.
-    * Type another space and type in `_0_` while you're still inside the parentheses. As mentioned, this will check if Creeper's health is less than or equal to zero, which means the Creeper lost the battle.
-    * Be sure to include a colon at the end of Line 59, because you're starting your `_if_` block.
-   * The final code on Line 59 is `_if(MY.boss_health <= 0):_`
+    * _**Type**_ `_if_` on the line.
+    * In this case, we're going to include the conditional statement in parentheses. This is another way to write an `_if_` statement. _**Type in the two parentheses**_ right after the `_if_` keyword.
+    * Inside the parentheses, _**type in**_ the `_MY.boss_health_` variable.
+    * After the variable, _**add a space**_, then _**type in**_ the "less than or equal to" operator, which looks like `_<=_` in the code.
+    * _**Type in another space**_, and _**type in**_ `_0_` while you're still inside the parentheses. As mentioned, this will check if Creeper's health is less than or equal to zero, which means the Creeper lost the battle.
+    * _**Add a colon**_ at the end of Line 59, because you're starting your `_if_` block (Lines 59-61).
+    * The final code on Line 59 is `_if(MY.boss_health <= 0):_`
 
-* On Line 60, make sure you start by indenting four spaces to the right. If the above statement is true (Creeper lost all his life), you will now load the sound file that plays the winning music for Paul:
-    * This line of code is the same as what you wrote on Line 46.
-    * Replace the previous sound file with the `_Assets/Win.wav_` file name.
-    * Be sure to include the file name in quotation marks, inside the parentheses.
+* On Line 60, if the above statement on Line 59 is true (Creeper lost all his life), then you will now load the sound file that plays the winning music for Paul:
+    * _**Indent four spaces**_ to the right of Line 59.
+    * _**Copy in the same line of code**_ as what you wrote on Line 46.
+    * _**Replace the previous sound file**_ with the `_Assets/Win.wav_` file name.
+    * Be sure to include the file name in quotation marks, inside the parentheses. Also, be sure to include both sets of parentheses.
 
-* On Line 61, using the same mixer module, you'll play the sound, since you loaded the file on Line 60. This is the same line of code that you wrote on Line 48.
+* On Line 61, using the same mixer module, you'll play the sound for the file you loaded on Line 60:
+    * Make sure you're indented at the same level as Line 60.
+    * _**Enter the same line of code**_ that you wrote on Line 48.
 
-* On Line 62, now you'll write the code to determine what happens if Paul loses (if he runs out of health). You'll use an `_elif_` statement to check if the player's health is less than or equal to zero:
+* On Line 62, you'll write the code to determine what happens if Paul loses (if he runs out of health). You'll use an `_elif_` statement to check if the player's health is less than or equal to zero:
     * This line of code is similar to Line 59.
-    * After `_elif_`, add parentheses. 
-    * Inside the `_elif()_` parentheses, add the `_MY.player_health_` variable.
-    * After the variable, add a space, and then add the "less than or equal to" operator: `_<=_`
-    * After the parentheses, end with a colon.
+    * _**Type in**_ `_elif_` to start the line.
+    * _**Add parentheses**_. 
+    * Inside the `_elif()_` parentheses, _**type in**_ the `_MY.player_health_` variable.
+    * After the variable, _**add a space**_, and then _**type in**_ the "less than or equal to" operator: `_<=_`
+    * _**Add another space**_, then _**type in**_ _`0`_ as the value you check.
+    * After the parentheses, _**add a colon**_.
 
-* If the statement on Line 62 is true (if Paul ran out of health), then Line 63 will use the `_mixer.music_` library to load the sound file for when Paul loses:
-    * Make sure you indented at the same level as Lines 45-50, and Lines 60-91. You should be indented to the right of Line 62.
-    * Use the `_mixer.music.load()_` function.
-    * Inside the parentheses, type `_"Assets/Lose.wav"_` (including the quotation marks). This will load the **Lose.wav** file to play the music for Paul losing. 
+* On Line 63, if the statement on Line 62 is true (if Paul ran out of health), then the `_mixer.music_` library loads the sound file for when Paul loses:
+    * Make sure you're indented at the same level as Lines 60-61. You should be indented to the right of Line 62.
+    * _**Type in**_ the `_mixer.music.load()_` function.
+    * Inside the parentheses, _**type in**_ _`get_file("Assets/Lose.wav")`_ (including the quotation marks and parentheses). This will load the **Lose.wav** file to play the music for Paul losing. 
 
-* On Line 64, at the same indentation level as Line 63, use `_mixer.music.play()_` function. You don't need to add anything into the parentheses. This will play the **Lose.wav** file.
+* On Line 64, at the same indentation level as Line 63, _**type in**_ `_mixer.music.play()_` function. This is the same line of code as Line 61. You don't need to add anything into the parentheses. This will play the **Lose.wav** file.
 
 That's it! Run the code and see if it works!
 
