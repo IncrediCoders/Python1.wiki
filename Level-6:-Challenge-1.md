@@ -139,15 +139,15 @@ Next, you should see the code comment on Line 45, _`#TODO: Write code here to pl
 
 On Lines 46-48, you are going to write the code that plays a sound when the Creeper is attacked:
 
-* On Line 46, you are already inside an `_if_` block. The initial `_if_` statement (on Line 44) checks if the Creeper was attacked. On this line (Line 46), you'll load another sound file using the mixer module. Follow these instructions:
-    * _**Indent four spaces to the right**_ (from the `_if_` statement on Line 44; this should be at the same indentation level as the comment on Line 45).
-    * _**Type in**_ the `_mixer.music.load()_` function, like you did on Line 25.
+* On Line 46, you are already inside an _`if`_ block. The initial _`if`_ statement (on Line 44) checks if the Creeper was attacked. On this line (Line 46), you'll load another sound file using the mixer module. Follow these instructions:
+    * _**Indent four spaces to the right**_ (from the _`if`_ statement on Line 44; this should be at the same indentation level as the comment on Line 45).
+    * _**Type in**_ the _`mixer.music.load()`_ function, like you did on Line 25.
     * Inside the parentheses, _`type in`_ the _`get_file("Assets/BossHit.wav")`_ function as the parameter.
     * Be sure to include quotation marks around the file name, inside the parentheses, as well as both sets of parentheses.
 
-* On Line 47, you'll set the volume. In this case, `_0.4_` works well. We use the mixer module once again to set the volume of this sound file:
-    * At the same indentation level, _**type in**_ the `_mixer.music.set_volume()_` function.
-    * Inside the parentheses, enter `_0.4_` as the parameter, to set the volume of our **BossHit.wav** file.
+* On Line 47, you'll set the volume. In this case, _`0.4`_ works well. We use the mixer module once again to set the volume of this sound file:
+    * At the same indentation level, _**type in**_ the _`mixer.music.set_volume()`_ function.
+    * Inside the parentheses, enter _`0.4`_ as the parameter, to set the volume of our **BossHit.wav** file.
 
 * On Line 48, you're going use the mixer module to play the loaded sound file: 
     * You should be at the same indentation level as Lines 45-47.
@@ -158,39 +158,39 @@ We're ready to fill in our final section! Find the code comment on Line 58, _`#T
 On Lines 59-64, you're going to write the code to play a sound when Paul wins and a different sound when Paul loses:
 
 * On Line 59, we start by checking to see if the boss health is less than or equal to zero:
-    * _**Type**_ `_if_` on the line.
-    * In this case, we're going to include the conditional statement in parentheses. This is another way to write an `_if_` statement. _**Type in the two parentheses**_ right after the `_if_` keyword.
-    * Inside the parentheses, _**type in**_ the `_MY.boss_health_` variable.
-    * After the variable, _**add a space**_, then _**type in**_ the "less than or equal to" operator, which looks like `_<=_` in the code.
-    * _**Type in another space**_, and _**type in**_ `_0_` while you're still inside the parentheses. As mentioned, this will check if Creeper's health is less than or equal to zero, which means the Creeper lost the battle.
-    * _**Add a colon**_ at the end of Line 59, because you're starting your `_if_` block (Lines 59-61).
-    * The final code on Line 59 is `_if(MY.boss_health <= 0):_`
+    * _**Type**_ _`if`_ on the line.
+    * In this case, we're going to include the conditional statement in parentheses. This is another way to write an _`if`_ statement. _**Type in the two parentheses**_ right after the _`if`_ keyword.
+    * Inside the parentheses, _**type in**_ the _`MY.boss_health`_ variable.
+    * After the variable, _**add a space**_, then _**type in**_ the "less than or equal to" operator, which looks like _`<=`_ in the code.
+    * _**Type in another space**_, and _**type in**_ _`0`_ while you're still inside the parentheses. As mentioned, this will check if Creeper's health is less than or equal to zero, which means the Creeper lost the battle.
+    * _**Add a colon**_ at the end of Line 59, because you're starting your _`if`_ block (Lines 59-61).
+    * The final code on Line 59 is _`if(MY.boss_health <= 0):`_
 
 * On Line 60, if the above statement on Line 59 is true (Creeper lost all his life), then you will now load the sound file that plays the winning music for Paul:
     * _**Indent four spaces**_ to the right of Line 59.
     * _**Copy in the same line of code**_ as what you wrote on Line 46.
-    * _**Replace the previous sound file**_ with the `_Assets/Win.wav_` file name.
+    * _**Replace the previous sound file**_ with the _`Assets/Win.wav`_ file name.
     * Be sure to include the file name in quotation marks, inside the parentheses. Also, be sure to include both sets of parentheses.
 
 * On Line 61, using the same mixer module, you'll play the sound for the file you loaded on Line 60:
     * Make sure you're indented at the same level as Line 60.
     * _**Enter the same line of code**_ that you wrote on Line 48.
 
-* On Line 62, you'll write the code to determine what happens if Paul loses (if he runs out of health). You'll use an `_elif_` statement to check if the player's health is less than or equal to zero:
+* On Line 62, you'll write the code to determine what happens if Paul loses (if he runs out of health). You'll use an _`elif`_ statement to check if the player's health is less than or equal to zero:
     * This line of code is similar to Line 59.
-    * _**Type in**_ `_elif_` to start the line.
+    * _**Type in**_ _`elif`_ to start the line.
     * _**Add parentheses**_. 
-    * Inside the `_elif()_` parentheses, _**type in**_ the `_MY.player_health_` variable.
-    * After the variable, _**add a space**_, and then _**type in**_ the "less than or equal to" operator: `_<=_`
+    * Inside the _`elif()`_ parentheses, _**type in**_ the _`MY.player_health`_ variable.
+    * After the variable, _**add a space**_, and then _**type in**_ the "less than or equal to" operator: _`<=`_
     * _**Add another space**_, then _**type in**_ _`0`_ as the value you check.
     * After the parentheses, _**add a colon**_.
 
-* On Line 63, if the statement on Line 62 is true (if Paul ran out of health), then the `_mixer.music_` library loads the sound file for when Paul loses:
+* On Line 63, if the statement on Line 62 is true (if Paul ran out of health), then the _`mixer.music`_ library loads the sound file for when Paul loses:
     * Make sure you're indented at the same level as Lines 60-61. You should be indented to the right of Line 62.
-    * _**Type in**_ the `_mixer.music.load()_` function.
+    * _**Type in**_ the _`mixer.music.load()`_ function.
     * Inside the parentheses, _**type in**_ _`get_file("Assets/Lose.wav")`_ (including the quotation marks and parentheses). This will load the **Lose.wav** file to play the music for Paul losing. 
 
-* On Line 64, at the same indentation level as Line 63, _**type in**_ `_mixer.music.play()_` function. This is the same line of code as Line 61. You don't need to add anything into the parentheses. This will play the **Lose.wav** file.
+* On Line 64, at the same indentation level as Line 63, _**type in**_ _`mixer.music.play()`_ function. This is the same line of code as Line 61. You don't need to add anything into the parentheses. This will play the **Lose.wav** file.
 
 That's it! Run the code and see if it works!
 
