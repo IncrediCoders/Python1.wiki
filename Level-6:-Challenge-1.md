@@ -101,7 +101,7 @@ Lines 69-72 register the game states.
 * On Line 69, _`Manager.register(sys.modules[__name__])`_ registers the current file. 
 * On Line 70, _`Manager.register(GameOver)`_ registers the Game Over screen (at the end of the game). 
 * On Line 71, _`Manager.register(PlayAgain)`_, registers the Play Again option. 
-* On Line 72, `_Manager.register(Intro)_`, registers the Intro screen. This is the screen that starts the game. It shows the game title and graphic, it tells you how to play the game, and it provides the player a chance to rest and play the game when they're ready.
+* On Line 72, _`Manager.register(Intro)`_, registers the Intro screen. This is the screen that starts the game. It shows the game title and graphic, it tells you how to play the game, and it provides the player a chance to rest and play the game when they're ready.
 
 The comment on Line 74, _`# Run the game`_, explains Line 75.
 
@@ -114,22 +114,22 @@ Head back to Line 23, where you'll see the code comment, #_`TODO: Write code her
 On Lines 24-27, you're going to write the code that plays a sound when Paul gets hit:
 
 * On Line 24: 
-    * _**Type in**_ `_if_` to start a statement that checks if Paul has collided with one of Creeper's projectiles.
-    * _**Add a space**_, and then _**type in**_ the `_MY.player.collides_with_projectile()_` function.
+    * _**Type in**_ _`if`_ to start a statement that checks if Paul has collided with one of Creeper's projectiles.
+    * _**Add a space**_, and then _**type in**_ the _`MY.player.collides_with_projectile()`_ function.
     * _**Add a colon**_ at the end of the statement.
 
 * On Line 25, you're going to load Paul's sound file. If the statement from Line 24 is true, then when Paul gets hit by one of Creeper's projectiles, the _`mixer`_ function loads the sound file. Follow these instructions: 
     * Make sure you indent this line to the right of Line 24. 
-    * _**Type in**_ the `_mixer.music.load()_` function.
+    * _**Type in**_ the _`mixer.music.load()`_ function.
     * In the parentheses, type in the _`get_file("Assets/PaulHit.wav")`_ function as the parameter. This points to the **"PaulHit.wav"** file. 
     * Be sure to include both sets of parentheses.
 
-* On Line 26, you use the mixer module to play the sound that you just loaded, for Paul getting hit. (In the **init.py** file, we imported the `_mixer_` module from `_pygame_`.) Follow these instructions:
+* On Line 26, you use the mixer module to play the sound that you just loaded, for Paul getting hit. (In the **init.py** file, we imported the _`mixer`_ module from _`pygame`_.) Follow these instructions:
     * Make sure you're at the same indentation level as Line 25.
-    * **Type** `_mixer_`, a period, `_music_`, another period, `_play_`, and end with the double parentheses (since it's a function). You don't have a parameter to include in the parentheses (so they are empty). 
-    * The final code is `_mixer.music.play()_` on Line 26.
+    * **Type** _`mixer`_, a period, _`music`_, another period, _`play`_, and end with the double parentheses (since it's a function). You don't have a parameter to include in the parentheses (so they are empty). 
+    * The final code is _`mixer.music.play()`_ on Line 26.
 
-* On Line 27, the last step is to set the _`MY.player_hitbox.active`_ variable to `_False_`. This will turn off Paul's hit box temporarily, so that he doesn't rapidly lose a lot of health. Follow these instructions:
+* On Line 27, the last step is to set the _`MY.player_hitbox.active`_ variable to _`False`_. This will turn off Paul's hit box temporarily, so that he doesn't rapidly lose a lot of health. Follow these instructions:
     * You should be at the same indentation level as on Lines 25-26. 
     * Type in the MY.player_hitbox.active variable. This variable determines whether the hitbox is active, which means it set whether or not a projectile (or the Creeper) can hurt Paul during this time.
     * _**Add a space**_, _**an equal sign**_, and _**another space**_.
