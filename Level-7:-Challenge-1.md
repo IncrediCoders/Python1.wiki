@@ -20,7 +20,7 @@ Lines 4-23 create all the cards, including the primary variables for the cards. 
 
 On Line 25, the code _`DECK = []`_ creates the _`DECK`_ list. A list is a variable that's an array. You can put a lot of information into the one list, like other variables, strings, numbers, etc. It's just like how you can use multiple drawers in one filing cabinet. Each drawer is like a spot in that list. Annie mentioned this to Paul back in Level 3. 
 
-And that's what we do in our code! Lines 28-47 append our variables into different spots in our _`DECK`_ list. For example, on Line 44, _`DECK.append(viralmuto)`_ appends all the attributes (back from Line 20) into the one spot in the _`DECK`_ list.
+And that's what we do in our code! Lines 28-47 append our variables into different spots in our _`DECK`_ list. Appending is adding each element (in this case Cards) to the end of our list. For example, on Line 44, _`DECK.append(viralmuto)`_ appends all the attributes (back from Line 20) into the one spot in the _`DECK`_ list.
 
 On Line 49, _`random.shuffle(DECK)`_ shuffles the cards that are in the deck. This means that all the variables (the cards) that are in the _`DECK`_ list are arranged in a random order.
 
