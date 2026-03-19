@@ -17,7 +17,9 @@ I broke these instructions down into a few sections:
 
 # Explaining the Code
 
-On Line 2, _`from init import *`_ initializes the program (_`init`_). This runs code that sets up the file path for the images and text file, gets the fonts ready for this game, sets the window size, loads the images, and includes the code that handles collision in the game (when one object touches another). This Line 2 statement allows you to use all the information in that file, for the rest of your program.
+Line 1 includes the code comment, _`# Runs the init.py file and imports the libraries`_. This explains what Line 2 does.
+
+On Line 2, _`from init import *`_ initializes the program. This runs code from the **init.py** file that sets up the file path for the images and text file, it gets the fonts ready for this game, it sets the window size, it loads the images, and it includes the code that handles collision in the game (when one object touches another). This Line 2 statement allows you to use all the information in that file, for the rest of your program.
 
 On Line 4, _`def update(delta_time):`_ updates each time a key is pressed or a button is clicked (these are called events). This method will continuously check for these events while the game is running.
 
@@ -29,7 +31,7 @@ On Line 7, _`MY.player.location.x = MY.wall_height`_ is run when the _`if`_ stat
 
 On Line 8, _`if MY.player.location.x > WINDOW_WIDTH - MY.wall_height:`_ checks to see if the current location of the player sprite is greater than the width of the screen (minus the height from the dimensions of the wall). This makes sure Paul doesn't run through the right wall.
 
-On Line 9, _`MY.player.location.x = WINDOW_WIDTH - MY.wall_height`_ is run if the if statment on Line 8 is true, and it sets the player's location to the location that is the width of the window screen, minus the height of the wall.
+On Line 9, _`MY.player.location.x = WINDOW_WIDTH - MY.wall_height`_ is run if the _`if`_ statment on Line 8 is true, and it sets the player's location to the location that is the width of the window screen, minus the height of the wall.
 
 On Line 10, _`if MY.player.location.y < MY.wall_height:`_ checks to see if the current location of the player sprite is less than the maximum height from the dimensions of the wall. This makes sure Paul doesn't run through the top wall (and go off the screen).
 
@@ -63,27 +65,33 @@ On Lines 31-32, _`MY.player_hitbox.location = pygame.math.Vector2(MY.player.loca
 
 On Line 33, _`elif MY.player_dir == RIGHT:`_ checks if the direction that the player is facing is to the right.
 
-On Lines 34-35, _`MY.player_hitbox.location = pygame.math.Vector2(MY.player.location.x + 20, MY.player.location.y)`_ runs if the Line 33 statement is true. It sets the hitbox for when the player goes to the left.
+On Lines 34-35, _`MY.player_hitbox.location = pygame.math.Vector2(MY.player.location.x + 20, MY.player.location.y)`_ runs if the Line 33 statement is true. It sets the hitbox for when the player goes to the left. Again, we have the code on two lines so that it fits better in the book.
+
+Line 37 includes the comment, _`# Reduce Creeper's health when he gets attacked`_. This describes Lines 38-40.
 
 On Line 38, we run _`if MY.player_hitbox.active and MY.boss.collides_with_hitbox():`_ This statement checks to see if the Creeper has been attacked by Paul. It means Paul's melee attack (with his Laser Blade) has hit the Creeper.
 
 On Line 39, _`MY.boss_health -= 1`_ runs after the Creeper is hit. Creeper's health goes down by 1. The symbol "_`-=`_" reduces the value of the variable (the total number) by the amount on the right (which is _`1`_ in this case). And then it updates the variable with the new value (which is one less). 
 
-On Line 40, _`MY.player_hitbox.active = False`_ gives the Creeper time to recover, so that the player doesn't hit the Creeper repeatedly and do a lot of damage at once. Also, the player will want to run away from the Creeper after attacking him, so that the Creeper doesn't hit Paul with a plasma bolt.
+Note that the Cryptic Creeper has more health than your character (Paul Python). So the Creeper's health bar goes down more slowly than Paul's health bar.
+
+On Line 40, _`MY.player_hitbox.active = False`_ makes it so that the Creeper can't hurt Paul while Paul is attacking him. This is so the projectiles don't hurt Paul repeatedly while he's hurting the Creeper.
+
+Also, the player will want to run away from the Creeper after attacking him, so that the Creeper doesn't hit Paul with a plasma bolt.
 
 **NEW CODE**: On Lines 42-55, you are going to write your own code to change the projectile path of the Creeper's plasma bolts. You'll make them shoot out in a square path instead. See the next section, "Write Your Own Code", for guidance.
 
-Next, in Lines 57-60 are for when Paul is hit by a projectile.
+Line 56 includes the comment, _`# Paul loses health if he collides with a projectile`_. This describes Lines 57-60.
 
 On Line 57, you'll find the code _`if projectile.collides_with(MY.player):`_ It checks to see if Paul is hit by a projectile. If he is, then the program runs Lines 58-60.
 
-On Line 58, the code _`MY.player_health -= MY.proj_damage`_ subtracts health from the player (Paul), after being hit by the projectile. The amount of health is stored in the _`MY.proj_damage`_ variable, so that it's easy to change that amount in one place. (The default amount of damage is set to _`0.1`_ in the **init.py** file.) The minus-equals symbol (_`-=`_) subtracts that amount from the variable on the left (_`MY.player_health`_) and then updates it to the new value. So, after this line runs, _`MY.player_health`_ contains the new value of Paul's health, after the projectile hits him.
+On Line 58, the code _`MY.player_health -= MY.proj_damage`_ subtracts health from the player (Paul), after being hit by the projectile. The amount of health is stored in the _`MY.proj_damage`_ variable, so that it's easy to change that amount in one place. (The default amount of damage is set to _`0.1`_ in the **init.py** file.) The minus-equals symbol (_`-=`_) subtracts that amount from the variable on the left (_`MY.player_health`_) and then updates it to the new value. So, after this line runs, the _`MY.player_health`_ variable contains the new value of Paul's health, after the projectile hits him.
 
 On Line 59, we run the _`player_pain_anim()`_ function, which displays the animation for when the player (Paul) is hit by a projectile. We define that function in the **init.py** file, which plays the correct animation, depending on which direction Paul is facing.
 
 On Line 60, the code _`MY.player.hit = True`_ makes the player temporarily invincible once hit by the projectile. This code is used in the **init.py** file to run an _`if`_ block, which makes sure Paul has time to run away before he can be attacked again.
 
-On Line 62, _`player_attack_update()`_ runs a function that's defined in the **init.py** file. The function includes an _`if`_ statement that checks to see if the player presses the spacebar. If so, it turns on the player's hitbox, so that Paul can attack, and it plays the attack animation animations while Paul attacks.
+On Line 62, _`player_attack_update()`_ runs a function that's defined in the **init.py** file. The function includes an _`if`_ statement that checks to see if the player presses the spacebar. If so, it turns on the player's hitbox, so that Paul can attack, and it plays the attack animation while Paul attacks.
 
 On Line 64, _`update_assets(delta_time)`_ updates all the animations and other information about the level, using the _`delta_time`_ variable, which keeps all the animations on the level in sync. The function is defined in the **init.py** file.
 
@@ -91,30 +99,34 @@ On Line 66, the _`check_win()`_ function checks to see if the player has won. If
 
 On Line 68, the _`check_events()`_ function checks whether the boss attacks and whether you closed the game window. This function is also in the  **init.py** file, and it contains a _`for`_ loop with embedded _`if`_, _`elif`_, and _`else`_ statements.
 
+Line 70 includes the comment, _`# Register the game states`_. This describes Lines 71-74.
+
 Lines 71-74 register the different game states:
 * On Line 71, _`Manager.register(sys.modules[__name__])`_ sets up the state machine for the current file, so that the game launches.
-* On Line 72, _`Manager.register(GameOver)`_ moves the game into the Game Over state (NOTE TO PLAY THE GAME AND DESCRIBE)
-* On Line 73, _`Manager.register(PlayAgain)`_ opens the Play Again state, where the player can press the Play Again button. (NOTE TO PLAY THE GAME AND DESCRIBE)
-* On Line 74, _`Manager.register(Intro)`_ opens the Start Screen when the game loads. 
+* On Line 72, _`Manager.register(GameOver)`_ moves the game into the Game Over state. This is the overlay on the screen that says, "Game Over" or "You Win." It times out after a few seconds, and the Play Again screen appears.
+* On Line 73, _`Manager.register(PlayAgain)`_ opens the Play Again state, where the player can click "Click here to play again." This screen shows Paul playing the simulation (the game) on his tablet. paul says, "I'm starting to get better at this boss simulator! I'm going to be ready to take on the Cryptic Creeper!" The player can click anywhere on the screen to close the screen and open the starting screen again.
+* On Line 74, _`Manager.register(Intro)`_ opens the Start Screen when the game loads. This screen includes some basic instructions and allows the player a time to prepare themself before they start the game. The player can click anywhere on the screen to start the game.
 
-On Line 77, _`Manager.run(SCREEN, WINDOW, BLACK, "CHALLENGE1")`_ opens a new window and runs the game.
+Line 76 includes the comment, _`# Run the game`_. This describes what Line 77 does.
+
+On Line 77, _`Manager.run(SCREEN, WINDOW, BLACK, "CHALLENGE2")`_ opens a new window and runs the game!
 
 # Write Your Own Code
 
 Lines 43-60 make the projectiles follow a square path around the Creeper. You're going to write Lines 43-55.
 
 Let's start by writing out Line 43:
-* On Line 43, type _`for`_ to start a _`for`_ loop. This is a continuous loop that could occur multiple times, for the number of projectiles on the screen. This means that the _`for`_ loop runs once for every projectile on the screen.
-* Next, enter a space, and then write the variable _`projectile`_ on the same line. This is going to cycle through and access all the elements in the _`MY.shield.projectiles`_ list, one at a time.
-* Type _`in MY.shield_projectiles`_ next. You're looking in the _`MY.shield.projectiles`_ list (also called an array) to process each projectile.
-* Since this is a _`for`_ loop, end the line with a _`:`_ symbol (a colon).
+* On Line 43, _**type**_ _`for`_ to start a _`for`_ loop. This is a continuous loop that could occur multiple times, for the number of projectiles on the screen. This means that the _`for`_ loop runs once for every projectile on the screen.
+* Next, _**enter a space**_, and then _**write the variable**_ _`projectile`_ on the same line. This is going to cycle through and access all the elements in the _`MY.shield.projectiles`_ list, one at a time.
+* _**Type**_ _`in MY.shield_projectiles`_ next. You're looking in the _`MY.shield.projectiles`_ list (also called an array) to process each projectile.
+* Since this is a _`for`_ loop, to end the line, _**type in**_ a _`:`_ symbol (a colon).
 
-Under the comment on Line 44, write the _`if`_ statement on Line 45:
+Under the comment on Line 44, _**write the following**_ _`if`_ statement on Line 45:
 *  _`if(projectile.location.x >= 320 and projectile.location.x < 480 and projectile.location.y == 240):`_
 
-Line 45 is a nested _`if`_ loop that checks if the projectile is in place to be moved to the right. First, it looks at the range for the x-axis. In this case, the projectile location needs to be greater than or equal to _`320`_ for the x-position. You write _`projectile.location.x >= 320`_ in the parentheses, followed by the _`and`_ operator. The the projectile's x-position would also have to be less than 480, so you write _`projectile.location.x < 480`_ next, followed by the _`and`_ operator. Finally, for this _`if`_ statement, the y-position needs to be equal to 240, so you would write on the same line: _`projectile.location.y == 240):`_ 
+Line 45 is a nested _`if`_ loop that checks if the projectile is in place to be moved to the right. First, it looks at the range for the x-axis. In this case, the projectile location needs to be greater than or equal to _`320`_ for the x-position. You write _`projectile.location.x >= 320`_ in the parentheses, followed by the _`and`_ operator. The projectile's x-position would also have to be less than 480, so you write _`projectile.location.x < 480`_ next, followed by the _`and`_ operator. Finally, for this _`if`_ statement, the y-position needs to be equal to 240, so you would write on the same line: _`projectile.location.y == 240):`_ 
 
-**Note**: Do not forget to put your parameters in parentheses, after the _`if`_ statement. Then, make sure to add a colon at the end, after the closing parenthesis.
+**Note**: Do not forget to put your parameters in parentheses, after the _`if`_ statement. Then, make sure to add a colon at the end of the line, after the closing parenthesis.
 
 On Line 46, remember to indent to the right, so the new line begins further to the right than Line 45. if the above statement is true, then type _`projectile.location.x += MY.projectile_velocity`_ to add the projectile velocity to the location of the projectile on the x-axis. 
 
