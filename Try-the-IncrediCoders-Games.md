@@ -355,7 +355,7 @@ Here are the player movements:
 
 The goal of this game is to get close to the Cryptic Creeper and attack him, by using the Spacebar. The Creeper shoots projectiles, so attack in close range and quickly get away! Try not to run into the pillars, when you're running away!
 
-The Creeper has more health than you, because his health bar goes down slower. (Both of your health bars are shown at the top of the window.) So, don't camp near the boss and spam your attacks all at once. The Creeper will quickly use his close-range attack to deplete all your health.
+**IMPORTANT**: The Creeper has more health than you, because his health bar goes down slower. (Both of your health bars are shown at the top of the window. The Creeper's health bar is on the top right.) So, don't camp near the boss and spam your attacks all at once. The Creeper will quickly use his projectile attack to deplete all your health.
 
 Based on the result of the battle, you will see a "GAME OVER" losing animation screen, with an option to Play Again. Or, if you win, you'll see a "YOU WIN" animation screen, also with the option to Play Again.
 
