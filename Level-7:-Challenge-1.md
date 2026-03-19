@@ -24,11 +24,11 @@ And that's what we do in our code! Lines 28-47 append our variables into differe
 
 On Line 49, _`random.shuffle(DECK)`_ shuffles the cards that are in the deck. This means that all the variables (the cards) that are in the _`DECK`_ list are arranged in a random order.
 
-On Line 51, you'll see the code, _`class PlayScreen(GameState):`_ The game's play screen is one of a few different game states, which are like modes or screens, that the player can move between. Other game states are the welcome screen and the game over screen.
+On Line 51, you'll see the code, _`class PlayScreen(GameState):`_ The game's play screen is one of a few different game states, which are like modes or screens, that the player can move between. Other game states are the welcome screen and the game over screen. This code creates and defines the PlayScreen class, which will be a fundamental building block of how this game operates.
 
 In Lines 53-64, we pass the _`self`_ variable into our _`_init_()`_ function, to set up (or initialize) the play screen, with all the graphics on it. We are initializing our PlayScreen class by setting up variables to have default values for when we have to construct a Playscreen object in the future.
 
-On Line 66, we define the _`start()`_ function, with the code, _`def start(self, players):`_ Lines 67-69 set up the _`self.players`_, _`self.player1`_, and _`self.player2`_ variables, so that we can use them later in the game.
+On Line 66, we define the _`start()`_ function, with the code, _`def start(self, players):`_ Lines 67-69 set up the _`self.players`_, _`self.player1`_, and _`self.player2`_ variables, so that we can use them later in the game. 
 
 On Line 71, we set the active player to be the attacker. This is based on the coin toss that the players see, before they pick their cards.
 
@@ -36,7 +36,7 @@ On Line 72, we set the defender, which is the player who is going to be attacked
 
 **NEW CODE:** Next, you're going to update Lines 75-76. See the next section, "Write Your Own Code." Let's keep explaining the code for now.
 
-On Lines 78-79, we display the players' healthbars. This is what visually shows how much life the players have left.
+On Lines 78-79, we display the players' health bars by assigning the players health bars to their initial values by calling the constructor. This is what visually shows how much life the players have left.
 
 **NEW CODE:** Next, you're going to update some more code, on Lines 82-83. See the next section, "Write Your Own Code," for some guidance.
 
