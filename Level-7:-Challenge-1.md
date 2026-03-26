@@ -76,25 +76,29 @@ Line 208 is _`game = GameRunner(SCREEN, states, "Title")`_. It's the line that a
 
 # Write Your Own Code
 
-On Line 74, in your **IncrediCards_Challenge1.py** file, you should see the code comment, "_`#TODO: Update the card display data for both players (Hint: look at lines 585-624 in the init.py file)`_".
+On Line 74, in your **IncrediCards_Challenge1.py** file, you should see the code comment, _`#TODO: Update the card display data for both players (Hint: look at lines 587-626 in the init.py file)`_.
 
 You're going to update Lines 75-76, to redraw the play screen. This will change the size and placement of the active cards (one for Player 1 and one for Player 2). This way, we can show the larger On Deck box, which will now start with four cards in it, instead of two.
 
-As the comment's hint says, take a look at Lines 585-624 in the **init.py** file. You can click this link to go directly to that file, in our GitHub repo: [Level 7, Challenge 1 **init.py** file](https://github.com/CodaKids/Python1/blob/IncrediCoders/Level7/Challenges/Challenge1/init.py)
+As the comment's hint says, take a look at Lines 587-626 in the **init.py** file. You can click this link to go directly to that file, in our GitHub repo: [Level 7, Challenge 1 **init.py** file](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level7/Challenges/Challenge1/init.py)
 
-Specifically, look on Line 606 (of the **init.py** file), to see what we renamed the Player 1 card data variable.
+On Line 75, you're going to change the variable that is the second argument in the _`CardDisplay()`_ function. _**Change the variable**_ _`player1_card_display_data`_ to the variable _`player1_card_display_data_challenge`_ instead. This changes the dimensions of the display so that we can fit five cards under Player 1's display instead of three cards.
 
-Similarly, on Line 76 in the **IncrediCards_Challenge1.py** file, you need to update the Player 2 card display data variable. The variable name is what you'd expect, based on your change to Line 75, but you can find the full new variable name on Line 616 of the **init.py** file.
+Similarly, on Line 76 in the **IncrediCards_Challenge1.py** file, you need to update the Player 2 card display data variable. The variable name is what you'd expect, based on your change to Line 75.
 
-Next, you're going to update Lines 82-83 (back in our **IncrediCards_Challenge1.py** file). See the code comment on Line 81, "#TODO: Update the on deck data for both players (Hint: look at lines 626-677 in the init.py file)".
+On Line 76, you're going to change the _`player2_card_display_data`_ variable, which is the second argument in the _`CardDisplay()`_ function. Similar to what you did with Line 75, _**add the text**_ _`_challenge`_ to the end of the last variable.
 
-On Line 82, you're going to update the Player 1 On Deck data variable. The new variable name is what you'd expect, based on your changes to Lines 75-76. You can find the new variable name on Line 653 of the **init.py** file.
+Next, you're going to update Lines 82-83. See the code comment on Line 81, _`#TODO: Update the on deck data for both players (Hint: look at lines 628-679 in the init.py file)`_.
 
-Similarly, on Line 83, you're going to update the Player 2 On Deck data variable. The new variable name is what you'd expect, based on your changes to Lines 75-76 and Line 82. The new variable name is on Line 666 of the **init.py** file.
+On Line 82, _**update the Player 1 On Deck data variable**_, which is the second argument in the _`OnDeck()`_ function. The new variable name includes _`_challenge`_ at the end of it, just like your changes to Lines 75-76. You can find the new variable name on Line 655 of the **init.py** file, which is on GitHub here: [Level 7, Challenge 1 **init.py** file](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level7/Challenges/Challenge1/init.py).
 
-For your final change you'll make, to get the extra two On Deck cards (per character), take a look at the code comment way down on Line 202, of your **IncrediCards_Challenge1.py** file. The comment says, "_`#TODO: Add a second argument (boolean True) to the ChooseHandScreen parameters`_".
+Similarly, on Line 83, _**update the Player 2 On Deck data variable**_. The new variable name is what you'd expect, based on your changes to Lines 75-76 and Line 82. The new variable name is on Line 668 of the **init.py** file.
 
-Inside the _`ChooseHandScreen()`_ initializer, you're going to add a second parameter (in addition to the _`DECK`_ parameter). Inside the parentheses, add a comma after _`DECK`_, and then add a space. Type in the argument that activates the challenge form (that shows 5 cards instead of 3, on the ChooseHand screen).  A hint is that the name of the argument is one word, and it's in the code comment. 
+For your final change you'll make, to get the extra two On Deck cards (one per character), take a look at the code comment way down on Line 202, of your **IncrediCards_Challenge1.py** file. The comment says, _`#TODO: Add a second argument (boolean True) to the ChooseHandScreen parameters`_.
+
+On Line 203, inside the _`ChooseHandScreen()`_ initializer, you're going to add a second argument (in addition to the _`DECK`_ argument). 
+* Inside the parentheses, _**add a comma**_ after _`DECK`_ and _**then add a space**_. 
+* _**Type in the argument**_ that activates the challenge form (that shows 5 cards instead of 3, on the ChooseHand screen).  A hint is that the name of the argument is one word, and it's in the code comment. 
 
 Okay, fine. You can have another hint. It's the word after "boolean" in the code comment. Remember, you can check the final code file in the repo, if you really get stuck. See the next section, below.
 
