@@ -121,50 +121,65 @@ Let's start by writing out Line 43:
 * _**Type**_ _`in MY.shield_projectiles`_ next. You're looking in the _`MY.shield.projectiles`_ list (also called an array) to process each projectile.
 * Since this is a _`for`_ loop, to end the line, _**type in**_ a _`:`_ symbol (a colon).
 
+Next, check out the comment on Line 44, _`#TODO: Write code to move the projectile to the right`_. This comment explains that Lines 45-46 (which you're about to write) will move the Cryptic Creeper's new projectile to the right, along the X axis.
+
 Under the comment on Line 44, _**write the following**_ _`if`_ statement on Line 45:
 *  _`if(projectile.location.x >= 320 and projectile.location.x < 480 and projectile.location.y == 240):`_
 
-Line 45 is a nested _`if`_ loop that checks if the projectile is in place to be moved to the right. First, it looks at the range for the x-axis. In this case, the projectile location needs to be greater than or equal to _`320`_ for the x-position. You write _`projectile.location.x >= 320`_ in the parentheses, followed by the _`and`_ operator. The projectile's x-position would also have to be less than 480, so you write _`projectile.location.x < 480`_ next, followed by the _`and`_ operator. Finally, for this _`if`_ statement, the y-position needs to be equal to 240, so you would write on the same line: _`projectile.location.y == 240):`_ 
+Line 45 is an _`if`_ statement that checks if the projectile is in place to be moved to the right. First, it looks at the range for the x-axis. In this case, the projectile location needs to be greater than or equal to _`320`_ for the x-position. You wrote _`projectile.location.x >= 320`_ in the parentheses, followed by the _`and`_ operator. The projectile's x-position would also have to be less than _`480`_, so you wrote _`projectile.location.x < 480`_ next, followed by the _`and`_ operator. Finally, for this _`if`_ statement, the y-position needs to be equal to _`240`_, so you wrote at the end of the line, _`projectile.location.y == 240):`_ 
 
 **Note**: Do not forget to put your parameters in parentheses, after the _`if`_ statement. Then, make sure to add a colon at the end of the line, after the closing parenthesis.
 
-On Line 46, remember to indent to the right, so the new line begins further to the right than Line 45. if the above statement is true, then type _`projectile.location.x += MY.projectile_velocity`_ to add the projectile velocity to the location of the projectile on the x-axis. 
+On Line 46:
+* Remember to _**indent to the right**_ if it isn't done yet, so the new line begins further to the right than Line 45. This is because Line 46 is the code that runs if the _`if`_ statement on Line 45 is true.
+* _**Type in**_ _`projectile.location.x += MY.projectile_velocity`_ to add the projectile velocity to the location of the projectile on the x-axis. 
 
-You took the velocity of the player's projectile, which is _`MY.projectile_velocity`_., and then you added it to the value of the _`projectile.location.x`_ variable. The _`+=`_ operator takes the most recent value of the velocity variable and adds that to x-position variable.
+You took the velocity of the player's projectile, which is held in the _`MY.projectile_velocity`_ variable, and then you added it to the value of the _`projectile.location.x`_ variable. The _`+=`_ operator takes the most recent value of the velocity variable and adds that to x-position variable to update the x-position variable with the new value. This is what moves the Creeper projectile to the right.
 
-Below the code comment on Line 47, you're going to write the code for Line 48:
+Next, check out the code comment on Line 47, _`#TODO: Write code to move the projectile down`_. This is the code that you're about to write on Lines 48-49.
+
+Below the code comment on Line 47 (at the same indentation level as Line 47), _**write the code**_ for Line 48:
 * _`elif(projectile.location.x == 480 and projectile.location.y >= 240 and projectile.location.y < 400):`_
 
-On Line 48, you started a nested _`elif`_ loop, which stands for "else-if". It presents an alternative _`if`_ statement, if the first condition (on Line 45) isn't true. This statement checks if the projectile is ready to be moved down. In this case, the projectile's location needs to be equal to 480 for the x-position. The projectile's y-position would have to be greater than or equal to 240. And finally, for this _`elif`_ statement, the y-position will also need to be less than 400. 
+On Line 48, you started a nested _`elif`_ loop, which stands for "else-if". It presents an alternative _`if`_ statement, if the first condition (on Line 45) isn't true. This statement checks if the projectile is ready to be moved down. In this case, the projectile's location needs to be equal to _`480`_ for the x-position. The projectile's y-position would have to be greater than or equal to _`240`_. And finally, for this _`elif`_ statement, the y-position will also need to be less than _`400`_. If these conditions are true (Line 48), then Line 49 runs (which you'll write next).
 
-**Note**: Do not forget to use parentheses after the _`elif`_ conditional statement, and be sure to add a colon at the end of the line.
+**Note**: Do not forget to use parentheses after the _`elif`_ conditional statement, and be sure to add a colon at the end of the line, after the end parenthesis.
 
-On Line 49 (remember to indent first), type in the code that adds the projectile velocity to the y location of the projectile. Type in the code:
-* _`projectile.location.y += MY.projectile_velocity`_
+On Line 49: 
+* Remember to _**indent first**_. Line 49 needs to be indented to the right of Line 48, because it's inside the _`elif`_ block. 
+* _**Type in the code**_ that adds the projectile velocity to the y location of the projectile: _`projectile.location.y += MY.projectile_velocity`_
 
 This is very similar to Line 46, but you replace the _`x`_ coordinate with the _`y`_ coordinate in the projectile variable name.
 
-If the Line 48 _`elif`_ statement is true, then Line 49 adds the projectile velocity to the location of the projectile on the y-axis.
+If the Line 48 _`elif`_ statement is true, then Line 49 adds the projectile velocity to the location of the projectile on the y-axis. As the code comment on Line 47 describes, Line 49 moves Creeper's projectile down the screen. 
 
-On Line 51, type in a similar _`elif`_ statement (indented directly under the comment on Line 50):
+Check out the code comment on Line 50, _`#TODO: Write code to move the projectile to the left`_. This describes what Lines 51-52 are going to do.
+
+On Line 51, _**type in**_ a similar _`elif`_ statement (at the same indentation level as Line 50):
 * _`elif(projectile.location.x <= 480 and projectile.location.x > 320 and projectile.location.y == 400):`_
 
-This _`elif`_ statement checks if the projectile is ready to be moved to the left. Don't forget to include the colon at the end of this _`elif`_ statement.
+This _`elif`_ statement checks if the projectile is ready to be moved to the left. Don't forget to include the colon at the end of this _`elif`_ statement!
 
-On Line 52, indent to the right. If Line 51 is true, then you'll subtract the projectile velocity from the location of the projectile on the x-axis. Type this code:
+On Line 52, _**indent to the right**_. You're going to subtract the projectile velocity from the location of the projectile on the x-axis. _**Type this code**_:
 * _`projectile.location.x -= MY.projectile_velocity`_
 
-Similarly, the _`-=`_ operator subtracts the value of the _`MY.projectile_velocity`_ variable from the _`projectile.location.x`_ variable and saves it back into the _`projectile.location.x`_ variable.
+Similarly, the _`-=`_ operator subtracts the value of the _`MY.projectile_velocity`_ variable from the _`projectile.location.x`_ variable and saves it back into the _`projectile.location.x`_ variable. This is what moves Creeper's projectile to the left.
 
-On Line 54, you're going to start our final nested _`elif`_ statement, which checks if the projectile is ready to be moved up. Type in the code:
+Check out the code comment on Line 53, _`#TODO: Write code to move the projectile up`_. This describes the code that you'll write on Lines 54-55.
+
+On Line 54, you're going to start our final nested _`elif`_ statement, which checks if the projectile is ready to be moved up. _**Type in the code**_:
 * _`elif(projectile.location.x == 320 and projectile.location.y > 240 and projectile.location.y <= 400):`_
 
-In this case, the projectile needs to be equal to 320 for the x-position. The projectile's y-position would have to be greater than 240. Finally, for this _`elif`_ statement, the y-position will also need to be less than or equal to 400. You end the line with a colon.
+In this case, the projectile needs to be equal to _`320`_ for the x-position. The projectile's y-position would have to be greater than _`240`_. Finally, for this _`elif`_ statement, the y-position will also need to be less than or equal to _`400`_. The code is checking to see if the projectile is in place in order to move it up and complete the square path that it takes. Be sure to end the line with a colon!
 
-Line 55 runs if Line 54 is true. You'll subtract the projectile velocity from the location of the projectile on the y-axis. On Line 55, indent to the right, and then type in this code:
+Line 55 runs if Line 54 is true. You'll subtract the projectile velocity from the location of the projectile on the y-axis. On Line 55, _**indent to the right**_, and then _**type in this code**_:
 * _`projectile.location.y -= MY.projectile_velocity`_
 
+Line 55 is what moves Creeper's projectile up and completes the square path! 
+
 You did it! It's time to run your code, and make sure it works!
+
+If you're playing the game, one strategy is to hang out in a section of the screen (like to the lower left of the Creeper), and then when the Creeper fires a projectile at you, you dodge it (like going to the right), then go up and hit the Creeper a few times with your melee weapon (Paul's Laser Blade). Then run away again (dodge left) and get back in position to wait for Creeper to attack again. In Challenge 2, you also have the challenge of this new projectile moving around the Creeper in a square path. So, you'll likely just have to wait longer before you can go in to strike the Creeper. You might need to dodge once or twice without moving up (just go to the right and back into position on the left, for example), before you see an opening to go up and attack the Creeper.
 
 # The Final Code
 
