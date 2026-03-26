@@ -48,6 +48,14 @@ On Lines 94-97, you define the _`button_action()`_ function. This function flips
 
 On Lines 99-152, you define the _`update()`_ function. This is the main function of the game. It updates the graphics on the screen, transitions between the players' turns, and it displays the messages that describe the results of each turn. 
 
+Lines 109-112 determine with an _'if'_ statement if the player is currently attacking via flipping the coin.
+
+Lines 114-116 set the cards equal to the current card if the player is currently attacking.
+
+Lines 118-121 create the message to be displayed on screen to show what card and coin is doing during the turn.
+
+Lines 122-134 create the message after the current player's card has attacked the defensive player's card based on how the coin flipped and how much damage was done.
+
 Lines 150 check if there's a winner yet (if one of the players ran out of cards). Line 151 then assigns the winner, using the code _`winner.set_as_winner()`_. Line 152 (_`self.done = True`_) tells the play screen that there's a winner, and it needs to go to the victory screen.
 
 Lines 154-156 define the _`flip_coin()`_ function. It randomly determines which side is up.
