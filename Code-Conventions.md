@@ -74,7 +74,7 @@ These advanced techniques include docstrings (which we use a little in this book
    ```
 
 * **Sets**: A Python set is a collection of unordered items. Lists (also called arrays) place the items in numbered slots but sets place them as unordered items. Typically, the items in a set are defined using the _`{ }`_ curly braces, but you can also use the _`set()`_ function.
-     * For more information, see the Bonus Article: [Level 7: Sets](https://github.com/IncrediCoders/Python1/wiki/Level-7:-Sets).
+   * For more information, see the Bonus Article: [Level 7: Sets](https://github.com/IncrediCoders/Python1/wiki/Level-7:-Sets).
 
    Example:
 
@@ -87,10 +87,29 @@ These advanced techniques include docstrings (which we use a little in this book
    print(numbers) # Output: {1, 2, 3, 4}
    ```
 
-* **Exception Handling**: Explanation
-     * For more information see the Bonus Article: [Level 1: Troubleshooting & Error Handling](https://github.com/IncrediCoders/Python1/wiki/Leve-1:-Troubleshooting-&-Error-Handling)
+* **Exception Handling**: An exception is an error that happen when you execute your code, and then your program crashes. Exception handling is how you manage and resolve those errors so that your program doesn't crash. Python uses some keywords to help you test your code so that you can find out why your program crashed. These keywords include _`try`_, _`except`_, _`else`_, and _`finally`_. 
+   * For more information see the Bonus Article: [Level 1: Troubleshooting & Error Handling](https://github.com/IncrediCoders/Python1/wiki/Leve-1:-Troubleshooting-&-Error-Handling)
+     
+   Example:
+
+   ```python
+   try:
+      # Code that may raise an exception
+      num = int(input("Enter a number: "))
+      result = 10 / num
+   except ValueError:
+      print("Invalid input. Please enter a valid integer.")
+   except ZeroDivisionError:
+      print("Cannot divide by zero.")
+   else:
+      print(f"Result: {result}")
+   finally:
+      print("Execution completed.")
+   ```
+
+
 * **Advanced Debugging**: Explanation
-     * For more information, see the Bonus Article: Bonus Article: [Level 1: Troubleshooting & Error Handling](https://github.com/IncrediCoders/Python1/wiki/Leve-1:-Troubleshooting-&-Error-Handling)
+   * For more information, see the Bonus Article: Bonus Article: [Level 1: Troubleshooting & Error Handling](https://github.com/IncrediCoders/Python1/wiki/Leve-1:-Troubleshooting-&-Error-Handling)
 * **F-Strings**: Explanation
 * **List Comprehensions**: Explanation
 
