@@ -66,11 +66,11 @@ These advanced techniques include docstrings (which we use a little in this book
 * **Docstrings**: These are string literals that you place inside the definition block of Python, to provide a description of what the class or function does. You place them between triple quotes, such as """" in the definition block. 
    * Example:
 
-      '''python
-      def greet(name):
-         """Greet the user by their name."""
-         return f"Hello, {name}!"
-      '''
+'''python
+def greet(name):
+   """Greet the user by their name."""
+   return f"Hello, {name}!"
+   '''
 * **Sets**: Explanation
      * For more information, see the Bonus Article: [Level 7: Sets](https://github.com/IncrediCoders/Python1/wiki/Level-7:-Sets).
 * **Exception Handling**: Explanation
