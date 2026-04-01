@@ -108,7 +108,23 @@ These advanced techniques include docstrings (which we use a little in this book
    ```
 
 
-* **Advanced Debugging**: Explanation
+* **Advanced Debugging**: There are many more methods you can use to debug your code to find out why your program crashes, why it doesn't perform as expected, or why a bug has appeared in your program. 
+   * Methods:
+      * **Use the built-in PBD debugger**: Python provides PBD (Python De-Bugger) for you to pause the execution of your code, inspect the different variables, and move through each step of your code. PDB is imported like a module.
+      * **Use the breakpoint() function**: In Python 3.7 and higher, you set the PYTHONBREAKPOINT environment variable.
+      * Conditional breakpoints: You use PDB to stop the code when a condition is met. 
+         
+         Example:
+
+         ```python
+         import pdb
+
+            for i in range(10):
+               if i == 5:
+                  pdb.set_trace()
+               print(i)
+         ```
+
    * For more information, see the Bonus Article: Bonus Article: [Level 1: Troubleshooting & Error Handling](https://github.com/IncrediCoders/Python1/wiki/Leve-1:-Troubleshooting-&-Error-Handling)
 * **F-Strings**: Explanation
 * **List Comprehensions**: Explanation
