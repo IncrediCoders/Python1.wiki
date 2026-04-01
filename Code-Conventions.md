@@ -71,6 +71,7 @@ These advanced techniques include docstrings (which we use a little in this book
          """Greet the user by their name.""" 
          print(f"Hello, {name}!")
       ```
+
 * **Sets**: A Python set is a collection of unordered items. Lists (also called arrays) place the items in numbered slots but sets place them as unordered items. Typically, the items in a set are defined using the _`{ }`_ curly braces, but you can also use the _`set()`_ function.
      * For more information, see the Bonus Article: [Level 7: Sets](https://github.com/IncrediCoders/Python1/wiki/Level-7:-Sets).
    Example:
@@ -83,6 +84,7 @@ These advanced techniques include docstrings (which we use a little in this book
             numbers = set([1, 2, 3, 4])
       print(numbers) # Output: {1, 2, 3, 4}
       ```
+
 * **Exception Handling**: Explanation
      * For more information see the Bonus Article: [Level 1: Troubleshooting & Error Handling](https://github.com/IncrediCoders/Python1/wiki/Leve-1:-Troubleshooting-&-Error-Handling)
 * **Advanced Debugging**: Explanation
