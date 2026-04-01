@@ -64,7 +64,7 @@ The Repo Structure article provides a detailed walkthrough of all our files on t
 These advanced techniques include docstrings (which we use a little in this book; these are like comments when defining classes), sets (instead of lists), exception handling (which is especially useful for programs with data entry), advanced debugging (and the logging module), f-strings for organized string formatting, and list comprehensions (which we use a little).
 
 * **Docstrings**: These are string literals that you place inside the definition block of Python, to provide a description of what the class or function does. You place them between triple quotes, such as """" in the definition block. 
-   Example:
+   * Example:
       '''python
       def greet(name):
          """Greet the user by their name."""
