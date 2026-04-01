@@ -112,7 +112,7 @@ These advanced techniques include docstrings (which we use a little in this book
    * Methods:
       * **Use the built-in PBD debugger**: Python provides PBD (Python De-Bugger) for you to pause the execution of your code, inspect the different variables, and move through each step of your code. PDB is imported like a module.
       * **Use the breakpoint() function**: In Python 3.7 and higher, you set the PYTHONBREAKPOINT environment variable.
-      * Conditional breakpoints: You use PDB to stop the code when a condition is met. 
+      * **Conditional breakpoints**: You use PDB to stop the code when a condition is met. 
          
          Example:
 
@@ -124,10 +124,19 @@ These advanced techniques include docstrings (which we use a little in this book
                   pdb.set_trace()
                print(i)
          ```
-
+      * **Trace module**: You use the _`trace`_ module to show each line executed, which can help you understand the flow of your program. 
+      * **Use logging**: You can use _`logging`_ instead of printing to get more details about the error.
    * For more information, see the Bonus Article: Bonus Article: [Level 1: Troubleshooting & Error Handling](https://github.com/IncrediCoders/Python1/wiki/Leve-1:-Troubleshooting-&-Error-Handling)
-* **F-Strings**: Explanation
-* **List Comprehensions**: Explanation
+* **F-Strings**: F-strings are formatted string literals that are in Python 3.6 and higher. They make string interpolation and formatting more concise, readable, and faster. You can create f-strings by prefixing a string with _`f`_ and then embedding variables or expressions inside the _`{ }`_ curly braces.
+* **List Comprehensions**: Python list comprehensions is a faster and shorter way to create lists. You can assign a list of items to a variable, turning it into a list.
+
+   Example:
+
+      ```python
+      fruits = ["apple", "banana", "cherry", "kiwi", "mango"]
+      newlist = [x for x in fruits if "a" in x]
+      print(newlist) # Output: ['apple', 'banana', 'mango']
+      ```
 
 # Next Steps
 
