@@ -132,7 +132,7 @@ These advanced techniques include docstrings (which we use a little in this book
 
    Example:
 
-      ```python
+      ```
       fruits = ["apple", "banana", "cherry", "kiwi", "mango"]
       newlist = [x for x in fruits if "a" in x]
       print(newlist) # Output: ['apple', 'banana', 'mango']
