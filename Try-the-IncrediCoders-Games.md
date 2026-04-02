@@ -129,14 +129,14 @@ Things to look out for when you run the program:
 [Download Challenge 1 for Windows](https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIE8AQAAAAABijDFsBOJmPKlX21S1Rb7Jg?e=y73U2K)
 [Make Challenge 1](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Challenge-1)
 
-There are no additional instructions for Challenge 1! The turtle takes an alternate route with your code.
+There are no additional instructions for Challenge 1! You use code to command the turtle to take an alternate route to IncrediCoders Academy.
 
 ### Challenge 2
 
 [Download Challenge 2 for Windows](https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIE6AQAAAAABGRwQBKOYsR8QnM8JCYTgwA?e=WNSbMC)
 [Make Challenge 2](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Challenge-2)
 
-There are no instructions for Challenge 2! In this challenge, the turtle repeats its path in a loop in your code, going back and forth to the school, back to the Turtle House, and back to the school (in five full loops)!
+There are no instructions for Challenge 2! In this challenge, the turtle repeats its path in a loop in your code, going to the school, back to the Turtle House, and back to the school (in five full loops)!
 
 ### Nerdy Notes
 
@@ -210,7 +210,7 @@ This is a long one! **Annie Conda**'s background has a poster of Justin Timbersn
 Download the game:
 * [[Level 3 for Windows|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFEAQAAAAABBrKzjabCHajGjBkDBwLbeA?e=f0Nrlg]]
 
-This is your first game you make (since the first two aren't games)! You're given several questions that quiz you on different pieces of information on the characters that you learned in Level 2: Class Introductions.
+This is your first game you make (since the first two programs aren't games)! You're given several questions that quiz you on different pieces of information on the characters that you learned in Level 2: Class Introductions.
 
 After you read the question, decide what your answer is, and then click on that answer choice. 
 * If the answer is correct, there will be a pop-up with an encouraging message that says that you got the question right. Then it will move on to the next question. 
@@ -221,6 +221,8 @@ There are 10 total questions each time that you play! Keep track of your score t
 > NOTE: Although the questions are the same, the answers are in a random order, to keep you on your toes!
 
 After you finish the game, you'll need to exit and reopen it to play it again.
+
+**Tip**: The answers to this game are in Level 2, Classroom Discussion. Be sure to run that program and read about the classmates! 
 
 As an added Bonus Challenge, you can create your own quiz questions (and answers)! See [Level 3: Bonus Challenge](https://github.com/CodaKids/Python1/wiki/Level-3:-Bonus-Challenge).
 
@@ -234,7 +236,7 @@ Download the [[Level 3, Challenge 1|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7
 
 ### Challenge 2
 
-In [Level 3: Challenge 2](https://github.com/IncrediCoders/Python1/wiki/Level-3:-Challenge-2), there will also be no gameplay change. You will change the color of the answer selected to be either green or red, indicating whether you got the answer right or wrong.
+In [Level 3: Challenge 2](https://github.com/IncrediCoders/Python1/wiki/Level-3:-Challenge-2), there is no gameplay change. You will change the color of the answer selected to be either green or red, indicating whether you got the answer right or wrong.
 
 Just like the main game, after you finish this quiz game, you'll need to exit and reopen it to play it again.
 
@@ -277,6 +279,10 @@ Click **Replay** to start again!
 
 > NOTE: There is sound when your projectile hits the other ship! To add sound for when your projectiles fire, see [Level 4: Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-4:-Challenge-1). And in Challenge 2, you'll add asteroids to the game, which you can shoot and hide behind! See [Level 4: Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-4:-Challenge-2).
 
+**Tips**: 
+* You might be able to turn your ship toward the opponent as soon as the game starts and fire at them, before they move out of the way.
+* You can go pretty fast, so if you go as fast as you can, you can aim your ship toward the other ship and then time your projectile attacks while you're flying by.
+
 ### Challenge 1
 
 In [Level 4: Challenge 1](https://github.com/IncrediCoders/Python1/wiki/Level-4:-Challenge-1), you'll hear a sound whenever you shoot your weapons! Each player has a different sound file for when they shoot, but it's the same sound in both files. For this challenge, we include a bonus challenge for you to change the sound files and make them different.
@@ -285,9 +291,13 @@ Download the [[Level 4, Challenge 1|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7
 
 ### Challenge 2
 
-In [Level 4: Challenge 2](https://github.com/IncrediCoders/Python1/wiki/Level-4:-Challenge-2), there will be asteroids that block each player's shots and movement. You can hide behind these asteroids, and they will block your opponent's shots! 
+In [Level 4: Challenge 2](https://github.com/IncrediCoders/Python1/wiki/Level-4:-Challenge-2), you will add asteroids that block each player's shots and movement.  
 
-In our code, we use collisions to determine whether or not our ship is touching an asteroid. If our code detects that we're touching an asteroid, we will not be able to move through it. That means your ship will stop moving when it runs into an asteroid. You can purposefully move quickly into an asteroid to stop your movement and surprise the other player.
+In our code, we use collisions to determine whether or not our ship is touching an asteroid. If our code detects that we're touching an asteroid, we will not be able to move through it. That means your ship will stop moving when it runs into an asteroid. 
+
+**Tips**: 
+* You can hide behind these asteroids, and they will block your opponent's shots!
+* You can purposefully move quickly into an asteroid to stop your movement and surprise the other player.
 
 Download the [[Level 4, Challenge 2|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFHAQAAAAABV6XxoZP5acbdKfEiqP718A?e=BUtePv]] file to try it out!
 
@@ -321,13 +331,17 @@ Finish all 6 levels, and there will be an animation screen telling you that you 
 
 For [Level 5: Challenge 1](https://github.com/IncrediCoders/Python1/wiki/Level-5:-Challenge-1), you will play the Creeper Chase levels with a countdown timer! When you hit a hazard tile, you restart the stage (screen) you're on, just like the main game in the book. Some stages will have different times for the timer. When the timer gets to 0, you restart from Stage 1 all over again.
 
+**Tip**: Be sure to pace yourself and find the balance of speed. If you go too fast and hit a hazard tile, you might not have enough time left to restart the level. In that case, going slower and more carefully might be faster!
+
 Download [[Level 5, Challenge 1|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFLAQAAAAABKjpN0sgj5McflsceGGV2-Q?e=fggAYP]] to try it out!
 
 ### Challenge 2
 
 For [Level 5: Challenge 2](https://github.com/IncrediCoders/Python1/wiki/Level-5:-Challenge-2), you will have lives at the top of your screen. To help with your limited lives, there are batteries scattered across the stages that will replenish your lives. Each time you lose one life, you restart the stage over again. The batteries on each stage don't reappear. 
 
-If you lose all your lives, you will restart the game over again, on Stage 1. All the batteries respawn (they're all back). It's possible to complete Challenge 2 with more lives than you started off with! To make it even more of a challenge, Challenge 2 has harder stage designs for you to play through!
+If you lose all your lives, you will restart the game over again, on Stage 1. All the batteries respawn (they're all back again). It's possible to complete Challenge 2 with more lives than you started off with! To make it even more difficult, Challenge 2 has harder stage designs for you to play through!
+
+**Tip**: If you die near the beginning of the game (especially a few times), you might want to die repeatedly to lose all your batteries and "start over" with all the batteries that you start with. That way, you start the game with more lives and get further through the game.
 
 Download the [[Level 5, Challenge 2|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFMAQAAAAABqXxK1cpa15h1l5K0MqKoRA?e=mogLzx]] file to try it out!
 
@@ -357,7 +371,9 @@ Here are the player movements:
 
 The goal of this game is to get close to the Cryptic Creeper and attack him, by using the Spacebar. The Creeper shoots projectiles, so attack in close range and quickly get away! Try not to run into the pillars, when you're running away!
 
-**IMPORTANT**: The Creeper has more health than you, because his health bar goes down slower. (Both of your health bars are shown at the top of the window. The Creeper's health bar is on the top right.) So, don't camp near the boss and spam your attacks all at once. The Creeper will quickly use his projectile attack to deplete all your health.
+**Tips**: 
+* The Creeper has more health than you, because his health bar goes down slower. (Both of your health bars are shown at the top of the window. The Creeper's health bar is on the top right.) So, don't camp near the boss and spam your attacks all at once. The Creeper will quickly use his projectile attack to deplete all your health.
+* A good pattern is to stay a little away from the Creeper, such as to his lower left. When he shoots a projectile at you, head to the right to dodge the projectile, then go straight up (when you're under the Creeper), and then attack the Creeper three times, before he shoots another projectile at you. Then go left so that the projectile misses you and get back into position to do it again.
 
 Based on the result of the battle, you will see a "GAME OVER" losing animation screen, with an option to Play Again. Or, if you win, you'll see a "YOU WIN" animation screen, also with the option to Play Again.
 
@@ -365,13 +381,15 @@ Keep trying this battle to win the game, and then to see how little health you c
 
 ### Challenge 1
 
-[Level 6: Challenge 1](https://github.com/IncrediCoders/Python1/wiki/Level-6:-Challenge-1) has no gameplay changes, but there will be sound for when Paul gets hit or hits the Cryptic Creeper.
+[Level 6: Challenge 1](https://github.com/IncrediCoders/Python1/wiki/Level-6:-Challenge-1) has no gameplay changes. You add sounds to the game, when Paul and the Cryptic Creeper attack each other!
 
 Download the [[Level 6, Challenge 1|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFPAQAAAAABvK-Wd4RtjAV0GwtWyJxE4Q?e=bzODVg]] file to try it out!
 
 ### Challenge 2
 
-In [Level 6: Challenge 2](https://github.com/IncrediCoders/Python1/wiki/Level-6:-Challenge-2), there will be a projectile that moves around Cryptic Creeper and will damage Paul if you collide with it. Make sure to avoid this extra projectile while attacking Cryptic Creeper!
+In [Level 6: Challenge 2](https://github.com/IncrediCoders/Python1/wiki/Level-6:-Challenge-2), you add a projectile that moves around Cryptic Creeper and will damage Paul if you collide with it. This is in addition to the projectile that the Creeper shoots directly at Paul. This adds a new challenge, because the player has to dodge two different projectiles that move in two different ways. Make sure to avoid this extra projectile while attacking Cryptic Creeper!
+
+**Tip**: As mentioned, Cryptic Creeper is even harder now! But you can use the same strategy that can help you get through the earlier versions of the game: Stand below the Cryptic Creeper and to the left (for example). Wait for the Cryptic Creeper to fire, and then move to the right to dodge the projectile. Then go straight up as quickly as possible and hit the Creeper three to five times. Then run back to your starting position for him to fire at you again. You'll have to wait longer before you can attack the Creeper (because of the new, second projectile), so you might have to dodge back and forth once or twice before you can move in to attack the Creeper.
 
 Download the [[Level 6, Challenge 2|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFQAQAAAAABoBEv2cmFNJsRqYp7Sa8sUg?e=7OdOcQ]] file to try it out!
 
@@ -413,7 +431,7 @@ For each turn, here's what you can do:
 
 If the attacking player gets Heads, then the attack is a success, and you'll deal 2-4 damage points to the defending player's card. If the attacking player gets Tails, then it's a miss, and no damage is done.
 
-While you play, here are some important things to look at:
+**Tips**: While you play, here are some important things to look at:
 
 * What is your opponent's active card?
 * Which of your cards will do the most damage to that card? (Note that characters have weaknesses and strengths, depending on their TechType, such as Python, Java, Scratch, Small Basic, and Bash.)
@@ -454,6 +472,8 @@ These TechTypes (named after programming languages) have the following resistanc
 
 In [Level 7: Challenge 1](https://github.com/IncrediCoders/Python1/wiki/Level-7:-Challenge-1), you are going to add two more cards to each player's deck, so that you can switch between five cards (instead of three cards).
 
+**Tip**: Since you have more cards, be sure to look if you have your opponent's weakness in your deck! Likewise, you have more options to switch cards if your card is weak to your opponent.
+
 Download the [[Level 7, Challenge 1|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFTAQAAAAAB0vc2VIM5bQg5QomIfwrfvg?e=dmdbst]] file to try it out!
 
 ### Challenge 2
@@ -486,6 +506,8 @@ Here are the different Coded Attack abilities (if you get Heads on the coin flip
   * Jitter Bug
 
 Note that an opponent losing a turn and you getting an extra turn are basically the same thing.
+
+**Tip**: Experiment between using the TechType attack and the Coding Attack to see which one works better for you.
 
 Download the [[Level 7, Challenge 2|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFUAQAAAAABOxQXeN0eHpEvj-Je7R7lkg?e=WtRVvc]] file to try it out!
 
