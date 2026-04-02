@@ -12,13 +12,22 @@ In addition to this bonus article, you can find other bonus articles that teach 
 
 One of the first things you'll do in coding is make your program show a message; this is called displaying text. It helps the user know what’s happening or lets you test if your code is working.
 
+In our IncrediCoders book, we display text on the interface as part of the game or program. So instead of using the _`print()`_ command, we display text a few different ways:
+* Level 1: On Line 7, we display text to the title bar on the window:
+
+   ```python
+   SCREEN.title("Mapster Spacebook")
+   ```
+
+* d
+
 ### Why Displaying Text Matters
 
 Displaying text helps you communicate with the user. You can show greetings, instructions, scores, or even fun messages. It’s also helpful when fixing problems—text can tell you what the program is doing. If your program could talk, it would use text messages to speak.
 
 ### Python Example
 
-In Python, we use the `print()` command to show text on the screen.
+In Python, we use the _`print()`_ command to show text on the screen.
 
 **Scenario:**
 Paul Python wants his program to say _“Welcome to IncrediCoders Academy!”_
