@@ -19,7 +19,7 @@ In our IncrediCoders book, we display text on the interface as part of the game 
    SCREEN.title("Mapster Spacebook")
    ```
 
-* Level 2: On Line 37, we display text on the screen about the character, by calling the _`display()`_ function. That function is defined in the **init.py** file, and it uses the _`screen.blit()`_ function to display the text to the screen. We use this function for the games as well. 
+* Level 2: On Line 37, we display text on the screen about the character, by calling the _`display()`_ function. That function is defined in the **init.py** file, and it uses the _`screen.blit()`_ function to display the text to the screen. We use this function for the Levels 3-7 games as well. 
 
 ### Why Displaying Text Matters
 
