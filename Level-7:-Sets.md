@@ -91,8 +91,10 @@ Console.WriteLine(string.Join(", ", fruits));
 * Java and C# use something called `HashSet`, and you use `.add()` to put things in.
 
 ### Learn More
+
 In the book:
 * Page 83: We use sets to define the _`states`_ dictionary.
+
 On the Wiki:
 * Code Conventions: [Advanced Coding](https://github.com/IncrediCoders/Python1/wiki/Code-Conventions#advanced-coding): We briefly mention sets (and send you to this article).
 * Level 7 Online Articles: [More About Sets](https://github.com/IncrediCoders/Python1/wiki/Level-7:-Online-Articles#more-about-sets): Check out some online tutorials, videos, and examples to learn more about sets! 
