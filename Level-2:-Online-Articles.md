@@ -52,6 +52,10 @@ TBD
 
 * [Python Variables - w3schools.com](https://www.w3schools.com/python/python_variables.asp) - This site's explanation of variables is a little more advanced, as it compares Python variables to how variables are handled in other programming languages. It also includes a tutorial for you to try out some of the lessons. 
 
+# More About While Loops
+
+TBD
+
 # More About Events
 
 TBD
@@ -116,10 +120,6 @@ and the different command for it. He provides different examples of these statem
 * [Python If Conditions with Examples - tutorialsteacher.com](https://www.tutorialsteacher.com/python/python-if-elif) - This site gives a little bit of a description of what if statements are, however there are mainly examples. It shows the use of the if statement in the input area, and then under that, in the output area, it shows you the result of the code commands.
 
 * [Python: if-statement – thispointer.com](https://thispointer.com/python-if-statement/) - This site gives a little bit of a description of what if statements are, however there are mainly examples. It shows the use of the if statement in the input area, and then under that, in the output area, it shows you the result of the code commands.
-
-# More About While Loops
-
-TBD
 
 # More About Displaying Text
 
