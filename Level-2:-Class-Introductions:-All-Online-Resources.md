@@ -25,7 +25,7 @@ Here are all our Level 2 online resources:
     * **[Level 2: Events](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Events)** - Events are user interactions, like mouse clicks or key presses on the keyboard.
     * **[Level 2: Conditional Statements: If Else](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Conditional-Statements:-If-Else)** - These _`if`_ and _`else`_ statements checks if a condition is true. If the statement is true, then it runs all the code in the _`if`_ block (indented under the _`if`_ statement).
     * **[Level 3: While Loops](https://github.com/IncrediCoders/Python1/wiki/Level-3:-While-Loops)** - I defined While Loops during our class in Level 2, but Annie Conda also expanded on this and taught you While Loops in Level 3. While loops are loops that continue as long as a condition remains true.
-    * **[Level 2: Displaying Text](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Displaying-Text)** 
+    * **[Level 2: Displaying Text](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Displaying-Text)** - Learn about the different ways you can display text on the screen! 
 
 * **[Level 2: Online Articles](https://github.com/CodaKids/Python1/wiki/Level-2:-Online-Articles)** - I provided a list of articles that will you learn more about our assignment's core concepts. 
 
