@@ -12,12 +12,28 @@ In addition to this bonus article, you can find other bonus articles that teach 
 
 A set is like a collection of things, but with no repeats. In programming, a set is a group of items where each one is unique, and the order doesn't matter. You can use a set when you only care what’s there, not how many times it shows up or the order it’s in. 
 
-[TO DO: Our book's relationship with Sets. Do we show this a little in Level 7 but don't call out that they're sets? Or do we not do Sets at all? Then we explain here what we do instead (like Lists) and how Sets are different. When you'd want to use Sets versus Lists, Variables, etc. I think we might use sets in an init.py file, so it's not in the book, but we can speak to that.]
+We use sets in a limited capacity in our book. They are a little more advanced than Python lists, because they are often used due to time complexity, so we don't call them out as much. In one example, in the main Level 7 template file ([IncrediCards.py](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level7/IncrediCards.py)), on Lines 203-210, we use a set for our states dictionary:
+
+```python
+states = {
+   "Title" : TitleScreen(),
+   "GetNames": GetNameScreen(),
+   "CoinFlip": CoinFlipScreen(),
+   "ChooseHand" : ChooseHandScreen(DECK),
+   "Game" : PlayScreen(),
+   "Victory" : VictoryScreen()
+		}
+```
+
+We also use sets to define dictionaries in our [Level 7 init.py file](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Solutions/Level7/init.py).
+
 
 ### Why Sets Matter
+
 Sets help you clean up data and find what's different, shared, or missing between groups. They're great when you want to check for duplicates or make sure there aren’t any. You can also use sets to find what items two groups share or don’t share.
 
 ### Python Example
+
 In Python, a set is made with curly braces `{}`, just like a dictionary, but only with values, not key-value pairs.
 
 **Scenario:**
@@ -35,6 +51,7 @@ print(pets)
 **What does this mean:** Even though "dog" and "cat" were listed twice, the set only keeps one of each.
 
 ### Comparing Programming Languages
+
 All three languages, Python, Java, and C#, have sets. They may look different, but they all make sure no item is repeated.
 
 **Scenario:**
@@ -74,7 +91,11 @@ Console.WriteLine(string.Join(", ", fruits));
 * Java and C# use something called `HashSet`, and you use `.add()` to put things in.
 
 ### Learn More
-TBD
+In the book:
+* Page 83: We use sets to define the _`states`_ dictionary.
+On the Wiki:
+* Code Conventions: [Advanced Coding](https://github.com/IncrediCoders/Python1/wiki/Code-Conventions#advanced-coding): We briefly mention sets (and send you to this article).
+* Level 7 Online Articles: [More About Sets](https://github.com/IncrediCoders/Python1/wiki/Level-7:-Online-Articles#more-about-sets): Check out some online tutorials, videos, and examples to learn more about sets! 
 
 # Next Steps
 
