@@ -52,6 +52,10 @@ TBD
 
 * [Python Variables - w3schools.com](https://www.w3schools.com/python/python_variables.asp) - This site's explanation of variables is a little more advanced, as it compares Python variables to how variables are handled in other programming languages. It also includes a tutorial for you to try out some of the lessons. 
 
+# More About Events
+
+TBD
+
 # More About Key Events
 
 * [Keyboard events - pythonhosted.org](https://pythonhosted.org/pyglet/programming_guide/keyboard_events.html) - This site gives you the different commands that are considered "key events" where a key is pressed. It also goes more in depth than the challenges for this course talking about modifiers and how they interact with key events.
