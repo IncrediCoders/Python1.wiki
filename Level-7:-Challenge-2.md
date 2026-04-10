@@ -106,7 +106,7 @@ Line 171 displays the message to announce that the attacking card has dealt two 
 
 **NEW CODE:** Next, you're going to write the code on Line 173, which switches to the active player. This function switches the players on the new turn, so the player who was on defense, is now on offense. See the next section, "Write Your Own Code."
 
-On Lines 175-176, this _`if`_ statement gives the active player an extra turn!
+On Lines 175-176, this _`if`_ statement gives the active player an extra turn! This statements checks if the particular character card uses the Coded Attack special ability known as _`'extra turn'`_. This Coded Attack will allow the player to continue playing without switching the active player to the other player!
 
 On Line 178, you'll see our third type of special ability, with the code, _`if offense_card.coded_type == 'gain_health':`_
 
