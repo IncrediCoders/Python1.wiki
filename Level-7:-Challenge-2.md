@@ -38,17 +38,21 @@ You should have your **IncrediCards_Challenge2.py** file loaded into your code e
 
 On Line 1, _`from init import *`_ imports code from the **init.py** file, which sets up the game and includes the features and functions that you'll use throughout this game. The asterisk specifies that we're importing everything from the file.
 
-**NEW CODE:** On Line 4, we have our first _`#TODO`_ code comment! See the next section, "Write Your Own Code" below, with instructions on how you're going to add one more parameter to each character card's function. It's the name of the Coded Attack. For now, let's keep explaining the code that's already in the file!
+Line 3 includes the comment, _`# Create all of the cards`_. This comment explains that Lines 4-24 (this section of code between the spaces on Lines 2 and 25) create the cards' objects that provide all the details.
 
-Lines 5-24 create all the cards, including the primary variables for the cards. Then, we also create all the attributes for the cards... the names on the cards, the primary programming languages that each student uses (we call these their "TechTypes"), the TechTypes that they are weak to, the TechTypes that they are strong/resistant to, their PNG file variables (such as _`annie_conda_img`_), and their TechType icon variables (such as _`icon_python`_). These PNG and icon variables are what show the images on the screen. For example, on Line 5, we have the code, _`annie_conda = Card('Annie Conda', 'python', 'java', 'bash', annie_conda_img, icon_python, 'gain_health', 'Super Squeeze')`_. Can you describe what content is in each variable?
+**NEW CODE:** On Line 4, we have our first _`#TODO`_ code comment! As the comment says, you're going to add another argument to Lines 5-24. See the next section, "Write Your Own Code" below, with instructions on how you're going to add one more parameter to each character card's function. It's the name of the Coded Attack. For now, let's keep explaining the code that's already in the file!
+
+Lines 5-24 create all the cards, including the primary variables for the cards. Then, we also create all the attributes for the cards... the names on the cards, the primary programming languages that each student uses (we call these their "TechTypes"), the TechTypes that they are weak to, the TechTypes that they are strong/resistant to, their PNG file variables (such as _`annie_conda_img`_), and their TechType icon variables (such as _`icon_python`_). These PNG and icon variables are what show the images on the screen. For example, on Line 5, we have the code, _`annie_conda = Card('Annie Conda', 'python', 'java', 'bash', annie_conda_img, icon_python, 'gain_health', 'Super Squeeze')`_. 
+
+Can you describe what content is in each variable?
 
 On Line 26, the code _`DECK = []`_ creates the _`DECK`_ list. A list is a variable that's an array. (Other programming languages use the term _array_, but Python uses the term _list_ instead.) You can put a lot of information into the one list, like other variables, strings, numbers, etc. It's just like how you can use multiple drawers in one filing cabinet. Each drawer is like a spot in that list. Annie mentioned this to Paul back in Level 3.
 
-Lines 29-48 append our variables into different spots in our _`DECK`_ list. For example, on Line 45, _`DECK.append(viralmuto)`_ appends all the attributes (back from Line 21) into the one spot in the _`DECK`_ list.
+Lines 29-48 append our variables into different spots in our _`DECK`_ list. For example, on Line 45, _`DECK.append(viralmuto)`_ appends all the attributes (back from Line 21) into the one spot in the _`DECK`_ list. As the code comment on Line 28 explains, this adds all the cards to the deck.
 
 On Line 50, _`random.shuffle(DECK)`_ shuffles the cards that are in the deck. This means that all the variables (the cards) that are in the _`DECK`_ list are arranged in a random order. That way, when you start the game, you'll likely have a different set of cards that you play with, every time!
 
-On Line 52, you'll see the code, _`class PlayScreen(GameState):`_ The game's play screen is one of a few different game states, which are like modes or screens, that the player can move between. Other examples of game states are the welcome screen and the game over screen.
+On Line 52, you'll see the code, _`class PlayScreen(GameState):`_ The game's play screen is one of a few different game states, which are like modes or screens, that the player can move between. Most of the game takes place on the play screen. Other examples of game states are the welcome screen and the game over screen.
 
 In Lines 54-72, we pass the _`self`_ variable into our _`_init_()`_ function, to set up (or initialize) the play screen, with all the graphics on it.
 
@@ -56,7 +60,7 @@ In Lines 54-72, we pass the _`self`_ variable into our _`_init_()`_ function, to
 
 **NEW CODE:** Next, on Line 63, you'll find the code comment, _`#TODO: Change the instructions argument for the Info Box to use the CHALLENGE_INSTRUCTIONS instead`_. In the "Write Your Own Code" section below, we'll show you how to change Line 64 to add our new Coded Attack messages in the Info Box.
 
-On Line 74, we define the _`start()`_ function, with the code, _`def start(self, players):`_ Lines 75-77 set up the _`self.players`_, _`self.player1`_, and _`self.player2`_ variables, so that we can use them later in the game.
+On Line 74, we define the _`start()`_ function, with the code, _`def start(self, players):`_ Lines 75-77 are in that function block and set up the _`self.players`_, _`self.player1`_, and _`self.player2`_ variables, so that we can use them later in the game.
 
 On Line 79, we set the active player to be the attacker. This is based on the coin toss that the players see, before they pick their cards.
 
@@ -66,13 +70,13 @@ On Line 82, we set the card that gets displayed as the active card for Player 1.
 
 On Line 83, we set the card that gets displayed as the active card for Player 2.
 
-On Lines 85-86, we display the players' healthbars. This is what visually shows how much life the players have left.
+On Lines 85-86, we display the players' health bars. This is what visually shows how much life the players have left.
 
-On Lines 88-89, we display the current cards in the players' On Deck boxes. Keep in mind that we added two more cards in the On Deck boxes for Challenge 1. So, each player starts off with four cards in their On Deck boxes (to switch to), instead of two.
+On Lines 88-89, we display the current cards in the players' On Deck boxes. 
 
 On Line 91, _`self.dialog_box = DialogBox((200,300), (X_CENTER-100, 50))`_ displays the dialog box in the middle of the screen, between the two players' cards. This is the box where the players will see the instructions and information about the game they're playing.
 
-On Lines 93-98, you define the _`get_event()`_ function. It checks if the currently active player clicks the TechType Attack button or any of the On Deck cards.
+On Lines 93-98, you define the _`get_event()`_ function. It allows the program to grab the events when the currently active player clicks the TechType Attack button or the Coded Attack button. It also gets the events when either player clicks any of the On Deck cards, in order to switch their card. (The players can switch their cards even when they aren't the active player.)
 
 On Lines 100-105, you define the _`button_action()`_ function. This function flips the coin when the active player clicks the TechType Attack button.
 
@@ -80,33 +84,39 @@ On Lines 107-217, you define the _`update()`_ function. This is the main functio
 
 We're now going to break down the _`update()`_ function to see all the different things that this function does!
 
-Lines 108-115 update the players' healthbars, On Deck boxes, and displayed cards, if needed. For example, if Player 1 picked a new On Deck card, then when the _`update()`_ function runs, it will show the new displayed card on the screen, and it will update what cards are listed in Player 1's On Deck box.
+Lines 108-115 update the players' health bars, On Deck boxes, and displayed cards, if needed. For example, if Player 1 picked a new On Deck card, then when the _`update()`_ function runs, it will show the new displayed card on the screen, and it will update what cards are listed in Player 1's On Deck box.
 
 On Lines 117-120, we check if the coin is flipping during this turn. If so, then we animate the coin flipping.
 
-On Lines 122-124, we then check if the turn is ready to move on to the action part (after the coin flip). If so, we set which card is attacking (the _`offense_card`_) and which card is defending (_`defense_card`_).
+On Lines 122-124, we then check if the turn is ready to move on to the action part, where a change happens (after the coin flip). If so, we set which card is attacking (the _`offense_card`_) and which card is defending (_`defense_card`_).
 
 On Lines 126-128, we add the messages into the _`message`_ variable, to update the players on what happened with the attack. Later, we display these messages in the Dialog box in the middle of the screen.
 
-Lines 131-156 contain our logic for running the TechType Attack. On Line 131, the code _`if not self.coded_attack:`_ makes sure you clicked the TechType Attack button and not the Coded Attack button. You previously wrote some of the code when you first made this game (following along with the book's instructions). For more details, see the [Level 7: Help](https://github.com/CodaKids/Python1/wiki/Level-7:-Help) **Glossary of Terms**, #35-46, to follow through this process more. The **Advice on Writing the Code** section also gives more details.
+Lines 131-156 contain our logic for running the TechType Attack (as the code comment on Line 130 explains). On Line 131, the code _`if not self.coded_attack:`_ makes sure you clicked the TechType Attack button and not the Coded Attack button. You previously wrote some of the code when you first made this game (following along with the book's instructions). For more details, see the [Level 7: Help](https://github.com/CodaKids/Python1/wiki/Level-7:-Help) **Glossary of Terms**, #35-46, to follow through this process more. The **Advice on Writing the Code** section also gives more details.
 
 Because we already covered the TechType Attack logic, the _`else:`_ statement on Line 159 begins our logic for the new Coded Attack option.
 
 **NEW CODE:** Next, you're going to write the code on Line 161. See the next section, "Write Your Own Code." Let's keep explaining the rest of the code.
 
+Line 163 includes the code comment, _`# Flip the coin for the offense card's extra effect`_, to explain what the _`if`_ block does on Lines 164-194.
+
 On Line 164, you'll see the code, _`if self.side_up == 'Heads':`_ This _`if`_ statement checks if the coin lands on heads (for the Coded Attack). As the code comment on Line 165 explains, if the coin lands on heads, then there are four different paths that the code logic can take. Those are the four if statements on Lines 168, 175, 178, and 189. Let's take a look at each one!
 
-On Line 168, you'll see the statement, _`if offense_card.coded_type == 'extra_hit':`_ This statements checks if the particular character card uses the Coded Attack special ability known as _`'extra hit'`_. This ability makes it so that the attacking card deals an extra one damage, for a total of two damage. 
+On Line 168, you'll see the statement, _`if offense_card.coded_type == 'extra_hit':`_ This statements checks if the particular character card uses the Coded Attack special ability known as _`'extra hit'`_. This ability makes it so that the attacking card deals an extra one point of damage, for a total of two pointes of damage. 
 
-The TechType Attack can deal three damage, but it only deals two damage if your opponent is resistant to your TechType, and you only have a 50% chance of success. With this Coded Attack, you always deal one damage to your opponent, and you have a 50% chance of dealing two damage instead. So you can see why this attack can be valuable in certain situations.
+The TechType Attack can deal three damage, but it only deals two damage if your opponent is resistant to your TechType, and you only have a 50% chance of success. With this Coded Attack, you always deal one damage to your opponent, and you have a 50% chance of dealing two damage instead. So, you can see why this attack can be valuable in certain situations.
 
-**NEW CODE:** Next, you're going to write the code on Line 170, which makes the defense card take an extra point of damage. See the next section, "Write Your Own Code."
+**NEW CODE:** Next, you're going to write the code on Line 170, which makes the defense card take an extra point of damage. As usual, you're going to add this line of code under a _`#TODO`_ code comment, which in this case is the comment on Line 169: _`#TODO: Add the code to make the defense card take 1 damage`_. See the next section, "Write Your Own Code."
 
 Line 171 displays the message to announce that the attacking card has dealt two damage points to the defending card.
 
-**NEW CODE:** Next, you're going to write the code on Line 173, which switches to the active player. This function switches the players on the new turn, so the player who was on defense, is now on offense. See the next section, "Write Your Own Code."
+**NEW CODE:** Next, you're going to write the code on Line 173, which switches to the active player. This is under the code comment on Line 172, _`#TODO: Add the code to switch the active player`_. This function switches the players on the new turn, so the player who was on defense, is now on offense. See the next section, "Write Your Own Code."
 
-On Lines 175-176, this _`if`_ statement gives the active player an extra turn! This statements checks if the particular character card uses the Coded Attack special ability known as _`'extra turn'`_. This Coded Attack will allow the player to continue playing without switching the active player to the other player!
+See the code comment on Line 174, _`# Extra Turn - This gives the active player an extra turn, does not switch active player`_. This explains Lines 175-176.
+
+On Lines 175-176, this _`if`_ statement gives the active player an extra turn! This statement checks if the particular character card uses the Coded Attack special ability known as _`'extra turn'`_. This Coded Attack will allow the player to continue playing without switching the active player to the other player! In other words, the current player gets an extra turn.
+
+Next, you'll see the code comment on Line 177, _`# Gain Health - This adds 1 health to the active card if it has damage (or to any other card in the player's hand with damage) and then it switches the active player`_. This explains the _`if`_ block on Lines 179-186. The Gain Health feature adds one health to the active card if the active card has taken a hit (has less than 15 health). If the active card has full health, then the game looks at the first card in On Deck (and adds one health if it has taken damage). If the first card has all its health, then it checks the second card in the On Deck box (and adds one health if it has taken damage). If none of the cards have taken damage, then the message on Line 182 explains to the user (in the Dialog box in the middle of the screen) that all the player's cards already have max health. 
 
 On Line 178, you'll see our third type of special ability, with the code, _`if offense_card.coded_type == 'gain_health':`_
 
