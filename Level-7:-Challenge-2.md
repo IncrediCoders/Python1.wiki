@@ -122,35 +122,55 @@ On Line 178, you'll see our third type of special ability, with the code, _`if o
 
 Each character card is already assigned to one of the four Coded Attack special abilities (each card includes text that explains its Coded Attack special ability). For this _`'gain_health'`_ ability, your character gains one health back (if you flipped heads). 
 
-**NEW CODE:** Line 180 was started for you! You're going to add the second part of that line of code, to call the gain_health() method, to add 1 health back to your character. If your current card already has full health, you'll get a health point back on another card (if applicable). See the next section, "Write Your Own Code."
+On Line 179, you'll see the code comment, _`#TODO: Add the code to make the offense player gain 1 health point (Hint: Players have a method called gain_health())`_. This comment describes the code that you're going to complete on Line 180.
 
-On Lines 181-182, the _`if`_ statement checks if all the cards have full health. That means no cards can be healed. The message on Line 182 announces that to the players.
+**NEW CODE:** Line 180 was started for you! You're going to add the second part of that line of code, to call the gain_health() method, which adds 1 health back to your character. If your current card already has full health, you'll get a health point back on another card (if applicable). See the next section, "Write Your Own Code."
+
+On Line 181, the _`if`_ statement checks to see if all the cards have full health. That means no cards can be healed. The message on Line 182 announces to the players that all the cards have full health.
 
 On Line 183, the _`else:`_ statement runs to display a message (Line 184) that tells the players which character gained back 1 health point.
 
-**NEW CODE:** Next, you're going to write the code on Line 186, which switches the active player, for the next turn. See the next section, "Write Your Own Code."
+On Line 185, you'll see the code comment, _`#TODO: Add the code to switch the active player`_. 
+
+**NEW CODE:** Next, you're going to write the code on Line 186, which switches the active player, for the next turn. For example, if Player 1's turn is over, then this code switches to Player 2's turn. See the next section, "Write Your Own Code."
+
+On Line 188, you'll see the code comment, _`# Opponent Tails - This forces the next spin to be a 'Tails' and switches the active player`_. This comment describes what the code does in the _`if`_ block, on Lines 189-194.
 
 It's time for the last Coded Attack special ability! On Line 189, the _`if`_ statement checks if the attacking player's Coded Attack special ability is _`'opponent_tails'`_. This special ability forces your opponent to get tails on their next turn's coin flip (no matter what attack they choose). (If they're smart, they'd pick the Coded Attack, because at least then they'd still do one damage to their opponent.)
+
+On Line 190, you'll see the code comment, _`#TODO: Add the code to set the game's attribute for forcing tails to be 'True'`_. This instruction is for what you're going to write on Line 191.
 
 **NEW CODE:** Next, you're going to write the code on Line 191, which makes the opponent get tails in their next turn's coin flip. See the next section, "Write Your Own Code."
 
 On Line 192, the code displays a message that lets the players know that the opponent will get tails on their next coin flip.
 
+On Line 193, you'll see the code comment, _`#TODO: Add the code to switch the active player`_. This describes the code that you'll add on Line 194.
+
 **NEW CODE:** Next, you're going to write the code on Line 194, which switches the active player, for the next turn. You should be great at writing that line of code by now! See the next section, "Write Your Own Code."
 
 Line 196 is another _`else:`_ statement. This one runs if the attacking player gets tails for their Coded Attack. The defending player still takes 1 damage point.
 
+On Line 197, you'll see the comment, _`# Coded attack fails; defense still takes 1 damage, and the game switches the active player`_. This comment describes the context of this _`else`_ block (on Lines 196-200) and what happens in the block of code.
+
 On Line 198, the code displays the message on the screen, explaining that the defending player took 1 damage point. It's time to switch players again!
 
+The code comment on Line 199 instructs you to add the code that switches the players.
+
 **NEW CODE:** Next, you're going to write the code on Line 200, which switches the active player, for the next turn. See the next section, "Write Your Own Code."
+
+On Line 202, you'll see the code comment, _`# The following needs to happen for every Coded Attack scenario`_. This describes the code on Lines 203-204.
 
 On Lines 203-204, the code adds the last turn's message to the dialog box, based on the outcome of the turn.
 
 On Lines 206-207, we refresh the hands of the players, for the new turn. For example, if one card lost, then the next card becomes the attacking card.
 
+On Line 209, you'll see the code comment, _`#TODO: Add the code to set the game's coded attack attribute to 'False' (Hint: Look at line 70)`_.
+
 **NEW CODE:** Next, you're going to write the code on Line 210, which turns off the Coded Attack, to reset it for the next turn. See the next section, "Write Your Own Code."
 
-Line 211 resets the action for the next turn. The turn is now over, and it sets up the next turn. This is a signal for the coin animation to reset, so that it's ready for the next turn. Line 212 increments 1 to the counter, so that the game counts the total number of turns and knows which turn we're on.
+Line 211 resets the action for the next turn. The turn is now over, and it sets up the next turn. This is a signal for the coin animation to reset, so that it's ready for the next turn. 
+
+Line 212 increments 1 to the counter, so that the game counts the total number of turns and knows which turn we're on.
 
 Lines 214-217 check if a player ran out of cards and if there's a winner. If so, then it sets the winner and ends the game.
 
@@ -158,11 +178,11 @@ Lines 219-224 define the _`flip_coin()`_ function. It randomly determines which 
 
 Lines 226-235 complete the steps of switching the attacking player to the defending player and vice versa.
 
-Lines 237-245 define the _`check_game_end()`_ function. This function checks the status of both players. If one player survives, then we end the game (see Line 245).
+Lines 237-245 define the _`check_game_end()`_ function. This function checks the status of both players. If there is only one surviving player, then we end the game (see Line 245).
 
 Lines 247-265 define the _`draw()`_ function. It updates all of the graphics on the screen, for each new round.
 
-On Lines 267-274, _`states = {}`_ declares a collection of states, or different screens that are needed for the game. This is also called a state machine, which provides the overall structure for the game logic. That includes any different modes or screens. It's a logical structure for your game code, where you don't need to put all your code into a loop to run the game.
+On Lines 267-274, _`states = {}`_ declares a collection of states (which are different screens) that are needed for the game. This is also called a state machine, which provides the overall structure for the game logic. That includes any different modes or screens. It's a logical structure for your game code, where you don't need to put all your code into a loop to run the game.
 
 Line 268 enters the _`TitleScreen()`_ into the state machine, which is the screen you see when you start the game. Line 269 adds in _`GetNameScreen()`_, which is the screen where you enter in the names of the two players. Line 270 adds in the _`CoinFlipScreen()`_, which is where you flip a coin to see who goes first.
 
@@ -174,36 +194,36 @@ Line 276 is _`game = GameRunner(SCREEN, states, "Title")`_. It's the line that s
 
 On Line 4, we have our first _`#TODO`_ code comment! You're going to add one more parameter to each character card's function. It's the name of the Coded Attack.
 
-Lines 5-24 create all the cards, including the primary variables for the cards. Next, you'll add in the missing attributes... the names of the CodedAttacks.
+Lines 5-24 create all the cards, including the primary variables for the cards. First, you'll add in the missing attributes... the names of the Coded Attacks.
 
-On Line 5, Annie Conda's CodedAttack was already added in for you. It's called _`'Super Squeeze'`_.
+On Line 5, Annie Conda's Coded Attack was already added in for you, as the last attribute in the function. It's called _`'Super Squeeze'`_.
 
 On Lines 6-24, you're going to add in the 8th attribute for each character card:
-1. Inside (to the left of) the end parenthesis, add a comma.
-2. After the comma, add a space.
-3. Type in the name of the character's CodedAttack. Be sure to use title casing (where the first letter of each word is capitalized) and put the title in single quotes.
+1. Inside (to the left of) the end parenthesis, _**add a comma**_.
+2. After the comma, _**add a space**_.
+3. _**Type in the name of the character's CodedAttack**_. Be sure to use title casing (where the first letter of each word is capitalized) and put the title in single quotes.
 4. Make sure each line ends with the end parenthesis.
 
 Here are the character card CodedAttack names to add in:
-1. On Line 6, for Bayo Wolf, add in _`'Bitter Bite'`_ as the eighth attribute.
-2. On Line 7, for Captain Javo, add in _`'Punch Line'`_ as the eighth attribute.
-3. On Line 8, for Cryptic Creeper, add in _`'Viper Strike'`_ as the eighth attribute.
-4. On Line 9, for Emily Airheart, add in _`'Helmet Headbutt'`_ as the eighth attribute.
-5. On Line 10, for Grafika Turtle, add in _`'Shell Smash'`_ as the eighth attribute.
-6. On Line 11, for Intelli-Scents, add in _`'Cranium Caning'`_ as the eighth attribute.
-7. On Line 12, for Java Lynn, add in _`'Flying Kick'`_ as the eighth attribute.
-8. On Line 13, for Jitter Bug, add in _`'Dance Fight'`_ as the eighth attribute.
-9. On Line 14, for Justin Timbersnake, add in _`'Pop'`_ as the eighth attribute.
-10. On Line 15, for Mrs. Scratcher, add in _`'Purrfect Pounce'`_ as the eighth attribute.
-11. On Line 16, for Paul Python, add in _`'Mech Mash'`_ as the eighth attribute.
-12. On Line 17, for Queen Cobra, add in _`'Class Lecture'`_ as the eighth attribute.
-13. On Line 18, for RAM and ROM, add in _`'Twin Spin'`_ as the eighth attribute.
-14. On Line 19, for SideWinder, add in _`'Goth Glare'`_ as the eighth attribute.
-15. On Line 20, for Syntax Turtle, add in _`'Board Slam'`_ as the eighth attribute.
-16. On Line 21, for ViralMuto, add in _`'Cape Whip'`_ as the eighth attribute.
-17. On Line 22, for Virobotica, add in _`'Scepter Smash'`_ as the eighth attribute.
-18. On Line 23, for the Virobots, add in _`'Dog Pile'`_ as the eighth attribute.
-19. On Line 24, for Woodchuck norrs, add in _`'Roundhouse Kick'`_ as the eighth attribute.
+1. On Line 6, for Bayo Wolf, _**add in**_ _`'Bitter Bite'`_ as the eighth attribute.
+2. On Line 7, for Captain Javo, _**add in**_ _`'Punch Line'`_ as the eighth attribute.
+3. On Line 8, for Cryptic Creeper, _**add in**_ _`'Viper Strike'`_ as the eighth attribute.
+4. On Line 9, for Emily Airheart, _**add in**_ _`'Helmet Headbutt'`_ as the eighth attribute.
+5. On Line 10, for Grafika Turtle, _**add in**_ _`'Shell Smash'`_ as the eighth attribute.
+6. On Line 11, for Intelli-Scents, _**add in**_ _`'Cranium Caning'`_ as the eighth attribute.
+7. On Line 12, for Java Lynn, _**add in**_ _`'Flying Kick'`_ as the eighth attribute.
+8. On Line 13, for Jitter Bug, _**add in**_ _`'Dance Fight'`_ as the eighth attribute.
+9. On Line 14, for Justin Timbersnake, _**add in**_ _`'Pop'`_ as the eighth attribute.
+10. On Line 15, for Mrs. Scratcher, _**add in**_ _`'Purrfect Pounce'`_ as the eighth attribute.
+11. On Line 16, for Paul Python, _**add in**_ _`'Mech Mash'`_ as the eighth attribute.
+12. On Line 17, for Queen Cobra, _**add in**_ _`'Class Lecture'`_ as the eighth attribute.
+13. On Line 18, for RAM and ROM, _**add in**_ _`'Twin Spin'`_ as the eighth attribute.
+14. On Line 19, for SideWinder, _**add in**_ _`'Goth Glare'`_ as the eighth attribute.
+15. On Line 20, for Syntax Turtle, _**add in**_ _`'Board Slam'`_ as the eighth attribute.
+16. On Line 21, for ViralMuto, _**add in**_ _`'Cape Whip'`_ as the eighth attribute.
+17. On Line 22, for Virobotica, _**add in**_ _`'Scepter Smash'`_ as the eighth attribute.
+18. On Line 23, for the Virobots, _**add in**_ _`'Dog Pile'`_ as the eighth attribute.
+19. On Line 24, for Woodchuck norrs, _**add in**_ _`'Roundhouse Kick'`_ as the eighth attribute.
 
 The next section where you need to add in missing code is at Lines 61-62.
 
