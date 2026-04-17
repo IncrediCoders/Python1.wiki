@@ -227,67 +227,99 @@ Here are the character card CodedAttack names to add in:
 
 The next section where you need to add in missing code is at Lines 61-62.
 
-Line 61 is similar to what you wrote on Line 58:
-* Make sure you're indented at the same level as Lines 59 and 60.
-* Type in the variable _`self.coded_attack_button`_ onto Line 61.
-* Next, type in a space, an equal sign, and another space.
-* Then type in the _`Button()`_ function. 
-* This time, it won't be the "TechType Attack" text. Instead, type in _`"Coded Attack",`_ as the text that appears on the button. (Be sure to use the comma.)
-* Next, still inside the function parentheses, type _`X_CENTER-85, 575, 170, 40,`_ to determine the position/placement of the button. 
-* Type _`coin_yellow, coin_dark_yellow,`_ to make the color of the button and the button outline to be different shades of yellow. ("Coin yellow" is a color that means it's yellow, like how you'd expect a gold coin to appear.)
-* The last code you're going to add (still in the function's parentheses), is the same as Line 58. Type in _`parent = self`_ to make the button independent (so it's not attached to a parent element or object on the screen). Make sure you end the line with the closing parenthesis.
+On Line 60, you'll find the comment that explains this next task: _`#TODO: Copy the code to add the Coded Attack button and the action_params attribute below`_.
 
-On Line 62, this will be similar to Line 59, which is _`self.tech_attack_button.action_params = "tech"`_. However, this time you are writing the code for a "Coded Attack". In this case, instead of ending the line with _`"tech"`_, write _`"coded"`_ at the end of Line 62.
+Line 61 is similar to what you wrote on Line 58:
+1. Make sure you're indented at the same level as Lines 59 and 60.
+2. On Line 61, _**type in**_ the _`self.coded_attack_button`_ variable.
+3. Next, _**type in a space**_, _**an equal sign**_, and _**another space**_.
+4. Then _**type in**_ the _`Button()`_ function. 
+5. This time, it won't be the "TechType Attack" text. Instead, _**type in**_ _`"Coded Attack",`_ as the text that appears on the button. (Be sure to use the comma.) This is the first attribute for this function.
+6. Next, still inside the function parentheses, _**type**_ _`X_CENTER-85, 575, 170, 40,`_ to determine the position/placement of the button. 
+7. _**Type**_ _`coin_yellow, coin_dark_yellow,`_ to make the color of the button and the button outline to be different shades of yellow. ("Coin yellow" is a color that means it's yellow, like how you'd expect a gold coin to appear.)
+8. The last code you're going to add (still in the function's parentheses) is the same as Line 58. _**Type in**_ _`parent = self`_ to make the button independent (so it's not attached to a parent element or object on the screen). Make sure you end the line with the closing parenthesis.
+
+On Line 62:
+* Make sure you're indented at the same level as Lines 58-61.
+1. _**Type in a long variable**_:
+    * _`self.`_
+    * _`coded_attack_button.`_
+    * _`action_params`_
+* That's all one variable, so there should be no spaces.
+2. _**Add a space**_, _**an equal sign**_, and _**another space**_.
+3. _**Type in**_ "coded" with the quotation marks. 
+* The line should look similar to Line 59 (which was for the Tech Attack, not the Coded Attack). 
 
 This line changes the function of the button to the Coded Attack function (and features) for each card. In other words, this line sets up the _`button_action`_ function on Line 100, to go into the Coded Attack (instead of the TechType Attack).
 
 Now we're moving onto the next line of code that you'll need to update, Line 64.
 
-On Line 64, you're given this line of code: _`self.instructions_box = InfoBox(INSTRUCTIONS, dialog_inst, BLACK, (200, 300), (X_CENTER, 200), 200)`_. Next, you need to change it so that the argument for the Info Box uses the CHALLENGE_INSTRUCTIONS instead. This calls the new instructions into the info box, which explain the Coded Attack feature. Here's what you need to change:
-* Replace _`INSTRUCTIONS`_ with _`CHALLENGE_INSTRUCTIONS`_ instead.
+Line 63 explains the next task with the code comment, _`#TODO: Change the instructions argument for the Info Box to use the CHALLENGE_INSTRUCTIONS instead`_.
 
-Now, let's hop on down to Line 161! You're going to add a line of code that makes the defense card take 1 damage. (The Coded Attack always gives the opponent one point of damage.)
+On Line 64, you're given this line of code: _`self.instructions_box = InfoBox(INSTRUCTIONS, dialog_inst, BLACK, (200, 300), (X_CENTER, 200), 200)`_. Next, you need to change it so that the argument for the Info Box uses the _`CHALLENGE_INSTRUCTIONS`_ instead. This calls the new instructions into the info box, which explain the new Coded Attack feature. 
+
+Here's what you need to change:
+* _**Replace**_ _`INSTRUCTIONS`_ with _`CHALLENGE_INSTRUCTIONS`_ instead. 
+
+This is the first parameter in the _`InfoBox()`_ function. 
+
+Now, let's hop on down to Line 161! You're going to add a line of code that makes the defense card take 1 damage. (The Coded Attack always gives the opponent one point of damage, even if the player flips the coin to Tails.)
+
+On Line 160, you'll see the code comment, _`#TODO: Add the code to make the defense card take 1 damage (Hint: Cards have a method called take_damage())`_.
 
 On Line 161, add the following code:
-* Type in _`defense_card`_ to identify the variable. This points to the card that you're going to attack.
-* Next, type in a period _`.`_ with no spaces. This signals you're going to be calling a function on the _`defense_card`_ variable.
-* Then type the function _`take_damage()`_ to cause the defense card to take damage.
-* Type the number _`1`_ in the parentheses. The card will take one damage.
+* _**Type in**_ _`defense_card`_ to identify the variable. This points to the card that you're going to attack.
+* Next, _**type in a period**_ _`.`_ with no spaces. This signals you're going to be calling a function on the _`defense_card`_ variable.
+* Then _**type the function**_ _`take_damage()`_ to cause the defense card to take damage.
+* _**Type the number**_ _`1`_ in the parentheses. The card will take one damage.
 
 Next, you're going to add in Line 170. Find the code comment on Line 169, _`#TODO: Add the code to make the defense card take 1 damage`_. 
 
-Line 170 is the exact same text as Line 161. Type it in! 
+Line 170 is the exact same text as Line 161: 
+* __**Type in the code from Line 161**__! 
 
-Just like before, the defense card takes 1 damage. We run Line 170 when the attacking card has the Coded Attack special ability to provide an extra hit!
+Just like before, the defense card takes 1 damage. We run Line 170 when the attacking card has the _`extra_hit`_ Coded Attack special ability that provides an extra hit!
 
-Next is Line 173. You're going to add code that switches to the active player (for the next turn). Type in the code:
-* Type _`self`_ as the variable that you're running the function on. The variable _`self`_ represents the game screen. We're just telling the game screen to switch players.
-* Next, type in a period _`.`_ with no spaces. This signals you're going to be calling a function on the variable.
-* Finally, type in the _`switch_active_player()`_ function. You don't need to add any parameters in the parentheses.
+Next is Line 173. Find the code comment on Line 172, _`#TODO: Add the code to switch the active player`_. You're going to add code that switches to the active player (for the next turn). 
 
-Now move on to Line 186! You're going to do the same thing that you did on Line 173, where you switch to the active character. It's exact same code, so type it in!
+On Line 173, type in the code:
+* _**Type in**_ _`self`_ as the variable that you're running the function on. The variable _`self`_ represents the game screen. We're just telling the game screen to switch players.
+* Next, _**type in a period**_ _`.`_ with no spaces. This signals you're going to be calling a function on the variable.
+* Finally, _**type in**_ the _`switch_active_player()`_ function. You don't need to add any parameters in the parentheses.
 
-Now, move down to Line 191. This time, you're adding code that sets the game's attribute to force tails to be _`True`_. Type in the code:
-* Type in the _`self.force_tails`_ variable. This variable will make sure the next time the coin is flipped, it lands on tails.
-* Add a space, an equal sign, and then another space.
-* End the line with the boolean statement _`True`_ to activate this state.
+Now let's move on to Line 186! Find the code comment on Line 185, _`#TODO: Add the code to switch the active player`_. You're going to do the same thing that you did on Line 173, where you switch to the active character. It's exact same code!
 
-Next, you're going to write the code on Line 194, which switches the active player again (for the new turn). 
-* Write the same code that you did on Line 186.
+On Line 186, _**type in the same code from Line 173**_. This switches the active player so the other player can take a turn.
+
+Now, move down to Line 191. Find the code comment on Line 190, _`#TODO: Add the code to set the game's attribute for forcing tails to be 'True'`_. This time, you're adding code that sets the game's attribute to force tails to be _`True`_. 
+
+On Line 191:
+* _**Type in**_ the _`self.force_tails`_ variable. This variable will make sure the next time the coin is flipped, it lands on tails.
+* _**Add a space**_, _**an equal sign**_, and then _**another space**_.
+* _**Type in**_ _`True`_ to end the line with the Boolean keyword that activates this state.
+
+Next, you're going to write the code on Line 194, which switches the active player again (for the new turn). Find the code comment on Line 193, _`#TODO: Add the code to switch the active player`_.
+
+On Line 194:
+* _**Write the same code that you did on Line 186**_. It's also the same code on Line 173.
 
 In the first part, the _`self`_ variable represents the game screen. After the period, you added the function that switches to the active character, for the new turn. You can use this function, _`switch_active_player()`_, with no parameters needed (nothing inside the parentheses). Don't forget to add a _`.`_ between the variable and the function. This one sets up the Coded Card attack that forces the opponent to get tails on the next coin flip.
 
-On Line 200, you're going to add the code to switch the active player again.
-* Type in the same code that you added on Lines 173, 186, and 194.
+On Line 200, you're going to add the code to switch the active player again. On Line 199, find the code commend, _`#TODO: Add the code to switch the active player`_.
 
-This time, your code isn't indented as far. Make sure it's indented at the same level as Lines 197-199. This time it's after a Coded Attack gets tails. The defending player still takes one damage.
+On Line 200:
+* _**Type in the same code that you added on Lines 173, 186, and 194**_.
 
-On Line 210, you are going to add the code to set the game's coded attack attribute to _`False`_. 
-1. Start by typing the _`self`_ variable.
-2. Add a _`.`_ symbol (a period). (No space.)
-3. Type in the next variable (that's associated with the _`self`_ variable) _`coded_attack`_ after the period.
-4. Add a space, a _`=`_ symbol (an equals sign), and another space.
-5. Type in _`False`_ to turn off the Coded Attack mode.
+This time, your code isn't indented as far. Make sure it's indented at the same level as Lines 197-199. Line 200 runs after a Coded Attack gets tails. The defending player still takes one damage.
+
+Next, jump on down to Line 210. Find the code comment on Line 209, _`#TODO: Add the code to set the game's coded attack attribute to 'False' (Hint: Look at line 70)`_. You are going to add the code to set the game's coded attack attribute to _`False`_ this time.
+
+On Line 210: 
+1. _**Type in**_ the _`self`_ variable.
+2. _**Type in**_ a _`.`_ symbol (a period). (No space.)
+3. _**Type in**_ the _`coded_attack`_ part of the variable after the period (no spaces).
+4. _**Add a space**_, _**add equals**_ _`=`_ (an equals sign), and _**another space**_.
+5. _**Type in**_ _`False`_ to turn off the Coded Attack mode. We'll turn it back on when the current offensive player clicks the Coded Attack button.
 
 Make sure you're indented at the same level as Lines 209 and 211. Refer back to Line 70 if you need more help putting it together (it's the same line of code). 
 
