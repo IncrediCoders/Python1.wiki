@@ -33,25 +33,11 @@ In programming, we do the same thing. We use one method name, like _`draw()`_. T
 
 * **Inheritance uses features from one class in another.** It helps make programs easier to build and maintain by allowing one class to reuse features from another, instead of rewriting the same code. For example, think about Paul Python and his father—they are both very similar in appearance and structure, and that’s because Paul inherits some of his physical body features from his father, like the color of his body. That’s inheritance—one object receiving built-in traits from another. In programming, we create a parent class with common features, and other classes inherit those features automatically, keeping the code clean, reusable, and easy to work with. 
 
-### Objects in Python
+### Is Python truly object oriented?
 
-In Python, an object is an instance of a class that you're using in your code. Each object includes data (like attributes or variables) and methods that will help you operate on your data. 
+The community is a constant debate about whether or not Python is or isn't an object-oriented programming (OOP) language. Python isn't considered to be a "pure" OOP language. Some consider it to be a multi-paradigm language that supports OOP principles. 
 
-Here's an example:
-
-```python
-class Car:
-  def __init__(self, model, price):
-    self.model = model
-    self.price = price
-
-# Object creation
-audi = Car("R8", 100000)
-print(audi.model) # R8
-print(audi.price) # 100000
-```
-
-In this example, you defined the _`Car`_ class. When you use it in your code, after defining it, then _`Car`_ (and _`audi`_) are objects.
+Developers can write OOP code by using classes, objects, inheritance, and so on. In addition, Python also supports procedural and functional programming styles. For example, primitive data types are objects, but Python allows procedural-style programming without requiring all the code to be encapsulated in classes.
 
 ### Modules in Python
 
@@ -66,13 +52,11 @@ import mymodule
 mymodule.greeting("Jonathan")
 ```
 
-### Is Python truly object oriented?
+### Object - Python Example
 
-[All about the debate as to whether or not Python is object oriented.]
+You can think of an object as something in your program that has a name and can do things. It's an instance of a class that you're using in your code. Each object includes data (like attributes or variables) and methods that will help you operate on your data. 
 
-### Python Example
-
-You can think of an object as something in your program that has a name and can do things. Let’s create an object that represents a pet and let it say hello.
+Let’s create an object that represents a pet and let it say hello.
 
 **Scenario:**
 Paul Python has a pet named Bubbles. He wants Bubbles to say hello.
