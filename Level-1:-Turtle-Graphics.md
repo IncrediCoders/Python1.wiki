@@ -50,6 +50,9 @@ Turtle Graphics makes coding visual, fun, and creative. You're not just learning
 ### Learn More
 
 TBD
+Other programming languages also have built in Turtle Graphics. Logo is an educational programming language developed in 1967 that's often used for Turtle Graphics.
+
+Small Basic is also an educational programming language developed by Microsoft that includes Turtle Graphics to help visualize code. The fundamentals of the code are very similar to the code we wrote earlier in Python.
 
 # Next Steps
 
