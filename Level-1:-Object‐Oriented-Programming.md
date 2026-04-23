@@ -35,7 +35,7 @@ In programming, we do the same thing. We use one method name, like _`draw()`_. T
 
 ### Is Python truly object oriented?
 
-The community is a constant debate about whether or not Python is or isn't an object-oriented programming (OOP) language. Python isn't considered to be a "pure" OOP language. Some consider it to be a multi-paradigm language that supports OOP principles. 
+Many people have debated whether or not Python is or isn't an object-oriented programming (OOP) language. Python isn't considered to be a "pure" OOP language. Some consider it to be a multi-paradigm language that supports OOP principles. 
 
 Developers can write OOP code by using classes, objects, inheritance, and so on. In addition, Python also supports procedural and functional programming styles. For example, primitive data types are objects, but Python allows procedural-style programming without requiring all the code to be encapsulated in classes.
 
