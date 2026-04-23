@@ -65,7 +65,7 @@ Here are the instructions on how to play the Level 3 game: [Level 3 Instructions
 25. **`move_to_next_question()`**: This function moves us four lines (in the **Trivia.txt** file) to the next question. All the line increments (adding the extra line numbers to move to the next question) are added to the _`line_number`_ variable. This is being done as part of this function, which is defined in the [init.py](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level3/init.py) file.
 26. **`number_of_questions`**: We use this variable to see if we ran out of questions. If we did, then we end the game. We set this variable to _`12`_ questions back on Line 17. In the [Level 3 Bonus Challenges](https://github.com/IncrediCoders/Python1/wiki/Level-3:-Bonus-Challenges), we show you how to add more questions, and write your own questions (so you can create your own quiz for Mrs. Codala to facilitate in this game). 
 27. **`check_if_not_last_question()`**: This function on Line 59 is what checks to see if you ran out of questions. If you did, then it returns a _`False`_ value, which is what Line 60 is looking for.
-28. **`if not running:`** If Line 59 returns the _`False`_ value, then this statement on Line 60 is true (running is False), and then it runs Line 61.
+28. **`if not running:`** If Line 59 returns the _`False`_ value, then this statement on Line 60 is true (running is false), and then it runs Line 61.
 29. **`display_end_screen()`**: This is the statement on Line 61. Since the game is over (we ran out of questions), it displays the end screen with Mrs. Codala informing us that the game is over. In [Challenge 1](https://github.com/IncrediCoders/Python1/wiki/Level-3:-Challenge-1), you'll learn how to add a score that displays at the end of the game!
 
 # 3. Advice on Writing the Code
@@ -78,7 +78,7 @@ And now you're ready to write some code! But we're going to start with an easy s
 
 After Line 37, in your [template file](https://github.com/CodaKids/Python1/blob/IncrediCoders/Level3/ClassroomQuiz.py), **uncomment Lines 38-39**, to make the _`else`_ statement run when the answer is incorrect. Line 39 displays Mrs. Codala's reaction and the text for an incorrect answer.
 
-To uncomment code, you delete/remove the hashtag symbols at the front (or left side) of the code on the line.
+To uncomment code, you delete/remove the hashtag symbols at the front (or left side) of the code on each line.
 
 Here are what Lines 38-39 look like without the hashtags at the front of the lines:
 
@@ -95,7 +95,7 @@ Next you'll see this comment on Line 41: _`#TODO: Copy the code here for the sec
 if answer_2_rect.collidepoint(mouse_position):
 ```
 
-Make sure your code is indented to the right of Line 33, so your indentation level should be at the same level as Line 34.
+Make sure your code is indented to the right of Line 33, so your indentation level should be at the same level as Lines 34 and 41.
 
 **Copy in this code for Line 43**, which checks if answer 2 is the correct answer:
 
