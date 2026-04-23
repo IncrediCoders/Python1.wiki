@@ -59,7 +59,7 @@ In Python, a module is a file that you import into your code, using the _`import
 
 The module will likely include methods you can use to take action. Learn more about [Methods](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Methods).
 
-Here is an example in Python of importing a module (that we call mymodule) and then using a method that would offer a greeting:
+Here is an example in Python of importing a module (that we call _`mymodule`_) and then using a method that would offer a greeting:
 
 ```python
 import mymodule
