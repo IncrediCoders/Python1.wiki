@@ -42,16 +42,32 @@ Congratulations! This is your first usage of Turtle Graphics in Python!
 
 ### Comparing Programming Languages
 
-Turtle Graphics is mainly used in Python. Most other languages don’t come with turtle drawing tools built-in, and need more setup or use game libraries instead. That’s why Python is a great place to start for drawing with code. 
+Turtle Graphics is mainly used in Python, but there are a few other languages that use it, listed below. Most other languages don’t come with turtle drawing tools built-in, and need more setup or use game libraries for you to use it for turtle graphics. That’s one of the reasons why Python is a great place to start for drawing with code. 
 
-Turtle Graphics makes coding visual, fun, and creative. You're not just learning code, you’re making art with it.
+We'll discuss two other programming languages that also have built-in Turtle Graphics. First, Logo is an educational programming language developed in 1967 that's often used for Turtle Graphics.
+
+Small Basic is also an educational programming language developed by Microsoft that includes Turtle Graphics to help visualize code. The fundamentals of the code are very similar to the code we wrote earlier in Python.
+
+Next, the following examples show how turtle graphics look differently in the different languages.
+
+**Python**
+```python
+turtle.forward(100) # Move forward by 100 units
+```
+
+**Logo**
+```logo
+pen.forward(100)
+```
+
+**Small Basic**
+```
+Turtle.Move(100)
+```
 
 ### Learn More
 
 TBD
-Other programming languages also have built in Turtle Graphics. Logo is an educational programming language developed in 1967 that's often used for Turtle Graphics.
-
-Small Basic is also an educational programming language developed by Microsoft that includes Turtle Graphics to help visualize code. The fundamentals of the code are very similar to the code we wrote earlier in Python.
 
 # Next Steps
 
