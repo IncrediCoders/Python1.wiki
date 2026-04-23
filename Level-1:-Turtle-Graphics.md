@@ -19,6 +19,25 @@ Turtle Graphics helps you understand coding ideas like steps, directions, loops,
 ### Python Example
 
 TBD
+Let's use the Turtle Graphics in Python!
+
+In Python, Turtle Graphics are implemented by using the `import turtle` command. Once you've imported this library, you can now use the contents to start drawing your first turtle in Python!
+
+In Visual Studio Code (VSC), create a new Python file by clicking File -> New File. A popup from the center of VSC will drop down so you can select "Python File".
+
+A new file named "Untitled-1" should appear in the center of VSC, as show below.
+<img width="1124" height="937" alt="image" src="https://github.com/user-attachments/assets/5f437fbe-9049-4f5f-8238-f8b1fb9de3a4" />
+
+Let's go ahead and type in the `import turtle` code in Line 1. This will allow us to use the turtle library to visualize our code.
+
+On Line 3, let's type in `turtle.forward(100)`. This will move our pointer (turtle) 100 units in the direction it is currently facing. By default, the pointer is facing the right.
+
+On Line 5, let's type in `turtle.exitonclick()`. This line of code will allow us to see what is being displayed without it disappearing immediately.
+
+Let's run our code! Press the Run Code button on the top right of the window and you should be prompted to save and name your file. I've named my file "turtlegraphicsintro.py".
+
+Press the Run Code button again and you should see the window below.
+<img width="963" height="842" alt="image" src="https://github.com/user-attachments/assets/4e16c8d8-6d90-4d3c-9c34-e9072f306508" />
 
 ### Comparing Programming Languages
 
