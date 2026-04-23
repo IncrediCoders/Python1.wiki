@@ -56,7 +56,7 @@ turtle.forward(100) # Move forward by 100 units
 ```
 
 **Logo**
-```logo
+```
 pen.forward(100)
 ```
 
