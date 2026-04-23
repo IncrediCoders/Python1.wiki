@@ -39,6 +39,8 @@ Let's run our code! Press the Run Code button on the top right of the window and
 Press the Run Code button again and you should see the window below.
 <img width="963" height="842" alt="image" src="https://github.com/user-attachments/assets/4e16c8d8-6d90-4d3c-9c34-e9072f306508" />
 
+Congratulations! This is your first usage of Turtle Graphics in Python!
+
 ### Comparing Programming Languages
 
 Turtle Graphics is mainly used in Python. Most other languages don’t come with turtle drawing tools built-in, and need more setup or use game libraries instead. That’s why Python is a great place to start for drawing with code. 
