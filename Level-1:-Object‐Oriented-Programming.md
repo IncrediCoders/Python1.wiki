@@ -33,6 +33,39 @@ In programming, we do the same thing. We use one method name, like _`draw()`_. T
 
 * **Inheritance uses features from one class in another.** It helps make programs easier to build and maintain by allowing one class to reuse features from another, instead of rewriting the same code. For example, think about Paul Python and his father—they are both very similar in appearance and structure, and that’s because Paul inherits some of his physical body features from his father, like the color of his body. That’s inheritance—one object receiving built-in traits from another. In programming, we create a parent class with common features, and other classes inherit those features automatically, keeping the code clean, reusable, and easy to work with. 
 
+### Objects in Python
+
+In Python, an object is an instance of a class that you're using in your code. Each object includes data (like attributes or variables) and methods that will help you operate on your data. 
+
+Here's an example:
+
+```python
+class Car:
+  def __init__(self, model, price):
+    self.model = model
+    self.price = price
+
+# Object creation
+audi = Car("R8", 100000)
+print(audi.model) # R8
+print(audi.price) # 100000
+```
+
+In this example, you defined the _`Car`_ class. When you use it in your code, after defining it, then _`Car`_ (and _`audi`_) are objects.
+
+### Modules in Python
+
+In Python, a module is a file that you import into your code, using the _`import`_ statement.
+
+The module will likely include methods you can use to take action. Learn more about [Methods](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Methods).
+
+Here is an example in Python of importing a module (that we call mymodule) and then using a method that would offer a greeting:
+
+```python
+import mymodule
+mymodule.greeting("Jonathan")
+```
+
 ### Is Python truly object oriented?
 
 [All about the debate as to whether or not Python is object oriented.]
