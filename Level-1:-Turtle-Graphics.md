@@ -18,10 +18,9 @@ Turtle Graphics helps you understand coding ideas like steps, directions, loops,
 
 ### Python Example
 
-TBD
 Let's use the Turtle Graphics in Python!
 
-In Python, Turtle Graphics are implemented by using the `import turtle` command. Once you've imported this library, you can now use the contents to start drawing your first turtle in Python!
+In Python, Turtle Graphics are implemented by using the `import turtle` command. Once you've imported this library, you can now use the contents to start drawing with a turtle in Python!
 
 In Visual Studio Code (VSC), create a new Python file by clicking File -> New File. A popup from the center of VSC will drop down so you can select "Python File".
 
