@@ -48,7 +48,7 @@ We'll discuss two other programming languages that also have built-in Turtle Gra
 
 Small Basic is also an educational programming language developed by Microsoft that includes Turtle Graphics to help visualize code. The fundamentals of the code are very similar to the code we wrote earlier in Python.
 
-Next, the following examples show how turtle graphics look differently in the different languages. All these examples command the turtle to move forward for 100 unites and draw a line.
+Next, the following examples show how turtle graphics look differently in the different languages. All these examples command the turtle to move forward for 100 units and draw a line.
 
 **Python**
 ```python
