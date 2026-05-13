@@ -94,19 +94,19 @@ Let's start with some definitions so that you know what all the words mean. Thes
 
 11. **`self.instructions_box`**: On Line 60, we set this variable to draw the instructions box onto the screen. The instructions box is in the middle, in between the cards. This box displays the instructions and the descriptions of what happens in the game.
 
-11. **`self.coin`**: On Line 62, we set this variable to draw the coin on the screen. When the player clicks the TechType Attack button, the coin spins to see whether it lands on heads or tails.
+11. **`self.coin`**: On Line 61, we set this variable to draw the coin on the screen. When the player clicks the TechType Attack button, the coin spins to see whether it lands on heads or tails.
 
-11. **`self.turn_counter`**: On Line 63, we set the variable to number _`1`_ for the first turn, in order to begin counting the number of turns.
+11. **`self.turn_counter`**: On Line 62, we set the variable to number _`1`_ for the first turn, in order to begin counting the number of turns.
 
-11. **`self.flipping`**: On Line 64, we set this variable to _`False`_, because we don't want the coin to spin (or flip) yet.
+11. **`self.flipping`**: On Line 63, we set this variable to _`False`_, because we don't want the coin to spin (or flip) yet.
 
-11. **`self.attacking`**: On Line 65, we set this variable to _`False`_, because one of the players hasn't started yet (hasn't yet attacked).
+11. **`self.attacking`**: On Line 64, we set this variable to _`False`_, because one of the players hasn't started yet (hasn't yet attacked).
 
-11. **`self.side_up`**: On Line 66, we set the variable to _`None`_, because we haven't spun the coin yet. Note that the game starts with the coin facing heads side up.
+11. **`self.side_up`**: On Line 65, we set the variable to _`None`_, because we haven't spun the coin yet. Note that the game starts with the coin facing heads side up.
 
-11. **`start()`**: On Line 68, this function draws all the other elements on the screen.
+11. **`start()`**: On Line 67, this function draws all the other elements on the screen.
 
-11. **`self.players`**: Lines 69-71 set up the self.players, **_`self.player1`_**, and **_`self.player2`_** variables, so that we can use them later in the game. Based on the text messages we sent you, you should have removed the hash tags from the beginning of Lines 69-85.
+11. **`self.players`**: Lines 69-71 set up the _`self.players`_, _`self.player1`_, and _`self.player2`_ variables, so that we can use them later in the game. Based on the text messages we sent you, you should have removed the hash tags from the beginning of Lines 69-85.
 
 11. **`self.attacker`**: On Line 73, we set the active player to be the attacker. This is based on the coin toss that the players see, before they pick their cards. 
 
