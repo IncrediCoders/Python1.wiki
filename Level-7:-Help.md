@@ -152,23 +152,23 @@ Let's start with some definitions so that you know what all the words mean. Thes
 
 22. **`self.switch_active_player()`**: On Line 153, this method switches the players so that the other player is now active and gets a turn to attack.
 
-23. **`winner`**: On Line 155, we set the **_`winner`_** variable with the **_`self.check_game_end()`_** function. This function checks if there's a winner yet (if one of the players ran out of cards). This line assigns the winner information into the **_`winner`_** variable (who the winner is).
+23. **`winner`**: On Line 155, we set the _`winner`_ variable with the _`self.check_game_end()`_ function. This function checks if there's a winner yet (if one of the players ran out of cards). This line assigns the winner information into the _`winner`_ variable (who the winner is).
 
-23. **`if winner:`**: If there is a winner (from Line 155), then Line 156 runs the content of this **_`if`_** block (Lines 157-158).
+23. **`if winner:`**: If there is a winner (from Line 155), then Line 156 runs the content of this _`if`_ block (Lines 157-158).
 
 23. **`winner.set_as_winner()`**: On Line 157, this function sets up the winner information for the victory screen.
 
-24. **`self.done`**: On Line 158, we set this variable to **_`True`_** to identify that the game is over!
+24. **`self.done`**: On Line 158, we set this variable to _`True`_ to identify that the game is over!
 
 25. **`flip_coin()`**: On Line 160, this function determines which side is up! We define the function here, in our **IncrediCards.py** file (and not in our **init.py** file). This way, we can see the code that runs when we call this function (Lines 161-162).
 
-26. **`side`**: On Line 161, we start with the **_`side`_** variable. We're going to use the **_`=`_** operator to assign whether the coin lands on heads or tails.
+26. **`side`**: On Line 161, we start with the _`side`_ variable. We're going to use the _`=`_ operator to assign whether the coin lands on heads or tails.
 
-26. **`random.random()`**: Also on Line 161, we use this random number generator to pick a number between 0.1 and 1.0. If the number is less than **_`0.5`_**, we assign **_`"Heads"`_** to the **_`side`_** variable. If the number is greater than **_`0.5`_** (the **_`else`_** statement), then we assign the **_`"Tails"`_** state to the **_`side`_** variable.
+26. **`random.random()`**: Also on Line 161, we use this random number generator to pick a number between 0.1 and 1.0. If the number is less than _`0.5`_, we assign _`"Heads"`_ to the _`side`_ variable. If the number is greater than _`0.5`_ (the _`else`_ statement), then we assign the _`"Tails"`_ state to the _`side`_ variable.
 
-26. **`return side`**: On Line 162, this sends the contents of the **_`side`_** variable back through the function, in order to update the animation of the coin, for it to land on heads or tails.
+26. **`return side`**: On Line 162, this sends the contents of the _`side`_ variable back through the function, in order to update the animation of the coin, for it to land on heads or tails.
 
-27. **`switch_active_player()`**: On Line 164, we define this **_`switch_active_player()`_** function to set which player has the active turn.
+27. **`switch_active_player()`**: On Line 164, we define this _`switch_active_player()`_ function to set which player has the active turn.
 
 28. **`self.player1.active_turn`**: On Line 165, we check if Player 1 is currently active. If so, we want to switch turns so that Player 2 becomes active.
 
@@ -176,23 +176,23 @@ Let's start with some definitions so that you know what all the words mean. Thes
 
 30. **`self.defender`**: On Line 167, we set Player 1 as the new defender (in order to switch turns with Player 2).
 
-31. **`else:`** Line 168 runs, if it's not currently Player 1's turn. That means it was Player 2's turn. In this else block, on Line 169, we set Player 1 as the new attacker (using **_`self.attacker`_**). And on Line 170, we set Player 2 as the new defender (using **_`self.defender`_**).
+31. **`else:`** Line 168 runs, if it's not currently Player 1's turn. That means it was Player 2's turn. In this else block, on Line 169, we set Player 1 as the new attacker (using _`self.attacker`_). And on Line 170, we set Player 2 as the new defender (using _`self.defender`_).
 
-32. **`self.attacker.active_turn`**: On Line 172, we set the new attacker's turn to active, by assigning it the **_`True`_** value. Likewise, on Line 173, we set the defender's active turn to **_`False`_**.
+32. **`self.attacker.active_turn`**: On Line 172, we set the new attacker's turn to active, by assigning it the _`True`_ value. Likewise, on Line 173, we set the defender's active turn to _`False`_.
 
 33. **`check_game_end()`**: On Line 175, we define this function to check the status of both players. If one player survives, then we end the game.
 
-34. **`exiting = False`**: On Line 177, we set exiting to **_`False`_**, so that the game will continue. This is our default state.
+34. **`exiting = False`**: On Line 177, we set exiting to _`False`_, so that the game will continue. This is our default state.
 
 34. **`if not self.player1.active:`**: On Line 178, we check if Player 1 isn't active, which means that Player 1 has ran out of cards and lost the game.
 
-35. **`exiting = self.player2`**: On Line 179, since Player 1 lost the game, we assign Player 2 to the **_`exiting`_** variable, which means we will exit the game with Player 2 assigned as our winner!
+35. **`exiting = self.player2`**: On Line 179, since Player 1 lost the game, we assign Player 2 to the _`exiting`_ variable, which means we will exit the game with Player 2 assigned as our winner!
 
-36. **`elif`**: On Line 180, we run this **_`elif`_** statement if Player 2 isn't active, which means that Player 2 ran out of cards and lost the game. In this case, on Line 181, we set Player 1 to the **_`exiting`_** variable, as our winner!
+36. **`elif`**: On Line 180, we run this _`elif`_ statement if Player 2 isn't active, which means that Player 2 ran out of cards and lost the game. In this case, on Line 181, we set Player 1 to the _`exiting`_ variable, as our winner!
 
-37. **`return exiting`**: On Line 182, we return the **_`exiting`_** variable back through our function, in order to end the game.
+37. **`return exiting`**: On Line 182, we return the _`exiting`_ variable back through our function, in order to end the game.
 
-38. **`draw()`**: On Line 184, we define our **_`draw()`_** function. This block of code updates all of the graphics on the screen, for each new round.
+38. **`draw()`**: On Line 184, we define our _`draw()`_ function. This block of code updates all of the graphics on the screen, for each new round.
 
 39. **`super().draw(surface)`**: On Line 185, this statement resets the background on the screen.
 
@@ -234,9 +234,9 @@ On Line 1, similar to the other challenges, this will import the code from the *
 
 On Lines 4-24, all the cards for all of the characters are created with their name, attack strengths and weaknesses, their TechType attack (the programming language that each character is associated with), an image of them, and their TechType icon.
 
-We had you type out Lines 23-24. We had you copy Line 23, to add the Virobots card to the game! Note that _`'Virobots'`_ is the name of the card, _`'bash'`_ is the TechType for all our evil baddies, 'python' is the weakness of the Bash TechType, and _`'small_basic'`_ is the resistance of the Bash TechType (which means that Virobotica is resistant to Small Basic cards, like our cards, Grafika and Syntax). The variable _`virobots_img`_ brings in the card image, and _`icon_bash`_ shows the Virobots' TechType icon. This icon is shown by itself (off of the card) in the On Deck box.
+We had you type out Lines 23-24. We had you copy Line 23, to add the Virobots card to the game! Note that **`'Virobots'`** is the name of the card, **`'bash'`** is the TechType for all our evil baddies, **'python'** is the weakness of the Bash TechType, and **`'small_basic'`** is the resistance of the Bash TechType (which means that Virobotica is resistant to Small Basic cards, like our cards, Grafika and Syntax). The variable **`virobots_img`** brings in the card image, and **`icon_bash`** shows the Virobots' TechType icon. This icon is shown by itself (off of the card) in the On Deck box.
 
-For Line 24, we broke it up more, and we had you type in one part of the code at a time. Just like how the code is formatted on Lines 4-21, Line 24 starts with the _`woodchuck_norris`_ variable. You assign to it the return value of the _`Card()`_ function. Just like on Line 23, you put in the parameters that we mentioned in the book. These parameters provide the card name, TechType, weakness, strength (or resistance), the card image, and the card's TechType icon. Be sure to end the line of code with the end parenthesis of the _`Card()`_ function!
+For Line 24, we broke it up more, and we had you type in one part of the code at a time. Just like how the code is formatted on Lines 4-21, Line 24 starts with the **`woodchuck_norris`** variable. You assign to it the return value of the **`Card()`** function. Just like on Line 23, you put in the parameters that we mentioned in the book. These parameters provide the card name, TechType, weakness, strength (or resistance), the card image, and the card's TechType icon. Be sure to end the line of code with the end parenthesis of the **`Card()`** function!
 
 On Line 26, we created a new list, with the code **`DECK = []`**.
 
