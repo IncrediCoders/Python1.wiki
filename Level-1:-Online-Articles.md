@@ -13,7 +13,13 @@ Here are some more helpful Online Articles that will explain and show more examp
 
 # More About Syntax
 
-TBD
+* [Python Syntax - Python Tutorial](https://www.pythontutorial.net/python-basics/python-syntax/) - This article explains aspects of the Python syntax, including whitespace, indentation, comments, continuation of statements, identifiers, keywords, and string literals.
+
+## Syntax Videos
+
+## Syntax Examples
+
+* [Python Syntax - W3 Schools](https://www.w3schools.com/python/python_syntax.asp) - Follow through some examples to learn about a few different aspects of the Python syntax.
 
 # More About Object-Oriented Programming
 
