@@ -15,15 +15,38 @@ Here are some more helpful Online Articles that will explain and show more examp
 
 * [Python Syntax - Python Tutorial](https://www.pythontutorial.net/python-basics/python-syntax/) - This article explains aspects of the Python syntax, including whitespace, indentation, comments, continuation of statements, identifiers, keywords, and string literals.
 
+* [Python Syntax - GeeksforGeeks](https://www.geeksforgeeks.org/python/python-syntax/) - This article covers indentation, variables, identifiers, keywords, and more! 
+
+* [Python Syntax with Examples - Python Geeks](https://pythongeeks.org/python-syntax/) - This page explains Python syntax and covers identifiers, reserved keywords, lines, indentations, multi-line statements, and more!
+
+* [The Python Tutorial - Python documentation](https://docs.python.org/3/tutorial/index.html) - This is an end-to-end beginning tutorial for Python, which covers most aspects of the Python syntax.
+
+* [Python Code Example Handbook – freeCodeCamp](https://www.freecodecamp.org/news/python-code-examples-sample-script-coding-tutorial-for-beginners/) - This article is a thorough description of Python syntax and lots of code examples to guide you during your coding journey.
+
+* [Python Cheat Sheet - Real Python](https://realpython.com/cheatsheets/python/) - This cheat sheet explains a lot of the syntax of Python programming.
+
 ## Syntax Videos
+
+* [Python Syntax - Stefan Rowes](https://www.youtube.com/watch?v=A2NnIWCYnMQ) - This 16-minute video helps you understand the Python syntax.
+
+* [All Python Syntax in 25 Minutes - Beau Carnes](https://www.youtube.com/watch?v=PNSIWjWAA7o) - As advertised, this 25-minute video acts like a tutorial to cover all Python syntax. Because he tries to fit so much in, he recommends you have some Python experience.
+
+* [Learn Python in Less than 10 Minutes for Beginners - Indently](https://www.youtube.com/watch?v=fWjsdhR3z3c) - This crash course teaches you the basics of Python in less than 10 minutes.
 
 ## Syntax Examples
 
 * [Python Syntax - W3Schools](https://www.w3schools.com/python/python_syntax.asp) - Follow through some examples to learn about a few different aspects of the Python syntax.
 
+* [Python Examples - Programiz](https://www.programiz.com/python-programming/examples) - This page contains examples on basic concepts of Python. It's best to try these examples on your own before looking at the solution.
+
 # More About Object-Oriented Programming
 
-TBD
+* [Object-Oriented Programming (OOP) in Python - Real Python](https://realpython.com/python3-object-oriented-programming/) - This exhaustive article explains OOP in Python, the four key concepts of OOP in Python, how to create an object, class inheritance, and more!
+
+* [Python OOP Concepts - GeeksforGeeks](https://www.geeksforgeeks.org/python/python-oops-concepts/) - This page does an amazing job of visualizing the concepts of OOP, to thoroughly explain it.
+
+* [Python OOP - W3Schools](https://www.w3schools.com/python/python_oop.asp) - This article talks about object-oriented programming in Python, the advantages of OOP, classes, objects, and more! You can keep reading on the next page of the site, to learn more about classes and objects.
+
 
 # More About Turtle Graphics
 
@@ -50,6 +73,8 @@ TBD
 ## Turtle Graphics Examples
 
 * [Turtle Editor - Python & Turtle](https://pythonandturtle.com/turtle) - This first example is introducing you to the basic turtle graphic code commands to draw a square. Just click **Run** to run the program. Then, edit the program to see what the code does!
+
+* [Python Turtle Tutorial - GeeksforGeeks](https://www.geeksforgeeks.org/python/python-turtle-tutorial/) - This Python tutorial shows you how to make a square with turtle graphics.
 
 # More About Troubleshooting & Error Handling
 
