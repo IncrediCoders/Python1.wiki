@@ -75,6 +75,11 @@ Inactive
 # More About Troubleshooting & Error Handling
 
 TBD
+[Errors and Exceptions](https://docs.python.org/3/tutorial/errors.html) - This is the official Python documentation on how Python handles errors and exceptions. Here, you will find examples on how to catch errors and exceptions in the Python language.
+
+[Python Exception Handling](https://www.geeksforgeeks.org/python/python-exception-handling/) - This is a GeeksForGeeks page that shows examples of Python exception handling while allowing you to run some examples so you can try for yourself!
+
+[Python Error Handling](https://www.w3schools.com/Python/gloss_python_error_handling.asp) - This is the Error Handling page for W3Schools. Like the Geeks for Geeks page, you can also try examples of some errors and how to handle them in browser.
 
 # More About Comments
 
