@@ -51,24 +51,25 @@ TBD
 
 * [Turtle Editor - Python & Turtle](https://pythonandturtle.com/turtle) - This first example is introducing you to the basic turtle graphic code commands to draw a square. Just click **Run** to run the program. Then, edit the program to see what the code does!
 
+Inactive
 * [Square Spiral Using Python's Turtle - Python For Fun](https://pythonforfun.in/2020/10/06/square-spiral/) - This example is of a square spiral, read over the code, then press the play button to see the code run and the result! Then, you can edit the code and see how the object changes!
-
+Inactive
 * [Spiraling Star Using Python's Turtle - Python For Fun](https://pythonforfun.in/2020/10/05/spiraling-star-using-pythons-turtle/) - This example is of a spiraling star, read over the code, then press the play button to see the code run and the result! Then, you can edit the code and see how the object changes!
-
+Inactive
 * [Drawing Heart Using Python's Turtle - Python For Fun ](https://pythonforfun.in/2020/10/30/drawing-heart-using-pythons-turtle/) - This example is of a heart, read over the code, then press the play button to see the code run and the result! Pay attention to the fill color, and the different options for filling the heart. Then, you can edit the code and see how the object changes!
-
+Inacive
 * [Circular Colored Triple Spiral Design Using Turtle - Python For Fun](https://pythonforfun.in/2021/01/15/circular-colored-spiral-design-using-turtle/) - This example is of a circular triple spiral, read over the code, then press the play button to see the code run and the result! Pay attention to the code commands that allow the circle to move the same distance away from the last circle. Then, you can edit the code and see how the object changes!
-
+Inactive
 * [Designs with Circles Using Python's Turtle - Python For Fun](https://pythonforfun.in/2021/01/09/designs-with-circles/) - This example is of a circle, read over the code, then press the play button to see the code run and the result! Look at the drawing, and at the code, what are the differences between this code and the previous link's code that allow them to do different patterns with the same shape? Then, you can edit the code and see how the object changes!
- 
+Inactive 
 * [Smiley Emoji Using Python's Turtle - Python For Fun](https://pythonforfun.in/2020/10/06/smiley-emoji/) - This example is of a smiley face emoji, read over the code, then press the play button to see the code run and the result! Pay attention to the different parts of the face, and the code commands that draw them, and also the transition between each feature. Then, you can edit the code and see how the object changes!
-
+Inactive
 * [Color-filled Star Using Python's Turtle - Python For Fun](https://pythonforfun.in/2020/10/06/color-filled-star/) - This example is of a color-filled star, read over the code, then press the play button to see the code run and the result! Pay attention to the order that it is drawn in, first, setting the pen color, then drawing the shape, then color-filling that shape. Then, you can edit the code and see how the object changes!
-
+Inactive
 * [Drawing Chess-Board Using Python's Turtle - Python For Fun](https://pythonforfun.in/2020/12/21/drawing-chess-board-using-pythons-turtle/) - This example is of a chess board, read over the code, then press the play button to see the code run and the result! Pay attention to the code pattern that switches between the black and white squares. Then, you can edit the code and see how the object changes!
-
+Inactive
 * [Among Us Character Using Python's Turtle - Python For Fun](https://pythonforfun.in/2020/10/12/among-us-character-using-pythons-turtle/) - This example is of an Among Us character, read over the code, then press the play button to see the code run and the result! Pay attention to how the code transitions between the features and the different colors. Then, you can edit the code and see how the object changes!
-
+Inactive
 * [Pikachu Using Python's Turtle - Python For Fun ](https://pythonforfun.in/2020/10/20/pikachu-using-pythons-turtle/) - This example is of a Pikachu drawing, read over the code, then press the play button to see the code run and the result! Pay attention to the overlapping shapes and the transitions between the colors. Then, you can edit the code and see how the object changes!
 
 # More About Troubleshooting & Error Handling
