@@ -84,6 +84,11 @@ TBD
 # More About Comments
 
 TBD
+[Python Comments](https://www.w3schools.com/Python/python_comments.asp) - This is the W3schools page on how comments may be written in Python.
+
+[Python Comments](https://www.geeksforgeeks.org/python/python-comments/) - This is the GeeksforGeeks page on how comments may be written in Python.
+
+
 
 # More About Methods
 
