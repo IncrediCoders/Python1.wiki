@@ -19,7 +19,7 @@ Here are some more helpful Online Articles that will explain and show more examp
 
 ## Syntax Examples
 
-* [Python Syntax - W3 Schools](https://www.w3schools.com/python/python_syntax.asp) - Follow through some examples to learn about a few different aspects of the Python syntax.
+* [Python Syntax - W3Schools](https://www.w3schools.com/python/python_syntax.asp) - Follow through some examples to learn about a few different aspects of the Python syntax.
 
 # More About Object-Oriented Programming
 
@@ -51,44 +51,19 @@ TBD
 
 * [Turtle Editor - Python & Turtle](https://pythonandturtle.com/turtle) - This first example is introducing you to the basic turtle graphic code commands to draw a square. Just click **Run** to run the program. Then, edit the program to see what the code does!
 
-Inactive
-* [Square Spiral Using Python's Turtle - Python For Fun](https://pythonforfun.in/2020/10/06/square-spiral/) - This example is of a square spiral, read over the code, then press the play button to see the code run and the result! Then, you can edit the code and see how the object changes!
-Inactive
-* [Spiraling Star Using Python's Turtle - Python For Fun](https://pythonforfun.in/2020/10/05/spiraling-star-using-pythons-turtle/) - This example is of a spiraling star, read over the code, then press the play button to see the code run and the result! Then, you can edit the code and see how the object changes!
-Inactive
-* [Drawing Heart Using Python's Turtle - Python For Fun ](https://pythonforfun.in/2020/10/30/drawing-heart-using-pythons-turtle/) - This example is of a heart, read over the code, then press the play button to see the code run and the result! Pay attention to the fill color, and the different options for filling the heart. Then, you can edit the code and see how the object changes!
-Inacive
-* [Circular Colored Triple Spiral Design Using Turtle - Python For Fun](https://pythonforfun.in/2021/01/15/circular-colored-spiral-design-using-turtle/) - This example is of a circular triple spiral, read over the code, then press the play button to see the code run and the result! Pay attention to the code commands that allow the circle to move the same distance away from the last circle. Then, you can edit the code and see how the object changes!
-Inactive
-* [Designs with Circles Using Python's Turtle - Python For Fun](https://pythonforfun.in/2021/01/09/designs-with-circles/) - This example is of a circle, read over the code, then press the play button to see the code run and the result! Look at the drawing, and at the code, what are the differences between this code and the previous link's code that allow them to do different patterns with the same shape? Then, you can edit the code and see how the object changes!
-Inactive 
-* [Smiley Emoji Using Python's Turtle - Python For Fun](https://pythonforfun.in/2020/10/06/smiley-emoji/) - This example is of a smiley face emoji, read over the code, then press the play button to see the code run and the result! Pay attention to the different parts of the face, and the code commands that draw them, and also the transition between each feature. Then, you can edit the code and see how the object changes!
-Inactive
-* [Color-filled Star Using Python's Turtle - Python For Fun](https://pythonforfun.in/2020/10/06/color-filled-star/) - This example is of a color-filled star, read over the code, then press the play button to see the code run and the result! Pay attention to the order that it is drawn in, first, setting the pen color, then drawing the shape, then color-filling that shape. Then, you can edit the code and see how the object changes!
-Inactive
-* [Drawing Chess-Board Using Python's Turtle - Python For Fun](https://pythonforfun.in/2020/12/21/drawing-chess-board-using-pythons-turtle/) - This example is of a chess board, read over the code, then press the play button to see the code run and the result! Pay attention to the code pattern that switches between the black and white squares. Then, you can edit the code and see how the object changes!
-Inactive
-* [Among Us Character Using Python's Turtle - Python For Fun](https://pythonforfun.in/2020/10/12/among-us-character-using-pythons-turtle/) - This example is of an Among Us character, read over the code, then press the play button to see the code run and the result! Pay attention to how the code transitions between the features and the different colors. Then, you can edit the code and see how the object changes!
-Inactive
-* [Pikachu Using Python's Turtle - Python For Fun ](https://pythonforfun.in/2020/10/20/pikachu-using-pythons-turtle/) - This example is of a Pikachu drawing, read over the code, then press the play button to see the code run and the result! Pay attention to the overlapping shapes and the transitions between the colors. Then, you can edit the code and see how the object changes!
-
 # More About Troubleshooting & Error Handling
 
-TBD
-[Errors and Exceptions](https://docs.python.org/3/tutorial/errors.html) - This is the official Python documentation on how Python handles errors and exceptions. Here, you will find examples on how to catch errors and exceptions in the Python language.
+[Errors and Exceptions — Python documentation](https://docs.python.org/3/tutorial/errors.html) - This is the official Python documentation on how Python handles errors and exceptions. Here, you will find examples on how to catch errors and exceptions in the Python language.
 
-[Python Exception Handling](https://www.geeksforgeeks.org/python/python-exception-handling/) - This is a GeeksForGeeks page that shows examples of Python exception handling while allowing you to run some examples so you can try for yourself!
+[Python Exception Handling - GeekforGeeks](https://www.geeksforgeeks.org/python/python-exception-handling/) - This page that shows examples of Python exception handling while allowing you to run some examples so you can try for yourself!
 
-[Python Error Handling](https://www.w3schools.com/Python/gloss_python_error_handling.asp) - This is the Error Handling page for W3Schools. Like the Geeks for Geeks page, you can also try examples of some errors and how to handle them in browser.
+[Python Error Handling - W3Schools](https://www.w3schools.com/Python/gloss_python_error_handling.asp) - This is the Error Handling page for W3Schools. Like the Geeks for Geeks page, you can also try examples of some errors and how to handle them in browser.
 
 # More About Comments
 
-TBD
-[Python Comments](https://www.w3schools.com/Python/python_comments.asp) - This is the W3schools page on how comments may be written in Python.
+[Python Comments - W3Schools](https://www.w3schools.com/Python/python_comments.asp) - This is the W3Schools page on how comments may be written in Python.
 
-[Python Comments](https://www.geeksforgeeks.org/python/python-comments/) - This is the GeeksforGeeks page on how comments may be written in Python.
-
-
+[Python Comments - GeeksforGeeks](https://www.geeksforgeeks.org/python/python-comments/) - This is the GeeksforGeeks page on how comments may be written in Python.
 
 # More About Methods
 
