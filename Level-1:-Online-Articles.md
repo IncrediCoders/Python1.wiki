@@ -47,11 +47,11 @@ Here are some more helpful Online Articles that will explain and show more examp
 
 * [Python OOP - W3Schools](https://www.w3schools.com/python/python_oop.asp) - This article talks about object-oriented programming in Python, the advantages of OOP, classes, objects, and more! You can keep reading on the next page of the site, to learn more about classes and objects.
 
+## OOP Videos
+
 * [Learn Python OOP in under 20 Minutes - Indently](https://www.youtube.com/watch?v=rLyYb7BFgQI) - In this video, you'll learn the fundamentals of OOP (Object Oriented Programming) in Python, which includes classes, initializers, and methods.
 
-* [Python OOP Tutorials: Working with Classes - Corey Schafer](https://www.youtube.com/watch?v=ZDa-Z5JzLYM&list=PL-osiE80TeTsqhIuOqKhwlXsIBIdSeYtc) - Video series that explains Python OOP in depth, starting with classes and instances.
-
-## OOP Videos
+* [Python OOP Tutorials: Working with Classes - Corey Schafer](https://www.youtube.com/watch?v=ZDa-Z5JzLYM&list=PL-osiE80TeTsqhIuOqKhwlXsIBIdSeYtc) - This video series explains Python OOP in depth, starting with classes and instances.
 
 * [Python Object Oriented Programming (OOP) For Beginners - Tech With Tim](https://www.youtube.com/watch?v=JeznW_7DlB0) - This beginner object-oriented programming tutorial covers everything you need to know about classes, objects, and OOP in Python. 
 
