@@ -23,6 +23,10 @@ Here are some more articles that will help you with level layout, player movemen
 
 TBD
 
+## Function Videos
+
+* [Built-in Functions - Python documentation](https://docs.python.org/3/library/functions.htmlhttps://docs.python.org/3/library/functions.html) - The Python interpreter has many functions and types built into it that are always available. They are listed here on this page, along with explanations and some examples.
+
 # More About Level Layout
 
 * [Discover Python and Create Levels - patternsgameprog.com](https://www.patternsgameprog.com/discover-python-and-patterns-23-create-levels) - This site gives you a description of the five steps for layering a created level. The steps that are described are the assets, creating a new level, creating layers, creating the title sets, and finally editing the level.  
