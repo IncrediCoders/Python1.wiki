@@ -119,7 +119,13 @@ Here are some more helpful Online Articles that will explain and show more examp
 
 * [Built-in Functions - Python documentation](https://docs.python.org/3/library/functions.htmlhttps://docs.python.org/3/library/functions.html) - The Python interpreter has many functions and types built into it that are always available. They are listed here on this page, along with explanations, some examples, and the methods that they use.
 
-## Methods Examples
+## Method Videos
+
+* [Learn Python CLASS METHODS in 6 minutes! - Bro Code](https://www.youtube.com/watch?v=g-qRKZD3FgE) - This video shows you how class methods allow operations related to the class itself.
+
+* [ALL 11 LIST METHODS IN PYTHON EXPLAINED - Indently](https://www.youtube.com/watch?v=0yySumZTxJ0) - Every list method in Python is explained in this video.
+
+## Method Examples
 
 * [Methods in Python with Examples - Python Geeks](https://pythongeeks.org/methods-in-python/) - This page explains how to create and access a method in Python. It includes many examples and a quiz at the end, to test your knowledge.
 
