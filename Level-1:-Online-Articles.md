@@ -39,7 +39,7 @@ Here are some more helpful Online Articles that will explain and show more examp
 
 * [Python Examples - Programiz](https://www.programiz.com/python-programming/examples) - This page contains examples on basic concepts of Python. It's best to try these examples on your own before looking at the solution.
 
-# More About Object-Oriented Programming
+# More About Object-Oriented Programming (OOP)
 
 * [Object-Oriented Programming (OOP) in Python - Real Python](https://realpython.com/python3-object-oriented-programming/) - This exhaustive article explains OOP in Python, the four key concepts of OOP in Python, how to create an object, class inheritance, and more!
 
@@ -47,6 +47,13 @@ Here are some more helpful Online Articles that will explain and show more examp
 
 * [Python OOP - W3Schools](https://www.w3schools.com/python/python_oop.asp) - This article talks about object-oriented programming in Python, the advantages of OOP, classes, objects, and more! You can keep reading on the next page of the site, to learn more about classes and objects.
 
+* [Learn Python OOP in under 20 Minutes - Indently](https://www.youtube.com/watch?v=rLyYb7BFgQI) - In this video, you'll learn the fundamentals of OOP (Object Oriented Programming) in Python, which includes classes, initializers, and methods.
+
+* [Python OOP Tutorials: Working with Classes - Corey Schafer](https://www.youtube.com/watch?v=ZDa-Z5JzLYM&list=PL-osiE80TeTsqhIuOqKhwlXsIBIdSeYtc) - Video series that explains Python OOP in depth, starting with classes and instances.
+
+## OOP Videos
+
+* [Python Object Oriented Programming (OOP) For Beginners - Tech With Tim](https://www.youtube.com/watch?v=JeznW_7DlB0) - This beginner object-oriented programming tutorial covers everything you need to know about classes, objects, and OOP in Python. 
 
 # More About Turtle Graphics
 
@@ -78,21 +85,43 @@ Here are some more helpful Online Articles that will explain and show more examp
 
 # More About Troubleshooting & Error Handling
 
-[Errors and Exceptions — Python documentation](https://docs.python.org/3/tutorial/errors.html) - This is the official Python documentation on how Python handles errors and exceptions. Here, you will find examples on how to catch errors and exceptions in the Python language.
+* [Errors and Exceptions — Python documentation](https://docs.python.org/3/tutorial/errors.html) - This is the official Python documentation on how Python handles errors and exceptions. Here, you will find examples on how to catch errors and exceptions in the Python language.
 
-[Python Exception Handling - GeekforGeeks](https://www.geeksforgeeks.org/python/python-exception-handling/) - This page that shows examples of Python exception handling while allowing you to run some examples so you can try for yourself!
+* [Python Exception Handling - GeekforGeeks](https://www.geeksforgeeks.org/python/python-exception-handling/) - This page that shows examples of Python exception handling while allowing you to run some examples so you can try for yourself!
 
-[Python Error Handling - W3Schools](https://www.w3schools.com/Python/gloss_python_error_handling.asp) - This is the Error Handling page for W3Schools. Like the Geeks for Geeks page, you can also try examples of some errors and how to handle them in browser.
+* [Python Error Handling - W3Schools](https://www.w3schools.com/Python/gloss_python_error_handling.asp) - This is the Error Handling page for W3Schools. Like the Geeks for Geeks page, you can also try examples of some errors and how to handle them in browser.
+
+## Troubleshooting & Error Handling Videos
+
+* [Python Error Handling - Visually Explained](https://www.youtube.com/watch?v=XN3udSTGAOM) - This video explains how to use the _`try`_ and _`except`_ keywords to identify and prevent errors in your program.
+
+* [Python Tutorial: Using Try/Except Blocks for Error Handling - Corey Schafer](https://www.youtube.com/watch?v=NIWwJbo-9_8) - Similarly, this video shows you how to handle exceptions, and it also looks at the control flow of a try/except/else/finally statement. 
+
+* [Top 10 Most Common ERRORS In Python (And How To FIX Them) - Indently](https://www.youtube.com/watch?v=2XWndFy9BSA) - Some of the issues you'll learn to fix include indentation errors, syntax errors, the ModuleNotFound error, ImportError, and more!
+
+* [Troubleshooting and Debugging Techniques - Google Career Certificates](https://www.youtube.com/watch?v=ROJdshzXrDk&list=PLTZYG7bZ1u6o222uOM1MVDhUyfreEjuAb) - This series of six videos is long and exhaustive, but it covers a lot! The first video is over an hour, and it explains the management of resources, applications, and time. The second video is 27 minutes long and explains why programs crash.
 
 # More About Comments
 
-[Python Comments - W3Schools](https://www.w3schools.com/Python/python_comments.asp) - This is the W3Schools page on how comments may be written in Python.
+* [Python Comments - W3Schools](https://www.w3schools.com/Python/python_comments.asp) - This is the W3Schools page on how comments may be written in Python.
 
-[Python Comments - GeeksforGeeks](https://www.geeksforgeeks.org/python/python-comments/) - This is the GeeksforGeeks page on how comments may be written in Python.
+* [Python Comments - GeeksforGeeks](https://www.geeksforgeeks.org/python/python-comments/) - This is the GeeksforGeeks page on how comments may be written in Python.
+
+## Comment Videos
+
+* [What are Comments in Python?? - Network Chuck Academy](https://www.youtube.com/shorts/ZREsaT90vrw) - This very elementary video for kids and beginners slowly and carefully explains how comments work in Python. 
+
+* [Python Comments - W3Schools.com](https://www.youtube.com/watch?v=9wouY9nWe0k) - This video explains comments and shows you how to place comments in your code.
 
 # More About Methods
 
-TBD
+* [Methods and Parameters - GeeksforGeeks](https://www.geeksforgeeks.org/python/methods-and-parameters-in-python/) - This page shows you how methods and parameters help you organize code and implement object-oriented programming in a clear and reusable way.
+
+* [Built-in Functions - Python documentation](https://docs.python.org/3/library/functions.htmlhttps://docs.python.org/3/library/functions.html) - The Python interpreter has many functions and types built into it that are always available. They are listed here on this page, along with explanations, some examples, and the methods that they use.
+
+## Methods Examples
+
+* [Methods in Python with Examples - Python Geeks](https://pythongeeks.org/methods-in-python/) - This page explains how to create and access a method in Python. It includes many examples and a quiz at the end, to test your knowledge.
 
 # Next Steps
 
