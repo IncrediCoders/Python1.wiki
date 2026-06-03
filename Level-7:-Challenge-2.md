@@ -225,6 +225,8 @@ Here are the character card CodedAttack names to add in:
 18. On Line 23, for the Virobots, _**add in**_ _`'Dog Pile'`_ as the eighth attribute.
 19. On Line 24, for Woodchuck norrs, _**add in**_ _`'Roundhouse Kick'`_ as the eighth attribute.
 
+Make sure you added a comma and a space before each new parameter. Also, each line of code should end with an end parenthesis.
+
 The next section where you need to add in missing code is at Lines 61-62.
 
 On Line 60, you'll find the comment that explains this next task: _`#TODO: Copy the code to add the Coded Attack button and the action_params attribute below`_.
