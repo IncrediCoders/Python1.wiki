@@ -261,13 +261,11 @@ Line 63 explains the next task with the code comment, _`#TODO: Change the instru
 On Line 64, you're given this line of code: _`self.instructions_box = InfoBox(INSTRUCTIONS, dialog_inst, BLACK, (200, 300), (X_CENTER, 200), 200)`_. Next, you need to change it so that the argument for the Info Box uses the _`CHALLENGE_INSTRUCTIONS`_ instead. This calls the new instructions into the info box, which explain the new Coded Attack feature. 
 
 Here's what you need to change:
-* _**Replace**_ _`INSTRUCTIONS`_ with _`CHALLENGE_INSTRUCTIONS`_ instead. 
+* _**Replace**_ _`INSTRUCTIONS`_ with the _`CHALLENGE_INSTRUCTIONS`_ variable. 
 
-This is the first parameter in the _`InfoBox()`_ function. 
+This new argument updates the instructions that get displayed in the Info Box. It's the first argument in the _`InfoBox()`_ function. 
 
-Now, let's hop on down to Line 161! You're going to add a line of code that makes the defense card take 1 damage. (The Coded Attack always gives the opponent one point of damage, even if the player flips the coin to Tails.)
-
-On Line 160, you'll see the code comment, _`#TODO: Add the code to make the defense card take 1 damage (Hint: Cards have a method called take_damage())`_.
+Now, let's hop on down to Line 160, where you'll see the code comment, _`#TODO: Add the code to make the defense card take 1 damage (Hint: Cards have a method called take_damage())`_. On Line 161, you're going to add a line of code that makes the defense card take 1 damage. (The Coded Attack always gives the opponent one point of damage, even if the player flips the coin to Tails.)
 
 On Line 161, add the following code:
 * _**Type in**_ _`defense_card`_ to identify the variable. This points to the card that you're going to attack.
