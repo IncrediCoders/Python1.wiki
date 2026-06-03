@@ -94,7 +94,7 @@ Similarly, on Line 83, _**update the Player 2 On Deck data variable**_. The new 
 
 For your final change you'll make, to get the extra two On Deck cards (one per character), take a look at the code comment way down on Line 202, of your **IncrediCards_Challenge1.py** file. The comment says, _`#TODO: Add a second argument (boolean True) to the ChooseHandScreen parameters`_.
 
-On Line 203, inside the _`ChooseHandScreen()`_ initializer, you're going to add a second argument (in addition to the _`DECK`_ argument). 
+On Line 203, inside the _`ChooseHandScreen()`_ initializer, you're going to add a second argument (in addition to the _`DECK`_ argument):
 * Inside the parentheses, _**add a comma**_ after _`DECK`_ and _**then add a space**_. 
 * _**Type in the argument**_ that activates the challenge form (that shows 5 cards instead of 3, on the ChooseHand screen).  A hint is that the name of the argument is one word, and it's in the code comment. 
 
