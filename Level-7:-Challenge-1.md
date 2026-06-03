@@ -96,7 +96,7 @@ For your final change you'll make, to get the extra two On Deck cards (one per c
 
 On Line 203, inside the _`ChooseHandScreen()`_ initializer, you're going to add a second argument (in addition to the _`DECK`_ argument):
 * Inside the parentheses, _**add a comma**_ after _`DECK`_ and _**then add a space**_. 
-* _**Type in the argument**_ that activates the challenge form (that shows 5 cards instead of 3, on the ChooseHand screen). As the comment describes, type in True as your argument. 
+* _**Type in the argument**_ that activates the challenge form (that shows 5 cards instead of 3, on the ChooseHand screen). As the comment describes, type in _`True`_ as your argument. 
 
 Remember, you can check the final code file in the repo, if you really get stuck. See the next section, below.
 
