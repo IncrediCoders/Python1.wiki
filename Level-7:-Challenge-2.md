@@ -273,6 +273,8 @@ On Line 161, add the following code:
 * Then _**type the function**_ _`take_damage()`_ to cause the defense card to take damage.
 * _**Type the number**_ _`1`_ in the parentheses. The card will take one damage.
 
+The _`take_damage(1)`_ function updates the _`defense_card`_ variable with the new value.
+
 Next, you're going to add in Line 170. Find the code comment on Line 169, _`#TODO: Add the code to make the defense card take 1 damage`_. 
 
 Line 170 is the exact same text as Line 161: 
