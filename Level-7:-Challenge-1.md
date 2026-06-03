@@ -84,8 +84,6 @@ As the comment's hint says, take a look at Lines 587-626 in the **init.py** file
 
 On Line 75, you're going to change the variable that is the second argument in the _`CardDisplay()`_ function. _**Change the variable**_ _`player1_card_display_data`_ to the variable _`player1_card_display_data_challenge`_ instead. This changes the dimensions of the display so that we can fit five cards under Player 1's display instead of three cards.
 
-Similarly, on Line 76 in the **IncrediCards_Challenge1.py** file, you need to update the Player 2 card display data variable. The variable name is what you'd expect, based on your change to Line 75.
-
 On Line 76, you're going to change the _`player2_card_display_data`_ variable, which is the second argument in the _`CardDisplay()`_ function. Similar to what you did with Line 75, _**add the text**_ _`_challenge`_ to the end of the last variable.
 
 Next, you're going to update Lines 82-83. See the code comment on Line 81, _`#TODO: Update the on deck data for both players (Hint: look at lines 628-679 in the init.py file)`_.
