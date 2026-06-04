@@ -8,7 +8,7 @@ At the back of _**IncrediCoders**_, you’ll find a helpful Glossary and Index t
 
 # A 
 **`add_rotation()`** function,  43-44
-
+-The add_rotation function allows us to rotate our ships depending on which key we press. This function is located in the init.py file within Level4.
 For example, write a short paragraph.
 
 **`add_velocity()`** function, 43, 45
