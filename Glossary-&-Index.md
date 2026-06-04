@@ -19,14 +19,14 @@ For example, write a short paragraph.
 > The `ANSWER_CHOICES` list stores all our possible answers in a Python list. This list then is randomized and displayed to the user in Level 3, Classroom Quiz.
 
 **Argument**, 32-33, 52-53, 56, 68, 76-77
-> An argument is the actual value or data passed into your Python function.
+> An _argument_ is the actual value or data passed into your Python function.
 
 **Array**, 28, 77
-> An array is a list of values. There is no built in array data type in Python, so we use list instead.
+> An _array_ is a list of values. There is no built in array data type in Python, so we use list instead.
 
 # B 
 **BossBattle.py** file, 65 
-> The BossBattle.py file is Level 6 of the Incredicoders game.
+> The **BossBattle.py** file is Level 6 of the Incredicoders game.
 
 # C 
 **`Card() `** function, 76-77 
