@@ -9,11 +9,10 @@ At the back of _**IncrediCoders**_, you’ll find a helpful Glossary and Index t
 # A 
 **`add_rotation()`** function,  43-44
 
-> The `add_rotation` function allows us to rotate our ships depending on which key we press. This function is located in the init.py file within Level4.
-For example, write a short paragraph.
+> The `add_rotation` function allows us to rotate our ships in Level 4: SpaceWars, depending on which key we press. This function is located in the **init.py** file within Level 4.
 
 **`add_velocity()`** function, 43, 45
-> The `add_velocity` function allows us to move forward or slow down with our ships depending on which key we press. This function is located in the init.py file within Level 4.
+> The `add_velocity` function allows us to move forward or slow down with our ships depending on which key we press. This function is located in the **init.py** file within Level 4.
 
 **`ANSWER_CHOICES[]`** list, 29, 31-34 
 > The `ANSWER_CHOICES` list stores all our possible answers in a Python list. This list then is randomized and displayed to the user in Level 3, Classroom Quiz.
@@ -22,7 +21,7 @@ For example, write a short paragraph.
 > An _argument_ is the actual value or data passed into your Python function.
 
 **Array**, 28, 77
-> An _array_ is a list of values. There is no built in array data type in Python, so we use list instead.
+> An _array_ is a list of values. There is no built in array data type in Python, so we use lists instead.
 
 # B 
 **BossBattle.py** file, 65 
