@@ -26,7 +26,7 @@ For example, write a short paragraph.
 
 # B 
 **BossBattle.py** file, 65 
-> The **BossBattle.py** file is Level 6 of the Incredicoders game.
+> The **BossBattle.py** file is the Python template you use to create the Level 6 Incredicoders game, Boss Battle.
 
 # C 
 **`Card() `** function, 76-77 
