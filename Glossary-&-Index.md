@@ -41,35 +41,35 @@ At the back of _**IncrediCoders**_, you’ll find a helpful Glossary and Index t
 > The `check_win()` function checks to see if the player has won the game.
 
 **Class**, 19, 78-79, 83
-> A Class is a reusable blueprint or template used to create instances of the class known as objects. Classes allow us to reduce code redundancy in our programs.
+> A _class_ is a reusable blueprint or template used to create instances of the class known as objects. Classes allow us to reduce code redundancy in our programs.
 
 **ClassIntroductions.py** file, 17, 21
-> The ClassIntroductions.py file is the main file of Level 2. 
+> The **ClassIntroductions.py** file is the main template file you use for Level 2. 
 
 **ClassroomQuiz.py** file, 28, 30, 35
-> The ClassroomQuiz.py file is the main file of Level 3.
+> The **ClassroomQuiz.py** file is the main template file that you use for Level 3.
 
 **`collidepoint()`** function, 31-33 
 > The `collidepoint()` function checks whether or not the user's mouse click was in the boundary of the answer boxes in Level 3. It is a built in function provided to use from the Pygame library.
 
 **Collision**, 55, 64-65
-> Collisions are a way to check whether an object in the game has collided with another object. For Level 6, we check if Paul has collided with the walls or the Creeper.
+> _Collisions_ are a way to check whether an object in the game has collided with another object. For Level 6, we check if Paul has collided with the walls or the Creeper.
 
 **Comment**, 9, 21, 31, 43, 65, 77 
-> Comments are a way of writing descriptions of code to help the user understand what is happening in the code. A good program has lots of comments to help the reader understand what the writer of the code is thinking.
+> _Comments_ are a way of writing descriptions of code to help the user understand what is happening in the code. A good program has lots of comments to help the reader understand what the writer of the code is thinking.
 
 **current_character** variable, 18, 20-22 
-> The current_character variable of Level 2 displays a character from a list on the main screen.
+> The `current_character` variable of Level 2 displays a character from a list on the main screen.
 
 **current_text** variable, 18, 20-22
-> The current_text variable of Level 2 displays the text from the list on the main screen.
+> The `current_text` variable of Level 2 displays the text from the list on the main screen.
 
 # D 
 **`DECK[]`** list, 77 
 > The `DECK[]` list holds cards in a list data structure from Level 7. Incredicards can be added to this list to build a deck for each player in Level 7.
 
 **delta_time** argument, 41, 44, 52, 56-57, 64, 69 
-> The delta_time argument is the amount of time that passes between two consecutive frames in our game. We use delta time to achieve framerate independence, which allows the objects to move at the exact same physical speed regardless of frames per second.
+> The `delta_time` argument is the amount of time that passes between two consecutive frames in our game. We use delta time to achieve framerate independence, which allows the objects to move at the exact same physical speed regardless of frames per second.
 
 **Dictionary**, 83 
 
