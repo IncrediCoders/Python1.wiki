@@ -58,17 +58,17 @@ At the back of _**IncrediCoders**_, you’ll find a helpful Glossary and Index t
 **Comment**, 9, 21, 31, 43, 65, 77 
 > _Comments_ are a way of writing descriptions of code to help the user understand what is happening in the code. A good program has lots of comments to help the reader understand what the writer of the code is thinking.
 
-**current_character** variable, 18, 20-22 
+**`current_character`** variable, 18, 20-22 
 > The `current_character` variable of Level 2 displays a character from a list on the main screen.
 
-**current_text** variable, 18, 20-22
+**`current_text`** variable, 18, 20-22
 > The `current_text` variable of Level 2 displays the text from the list on the main screen.
 
 # D 
 **`DECK[]`** list, 77 
 > The `DECK[]` list holds cards in a list data structure from Level 7. Incredicards can be added to this list to build a deck for each player in Level 7.
 
-**delta_time** argument, 41, 44, 52, 56-57, 64, 69 
+**`delta_time`** argument, 41, 44, 52, 56-57, 64, 69 
 > The `delta_time` argument is the amount of time that passes between two consecutive frames in our game. We use delta time to achieve framerate independence, which allows the objects to move at the exact same physical speed regardless of frames per second.
 
 **Dictionary**, 83 
@@ -79,11 +79,11 @@ At the back of _**IncrediCoders**_, you’ll find a helpful Glossary and Index t
 
 
 # E 
-**elif** keyword, 41-45, 53-55, 67-68 
+**`elif`** keyword, 41-45, 53-55, 67-68 
 
 **Elif** statement, 41-42, 53-54, 67 
 
-**else** keyword, 31-34, 54, 56, 81-82 
+**`else`** keyword, 31-34, 54, 56, 81-82 
 
 **Else** statement, 31-34 
 
@@ -91,7 +91,7 @@ At the back of _**IncrediCoders**_, you’ll find a helpful Glossary and Index t
 
 **`event.get()`** function, 20, 30, 41 
 
-**event.key** method, 21 
+**`event.key`** method, 21 
 
 **event.type** method, 20, 31, 41 
 
