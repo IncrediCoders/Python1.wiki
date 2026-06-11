@@ -32,10 +32,13 @@ At the back of _**IncrediCoders**_, you’ll find a helpful Glossary and Index t
 > The `Card()` function is a constructor used for creating Incredicards in Level 7. The arguments passed into this constructor allow us to determine the name and types of attributes of the card.
 
 **`change()`** function, 57 
+> The `change()` function is used in Level 5 to change the state of the game. States are used to describe where the progression of our games are. On page 57, we use `change()` to show that Paul has won the game by showing the win screen.
 
 **`check_events()`** function, 69 
+> The `check_events()` function checks to see if the Creeper is attacking Paul in Level 6. Any other subsequent actions from the player like clicking is also checked while this function is called.
 
 **`check_win()`** function, 45, 69 
+> The `check_win()` function checks to see if the player has won the game.
 
 **Class**, 19, 78-79, 83
 
