@@ -66,8 +66,10 @@ At the back of _**IncrediCoders**_, you’ll find a helpful Glossary and Index t
 
 # D 
 **`DECK[]`** list, 77 
+> The `DECK[]` list holds cards in a list data structure from Level 7. Incredicards can be added to this list to build a deck for each player in Level 7.
 
 **delta_time** argument, 41, 44, 52, 56-57, 64, 69 
+> The delta_time argument is the amount of time that passes between two consecutive frames in our game. We use delta time to achieve framerate independence, which allows the objects to move at the exact same physical speed regardless of frames per second.
 
 **Dictionary**, 83 
 
