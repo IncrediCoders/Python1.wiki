@@ -59,8 +59,10 @@ At the back of _**IncrediCoders**_, you’ll find a helpful Glossary and Index t
 > Comments are a way of writing descriptions of code to help the user understand what is happening in the code. A good program has lots of comments to help the reader understand what the writer of the code is thinking.
 
 **current_character** variable, 18, 20-22 
+> The current_character variable of Level 2 displays a character from a list on the main screen.
 
 **current_text** variable, 18, 20-22
+> The current_text variable of Level 2 displays the text from the list on the main screen.
 
 # D 
 **`DECK[]`** list, 77 
