@@ -28,6 +28,50 @@ So, we'd love to use an online code editor, but it's got to work with Python and
 
 We capture the Known Issues on the instructions page. Many of these known issues exist because the Pygame library and our init.py code files don't cover every scenario. The goal is instead to simplify the code and focus on the learning experience over the polished gameplay.  (In other words, if we made the code a lot more complicated, then that would defeat the purpose of learning how to code.)
 
+TO DO: Link to the Known Issues/instructions.
+
+# The Code
+
+## Who wrote the code?
+
+TBD
+
+## Why do we use code templates?
+
+TBD
+
+## Why do we use init.py files, and what's in them?
+
+TBD
+
+## Why each game written it is?
+
+This is kind of question that applies to every program created, but it's still a great question. Let's look at the basic game logic for each game, to explain why each game was written a specific way:
+
+TBD
+
+## Why did we use a specific code structure?
+
+A code structure is how we choose to lay out the code in our files.
+
+TBD
+
+## What case style do we use and why?
+
+TBD
+
+## Why are some lines of code longer than others?
+
+In the book, you will find some short lines of code and also some longer ones. A few of the long lines are shown across two printed lines so they can fit on the page. We do this on purpose to give you practice with both simple and more complex code, and to help you get comfortable reading, using, and fixing longer lines of code when you need to.
+
+## Why don't we teach the `print()` function in the book?
+
+Because we’re displaying text in game windows, we draw the text to the screen. We don’t use the _`print()`_ function, which prints to a text console.
+
+## Why don't you teach more advanced coding topics in the book, and what are they?
+
+TBD
+
 # The Book
 
 These questions (and answers) are specific about the "IncrediCoders: Python Adventures" book.
@@ -58,6 +102,10 @@ Answer coming soon!
 
 Answer coming soon!
 
+## Who are the illustrators who worked on this book?
+
+TBD
+
 ## How many characters did y'all create for this book?
 
 Great question! You might have noticed, that instead of simply drawing a bunch of random characters in the backgrounds, we actually designed all our background characters, including their names, personalities, backstories, and more!
@@ -76,8 +124,7 @@ Breaking down the information by creator:
 7. Maria Becerra (our lead game artist) co-created 2 characters (Quackintosh and SB Turtle).
 8. Taylor Barron co-created 1 character (Grafika Turtle).
 
-More answer coming soon!
-
+More answers coming soon!
 
 # Next Steps
 
