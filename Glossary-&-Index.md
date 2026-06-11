@@ -41,16 +41,22 @@ At the back of _**IncrediCoders**_, you’ll find a helpful Glossary and Index t
 > The `check_win()` function checks to see if the player has won the game.
 
 **Class**, 19, 78-79, 83
+> A Class is a reusable blueprint or template used to create instances of the class known as objects. Classes allow us to reduce code redundancy in our programs.
 
 **ClassIntroductions.py** file, 17, 21
+> The ClassIntroductions.py file is the main file of Level 2. 
 
 **ClassroomQuiz.py** file, 28, 30, 35
+> The ClassroomQuiz.py file is the main file of Level 3.
 
 **`collidepoint()`** function, 31-33 
+> The `collidepoint()` function checks whether or not the user's mouse click was in the boundary of the answer boxes in Level 3. It is a built in function provided to use from the Pygame library.
 
 **Collision**, 55, 64-65
+> Collisions are a way to check whether an object in the game has collided with another object. For Level 6, we check if Paul has collided with the walls or the Creeper.
 
 **Comment**, 9, 21, 31, 43, 65, 77 
+> Comments are a way of writing descriptions of code to help the user understand what is happening in the code. A good program has lots of comments to help the reader understand what the writer of the code is thinking.
 
 **current_character** variable, 18, 20-22 
 
