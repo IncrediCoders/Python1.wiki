@@ -6,6 +6,10 @@ _**Paul Python** added this page on July 29, 2025_
 
 We're compiling all our questions about the book here, so don't be surprised if this page grows over time!
 
+We divided the questions into categories on this page:
+* Technologies
+* The Book
+
 # Technologies
 
 ## Why did we pick Python and the other technologies?
@@ -25,6 +29,8 @@ So, we'd love to use an online code editor, but it's got to work with Python and
 We capture the Known Issues on the instructions page. Many of these known issues exist because the Pygame library and our init.py code files don't cover every scenario. The goal is instead to simplify the code and focus on the learning experience over the polished gameplay.  (In other words, if we made the code a lot more complicated, then that would defeat the purpose of learning how to code.)
 
 # The Book
+
+These questions (and answers) are specific about the "IncrediCoders: Python Adventures" book.
 
 ## Why is it a tutorial and not a reference textbook?
 
