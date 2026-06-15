@@ -101,6 +101,7 @@ At the back of _**IncrediCoders**_, you’ll find a helpful Glossary and Index t
 **`fire_bullet()`** function, 41-42 
 
 **For loop**, 20, 31, 41, 55 
+> A `for` loop is a group of code that will repeat as many times as possible as long as the condition is true. For example, let's say your condition is that the loop will run until your variable equals 10. If your variable is initially set to equal zero, and you add one to your variable each time the loop runs, then your loop runs 10 times. This saves you from writing those lines of code more than one time.
 
 **from** keyword, 7, 41
 
@@ -118,14 +119,17 @@ At the back of _**IncrediCoders**_, you’ll find a helpful Glossary and Index t
 **If ladder**, 21-22, 24, 31 
 
 **import** keyword, 6-7, 41 
+> _Importing_ means to load libraries (which are toolboxes full of tools) into a program. For example, we import the `turtle` module to load and access the `turtle` methods (commands and properties). After you import the `turtle` module, you can set the shape and color of the turtle.
 
 **Incredicards.py** file, 76 
 
 **Index**, 29, 33
 
 **init.py**, 7, 19, 28, 40-41, 52, 57, 64-65, 76-77, 80
+> We have an **init.py** file for every level. We put extra code in this file that you don't need to write yourself. For Level 1, the code in the init.py file grabs the files from your folder (so your Turtle Map program can use it), like the Background.gif file.
 
 **Initialization**, 19, 40
+> _Initialization_ is the process where you set the value of a variable to something that starts the operation, in case we're constructing the loop. For example, in a loop we use a variable to track which pass of the loop we're on (such as the third time through).
 
 # K 
 **`key_down()`** function, 41-42
@@ -139,10 +143,12 @@ At the back of _**IncrediCoders**_, you’ll find a helpful Glossary and Index t
 
 # M 
 **Method**, 9, 19, 30, 66-67, 77-83
+> _Methods_ are built-in code so you do not have to write all the code out yourself. For example, `right()` in `turtle.right()` is a method that tells the turtle to go right. You do not have to write out all the code that makes the turtle go right, because it is already built in the `right()` method.
 
 **`min()`** function, 53-54
 
 **Module**, 9, 19 
+> A _module_ in Python is a library, which includes an object and methods. It's a set of useful statements, just like how a toolbox is full of useful tools. A library has a specific purpose, like complex math functions, or allowing you to control a turtle. For example, we use the `screen` and `turtle` objects in Level 1.
 
 **`MY.player_collides_with()`** function, 55 
 
@@ -168,6 +174,7 @@ At the back of _**IncrediCoders**_, you’ll find a helpful Glossary and Index t
 **pygame.QUIT** method, 20
 
 **Python programming**, 6, 17-18, 24, 28-29, 78
+> There are many coding languages. The one you are using, Python, has its own unique set of rules and functions, in order for you to be able to run your code. We believe Python is a great first language to use, as it is a full, professional language that is easy to learn (due to its syntax and readability). It's simpler than most programming languages.
 
 
 # R 
@@ -175,7 +182,8 @@ At the back of _**IncrediCoders**_, you’ll find a helpful Glossary and Index t
 
 **`restart_level()`** function, 56 
 
-# S 
+# S
+
 **ship_rotate** variable, 43-44
 
 **SpaceWars.py** file, 40-41, 45
@@ -187,6 +195,7 @@ At the back of _**IncrediCoders**_, you’ll find a helpful Glossary and Index t
 **`stop()`** function, 41, 52
 
 **Syntax**, 7 
+> _Syntax_ is the correct way to write code--just like proper spelling and grammar is the correct way to write English. If your syntax is correct, the code you write will be read by the computer, and your instructions will be executed (your code runs like expected). However, if the syntax does not match exactly as the Python language expects it, then the program may not execute your code in the way that you wanted. You might get errors that you've got to fix.
 
 # T 
 
@@ -197,18 +206,24 @@ At the back of _**IncrediCoders**_, you’ll find a helpful Glossary and Index t
 **True** keyword, 30, 79-82 
 
 **turtle** module, 6-9 
+> The `turtle` module is a set of methods (or commands) that tell the turtle what to do. They describe what the turtle is going to look like (the properties). For example, you can tell the turtle to move or rotate. These are commands. You can also change the color of the turtle (using `turtle.color()`) or the shape of the turtle (using `turtle.shape(`)). These are properties. In this program, our turtle is green and is shaped like a turtle (rather than an arrow, which is the default shape). These are properties that we set. Together, commands and properties are called methods.
 
 **`turtle.color()`** function, 7 
+> This method changes the color of your turtle character to any color that you put in the parentheses. It will turn the turtle character to that color. Be sure to use quotes. For example, you use the code `turtle.color("green")` to change the turtle's color to green.
 
 **`turtle.Screen()`** function, 6 
 
 **`turtle.setx()`** function, 8 
+> The location of the turtle on the x-axis.
 
 **`turtle.sety()`** function, 8 
+> The location of the turtle on the y-axis.
 
 **`turtle.shape()`** function, 7 
+> This method changes the shape of your turtle character that you put in `turtle.shape("turtle`"). The default shape is actually an arrow. (The old Logo programming language originally made the turtle an arrow shape.) You can change the turtle shape to be any one of these (you put it in quotes in the parentheses, and replace `"turtle"`): `"arrow"`, `"turtle"` (the shape that we use), `"circle"`, `"square"`, `"triangle"`, and `"classic"`.
 
 **TurtleMap.py** file, 7 
+> This file loads the map that shows you Grafika's house and IncrediCoders Academy. There are a few paths you can take, to get to the school. You'll use a different path to get to the school in Level 1, Challenge 1. In Level 1, Challenge 2, you'll go back and forth (five times) on this map, between the house and school.
 
 # U 
 **`update()`** function, 41, 52, 64, 80
@@ -217,6 +232,7 @@ At the back of _**IncrediCoders**_, you’ll find a helpful Glossary and Index t
 **Value**, 28-29
 
 **Variable**, 17-22, 28-31, 34, 53-56, 66, 68, 76-77 
+> A _variable_ is a storage location (kind of like a drawer) that's given a specific name (such as `SCREEN`, in this example). A variable contains a known or unknown quantity of information, which is referred to as a _value_. For example, it could be a number or a string, which is a bunch of text in quotes (like, "Grafika is great at explaining things"). Or it could be other code, like another variable or a function (which is how we're using it).
 
 # W 
 **while** keyword, 20, 30 
@@ -227,9 +243,11 @@ At the back of _**IncrediCoders**_, you’ll find a helpful Glossary and Index t
 
 # X 
 **X axis**, 8 
+> The X and Y axes are the directions that you can move the turtle. Y coordinates move up (a positive Y coordinate number) and down (a negative number). Likewise, X coordinates move left (a negative X coordinate number) and to the right (a positive number).
 
 # Y 
 **Y axis**, 8 
+> The X and Y axes are the directions that you can move the turtle. Y coordinates move up (a positive Y coordinate number) and down (a negative number). Likewise, X coordinates move left (a negative X coordinate number) and to the right (a positive number).
 
 # Next Steps
 
