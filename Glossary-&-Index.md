@@ -72,14 +72,17 @@ At the back of _**IncrediCoders**_, you’ll find a helpful Glossary and Index t
 > The `delta_time` argument is the amount of time that passes between two consecutive frames in our game. We use delta time to achieve framerate independence, which allows the objects to move at the exact same physical speed regardless of frames per second.
 
 **Dictionary**, 83 
+> A Dictionary is a data structure that is a collection of key value pairs. For every lookup key, there is a value (or definition) of that key. An English dictionary allows up to look up the definition of a word. The word is the key and the definition is the value.
 
 **`display_codala()`** function, 31-34 
+> The `display_codala() function allows us to put Mrs. Codala up on the screen of our Level 3 Classmate Quiz level.
 
 **`display_question()`** function, 30 
-
+> The `display_question()` function allows us to display our current question on the screen of our Level 3 Classmate Quiz level.
 
 # E 
 **`elif`** keyword, 41-45, 53-55, 67-68 
+> The `elif` keyword is a type of `if` conditional statement that checks the rest of the if statements in a block of code. When an `elif` statement isi true, the block of code in the `elif` will run and the rest of `elif` statements will be skipped.
 
 **Elif** statement, 41-42, 53-54, 67 
 
