@@ -4,7 +4,29 @@ _**Paul Python** added this page on July 29, 2025_
 
 <br/>
 
-At the back of _**IncrediCoders**_, you’ll find a helpful Glossary and Index to support your learning journey. The glossary defines key coding terms and concepts used throughout the book, while the index helps you quickly find where each topic appears
+At the back of _**IncrediCoders**_, you’ll find a helpful Glossary and Index to support your learning journey. The glossary defines key coding terms and concepts used throughout the book, while the index helps you quickly find where each topic appears. You can click a letter to jump down to that section of this glossary:
+* A
+* B
+* C
+* D
+* E
+* F
+* G
+* H
+* I
+* J
+* K
+* L
+* M
+* P
+* R
+* S
+* T
+* U
+* V
+* W
+* X
+* Y
 
 # A 
 **`add_rotation()`** function,  43-44
