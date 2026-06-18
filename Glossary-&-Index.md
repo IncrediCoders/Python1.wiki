@@ -87,6 +87,7 @@ At the back of _**IncrediCoders**_, you’ll find a helpful Glossary and Index t
 **Elif** statement, 41-42, 53-54, 67 
 
 **`else`** keyword, 31-34, 54, 56, 81-82 
+> The `else` keyword is part of the `if` conditional statement that executes as a catch all for any condition that isn't listed in the `if` statements above it.
 
 **Else** statement, 31-34 
 
