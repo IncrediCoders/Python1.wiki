@@ -27,6 +27,7 @@ At the back of _**IncrediCoders**_, you’ll find a helpful Glossary and Index t
 * [Y](https://github.com/IncrediCoders/Python1/wiki/Glossary-&-Index#y)
 
 # A 
+
 **`add_rotation()`** function,  43-44
 
 > The `add_rotation` function allows us to rotate our ships in Level 4: SpaceWars, depending on which key we press. This function is located in the **init.py** file within Level 4.
@@ -44,10 +45,12 @@ At the back of _**IncrediCoders**_, you’ll find a helpful Glossary and Index t
 > An _array_ is a list of values. There is no built in array data type in Python, so we use lists instead.
 
 # B 
+
 **BossBattle.py** file, 65 
 > The **BossBattle.py** file is the Python template you use to create the Level 6 Incredicoders game, Boss Battle.
 
 # C 
+
 **`Card() `** function, 76-77 
 > The `Card()` function is a constructor used for creating Incredicards in Level 7. The arguments passed into this constructor allow us to determine the name and types of attributes of the card.
 
@@ -85,6 +88,7 @@ At the back of _**IncrediCoders**_, you’ll find a helpful Glossary and Index t
 > The `current_text` variable of Level 2 displays the text from the list on the main screen.
 
 # D 
+
 **`DECK[]`** list, 77 
 > The `DECK[]` list holds cards in a list data structure from Level 7. Incredicards can be added to this list to build a deck for each player in Level 7.
 
@@ -101,15 +105,18 @@ At the back of _**IncrediCoders**_, you’ll find a helpful Glossary and Index t
 > The `display_question()` function allows us to display our current question on the screen of our Level 3 Classmate Quiz level.
 
 # E 
+
 **`elif`** keyword, 41-45, 53-55, 67-68 
 > The `elif` keyword is a type of `if` conditional statement that checks the rest of the if statements in a block of code. When an `elif` statement isi true, the block of code in the `elif` will run and the rest of `elif` statements will be skipped.
 
 **Elif** statement, 41-42, 53-54, 67 
+> This keyword comes from the combination of two other keywords: `else` and `if`. `elif` is used when you have more than one condition to check at the same time. You would start with an `if` statement, and then in every subsequent block that is similar to an `if` condition, you would instead write `elif`. At the end of these conditions, you would still put an `else` statement for the very last code block.
 
 **`else`** keyword, 31-34, 54, 56, 81-82 
 > The `else` keyword is part of the `if` conditional statement that executes as a catch all for any condition that isn't listed in the `if` statements above it.
 
 **Else** statement, 31-34 
+The `else:` statement provides an alternative if the `if` statement isn't true. For an _`else`_ statement to run, it must be indented at the same level as the _`if`_ statement above it. If the _`else`_ statement is not indented at that level, then your code will not run properly. The code won't throw any errors about the improper indentation, so if your program isn't running like it should, you should check to make sure the `else` statement is indented at the correct level.
 
 **Event**, 20-21, 30-31, 41 
 > An Event is an action done by the player in our game. These can be mouse clicks or button presses.
@@ -124,9 +131,11 @@ At the back of _**IncrediCoders**_, you’ll find a helpful Glossary and Index t
 > The `event.type` method returns a type of event that allows us to categorize what the player has pressed. If our player presses the `x` in the top corner, the game ends and closes.
 
 # F 
+
 **False** keyword, 20, 30-31, 57, 66, 69, 81-82 
 
-**`fire_bullet()`** function, 41-42 
+> **`fire_bullet()`** function, 41-42 
+> This function runs the code that fires a bullet for a ship. The number argument (in the parentheses) represents which player you want to fire a bullet, 1 for Player 1  or 2 for Player 2.
 
 **For loop**, 20, 31, 41, 55 
 > A `for` loop is a group of code that will repeat as many times as possible as long as the condition is true. For example, let's say your condition is that the loop will run until your variable equals 10. If your variable is initially set to equal zero, and you add one to your variable each time the loop runs, then your loop runs 10 times. This saves you from writing those lines of code more than one time.
@@ -134,6 +143,7 @@ At the back of _**IncrediCoders**_, you’ll find a helpful Glossary and Index t
 **from** keyword, 7, 41
 
 **Function**, 19, 30, 32-34, 52-53, 55-56, 65-66, 69
+> This is a block of code that does something. A function usually performs one or more specific action(s), for example if a variable's value is equal to 1, then a function for displaying its value would display the number 1. One example is the _`display()`_ function.
 
 
 # H 
@@ -147,9 +157,12 @@ At the back of _**IncrediCoders**_, you’ll find a helpful Glossary and Index t
 **Hitbox**, 66-69 
 
 # I
+
 **If**, 20-22, 31-34, 41-44, 54-56, 64-66, 69, 80-82
+> The `if` statement contains the block of statements that will be executed under the `if` expression, when the expression is true.
 
 **If ladder**, 21-22, 24, 31 
+> This is a sequence of`if` statements. Each statement has a condition, and if the condition evaluates to true, the part of the code that is indented under that if condition runs. For example, `if event.key == pygame.K_3:` is an if condition or if statement. When you write some of these if statements sequentially in your code, we call it an **`if` Ladder**.
 
 **import** keyword, 6-7, 41 
 > _Importing_ means to load libraries (which are toolboxes full of tools) into a program. For example, we import the `turtle` module to load and access the `turtle` methods (commands and properties). After you import the `turtle` module, you can set the shape and color of the turtle.
@@ -165,16 +178,23 @@ At the back of _**IncrediCoders**_, you’ll find a helpful Glossary and Index t
 > _Initialization_ is the process where you set the value of a variable to something that starts the operation, in case we're constructing the loop. For example, in a loop we use a variable to track which pass of the loop we're on (such as the third time through).
 
 # K 
+
 **`key_down()`** function, 41-42
+> This function tells us whether a key is pressed. The key can be a letter key, number key, or special character key. (Since we only care about when the keys are first pressed down, we don't need a "key up" function.)
 
 **`key_held_down()`** function, 43-45, 52-53
+This function tells us whether a key is being held down. Just like `key_down()`, the key can be a letter key, number key, or special character key, but the difference is we are checking if the key is being pressed down for a longer period of time.
 
 # L 
-**List**, 28-30, 33, 77 
+
+**List**, 28-30, 33, 77  
+> This is a Python data structure that stores a collection of values, like numbers, words or variables. For example, the `TRIVIA` list stores text (strings).
 
 **`load_file()`** function, 19 
+> If you look at the **`init.py`** file, in Line 10 you can see the code, _`def load_file(fileName):`_ This is a definition of a function called _`load_file()`_. In the template file, you are calling this function on Lines 4 to 16. For example, on Line 4, in our **`ClassIntroductions.py`** file, it says _`background = load_file("Assets/Background.png")`_. You call the _`load_file()`_ function and pass the string _`"Assets/Background.png"`_ to this function. This stores the function's output in the _`background `_ variable. 
 
 # M 
+
 **Method**, 9, 19, 30, 66-67, 77-83
 > _Methods_ are built-in code so you do not have to write all the code out yourself. For example, `right()` in `turtle.right()` is a method that tells the turtle to go right. You do not have to write out all the code that makes the turtle go right, because it is already built in the `right()` method.
 
@@ -205,12 +225,13 @@ At the back of _**IncrediCoders**_, you’ll find a helpful Glossary and Index t
 **`pygame.math.Vector2()`** function, 66-68 
 
 **pygame.QUIT** method, 20
+> `quit()` is a pre defined function in the pygame package. When you say `quit()` it means that you are calling `quit` function. This piece of code, `pygame.quit()`, closes the program and you will quit the game by running this line of code.
 
 **Python programming**, 6, 17-18, 24, 28-29, 78
 > There are many coding languages. The one you are using, Python, has its own unique set of rules and functions, in order for you to be able to run your code. We believe Python is a great first language to use, as it is a full, professional language that is easy to learn (due to its syntax and readability). It's simpler than most programming languages.
 
-
 # R 
+
 **random** module, 77 
 
 **`restart_level()`** function, 56 
@@ -218,12 +239,15 @@ At the back of _**IncrediCoders**_, you’ll find a helpful Glossary and Index t
 # S
 
 **ship_rotate** variable, 43-44
+> This is a number variable that represents the rate at which the ship should rotate (how fast it turns).
 
 **SpaceWars.py** file, 40-41, 45
+> This is the template file for Level 4.
 
 **`start()`** method, 79
 
 **State**, 45, 57, 78, 83
+`Everything that the computer knows about the variables and objects in your game, at a specific point in time.`
 
 **`stop()`** function, 41, 52
 
@@ -233,8 +257,10 @@ At the back of _**IncrediCoders**_, you’ll find a helpful Glossary and Index t
 # T 
 
 **`TRIVIA[]`** list, 28-30 
+> This is the list we create for storing the questions and answers from the `Trivia.txt` file, line by line.
 
 **Trivia.txt** file, 28, 30, 34-35
+> This is the file that contains multiple sets of questions and their three answer choices. Every four lines contain a question, its correct answer, and two wrong answers.
 
 **True** keyword, 30, 79-82 
 
@@ -259,7 +285,9 @@ At the back of _**IncrediCoders**_, you’ll find a helpful Glossary and Index t
 > This file loads the map that shows you Grafika's house and IncrediCoders Academy. There are a few paths you can take, to get to the school. You'll use a different path to get to the school in Level 1, Challenge 1. In Level 1, Challenge 2, you'll go back and forth (five times) on this map, between the house and school.
 
 # U 
+
 **`update()`** function, 41, 52, 64, 80
+> This function contains the code we want to run every time the game needs to be updated. It's where all the fun game logic happens! The function takes the parameter, `delta_time`, which represents the change in time since the last update. This helps us keep the animations in their proper places and helps keep the framerate running smoothly. The `delta_time` variable is our standard for how fast we want our framerate to be, in relation to our time.
 
 # V 
 **Value**, 28-29
@@ -269,9 +297,10 @@ At the back of _**IncrediCoders**_, you’ll find a helpful Glossary and Index t
 
 # W 
 **while** keyword, 20, 30 
-> You can use a `while` statement to create a loop. The `while` loop statement has two parts. The first part is the word while, and the second part is a condition. The section of code that is inside the while loop runs repeatedly, as long as this condition is true. In order to exit the loop, you need to make this condition false. For example, in the game, the `while running:` statement repeats the code inside of it, as long as running is true. When you set `running = false` (like if you close the program window), then you make the condition `false`, and you break the loop. (Python leaves the loop and goes on to execute any other lines in the code file.)
+> You can use a `while` statement to create a loop. The `while` loop statement has two parts. The first part is the word while, and the second part is a condition. The section of code that is inside the `while` loop runs repeatedly, as long as this condition is true. In order to exit the loop, you need to make this condition false. For example, in the game, the `while running:` statement repeats the code inside of it, as long as running is true. When you set `running = false` (like if you close the program window), then you make the condition `false`, and you break the loop. (Python leaves the loop and goes on to execute any other lines in the code file.)
 
 **While loop**, 20, 30, 41
+> You can use a _`while`_ statement to create a loop. The _`while`_ loop statement has two parts. The first part is the word _`while`_, and the second part is a condition. The section of code that is inside the _`while`_ loop runs repeatedly, as long as this condition is true. In order to exit the loop, you need to make this condition false. For example, in the game, the _`while running:`_ statement repeats the code inside of it, as long as `running` is true. When you set `running = false` (like if you close the program window), then you make the condition false, and you break the loop. (Python leaves the loop and goes on to execute any other lines in the code file.)
 
 **`while running:`** statement, 30 
 
