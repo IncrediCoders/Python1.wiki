@@ -255,7 +255,7 @@ At the back of _**IncrediCoders**_, you’ll find a helpful Glossary and Index t
 > The location of the turtle on the y-axis.
 
 **`turtle.shape()`** function, 7 
-> This method changes the shape of your turtle character that you put in `turtle.shape("turtle`"). The default shape is actually an arrow. (The old Logo programming language originally made the turtle an arrow shape.) You can change the turtle shape to be any one of these (you put it in quotes in the parentheses, and replace `"turtle"`): `"arrow"`, `"turtle"` (the shape that we use), `"circle"`, `"square"`, `"triangle"`, and `"classic"`.
+> This method changes the shape of your turtle character that you put in `turtle.shape("turtle")`. The default shape is actually an arrow. (The old Logo programming language originally made the turtle an arrow shape.) You can change the turtle shape to be any one of these (you put it in quotes in the parentheses, and replace `"turtle"`): `"arrow"`, `"turtle"` (the shape that we use), `"circle"`, `"square"`, `"triangle"`, and `"classic"`.
 
 **TurtleMap.py** file, 7 
 > This file loads the map that shows you Grafika's house and IncrediCoders Academy. There are a few paths you can take, to get to the school. You'll use a different path to get to the school in Level 1, Challenge 1. In Level 1, Challenge 2, you'll go back and forth (five times) on this map, between the house and school.
@@ -271,6 +271,7 @@ At the back of _**IncrediCoders**_, you’ll find a helpful Glossary and Index t
 
 # W 
 **while** keyword, 20, 30 
+> You can use a `while` statement to create a loop. The `while` loop statement has two parts. The first part is the word while, and the second part is a condition. The section of code that is inside the while loop runs repeatedly, as long as this condition is true. In order to exit the loop, you need to make this condition false. For example, in the game, the `while running:` statement repeats the code inside of it, as long as running is true. When you set `running = false` (like if you close the program window), then you make the condition `false`, and you break the loop. (Python leaves the loop and goes on to execute any other lines in the code file.)
 
 **While loop**, 20, 30, 41
 
