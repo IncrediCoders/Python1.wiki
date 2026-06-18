@@ -92,8 +92,10 @@ At the back of _**IncrediCoders**_, you’ll find a helpful Glossary and Index t
 **Else** statement, 31-34 
 
 **Event**, 20-21, 30-31, 41 
+> An Event is an action done by the player in our game. These can be mouse clicks or button presses.
 
 **`event.get()`** function, 20, 30, 41 
+> The `event.get()` function is a function from the pygame library. We use this function to retrieve any actions performed by the player. This function also clears the queue of events performed by the player. For example, if the player presses the `W` key and then immediately presses the `S` key, the `event.get()` function capture both key presses. If the `event.get()` function were called in between the `W` key press and the `S` key press, only the `W` key press would be captured with the `S` key press still left in queue.
 
 **`event.key`** method, 21 
 
