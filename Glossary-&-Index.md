@@ -98,8 +98,10 @@ At the back of _**IncrediCoders**_, you’ll find a helpful Glossary and Index t
 > The `event.get()` function is a function from the pygame library. We use this function to retrieve any actions performed by the player. This function also clears the queue of events performed by the player. For example, if the player presses the `W` key and then immediately presses the `S` key, the `event.get()` function capture both key presses. If the `event.get()` function were called in between the `W` key press and the `S` key press, only the `W` key press would be captured with the `S` key press still left in queue.
 
 **`event.key`** method, 21 
+> The `event.key` method returns a keyboard key that allows us to assess what key has been pressed by the player so that we can tie that key to an action in the game. In this case we use it to see if the player has pressed a button to scroll through an introduction from the class.
 
 **event.type** method, 20, 31, 41 
+> The `event.type` method returns a type of event that allows us to categorize what the player has pressed. If our player presses the `x` in the top corner, the game ends and closes.
 
 # F 
 **False** keyword, 20, 30-31, 57, 66, 69, 81-82 
