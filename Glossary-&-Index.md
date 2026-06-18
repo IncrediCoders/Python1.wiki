@@ -118,6 +118,11 @@ At the back of _**IncrediCoders**_, you’ll find a helpful Glossary and Index t
 
 # H 
 **Hashtag**, 9, 21, 32, 43, 65, 77 
+`Hashtags (the # symbol) before a line of code will turn that line into a comment. A comment will not run when the program is executed. You can comment out some lines of code to test individual pieces of the program to see if they work, and then you can find where your problems are. For example, this comment in our TurtleMap.py file, won't run (it just tells us what the next new lines of code do):
+
+    ```python
+    #Creates our
+    ```
 
 **Hitbox**, 66-69 
 
