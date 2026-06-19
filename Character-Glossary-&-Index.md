@@ -198,7 +198,7 @@ Our favorite goth reptile was created by Ed Price (writer), Trinity (illustrator
 # W 
 
 **Woodchuck Norris**, 39
-> > Woodchuck was created by Ed Price (writer) and Grace Howard (illustrator), originally for the Level 2 program, Class Introductions.
+> Woodchuck was created by Ed Price (writer) and Grace Howard (illustrator), originally for the Level 2 program, Class Introductions.
 
 # Next Steps
 
