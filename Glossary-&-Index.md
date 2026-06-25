@@ -294,7 +294,7 @@ This function tells us whether a key is being held down. Just like `key_down()`,
 
 # V 
 **Value**, 28-29
-This term is a meaning for the element we are trying to access in a list. For Level 3, the value is some string in our `TRIVIA` list.
+> This term is a meaning for the element we are trying to access in a list. For Level 3, the value is some string in our `TRIVIA` list.
 
 **Variable**, 17-22, 28-31, 34, 53-56, 66, 68, 76-77 
 > A _variable_ is a storage location (kind of like a drawer) that's given a specific name (such as `SCREEN`, in this example). A variable contains a known or unknown quantity of information, which is referred to as a _value_. For example, it could be a number or a string, which is a bunch of text in quotes (like, "Grafika is great at explaining things"). Or it could be other code, like another variable or a function (which is how we're using it).
