@@ -237,6 +237,7 @@ This function tells us whether a key is being held down. Just like `key_down()`,
 > The `pygame.KEYDOWN` method checks to see if the player has pressed a key.
 
 **`pygame.math.Vector2()`** function, 66-68 
+> The `pygame.math.Vector2()` is a Pygame class the represents a 2-dimensional vector that holds x and y coordinates.
 
 **pygame.QUIT** method, 20
 > `quit()` is a pre defined function in the pygame package. When you say `quit()` it means that you are calling `quit` function. This piece of code, `pygame.quit()`, closes the program and you will quit the game by running this line of code.
