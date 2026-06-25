@@ -203,28 +203,38 @@ This function tells us whether a key is being held down. Just like `key_down()`,
 > _Methods_ are built-in code so you do not have to write all the code out yourself. For example, `right()` in `turtle.right()` is a method that tells the turtle to go right. You do not have to write out all the code that makes the turtle go right, because it is already built in the `right()` method.
 
 **`min()`** function, 53-54
+> The `min()` function takes the arguments and returns the lowest value.
 
 **Module**, 9, 19 
 > A _module_ in Python is a library, which includes an object and methods. It's a set of useful statements, just like how a toolbox is full of useful tools. A library has a specific purpose, like complex math functions, or allowing you to control a turtle. For example, we use the `screen` and `turtle` objects in Level 1.
 
 **`MY.player_collides_with()`** function, 55 
+> This function checks to see if the player has had a collision with the object(argument). This function returns a boolean(true/false).
 
 **MY.player_hitbox.location** method, 67 
+> This function sets the player's hitbox location with a Vector2 object.
 
 # P 
 **Parameter**, 53, 57, 76, 78, 82
+> A parameter in python is the variable listed inside the parentheses of a function's definition. This term is commonly confused with argument. Remember, the parameter is a term for when you define the function and the argument is the term for when you are calling the function.
 
 **PLAYER_ACCEL** variable, 53 
+> The `PLAYER_ACCEL` variable is a set number that defines how much the player can accelerate when calculating the velocity.
 
 **`player_attack_update()`** function, 69 
+> This function makes the hitbox active and starts Paul's attack animation.
 
 **PLAYER_DECEL** variable, 54 
+> The `PLAYER_DECEL` variable is a set number that defines how much the player will decelerate when calculating the velocity.
 
 **`player_pain_anim()`** function, 66 
+> This function will display Paul getting hit by the creeper on Level 6.
 
 **pygame** module, 19-21, 23, 31, 41-45, 52-53, 66 
+> The pygame module is the library where we borrow the basic framework for building Incredicoders games. This library has functions and objects that are useful for creating objects and functions.
 
 **pygame.KEYDOWN** method, 20 
+> The `pygame.KEYDOWN` method checks to see if the player has pressed a key.
 
 **`pygame.math.Vector2()`** function, 66-68 
 
