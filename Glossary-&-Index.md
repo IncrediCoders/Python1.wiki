@@ -141,6 +141,7 @@ The `else:` statement provides an alternative if the `if` statement isn't true. 
 > A `for` loop is a group of code that will repeat as many times as possible as long as the condition is true. For example, let's say your condition is that the loop will run until your variable equals 10. If your variable is initially set to equal zero, and you add one to your variable each time the loop runs, then your loop runs 10 times. This saves you from writing those lines of code more than one time.
 
 **from** keyword, 7, 41
+> The 'from' keyword allows us to import libraries so we can use the functions and objects from that library.
 
 **Function**, 19, 30, 32-34, 52-53, 55-56, 65-66, 69
 > This is a block of code that does something. A function usually performs one or more specific action(s), for example if a variable's value is equal to 1, then a function for displaying its value would display the number 1. One example is the _`display()`_ function.
@@ -155,6 +156,7 @@ The `else:` statement provides an alternative if the `if` statement isn't true. 
 ```
 
 **Hitbox**, 66-69 
+> A Hitbox is an invisible area of our character that represents where they can be attacked or damaged.
 
 # I
 
@@ -168,8 +170,10 @@ The `else:` statement provides an alternative if the `if` statement isn't true. 
 > _Importing_ means to load libraries (which are toolboxes full of tools) into a program. For example, we import the `turtle` module to load and access the `turtle` methods (commands and properties). After you import the `turtle` module, you can set the shape and color of the turtle.
 
 **Incredicards.py** file, 76 
+> The Incredicars.py file is Level 7 of our Incredicoders game.
 
 **Index**, 29, 33
+> An Index in Python is a representation of a position. When we access a list, the index will be the number designating the position of the element in a list.
 
 **init.py**, 7, 19, 28, 40-41, 52, 57, 64-65, 76-77, 80
 > We have an **init.py** file for every level. We put extra code in this file that you don't need to write yourself. For Level 1, the code in the init.py file grabs the files from your folder (so your Turtle Map program can use it), like the Background.gif file.
