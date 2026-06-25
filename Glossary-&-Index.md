@@ -248,8 +248,10 @@ This function tells us whether a key is being held down. Just like `key_down()`,
 # R 
 
 **random** module, 77 
+> The `random` module allows us to use objects and functions to generate random numbers.
 
 **`restart_level()`** function, 56 
+> The `restart_level()` function restarts Paul to the beginning of the current level.
 
 # S
 
