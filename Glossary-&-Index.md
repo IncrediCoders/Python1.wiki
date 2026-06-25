@@ -7,6 +7,7 @@ _**Paul Python** added this page on July 29, 2025_
 At the back of _**IncrediCoders**_, you’ll find a helpful Glossary and Index to support your learning journey. The glossary defines key coding terms and concepts used throughout the book, while the index helps you quickly find where each topic appears. You can click a letter to jump down to that section of this glossary:
 
     [A](https://github.com/IncrediCoders/Python1/wiki/Glossary-&-Index#a)  |  [B](https://github.com/IncrediCoders/Python1/wiki/Glossary-&-Index#b)  |  [C](https://github.com/IncrediCoders/Python1/wiki/Glossary-&-Index#c)  |  [D](https://github.com/IncrediCoders/Python1/wiki/Glossary-&-Index#d)
+
 * [E](https://github.com/IncrediCoders/Python1/wiki/Glossary-&-Index#e)
 * [F](https://github.com/IncrediCoders/Python1/wiki/Glossary-&-Index#f)
 * [H](https://github.com/IncrediCoders/Python1/wiki/Glossary-&-Index#h)
