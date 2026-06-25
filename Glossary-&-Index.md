@@ -262,11 +262,13 @@ This function tells us whether a key is being held down. Just like `key_down()`,
 > This is the template file for Level 4.
 
 **`start()`** method, 79
+> The `start()` method creates the players and sets who is attacking and who is defending.
 
 **State**, 45, 57, 78, 83
 `Everything that the computer knows about the variables and objects in your game, at a specific point in time.`
 
 **`stop()`** function, 41, 52
+> This function ends the game.
 
 **Syntax**, 7 
 > _Syntax_ is the correct way to write code--just like proper spelling and grammar is the correct way to write English. If your syntax is correct, the code you write will be read by the computer, and your instructions will be executed (your code runs like expected). However, if the syntax does not match exactly as the Python language expects it, then the program may not execute your code in the way that you wanted. You might get errors that you've got to fix.
@@ -280,6 +282,7 @@ This function tells us whether a key is being held down. Just like `key_down()`,
 > This is the file that contains multiple sets of questions and their three answer choices. Every four lines contain a question, its correct answer, and two wrong answers.
 
 **True** keyword, 30, 79-82 
+> The `True` keyword in Python is a boolean. It is usually used in conjunction with a conditional statement to determine whether we should execute the block of code in the statement.
 
 **turtle** module, 6-9 
 > The `turtle` module is a set of methods (or commands) that tell the turtle what to do. They describe what the turtle is going to look like (the properties). For example, you can tell the turtle to move or rotate. These are commands. You can also change the color of the turtle (using `turtle.color()`) or the shape of the turtle (using `turtle.shape(`)). These are properties. In this program, our turtle is green and is shaped like a turtle (rather than an arrow, which is the default shape). These are properties that we set. Together, commands and properties are called methods.
@@ -288,6 +291,7 @@ This function tells us whether a key is being held down. Just like `key_down()`,
 > This method changes the color of your turtle character to any color that you put in the parentheses. It will turn the turtle character to that color. Be sure to use quotes. For example, you use the code `turtle.color("green")` to change the turtle's color to green.
 
 **`turtle.Screen()`** function, 6 
+> The `turtle.Screen()` function creates the background display of Level 1.
 
 **`turtle.setx()`** function, 8 
 > The location of the turtle on the x-axis.
@@ -308,6 +312,7 @@ This function tells us whether a key is being held down. Just like `key_down()`,
 
 # V 
 **Value**, 28-29
+This term is a meaning for the element we are trying to access in a list. For Level 3, the value is some string in our `TRIVIA` list.
 
 **Variable**, 17-22, 28-31, 34, 53-56, 66, 68, 76-77 
 > A _variable_ is a storage location (kind of like a drawer) that's given a specific name (such as `SCREEN`, in this example). A variable contains a known or unknown quantity of information, which is referred to as a _value_. For example, it could be a number or a string, which is a bunch of text in quotes (like, "Grafika is great at explaining things"). Or it could be other code, like another variable or a function (which is how we're using it).
@@ -320,6 +325,7 @@ This function tells us whether a key is being held down. Just like `key_down()`,
 > You can use a _`while`_ statement to create a loop. The _`while`_ loop statement has two parts. The first part is the word _`while`_, and the second part is a condition. The section of code that is inside the _`while`_ loop runs repeatedly, as long as this condition is true. In order to exit the loop, you need to make this condition false. For example, in the game, the _`while running:`_ statement repeats the code inside of it, as long as `running` is true. When you set `running = false` (like if you close the program window), then you make the condition false, and you break the loop. (Python leaves the loop and goes on to execute any other lines in the code file.)
 
 **`while running:`** statement, 30 
+> The `while running:` statement is a conditional statement that checks to see whether or not the game should continue or if it should end. If running is false, then the game ends.
 
 # X 
 **X axis**, 8 
