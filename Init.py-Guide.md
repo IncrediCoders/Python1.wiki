@@ -18,7 +18,7 @@ Pick a level to see what's in its init.py files:
 * [Level 7](https://github.com/IncrediCoders/Python1/wiki/Init.py-Guide#level-7)
 
 ## Level 1
-* [All Init.py Files](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level1/init.py)
+* [Main Program](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level1/init.py)
    * We only define the _`get_file()`_ function, which returns the absolute path of a file.
 
 **Note:** _The init.py file has the same content for the Main Program, Challenge 1, and Challenge 2._
@@ -35,8 +35,8 @@ Pick a level to see what's in its init.py files:
     * Initializes Pygame, the font object, and the window's title.
     * Sets up the screen.
     * _`display(background, current_text, current_character):`_ Displays a character to the screen
-* [Challenge 1](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level2/Challenges/Challenge1/init.py)
-* [Challenge 2](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level2/Challenges/Challenge2/init.py)
+* [Challenge 1](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level2/Challenges/Challenge1/init.py) - No change.
+* [Challenge 2](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level2/Challenges/Challenge2/init.py) - No change.
 
 ## Level 3
 
