@@ -144,7 +144,13 @@ Pygame is a free, open-source Python library designed for building video games. 
 
 We use Pygame extensively as library to setup movement, collisions, anything you would need to build a game!
 
-# For Loop
+## For Loop
+A `for` loop in programming is a control flow statement that executes everything in its block for a fixed number of times. It is commonly used to iterate through data structures.
+
+## Initialization
+Initialization is the process of creating a state of objects in your program. Values are assigned to constructors so that our program can work with initial values.
+
+## Functions
 
 ## Level 3
 
