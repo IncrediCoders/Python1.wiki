@@ -7,18 +7,19 @@ _**Paul Python** added this page on July 29, 2025_
 We're compiling all our questions about the book here, so don't be surprised if this page grows over time!
 
 We divided the questions into categories on this page:
-* Technologies
-* The Book
+* [Technologies](https://github.com/IncrediCoders/Python1/wiki/Formidable-FAQ#technologies)
+* [The Code](https://github.com/IncrediCoders/Python1/wiki/Formidable-FAQ#the-code)
+* [The Book](https://github.com/IncrediCoders/Python1/wiki/Formidable-FAQ#the-book)
 
 # Technologies
 
 ## Why did we pick Python and the other technologies?
 
-This answers Python, as well as why we picked Pygame, Visual Studio Code, and GitHub. Each answer is explained in detail in the [Meet the Technologies](https://github.com/IncrediCoders/Python1/wiki/Meet-the-Technologies) article.
+This answers why we picked Python, Pygame, Visual Studio Code, and GitHub. Each answer is explained in detail in the [Meet the Technologies](https://github.com/IncrediCoders/Python1/wiki/Meet-the-Technologies) article.
 
 ## Why didn't you use Replit or GitHub Codespaces?
 
-We actually did use Replit. It's more stable for Python, but for Pygame, it's newer, there were issues, and they seemed to change the interface regularly, which kept breaking our code. So, so we had to move on!
+We actually did use Replit. It's more stable for Python, but for Pygame, it's newer, there were issues, and Replit seemed to change the interface regularly, which kept breaking our code. So, so we had to move on!
 
 For GitHub Codespaces, we found that it requires a Docker container for us to use. 
 
@@ -28,41 +29,50 @@ So, we'd love to use an online code editor, but it's got to work with Python and
 
 We capture the Known Issues on the instructions page. Many of these known issues exist because the Pygame library and our init.py code files don't cover every scenario. The goal is instead to simplify the code and focus on the learning experience over the polished gameplay.  (In other words, if we made the code a lot more complicated, then that would defeat the purpose of learning how to code.)
 
-TO DO: Link to the Known Issues/instructions.
+TO DO: Link to the Known Issues/instructions. To do this after breaking up the Download page and the Instructions page into two pages.
 
 # The Code
 
 ## Who wrote the code?
 
-TBD
+The code for our IncrediCoders games and programs was written by many different developers working together! 
+
+TODO: List out the developers?
 
 ## Why do we use code templates?
 
-TBD
+I've been involved in writing coding books and templates for various other coding curriculum. We've found that providing templates is a great way to focus on learning one part of code from a larger program or game.
+
+If you require the reader to complete all the code, then we've found that either: 
+* You end up with way too much instructions explanations, and text (the book becomes too long to publish).
+* You end up having the reader build a lot of small applications, which aren't fun, interesting, or sometimes even helpful, when they need to learn how to build a complete program.
+* You end up writing out all the code for the reader to copy, and then the result is that the reader is just copying code and not learning enough.
+
+By providing code templates, we can help the reader learn some important lessons while completing full programs and games.
 
 ## Why do we use init.py files, and what's in them?
 
-TBD
+We use initialization files to help load important settings and files, and to set up functions and other code. To learn more in detail about initialization files, see [Level 2: Initialization Files](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Initialization-Files). Also, see our [Init.py Guide](https://github.com/IncrediCoders/Python1/wiki/Init.py-Guide) for detailed information about the code we include in each **init.py** file.
 
-## Why each game written it is?
+## Why is each game written the way it is?
 
-This is kind of question that applies to every program created, but it's still a great question. Let's look at the basic game logic for each game, to explain why each game was written a specific way:
+This kind of question applies to every program created, but it's still a great question. Let's look at the basic game logic for each game, to explain why each game was written a specific way:
 
 TBD
 
 ## Why did we use a specific code structure?
 
-A code structure is how we choose to lay out the code in our files.
+A code structure is how we choose to lay out the code in our files. For IncrediCoders files, we tried to follow the standard expectations around code structure.
 
 TBD
 
 ## What case style do we use and why?
 
-TBD
+There are many different case styles that coders use, to capitalize variables and other elements of code. We use snake casing (with underlines) for functions (such as `this_is_a_function()`), Pascal/camel casing (with the first letter capped) for variables and lists, and all-caps casing for environment variables, global variables, and ENUMS. For more information, see [Code Conventions > Case Styles](https://github.com/IncrediCoders/Python1/wiki/Code-Conventions#case-styles).
 
 ## Why are some lines of code longer than others?
 
-In the book, you will find some short lines of code and also some longer ones. A few of the long lines are shown across two printed lines so they can fit on the page. We do this on purpose to give you practice with both simple and more complex code, and to help you get comfortable reading, using, and fixing longer lines of code when you need to.
+In the book, you will find some short lines of code and also some longer ones. A few of the long lines are shown across two printed lines so they can fit on the page. We do this on purpose to give you practice with both simple and more complex code, and to help you get comfortable reading, using, and fixing longer lines of code when you need to. For more information, see [Code Conventions > Line Length](https://github.com/IncrediCoders/Python1/wiki/Code-Conventions#line-length).
 
 ## Why don't we teach the `print()` function in the book?
 
@@ -70,7 +80,7 @@ Because we’re displaying text in game windows, we draw the text to the screen.
 
 ## Why don't you teach more advanced coding topics in the book, and what are they?
 
-TBD
+Advanced coding techniques help experienced developers become more efficient. We chose not to include some of these techniques in the book, as our readers are learning the basics of Python programming. For more information about these advanced techniques, see [Code Conventions > Advanced Coding](https://github.com/IncrediCoders/Python1/wiki/Code-Conventions#advanced-coding).
 
 # The Book
 
@@ -96,11 +106,11 @@ For shading and lighting, I wanted to put the stake in the ground that we weren'
 
 ## Why are there so many snakes and reptiles?
 
-Answer coming soon!
+TBD - Answer coming soon!
 
 ## What are your influences as a writer?
 
-Answer coming soon!
+TBD - Answer coming soon!
 
 ## Who are the illustrators who worked on this book?
 
@@ -124,7 +134,7 @@ Breaking down the information by creator:
 7. Maria Becerra (our lead game artist) co-created 2 characters (Quackintosh and SB Turtle).
 8. Taylor Barron co-created 1 character (Grafika Turtle).
 
-More answers coming soon!
+TBD - More answers coming soon!
 
 # Next Steps
 
