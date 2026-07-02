@@ -20,8 +20,8 @@ Pick a level to see what's in its init.py files:
 ## Level 1
 * [Main Program](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level1/init.py)
    * We only define the _`get_file()`_ function, which returns the absolute path of a file.
-
-**Note:** _The init.py file has the same content for the Main Program, Challenge 1, and Challenge 2._
+* [Challenge 1](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level1/Challenges/Challenge1/init.py) - No change.
+* [Challenge 2](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level1/Challenges/Challenge2/init.py) - No change.
 
 ## Level 2
 
