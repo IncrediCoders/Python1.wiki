@@ -31,7 +31,7 @@ Pick a level to see what's in its init.py files:
   * Part 2: Creates a framework of general classes and methods.
     * _`load_file(fileName):`_ Grabs the image files from your folder.
     * _`display_text(screen, current_text):`_ Displays text to the screen. It also wraps the text for formatting.
-  * Part 3: Sets up for the Class Introductions game.
+  * Part 3: Sets up for the Class Introductions program.
     * Initializes Pygame, the font object, and the window's title.
     * Sets up the screen.
     * _`display(background, current_text, current_character):`_ Displays a character to the screen
