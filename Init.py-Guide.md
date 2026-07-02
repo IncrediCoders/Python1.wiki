@@ -18,13 +18,14 @@ Pick a level to see what's in its init.py files:
 * [Level 7](https://github.com/IncrediCoders/Python1/wiki/Init.py-Guide#level-7)
 
 ## Level 1
-* [Init.py Guide File Level 1](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level1/init.py)
+* [All Init.py Files](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level1/init.py)
+   * We only define the _`get_file()`_ function, which returns the absolute path of a file.
 
-**Note:** _The init.py file has the same contents for Main game, Challenge 1, and Challenge 2._
+**Note:** _The init.py file has the same contents for the Main Program, Challenge 1, and Challenge 2._
 
 ## Level 2
 
-* [Main Game](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level2/init.py)
+* [Main Program](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level2/init.py)
   * Part 1: Imports dependencies and assigns the global variables.
     * Imports the file path, the _`pygame`_ module, and the _`textwrap`_ module.
   * Part 2: Creates a framework of general classes and methods.
