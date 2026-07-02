@@ -59,7 +59,9 @@ Pick a level to see what's in its init.py files:
     * Loads the introduction screen to start a new game.
     * Exits the game if the player clicks the Close button.
 * [Challenge 1](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level3/Challenges/Challenge1/init.py)
-* [Challenge 2](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level3/Challenges/Challenge2/init.py)
+   * On Line 236, for Challenge 1, we check if it's the last question. This is different than the Main Game and Challenge 2.
+   * The rest of the file is the same.
+* [Challenge 2](https://github.com/IncrediCoders/Python1/blob/IncrediCoders/Level3/Challenges/Challenge2/init.py) - The same as the Main Game file.
 
 ## Level 4
 
