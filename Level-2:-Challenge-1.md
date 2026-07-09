@@ -116,6 +116,10 @@ On Line 40, _`current_text = text_annie_conda`_ sets the variable _`current_char
 
 On Line 42, _`while running:`_, starts the while loop that will repeat the text a total of five times.
 
+> ### While Loop
+>   
+> A while loop is a type of loop that executes the block of code beneath it while the condition in the parentheses is true. In our case here, the condition is that we are still running the game. We initially set running = True, then change that condition to False when we want the loop to end.
+
 On Line 43, you can see _`display(background, current_text, current_character)`_, that is a function call. If you look at the _**inti.py**_ file, you will see this function on line 45. This function displays the current text and the current character on the background image that was loaded in earlier.
 
 On Line 44, _`EVENTS = pygame.event.get()`_ sets the variable "EVENTS" to the pygame.event that was downloaded earlier.
