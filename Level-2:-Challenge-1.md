@@ -134,6 +134,10 @@ A nested loop is when you have a loop (such as a _`for`_ loop) inside of another
 
 On Line 46, the if statement _`if event.type == pygame.QUIT:`_, will evaluate to true or false. When the condition is false, then the code will skip on Line 47 and move to Line 48. Otherwise Line 47 will run.
 
+> ### If Ladder/Statement
+>   
+> An if ladder is a sequence of conditional if statements that execute if the condition is true. These if statements check to see if the player has pressed the 'x' button to end the game and close the window.
+
 On Line 47, as mentioned _`running = False`_ runs when the _`event.type == pygame.QUIT`_ condition is true. The _`running = False`_ will store false value in the "running" variable.
 
 On Line 48, _`if event.type == pygame.KEYDOWN:`_, this is another evaluation of true or false whether the variable _`event.type`_ is equal to a certain command from the pygame file which in this case is KEYDOWN.
