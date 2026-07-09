@@ -121,6 +121,10 @@ On Line 54, you'll add IntelliScents' class introduction to the text list. This 
 
 On Line 55, you're going to add Java Lynn to the character list. This is like the code you wrote on Line 53, for IntelliScents' background image. _**Type in the**_ _`CHARACTERS.append()`_ _**function**_. Inside the parentheses, _**type in the**_ _`java_lynn`_ _**variable**_.
 
+> ### Function
+>   
+> A function is a block of code that performs one or more specific action(s) For example if a variable's value is equal to 1, then a function for displaying its value would display the number 1. In this example, _`CHARACTERS.append()`_ includes the _`append()`_ method, which is a built-in function from Python's list library. A function is generally defined as a standalone block of code, while a method is a code that is class or object specific.
+
 On Line 56, you'll add Java Lynn's class introduction to the text list. This is similar to the code you wrote on Line 54. _**Type in the**_ _`TEXT.append()`_ _**function**_. Inside the parentheses, _**type in the**_ _`text_java_lynn`_ _**variable**_. This sets up Java Lynn's introduction text to show on her background image.
 
 On Line 57, you want to add Captain Javo to the character list. This is like the code you wrote on Lines 53 and 55. _**Type in the**_ _`CHARACTERS.append()`_ _**function**_. Inside the parentheses, _**type in the**_ _`captain_javo`_ _**variable**_.
