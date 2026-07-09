@@ -20,7 +20,15 @@ Here are some more helpful articles about variables, key events, and if statemen
 
 # More About Initialization
 
-TBD
+* TBD - Conceptual articles.
+
+## Initialization Videos
+
+* TBD - Any videos?
+
+## Initialization Examples
+
+* TBD - These are more coding examples.
 
 # More About Variables
 
@@ -54,7 +62,15 @@ TBD
 
 # More About While Loops
 
-TBD
+* TBD - Conceptual articles
+
+## While Loops Videos
+
+* TBD - Any videos?
+
+## While Loops Examples
+
+* TBD - These are more procedural coding examples.
 
 # More About Events
 
@@ -123,7 +139,15 @@ and the different command for it. He provides different examples of these statem
 
 # More About Displaying Text
 
-TBD
+* TBD - Conceptual articles
+
+## Displaying Text Videos
+
+* TBD - Any videos?
+
+## Displaying Text Examples
+
+* TBD - These are more procedural coding examples.
 
 # Next Steps
 
