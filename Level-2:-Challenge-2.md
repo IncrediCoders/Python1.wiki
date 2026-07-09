@@ -83,7 +83,11 @@ You're just going to uncomment (remove the hashtag) for Lines 40, 47, and 48.
 
 On Line 37, the comment _`#Initializes the lists`_ explains that Lines 38 and 40 initialize the two list variables to contain the characters and their introduction text.
 
-On Line 38, _`CHARACTERS = []`_ initializes the list variable. A list variable is a kind of variable that stores a list of items. Currently, the list is empty, but we'll add the characters' variables into this list. 
+On Line 38, _`CHARACTERS = []`_ creates the list and assigns it to the _`CHARACTERS`_ variable.  
+
+> ### List
+>   
+> A list is a data structure that stores a list of elements. Currently, the list is empty, but we'll add the characters' variables into this list. Lists have an index, where each item in the list is assigned a number, based on the order that they are entered into the list. The index starts with _`0`_, which corresponds with the first element in the list. Lists are often called arrays in other programming languages. Python is unique from some other languages, in that you can dynamically add more elements to the list, as you go. Often, arrays are a fixed length.
 
 On Line 39, _`#TODO: Uncomment the line below to initialize the TEXT list`_ instructs you to uncomment the next line, Line 40, so that it will be included when you run the code.
 
