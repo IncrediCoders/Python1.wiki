@@ -124,6 +124,10 @@ On Line 43, you can see _`display(background, current_text, current_character)`_
 
 On Line 44, _`EVENTS = pygame.event.get()`_ sets the variable "EVENTS" to the pygame.event that was downloaded earlier.
 
+> ### Event
+>   
+> An event is an action done by the player. These can be keyboard presses, mouse clicks, or even movement of the mouse.
+
 On Line 45, _`for event in EVENTS:`_ is a nested loop inside of the while loop that will run when there is an event in the "EVENTS" variable. 
 
 A nested loop is when you have a loop (such as a _`for`_ loop) inside of another loop. Each time the outer loop runs, then the inner loop starts over and runs however many times it is set for.
