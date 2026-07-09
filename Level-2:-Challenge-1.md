@@ -118,7 +118,7 @@ On Line 42, _`while running:`_, starts the while loop that will repeat the text 
 
 > ### While Loop
 >   
-> A while loop is a type of loop that executes the block of code beneath it while the condition in the parentheses is true. In our case here, the condition is that we are still running the game. We initially set running = True, then change that condition to False when we want the loop to end.
+> A _`while`_ loop is a type of loop that executes the block of code beneath it while the condition in the parentheses is true. In our case here, the condition is that we are still running the game. We initially set _`running = True`_, then change that condition to _`False`_ when we want the loop to end.
 
 On Line 43, you can see _`display(background, current_text, current_character)`_, that is a function call. If you look at the _**inti.py**_ file, you will see this function on line 45. This function displays the current text and the current character on the background image that was loaded in earlier.
 
@@ -126,7 +126,7 @@ On Line 44, _`EVENTS = pygame.event.get()`_ sets the variable "EVENTS" to the py
 
 > ### Event
 >   
-> An event is an action done by the player. These can be keyboard presses, mouse clicks, or even movement of the mouse.
+> An _event_ is an action done by the player. These can be keyboard presses, mouse clicks, or even movement of the mouse.
 
 On Line 45, _`for event in EVENTS:`_ is a nested loop inside of the while loop that will run when there is an event in the "EVENTS" variable. 
 
@@ -136,7 +136,7 @@ On Line 46, the if statement _`if event.type == pygame.QUIT:`_, will evaluate to
 
 > ### If Ladder/Statement
 >   
-> An if ladder is a sequence of conditional if statements that execute if the condition is true. These if statements check to see if the player has pressed the 'x' button to end the game and close the window.
+> An _`if`_ ladder is a sequence of conditional _`if`_ statements that execute if the condition is true. These if statements check to see if the player has pressed the 'x' button to end the game and close the window.
 
 On Line 47, as mentioned _`running = False`_ runs when the _`event.type == pygame.QUIT`_ condition is true. The _`running = False`_ will store false value in the "running" variable.
 
