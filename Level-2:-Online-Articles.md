@@ -20,9 +20,16 @@ Here are some more helpful articles about variables, key events, and if statemen
 
 # More About Initialization
 
+* [Python __init__() Method](https://www.w3schools.com/python/python_class_init.asp) - This is a W3schools page on Python __init__() methods.
+
+* [__init__ in Python](https://www.geeksforgeeks.org/python/__init__-in-python/) - This is a GeeksforGeeks page on the __init__ function and its role in  Python initialization.
+
 * TBD - Conceptual articles.
 
+* [Class Initialization in Python](https://medium.com/@jayantnehra18/class-initialization-in-python-490ff3cef10f) - This article gives a brief introduction to class initialization in Python and how constructors are used to instantiate objects.
+
 ## Initialization Videos
+* [Python's __init__() Method](https://www.youtube.com/watch?v=AsafkCAJpJ0)
 
 * TBD - Any videos?
 
