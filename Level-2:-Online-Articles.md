@@ -69,9 +69,15 @@ Here are some more helpful articles about variables, key events, and if statemen
 
 # More About While Loops
 
+* [While Loop](https://cs.stanford.edu/people/nick/py/python-while.html) - This is a description of how while loops are used in Python presented by Stanford University.
+
+*[Python while Loops](https://realpython.com/python-while-loop/) - This is an article from RealPython describing the behavior of while loops and why we use them
+
 * TBD - Conceptual articles
 
 ## While Loops Videos
+
+* [Python While Loops](https://www.youtube.com/watch?v=x6L-QdezfaY) - This is a short 10 minute video on while loops in Python.
 
 * TBD - Any videos?
 
