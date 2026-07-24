@@ -77,7 +77,7 @@ Here are some more helpful articles about variables, key events, and if statemen
 
 ## While Loops Videos
 
-* [Python While Loops](https://www.youtube.com/watch?v=x6L-QdezfaY) - This is a short 10 minute video on while loops in Python.
+*[Python While Loops](https://www.youtube.com/watch?v=x6L-QdezfaY) - This is a short 10 minute video on while loops in Python.
 
 * TBD - Any videos?
 
