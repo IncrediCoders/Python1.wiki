@@ -20,22 +20,27 @@ Here are some more helpful articles about variables, key events, and if statemen
 
 # More About Initialization
 
-* [Python __init__() Method](https://www.w3schools.com/python/python_class_init.asp) - This is a W3schools page on Python __init__() methods.
+* [Python __init__() Method - W3Schools](https://www.w3schools.com/python/python_class_init.asp) - This is a W3schools page on Python __init__() methods.
 
-* [__init__ in Python](https://www.geeksforgeeks.org/python/__init__-in-python/) - This is a GeeksforGeeks page on the __init__ function and its role in  Python initialization.
+* [__init__ in Python - Geeks for Geeks](https://www.geeksforgeeks.org/python/__init__-in-python/) - This is a GeeksforGeeks page on the __init__ function and its role in  Python initialization.
 
-* TBD - Conceptual articles.
+* [Class Initialization in Python - Jayant Nehra](https://medium.com/@jayantnehra18/class-initialization-in-python-490ff3cef10f) - This article gives a brief introduction to class initialization in Python and how constructors are used to instantiate objects.
 
-* [Class Initialization in Python](https://medium.com/@jayantnehra18/class-initialization-in-python-490ff3cef10f) - This article gives a brief introduction to class initialization in Python and how constructors are used to instantiate objects.
+* [What Is Python's __init__.py For? - Real Python](https://realpython.com/python-init-py/) - Understanding how to effectively use __init__.py helps you structure your Python packages in a clear, maintainable way, improving usability and namespace management.
 
 ## Initialization Videos
-* [Python's __init__() Method](https://www.youtube.com/watch?v=AsafkCAJpJ0)
 
-* TBD - Any videos?
+* [Python's __init__() Method - Live Python](https://www.youtube.com/watch?v=AsafkCAJpJ0) - This 8 minute tutorial provides a succinct explanation of Python's __init__() method, which'll be the only one you ever need!
+
+* [Why __init__.py File is Used in Python Projects - 2MinutesPy](https://www.youtube.com/watch?v=mWaMSGwiSB0) - This video peels back the layers to reveal the secrets of the "__init__.py" file and why it plays a crucial role in your Python packages.
+
+* [What does '__init__.py' do in Python? - Tech with Tim](https://www.youtube.com/watch?v=VEbuZox5qC4) - If you've read a fair amount of Python code, then you've probably seen this "__init__.py" file pop up quite a few times. It's especially common in larger Python projects. This video breaks down exactly what this file is, when you should use it, and exactly how it works.
 
 ## Initialization Examples
 
-* TBD - These are more coding examples.
+* [python-package-quickstart - michaelcurrin.github.io](https://michaelcurrin.github.io/python-package-quickstart/) - This is a simple template for a Python project that can be installed with pip. It includes docs and a tutorial.
+
+* [How to Write Correct __init__.py Files for Python Packages - PythonTutorials.net](https://www.pythontutorials.net/blog/how-do-i-write-good-correct-package-init-py-files/) - This guide demystifies __init__.py, and it explores its core roles, best practices for structure, the critical __all__ variable, and real-world examples with subpackages. By the end, you’ll be able to craft __init__.py files that make your packages more usable, maintainable, and professional.
 
 # More About Variables
 
