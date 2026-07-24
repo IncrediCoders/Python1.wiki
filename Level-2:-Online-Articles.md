@@ -19,8 +19,8 @@ Here are some more helpful articles about variables, key events, and if statemen
   * [While Loops Examples](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Online-Articles#while-loops-examples)
 
 * [More About Events](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Online-Articles#more-about-events)
-  * [Events Videos]()
-  * [Events Examples]()
+  * [Events Videos](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Online-Articles#event-videos)
+  * [Events Examples](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Online-Articles#event-examples)
 
 * [More About Key Events](https://github.com/CodaKids/Python1/wiki/Level-2:-Online-Articles#more-about-key-events)
   * [Key Events Videos](https://github.com/CodaKids/Python1/wiki/Level-2:-Online-Articles#key-event-videos)
