@@ -94,7 +94,7 @@ Here are some more helpful articles about variables, key events, and if statemen
 
 * [Python While Loops - Visually Explained](https://www.youtube.com/watch?v=x6L-QdezfaY) - This is a short 10 minute video on while loops in Python.
 
-* [While loops in Python](https://www.youtube.com/watch?v=rRTjPnVooxE) - This is a video about while loops in Python.
+* [While loops in Python - Bro Code](https://www.youtube.com/watch?v=rRTjPnVooxE) - This is a video about while loops in Python.
 
 ## While Loops Examples
 
@@ -105,6 +105,10 @@ Here are some more helpful articles about variables, key events, and if statemen
 # More About Events
 
 TBD
+
+## Event Videos
+
+## Event Examples
 
 # More About Key Events
 
