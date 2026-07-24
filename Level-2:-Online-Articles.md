@@ -14,6 +14,14 @@ Here are some more helpful articles about variables, key events, and if statemen
   * [Variables Videos](https://github.com/CodaKids/Python1/wiki/Level-2:-Online-Articles#variable-videos)
   * [Variables Examples](https://github.com/CodaKids/Python1/wiki/Level-2:-Online-Articles#variable-examples)
 
+* [More About While Loops](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Online-Articles#more-about-while-loops)
+  * [While Loops Videos](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Online-Articles#while-loops-videos)
+  * [While Loops Examples](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Online-Articles#while-loops-examples)
+
+* [More About Events](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Online-Articles#more-about-events)
+  * [Events Videos]()
+  * [Events Examples]()
+
 * [More About Key Events](https://github.com/CodaKids/Python1/wiki/Level-2:-Online-Articles#more-about-key-events)
   * [Key Events Videos](https://github.com/CodaKids/Python1/wiki/Level-2:-Online-Articles#key-event-videos)
   * [Key Events Examples](https://github.com/CodaKids/Python1/wiki/Level-2:-Online-Articles#key-event-examples)
@@ -80,7 +88,7 @@ Here are some more helpful articles about variables, key events, and if statemen
 
 * [Python While Loops - Real Python](https://realpython.com/python-while-loop/) - This is an article from Real Python describing the behavior of while loops and why we use them.
 
-8 {Python While Loops - W3Schools}(https://www.w3schools.com/python/python_while_loops.asp) - This article explains Python While loops and gives examples of common scenarios.
+* [Python While Loops - W3Schools](https://www.w3schools.com/python/python_while_loops.asp) - This article explains Python While loops and gives examples of common scenarios.
 
 ## While Loops Videos
 
