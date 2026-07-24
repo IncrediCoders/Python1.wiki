@@ -6,6 +6,10 @@ _**Mrs. Scratcher** added this page on March 14, 2025_
 
 Here are some more helpful articles about variables, key events, and if statements! You can skip down to these sections on this page:
 
+* [More About Initialization](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Online-Articles#more-about-initialization)
+  * [Initialization Videos](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Online-Articles#initialization-videos)
+  * [Initialization Examples](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Online-Articles#initialization-examples)
+
 * [More About Variables](https://github.com/CodaKids/Python1/wiki/Level-2:-Online-Articles#more-about-variables)
   * [Variables Videos](https://github.com/CodaKids/Python1/wiki/Level-2:-Online-Articles#variable-videos)
   * [Variables Examples](https://github.com/CodaKids/Python1/wiki/Level-2:-Online-Articles#variable-examples)
@@ -72,23 +76,23 @@ Here are some more helpful articles about variables, key events, and if statemen
 
 # More About While Loops
 
-* [While Loop](https://cs.stanford.edu/people/nick/py/python-while.html) - This is a description of how while loops are used in Python presented by Stanford University.
+* [While Loop - Stanford/Nick](https://cs.stanford.edu/people/nick/py/python-while.html) - This is a description of how while loops are used in Python presented by Stanford University.
 
-* [Python while Loops](https://realpython.com/python-while-loop/) - This is an article from RealPython describing the behavior of while loops and why we use them
+* [Python While Loops - Real Python](https://realpython.com/python-while-loop/) - This is an article from Real Python describing the behavior of while loops and why we use them.
 
-* TBD - Conceptual articles
+8 {Python While Loops - W3Schools}(https://www.w3schools.com/python/python_while_loops.asp) - This article explains Python While loops and gives examples of common scenarios.
 
 ## While Loops Videos
 
-* [Python While Loops](https://www.youtube.com/watch?v=x6L-QdezfaY) - This is a short 10 minute video on while loops in Python.
+* [Python While Loops - Visually Explained](https://www.youtube.com/watch?v=x6L-QdezfaY) - This is a short 10 minute video on while loops in Python.
 
 * [While loops in Python](https://www.youtube.com/watch?v=rRTjPnVooxE) - This is a video about while loops in Python.
 
-* TBD - Any videos?
-
 ## While Loops Examples
 
-* TBD - These are more procedural coding examples.
+* [Python While Loop Guide: Syntax & Examples - Pytutorial](https://pytutorial.com/python-while-loop-guide-syntax-examples/) - This article will teach you everything about the while loop. You will learn its syntax, see practical examples, and understand how to use it effectively. It also covers common pitfalls like infinite loops.
+
+* [Python Loops Explained: for, while, break, and continue - OpenPython](https://openpython.org/articles/python-loops-for-while-guide) - This guide covers Python's for and while loops, when to use each, and how break, continue, and else work inside loops.
 
 # More About Events
 
