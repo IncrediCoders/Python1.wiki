@@ -107,8 +107,13 @@ Here are some more helpful articles about variables, key events, and if statemen
 TBD
 
 ## Event Videos
+* [How Does Python Event Handling Work? - Python Code School](https://www.youtube.com/watch?v=77TuE-fm0yw) - This is a short video on how events work in Python
+
 
 ## Event Examples
+* [Event in Python - Delft Stack](https://www.delftstack.com/howto/python/events-in-python/) - This guide is an additional resource on Events in Python. This will show you examples of how to handle events with various Python libraries.
+
+* [Python Event-Driven Programming - GeeksforGeeks](https://www.geeksforgeeks.org/python/python-event-driven-programming/) - This is a GeeksforGeeks page on how to use Events with various libraries in Python.
 
 # More About Key Events
 
