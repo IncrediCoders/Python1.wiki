@@ -191,8 +191,6 @@ and the different command for it. He provides different examples of these statem
 
 # More About Displaying Text
 
-* TBD - Conceptual articles
-
 * [Python Output/Print - W3Schools](https://www.w3schools.com/python/python_output.asp) - This article shows a very basic way to start displaying text in Python. Here, you will learn how to print text to the console.
 
 * [Input and Output - Python.org](https://docs.python.org/3/tutorial/inputoutput.html) - This is the official Python website on how to display text OR write text to a file.
@@ -201,15 +199,19 @@ and the different command for it. He provides different examples of these statem
 
 * [Display text to Pygame window - GeeksforGeeks](https://www.geeksforgeeks.org/python/python-display-text-to-pygame-window/) - This is a basic tutorial on how to display text in Pygame windows.
 
-## Displaying Text Videos
+* [Python Display: A Comprehensive Guide - Code Drivers](https://coderivers.org/blog/python-display/) - This guide delves into the various aspects of Python display, from basic text output to advanced formatting with the standard library's pprint module, modern terminal output with the rich library, and interactive displays in Jupyter Notebooks.
 
-* TBD - Any videos?
+## Displaying Text Videos
 
 * [Displaying Text on The Screen In Pygame - Coding With Russ](https://www.youtube.com/watch?v=ndtFoWWBAoE) - This is a video on how we display text in Pygame. Displaying text in our IDE (Integrated Developer Environment) like Visual Studio Code is relatively easy, but displaying text in a game is more complicated.
 
+* [Learning Python: Displaying text with Pygame - Paul Baumgarten](https://www.youtube.com/watch?v=mfRnTDJbM68) - This seven-minute video is an end-to-end tutorial that continues in a series of using graphics with Pygame.
+
 ## Displaying Text Examples
 
-* TBD - These are more procedural coding examples.
+* [How to Display Data in Textboxes using Python Tkinter? - Python Guides](https://pythonguides.com/python-tkinter-to-display-data-in-textboxes/) - In this tutorial, the author explains how to display data in textboxes using Python Tkinter. 
+
+* [Simple way to display text on screen in Python? - Stack Overflow](https://stackoverflow.com/questions/45427411/simple-way-to-display-text-on-screen-in-python) - The community offers a few different options.
 
 # Next Steps
 
