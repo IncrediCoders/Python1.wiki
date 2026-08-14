@@ -30,6 +30,10 @@ Here are some more helpful articles about variables, key events, and if statemen
   * [If Statement Videos](https://github.com/CodaKids/Python1/wiki/Level-2:-Online-Articles#if-statement-videos)
   * [If Statement Examples](https://github.com/CodaKids/Python1/wiki/Level-2:-Online-Articles#if-statement-examples)
 
+* [More About Displaying Text](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Online-Articles#more-about-displaying-text)
+  * [Displaying Text Videos](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Online-Articles#displaying-text-videos)
+  * [Displaying Text Examples](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Online-Articles#displaying-text-examples)
+
 # More About Initialization
 
 * [Python __init__() Method - W3Schools](https://www.w3schools.com/python/python_class_init.asp) - This is a W3schools page on Python __init__() methods.
