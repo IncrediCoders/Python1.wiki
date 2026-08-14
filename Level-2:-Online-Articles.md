@@ -180,9 +180,19 @@ and the different command for it. He provides different examples of these statem
 
 * TBD - Conceptual articles
 
+* [Python Output/Print - W3Schools](https://www.w3schools.com/python/python_output.asp) - This article shows a very basic way to start displaying text in Python. Here, you will learn how to print text to the console.
+
+* [Input and Output - Python.org](https://docs.python.org/3/tutorial/inputoutput.html) - This is the official Python website on how to display text OR write text to a file.
+
+* [print() and Standard Out - Stanford](https://cs.stanford.edu/people/nick/py/python-print.html) - This is an article discussing print() in Python and its differences from Return and Print to File.
+
+* [Display text to Pygame window - GeeksforGeeks](https://www.geeksforgeeks.org/python/python-display-text-to-pygame-window/) - This is a basic tutorial on how to display text in Pygame windows.
+
 ## Displaying Text Videos
 
 * TBD - Any videos?
+
+* [Displaying Text on The Screen In Pygame - Coding With Russ](https://www.youtube.com/watch?v=ndtFoWWBAoE) - This is a video on how we display text in Pygame. Displaying text in our IDE (Integrated Developer Environment) like Visual Studio Code is relatively easy, but displaying text in a game is more complicated.
 
 ## Displaying Text Examples
 
