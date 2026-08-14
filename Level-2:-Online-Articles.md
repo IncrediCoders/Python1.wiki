@@ -108,16 +108,25 @@ Here are some more helpful articles about variables, key events, and if statemen
 
 # More About Events
 
-TBD
+* [Python Event-Driven Programming - GeeksforGeeks](https://www.geeksforgeeks.org/python/python-event-driven-programming/) - This is a GeeksforGeeks page on how to use Events with various libraries in Python.
+
+* [Pygame: Event Handling - GeeksforGeeks](https://www.geeksforgeeks.org/python/pygame-event-handling/) - In this article, you learn a few important attributes of the common event types used in Pygame.
+
+* [Python Pygame Event Get Guide - PYTutorial](https://pytutorial.com/python-pygame-event-get-guide) - This guide will explain how to use `pygame.event.get()` effectively. It will also provide examples to help you understand its usage in game development.
+
+* [Events in Python - Medium(https://medium.com/@idelossantosruiz/events-in-python-e2b3cb76ac2d) - This article explains the concepts and implementations of event-driven programming.
 
 ## Event Videos
+
 * [How Does Python Event Handling Work? - Python Code School](https://www.youtube.com/watch?v=77TuE-fm0yw) - This is a short video on how events work in Python
 
+* [Pygame Event Handler Explained - Coding with Russ](https://www.youtube.com/watch?v=KR2zP6yuWAs) - This video demonstrates the different events in a basic Pygame program to see how they work.
 
 ## Event Examples
+
 * [Event in Python - Delft Stack](https://www.delftstack.com/howto/python/events-in-python/) - This guide is an additional resource on Events in Python. This will show you examples of how to handle events with various Python libraries.
 
-* [Python Event-Driven Programming - GeeksforGeeks](https://www.geeksforgeeks.org/python/python-event-driven-programming/) - This is a GeeksforGeeks page on how to use Events with various libraries in Python.
+* [How can I trigger and listen for events in Python? - DEV Community](https://dev.to/askyt/how-can-i-trigger-and-listen-for-events-in-python-5f61) - Triggering and listening for events in Python can be implemented using various approaches. Here are some methods to implement event-driven programming.
 
 # More About Key Events
 
