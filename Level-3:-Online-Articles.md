@@ -20,6 +20,14 @@ Here are some helpful articles about python lists, if-else ladders, and reading 
   * [File Handling Videos](https://github.com/CodaKids/Python1/wiki/Level-3:-Online-Articles#file-handling-videos)
   * [File Handling Examples](https://github.com/CodaKids/Python1/wiki/Level-3:-Online-Articles#file-handling-examples)
 
+* [More About While Loops](https://github.com/IncrediCoders/Python1/wiki/Level-3:-Online-Articles#more-about-while-loops)
+  * [While Loops Videos](https://github.com/IncrediCoders/Python1/wiki/Level-3:-Online-Articles#while-loops-videos)
+  * [While Loops Examples](https://github.com/IncrediCoders/Python1/wiki/Level-3:-Online-Articles#while-loops-examples)
+
+* [More About Arguments](https://github.com/IncrediCoders/Python1/wiki/Level-3:-Online-Articles#more-about-arguments)
+  * [Arguments Videos](https://github.com/IncrediCoders/Python1/wiki/Level-3:-Online-Articles#arguments-videos)
+  * [Arguments Examples](https://github.com/IncrediCoders/Python1/wiki/Level-3:-Online-Articles#arguments-examples)
+
 # More About Python Lists
 
 * [Python Lists - w3schools.com](https://www.w3schools.com/python/python_lists.asp) - This site provides a description of the different types of lists, as well as examples on how to use them. There are also some code examples that you can try yourself by clicking the "Try it Yourself" button and you can change the code and see what it does.
