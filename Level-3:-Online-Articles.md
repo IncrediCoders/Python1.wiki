@@ -117,11 +117,20 @@ Here are some helpful articles about python lists, if-else ladders, and reading 
 # More About While Loops
 
 TBD
+* [Python While Loops - W3Schools](https://www.w3schools.com/python/python_while_loops.asp) - This is a W3Schools page on the basics of While Loops. They also explain how `break` and `continue` work.
+
+* [Python While Loop - GeeksforGeeks](https://www.geeksforgeeks.org/python/python-while-loop/) - This is a GeeksforGeeks page on Python While Loops. You can find different use cases for why we use these loops.
+
+* [While loops in Python are easy! - Bro Code](https://www.youtube.com/watch?v=rRTjPnVooxE&t=80s) - This is a video from Bro Code explaining While Loops in Python.
+
+* [Python While Loops - Visually Explained](https://www.youtube.com/watch?v=x6L-QdezfaY&t=3s) - This is a video from Visually Explained explaining While Loops in Python.
 
 # More About Arguments
 
 TBD
+* [Python Function Arguments - W3Schools](https://www.w3schools.com/python/python_arguments.asp) - This is a W3Schools page on the basics of Python Arguments. They also explain the difference between parameter and argument here. 
 
+* [Beginner Python Tutorial 84 - Arguments and Parameters - Caleb Curry](https://www.youtube.com/watch?v=i_ZEaE5vfE0) - This is a video by Caleb Curry on Youtube describing the how to use arguments and parameters and their differences.
 
 # Next Steps
 
