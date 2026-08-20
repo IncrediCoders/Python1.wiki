@@ -52,7 +52,7 @@ Here are some helpful articles about python lists, if-else ladders, and reading 
 
 # More About If-Else Ladders
 
-[NOTE: Move this to Level 2.]
+Note that if ladders are covered in Level 2 in the book, but if-else ladders are covered in Level 3.
 
 * [Python If Else - geeksforgeeks.org](https://www.geeksforgeeks.org/python-if-else/#:~:text=if%2Delif%2Delse%20ladder&text=The%20if%20statements%20are%20executed,else%20statement%20will%20be%20executed.) - This page goes in depth on the different forms of if-else ladders. It also provides diagrams of the process of how if-else ladders work describing what happens if an event does not happen.
 
@@ -116,21 +116,43 @@ Here are some helpful articles about python lists, if-else ladders, and reading 
 
 # More About While Loops
 
-TBD
-* [Python While Loops - W3Schools](https://www.w3schools.com/python/python_while_loops.asp) - This is a W3Schools page on the basics of While Loops. They also explain how `break` and `continue` work.
-
 * [Python While Loop - GeeksforGeeks](https://www.geeksforgeeks.org/python/python-while-loop/) - This is a GeeksforGeeks page on Python While Loops. You can find different use cases for why we use these loops.
+
+* [Python while Loops: Repeating Tasks Conditionally - Real Python](https://realpython.com/python-while-loop/) - With this knowledge you gain from this article, you’ll be prepared to write effective `while` loops in your Python programs, handling a wide range of iteration needs.
+
+## While Loops Videos
 
 * [While loops in Python are easy! - Bro Code](https://www.youtube.com/watch?v=rRTjPnVooxE&t=80s) - This is a video from Bro Code explaining While Loops in Python.
 
 * [Python While Loops - Visually Explained](https://www.youtube.com/watch?v=x6L-QdezfaY&t=3s) - This is a video from Visually Explained explaining While Loops in Python.
 
+## While Loops Examples
+
+* [Python While Loops - W3Schools](https://www.w3schools.com/python/python_while_loops.asp) - This is a W3Schools page on the basics of While Loops. They also explain how `break` and `continue` work.
+
+* [8 Python while Loop Examples for Beginners - Learn Python](https://learnpython.com/blog/python-while-loop-example) - What is a while loop in Python? These eight Python while loop examples will show you how it works and how to use it properly.
+
+* [Python while Loop - Programiz](https://www.programiz.com/python-programming/while-loop) - This article goes through a few code examples.
+
 # More About Arguments
 
-TBD
 * [Python Function Arguments - W3Schools](https://www.w3schools.com/python/python_arguments.asp) - This is a W3Schools page on the basics of Python Arguments. They also explain the difference between parameter and argument here. 
 
-* [Beginner Python Tutorial 84 - Arguments and Parameters - Caleb Curry](https://www.youtube.com/watch?v=i_ZEaE5vfE0) - This is a video by Caleb Curry on Youtube describing the how to use arguments and parameters and their differences.
+* [Python Function Parameters and Arguments - GeeksforGeeks](https://www.geeksforgeeks.org/python/deep-dive-into-parameters-and-arguments-in-python/) - This article focuses to clarify the difference between parameters and arguments and help us to use them effectively.
+
+## Arguments Videos
+
+* [Beginner Python Tutorial 84 - Arguments and Parameters - Caleb Curry](https://www.youtube.com/watch?v=i_ZEaE5vfE0) - This is a video by Caleb Curry on YouTube describing the how to use arguments and parameters and their differences.
+
+* [Python - Function Parameters and Arguments with Code Examples - Appficial](https://www.youtube.com/watch?v=z8BOM0adRN0&t=9s) - This video also explains parameters and arguments.
+
+* [Python Parameters vs Arguments (Explained Visually) - Data with Baraa](https://www.youtube.com/watch?v=ysoVpKxefzM&t=16s) - This video visually explains what Python parameters and arguments are, how they work inside functions, and how values flow during function calls. The video uses simple sketches and real code examples.
+
+## Arguments Examples
+
+* [Python Arguments with Syntax and Examples - Python Geeks](https://pythongeeks.org/python-arguments/) - In this article, we will learn Python function arguments and their different types with examples. 
+
+* [Python Function Arguments - Programiz](https://www.programiz.com/python-programming/function-argument) - In computer programming, an argument is a value that is accepted by a function. This tutorial shows you a few code examples of arguments.
 
 # Next Steps
 
