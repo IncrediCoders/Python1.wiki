@@ -82,7 +82,7 @@ Note that if ladders are covered in Level 2 in the book, but if-else ladders are
 
 ## If-Else Ladder Examples
 
-* [If Else Ladder Python Examples - codegrepper.com](https://www.codegrepper.com/code-examples/python/else+if+ladder+in+python) - This page provides an example of an if-else ladder written out in code with the corresponding code commands. While it is a shorter example, it is easier to really track what the if-else ladder does. 
+* [Python If-Else Explained: Practical Examples That Make Sense - OpenPython](https://openpython.org/articles/python-if-else-examples-that-truly-make-sense) - This guide covers every form — if, elif, else, nested, ternary — with real examples that make sense for beginners.
 
 * [Python If-Else Examples - geeksforgeeks.org](https://www.geeksforgeeks.org/python-if-else/) - This page does provide a brief description and definition of if-else ladders, but it also provides more in depth diagrams about the process of if-else ladders, as well as coded examples using the code commands for if-else ladders. 
 
