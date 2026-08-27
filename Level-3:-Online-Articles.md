@@ -68,10 +68,6 @@ Note that if ladders are covered in Level 2 in the book, but if-else ladders are
 
 * [Python Conditional Statements - softwaretestinghelp.com](https://www.softwaretestinghelp.com/python/python-conditional-statements/) - This site goes more in depth on not just if-else ladders, but also other conditional statements. There are several YouTube videos throughout the site that provide more examples, but there are also coded examples, as well as diagrams written out on the page. 
 
-* [Python If-Else Statements - javatpoint.com](https://www.javatpoint.com/python-if-else) - This page provides a simpler description of what if-else ladders are, and also different code commands. There are also coded examples throughout the page that include the output of the program so you can really track what the different code commands did. 
-
-* [If-Else Ladder - web1.eng.famu.fsu.edu](https://web1.eng.famu.fsu.edu/~haik/met.dir/hcpp.dir/notes.dir/cppnotes/node41.html) - This site provides a summary of the different uses for an if-else ladder, as well as a brief definition of what it is, and then there are a view examples of how to write out the code commands for if-else ladders. 
-
 ## If-Else Ladder Videos
 
 * [Python 3 Tutorial: If Else - sentdex](https://www.youtube.com/watch?v=qf0sfRZ0hHc) - In this video, he describes what if statements are, as well as if-else statements. He also provides detailed coded examples in Python programs of these different statements, and describes what each of the commands mean and the output. 
