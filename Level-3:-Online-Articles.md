@@ -74,7 +74,7 @@ Note that if ladders are covered in Level 2 in the book, but if-else ladders are
 
 * [Python 3: If Elif Else - sentdex](https://www.youtube.com/watch?v=42MBMSOZgD4) - In this video, he describes what if and elif statements are, as well as if-else and elif statements. He also provides detailed coded examples in Python programs of these different statements, and describes what each of the commands mean and the output. 
 
-* [If Elif Else Statements in Python - Telusko](https://www.youtube.com/watch?v=PqFKRqpHrjw&t=110s) - In this video, he gives a definition for If, Elif, and Else statements and how they are used in Python. Then, he gives coded examples of each of these different statements and describes what each command means. 
+* [If Elif Else Statements in Python - Telusko](https://www.youtube.com/watch?v=PqFKRqpHrjw) - In this video, he gives a definition for If, Elif, and Else statements and how they are used in Python. Then, he gives coded examples of each of these different statements and describes what each command means. 
 
 * [Python: Nested if statements - Amulya's Academy](https://www.youtube.com/watch?v=FxgdXXjn6B4) - In this video, she describes what nested if statements are. She also describes what normal if and if-else statements are to compare to the nested if statements. Then, she provides examples of the nested if statements. 
 
@@ -126,9 +126,9 @@ Note that if ladders are covered in Level 2 in the book, but if-else ladders are
 
 ## While Loops Videos
 
-* [While loops in Python are easy! - Bro Code](https://www.youtube.com/watch?v=rRTjPnVooxE&t=80s) - This is a video from Bro Code explaining While Loops in Python.
+* [While loops in Python are easy! - Bro Code](https://www.youtube.com/watch?v=rRTjPnVooxE) - This is a video from Bro Code explaining While Loops in Python.
 
-* [Python While Loops - Visually Explained](https://www.youtube.com/watch?v=x6L-QdezfaY&t=3s) - This is a video from Visually Explained explaining While Loops in Python.
+* [Python While Loops - Visually Explained](https://www.youtube.com/watch?v=x6L-QdezfaY) - This is a video from Visually Explained explaining While Loops in Python.
 
 ## While Loops Examples
 
@@ -148,9 +148,9 @@ Note that if ladders are covered in Level 2 in the book, but if-else ladders are
 
 * [Beginner Python Tutorial 84 - Arguments and Parameters - Caleb Curry](https://www.youtube.com/watch?v=i_ZEaE5vfE0) - This is a video by Caleb Curry on YouTube describing the how to use arguments and parameters and their differences.
 
-* [Python - Function Parameters and Arguments with Code Examples - Appficial](https://www.youtube.com/watch?v=z8BOM0adRN0&t=9s) - This video also explains parameters and arguments.
+* [Python - Function Parameters and Arguments with Code Examples - Appficial](https://www.youtube.com/watch?v=z8BOM0adRN0) - This video also explains parameters and arguments.
 
-* [Python Parameters vs Arguments (Explained Visually) - Data with Baraa](https://www.youtube.com/watch?v=ysoVpKxefzM&t=16s) - This video visually explains what Python parameters and arguments are, how they work inside functions, and how values flow during function calls. The video uses simple sketches and real code examples.
+* [Python Parameters vs Arguments (Explained Visually) - Data with Baraa](https://www.youtube.com/watch?v=ysoVpKxefzM) - This video visually explains what Python parameters and arguments are, how they work inside functions, and how values flow during function calls. The video uses simple sketches and real code examples.
 
 ## Arguments Examples
 
