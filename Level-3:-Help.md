@@ -68,7 +68,7 @@ Here are the instructions on how to play the Level 3 game: [Level 3 Instructions
 28. **`if not running:`** If Line 59 returns the _`False`_ value, then this statement on Line 60 is true (running is false), and then it runs Line 61.
 28. **`False`**: This negative value is a Boolean that prevents the statement or function from running. A Boolean can be True (which runs the conditional statement) or False (which skips the conditional statement). For more information about how Booleans work with _`if`_ statements, see [Level 2: Conditional Statements: If Else](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Conditional-Statements:-If-Else).
 29. **`display_end_screen()`**: This is the statement on Line 61. Since the game is over (we ran out of questions), it displays the end screen with Mrs. Codala informing us that the game is over. In [Challenge 1](https://github.com/IncrediCoders/Python1/wiki/Level-3:-Challenge-1), you'll learn how to add a score that displays at the end of the game!
-
+30. **`Argument`**: An argument is the actual value or data you pass into a function when calling the function.
 # 3. Advice on Writing the Code
 
 This section provides some hints on how to write your code!
