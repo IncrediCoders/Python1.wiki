@@ -37,7 +37,9 @@ On Line 11, the code _`wrong_choice_2 = TRIVIA[3]`_ creates the _`wrong_choice_2
 
 On Line 13, the code _`ANSWER_CHOICES = [answer, wrong_choice_1, wrong_choice_2]`_ creates the new _`ANSWER_CHOICES`_ type list variable. 
 
-**Type List Variable**: A type list variable is a type of variable that lets you list a few different items in it. It's a little like a list (or array), but you usually create it just for a few items that you won't need to revisit. In our case, we're putting three different variables in the _`ANSWER_CHOICES`_ type list variable. This is going to allow us to randomize (or mix up) the order of these three variables, so that when they appear on the screen, the player isn't going to know which one is the correct answer (at least not by memorizing the order of the answers). 
+> ### Type List Variable
+>   
+> A type list variable is a type of variable that lets you list a few different items in it. It's a little like a list (or array), but you usually create it just for a few items that you won't need to revisit. In our case, we're putting three different variables in the _`ANSWER_CHOICES`_ type list variable. This is going to allow us to randomize (or mix up) the order of these three variables, so that when they appear on the screen, the player isn't going to know which one is the correct answer (at least not by memorizing the order of the answers). 
 
 On Line 13, for the three variables that we add to the _`ANSWER_CHOICES`_ type list variable: The first place in this list is the correct answer, the second place is the first wrong answer, and the third place is the second wrong answer.
 
