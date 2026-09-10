@@ -7,6 +7,10 @@ _**SideWinder** added this page on June 6, 2025_
 
 Here are some more Online Articles that will help with Elif, Key Events, and Moving/Rotating Sprites. You can skip down to these sections on the page:
 
+* [More About For Loops](https://github.com/IncrediCoders/Python1/wiki/Level-4:-Online-Articles#more-about-for-loops)
+  * [For Loop Videos]()
+  * [For Loop Examples]()
+
 * [More About Elif Statements](https://github.com/CodaKids/Python1/wiki/Level-4:-Online-Articles#more-about-elif-statements)
   * [Elif Videos](https://github.com/CodaKids/Python1/wiki/Level-4:-Online-Articles#elif-videos)
   * [Elif Examples](https://github.com/CodaKids/Python1/wiki/Level-4:-Online-Articles#elif-examples)
@@ -21,7 +25,9 @@ Here are some more Online Articles that will help with Elif, Key Events, and Mov
 
 # More About For Loops
 
-TBD
+## For Loop Videos
+
+## For Loop Examples
 
 # More About Elif Statements
 
@@ -111,7 +117,9 @@ TBD
 
 # More About States
 
-TBD
+## State Videos
+
+## State Examples
 
 # Next Steps
 
