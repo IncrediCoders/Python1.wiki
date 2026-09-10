@@ -224,6 +224,12 @@ That's a long line of code! Here's what Line 64 looks like when it's done:
 score_text = my_font.render("You got a perfect score! " + str(score) + " / " + str(number_of_questions), True, (0,128,0))
 ```
 
+You might be wondering what an argument is. Well, let me tell you!
+
+> ### Argument
+>   
+> An argument is a variable, number, or string that is passed into a function. For example, the _`my_font.render()`_ function takes a Boolean value (such as _`True`_) and an RGB value (such as _`(0,128,0)`_), to turn it on and to determine the color.
+
 On Line 65, make sure you're aligned with Line 63, and then **type** _`elif`_ to get the line started. Next, **add a space** and **type** _`score == 0:`_ If the score is equal to _`0`_ (zero), then that means the player got all the questions wrong!
 
 On Line 66, you're going to write the same code that you wrote on Line 64. Make sure your code is lined up with Line 64. Here are the changes to make:
