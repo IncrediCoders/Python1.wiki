@@ -15,7 +15,6 @@ I broke these instructions down into a few sections:
 
 * [Explaining the Code](https://github.com/CodaKids/Python1/wiki/Level-4:-Challenge-2#explaining-the-code)
 * [Write Your Own Code](https://github.com/CodaKids/Python1/wiki/Level-4:-Challenge-2#write-your-own-code)
-* [Bonus Challenge: Customizing the Laser Sounds](https://github.com/IncrediCoders/Python1/wiki/Level-4:-Challenge-2#bonus-challenge-customizing-the-laser-sounds)
 
 # Explaining the Code
 
@@ -55,7 +54,7 @@ On Line 27, _`fire_bullet(1)`_ fires the projectile for Player 1.
 
 On Line 28, _`elif key_down(event, pygame.K_RETURN):`_ checks to see if the player presses the Return key. If so, then the program runs the indented code on Lines 29-31.
 
-Line 29 is almost the exact same as Line 25. The code pygame.mixer.music.load("Solutions/Level4/Challenges/Assets/LaserShoot2.wav") loads the **LaserShoot2.wav** file for Player 2's attack. The only difference is the file name. The two files sound the same, but we kept them separate for a reason. You can skip ahead to the "Bonus Challenge" section below, for a little challenge for you to come up with your own projectile sounds!
+Line 29 is almost the exact same as Line 25. The code pygame.mixer.music.load("Solutions/Level4/Challenges/Assets/LaserShoot2.wav") loads the **LaserShoot2.wav** file for Player 2's attack. The only difference is the file name. The two files sound the same, but we kept them separate for a reason. You can also head to the [Bonus Challenge](https://github.com/IncrediCoders/Python1/wiki/Level-4:-Bonus-Challenge) page, for a little challenge for you to come up with your own projectile sounds!
 
 On Line 30, _`pygame.mixer.music.play()`_ plays the sound that the program loaded. This is the exact same line of code as on Line 26.
 
@@ -160,22 +159,6 @@ I included a solution file for Level 4, Challenge 2. This file has all the code 
 * [Space Wars Challenge 2 - Solution file](https://github.com/CodaKids/Python1/blob/IncrediCoders/Solutions/Level4/SpaceWarsChallenge2_Solution.py)
 
 > **IMPORTANT:** Please don't cheat yourself! Finish the game first!
-
-# Bonus Challenge: Customizing the Laser Sounds
-
-We have yet another challenge for you! This is just to play with the code a little to get familiar with it and to see how you can make the game your own!
-
-We mentioned earlier that we load the sound file on Line 25 (for Player 1's attack) and Line 29 (for Player 2's attack). The sound files (_`LaserShoot1.wav`_ and _`LaserShoot2.wav`_ are actually two copies of the same file! 
-
-Your challenge is to: 
-1. Look online and see if you can find a **.wav** sound file that you like better for each of the ships (the Monarch and the Nocturn). _**Download the files**_.
-2. The files will need to be WAV files. Next, _**rename your new sound files**_ to "LaserShoot1.wav" (for Player 1's attack sound) and "LaserShoot2.wav" (for Player 2's attack sound). 
-3. _**Add the new sound files**_ to the **Level4/Challenges/Challenge2/Assets** folder (on your computer) and save over the other files. (You can find the original files on GitHub still, if you want them back.) 
-4. Then, _**run the game**_ and listen to your new sounds!
-
-**Notes:**
-* The files must be WAV files. This is for compatibility with Pygame.
-* It won't accept files that aren't originally WAV files. So you can't rename a file to **.wav** to make it compatible with Pygame.
 
 # Next Steps
 
