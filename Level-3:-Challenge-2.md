@@ -65,6 +65,10 @@ This loop can be thought of as a "for each" loop. It allows us to access every e
 
 On Line 28, you'll find the code, _`if event.type == pygame.QUIT: #If the player clicks the Close button, it exits the game`_. This _`if`_ statement checks to see if the user clicks the Close button on the window. If so, Line 29 runs, which closes the program and the window. You'll code like this in every Pygame-based Python game. Without these lines of code (Lines 28-29), the window wouldn't close when the player clicks the Close button on the window.
 
+> ### Boolean
+>   
+> The Boolean data type represents two values, True or False. When a condition statement is True, the code underneath will execute. If the conditional statement evaluates to False, the code beneath it will not execute.
+
 On Line 29, the code _`running = False`_ sets the variable _`running`_ to _`False`_ to exit the loop and close the game. The _`while`_ loop on Line 24 runs the game indefinitely, until _`running`_ is set to _`False`_.
 
 On Line 30, the code _`mouse_position = pygame.mouse.get_pos()`_ sets the variable _`mouse_position`_ to a Pygame function that captures the coordinates of where your mouse is on the screen. The _`get_pos()`_ function stands for "get the position."
