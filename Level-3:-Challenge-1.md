@@ -22,6 +22,10 @@ On Line 3, you'll see the comment, _`#We pull each line of text from the file in
 
 On Line 4, the code _`TRIVIA = read_file('Assets/Trivia.txt')`_ takes the trivia text from the file and puts it in the _`TRIVIA`_ list.
 
+> ### List
+>   
+> A List is a data structure to hold elements of data that we want to use. In Python, a List's elements are accessed with the bracket []. For example if our List was called `animals = ["dog", "cat", "mouse"]`, we could access the string value "dog" by typing `animals[0]`, because the number 0 corresponds with the first element of a List.
+
 On Line 6, you'll see the comment, _`#We now have a list that holds our current question, correct answer, and the two wrong choices, in that order`_. This comment is explaining what Line 4 just did.
 
 On Line 7, we also have another comment, _`#We use these variables to display text on the screen`_. 
