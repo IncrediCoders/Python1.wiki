@@ -14,6 +14,10 @@ To find the Level 3 Challenge 1 code template, open the **Level 3** folder, the 
 
 On Line 1, _`from init import *`_ initializes the program by running the **init.py** file. This file includes code that sets up the file path for the images and text file, gets the fonts ready for this game, sets the window size, and loads the images. This statement allows you to use all the information in that file, for the rest of your program.
 
+> ### Comment
+>   
+> A Comment is a way for coders to add descriptive words to our code to help explain what the code does or how it runs. These comment blocks help other coders to understand what we're thinking!
+
 On Line 3, you'll see the comment, _`#We pull each line of text from the file into a list`_. As usual, comments don't do anything when you run the code (they just tell you information when you're looking at your files, so that you can remember what code does or explain what it does to someone else who is looking at the file). This comment tells you what you will be doing for the next line (for Line 4). In this case, you'll pull the text out of a file and put it into a list.
 
 On Line 4, the code _`TRIVIA = read_file('Assets/Trivia.txt')`_ takes the trivia text from the file and puts it in the _`TRIVIA`_ list.
