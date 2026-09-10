@@ -21,6 +21,8 @@ Here are all our Level 4 online resources:
 
 * **[Level 4: Challenge 2](https://github.com/CodaKids/Python1/wiki/Level-4:-Challenge-2)** - In this challenge, you are going to write code that will add asteroids to the game!
 
+* **[Level 4: Bonus Challenge](https://github.com/IncrediCoders/Python1/wiki/Level-4:-Bonus-Challenge)** - In this extra challenge, we show you how to customize and add your own laser sounds to the game!
+
 * **Bonus Articles** - Check out these bonus articles to learn about these core programming concepts:
     * **[Level 4: For Loops](https://github.com/IncrediCoders/Python1/wiki/Level-4:-For-Loops)** - These loops run a set number of times. That number could be entered as a number, or it could be in a variable.
     * **[Level 4: Elif](https://github.com/IncrediCoders/Python1/wiki/Level-4:-Elif)** - Building off of _`if`_ statements, an _`elif`_ statement runs all the code if the _`if`_ statement is false.
