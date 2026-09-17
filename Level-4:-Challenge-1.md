@@ -44,6 +44,10 @@ On Line 11, _`stop()`_ stops the program from running and closes the window.
 
 On Line 12, you'll see the comment, _`# Fires the two ships' weapons`_. This happens on Lines 13-17, in the _`elif`_ block.
 
+> ### Elif Statement
+>   
+> After an if statement, you can use an _`elif`_ statement to check for a specific condition (like if a key is pressed). If it is true, then the code run any next _`elif`_ statements. If it's not true, then the code moves on to the next _`elif`_ statement.
+
 On Line 13, _`elif key_down(event, pygame.K_SPACE):`_ checks to see if the space key has been pressed. If it has, then the program runs the indented code below this line, on Lines 14-17.
 
 # Write Your Own Code
