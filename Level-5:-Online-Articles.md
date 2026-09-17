@@ -25,6 +25,8 @@ TBD
 
 ## Function Videos
 
+## Function Examples
+
 * [Built-in Functions - Python documentation](https://docs.python.org/3/library/functions.html) - The Python interpreter has many functions and types built into it that are always available. They are listed here on this page, along with explanations and some examples.
 
 # More About Level Layout
