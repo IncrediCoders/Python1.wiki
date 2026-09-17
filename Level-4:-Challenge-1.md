@@ -139,6 +139,10 @@ On Line 55, _`check_win()`_ checks the win condition, to see if anyone won the g
 
 On Line 58, _`# Registering the states`_ describes what Lines 59-60 do, which create the states needed to end the game.
 
+> ### State
+>   
+> The state includes everything that the program remembers about the variables and objects that are in your game, at one point in time.
+
 On Line 59, you'll see the code, _`Manager.register(sys.modules[__name__]) #The current file`_. This code registers the current state of the game.
 
 On Line 60, _`Manager.register(GameOver)`_ loads the various modules for the end of the game, such as a background cleanup.
