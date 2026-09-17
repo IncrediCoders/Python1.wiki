@@ -109,9 +109,7 @@ TBD
 
 ## Moving/Rotating Sprites Examples
 
-* [Sprite Move Angle - arcade.academy](https://api.arcade.academy/en/latest/examples/sprite_move_angle.html) - This site specifically looks at rotating your sprite on or at an angle. It gives you an example of the code commands used to rotate a sprite, as well as move that sprite around. You can run the code and see what each of the commands do for the sprite.
-
-* [Sprite Collect Rotating- api.aracade.academy](https://api.arcade.academy/en/latest/examples/sprite_collect_rotating.html) - This site give shows a full program on how to move and rotate sprites. There is the written out code of the program at the bottom, and the top graphic displays what the code does to the program. 
+TBD
 
 # More About States
 
