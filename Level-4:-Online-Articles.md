@@ -49,7 +49,7 @@ Here are some more Online Articles that will help with Elif, Key Events, and Mov
 
 * [Python 3: If Elif Else - sentdex](https://www.youtube.com/watch?v=42MBMSOZgD4) - In this video, he describes what if and elif statements are, as well as if-else and elif statements. He also provides detailed coded examples in Python programs of these different statements, and describes what each of the commands mean and the output. 
 
-* [If Elif Else Statements in Python - Telusko](https://www.youtube.com/watch?v=PqFKRqpHrjw&t=110s) - In this video, he gives a definition for If, Elif, and Else statements and how they are used in Python. Then, he gives coded examples of each of these different statements and describes what each command means. 
+* [If Elif Else Statements in Python - Telusko](https://www.youtube.com/watch?v=PqFKRqpHrjw) - In this video, he gives a definition for If, Elif, and Else statements and how they are used in Python. Then, he gives coded examples of each of these different statements and describes what each command means. 
 
 * [If/Elif/Else Tutorial - TechWithTim](https://www.youtube.com/watch?v=vA4r_MPRNsg) - In this video, he describes how to  use the if, elif and else keywords in python make decisions. He then provides written out coded examples of each of these three statements, describing what each of the steps mean in the overall program.
 
@@ -73,13 +73,13 @@ Here are some more Online Articles that will help with Elif, Key Events, and Mov
 
 ## Key Event Videos
 
-* [Keyboard Event Binding - Codemy.com](https://www.youtube.com/watch?v=GLnNPjL1U2g&t=120s) - In this video, he explains that binding allows us to grab keyboard and mouse events. Then, he shows how to do keyboard event binding using written out coded examples that he takes step by step and explains what each part means. 
+* [Keyboard Event Binding - Codemy.com](https://www.youtube.com/watch?v=GLnNPjL1U2g) - In this video, he explains that binding allows us to grab keyboard and mouse events. Then, he shows how to do keyboard event binding using written out coded examples that he takes step by step and explains what each part means. 
 
-* [Python GUI Keyboard Events - BroCode](https://www.youtube.com/watch?v=Afq9NYuwk2k&t=35s) - In this video, he gives a basic tutorial for Python key bind events using tkinter and also GUI. He then provides examples using tkinter of keyboard events, and describes what each of the steps of the process does to the overall program. 
+* [Python GUI Keyboard Events - BroCode](https://www.youtube.com/watch?v=Afq9NYuwk2k) - In this video, he gives a basic tutorial for Python key bind events using tkinter and also GUI. He then provides examples using tkinter of keyboard events, and describes what each of the steps of the process does to the overall program. 
 
-* [Python Keyboard Press and Events - TechWithTim](https://www.youtube.com/watch?v=hPnZqWSRNZI&t=47s) - In this video, he uses turtle graphics to make statements for keyboard presses. He then describes that the turtle graphics module has built in functionality to listen to events and detect key presses and he shows examples of this in a Python program.
+* [Python Keyboard Press and Events - TechWithTim](https://www.youtube.com/watch?v=hPnZqWSRNZI) - In this video, he uses turtle graphics to make statements for keyboard presses. He then describes that the turtle graphics module has built in functionality to listen to events and detect key presses and he shows examples of this in a Python program.
 
-* [Python Detect Keypresses - CoderGautam](https://www.youtube.com/watch?v=InBr_Kh4a5Y&t=34s) - This video describes an easier way to detect key presses in Python. He also describes how to use the "keyboard" module, and provides examples of these different concepts in an actual written coded example using Python code. 
+* [Python Detect Keypresses - CoderGautam](https://www.youtube.com/watch?v=InBr_Kh4a5Y) - This video describes an easier way to detect key presses in Python. He also describes how to use the "keyboard" module, and provides examples of these different concepts in an actual written coded example using Python code. 
 
 ## Key Event Examples
 
