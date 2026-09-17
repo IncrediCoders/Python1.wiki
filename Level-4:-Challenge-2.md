@@ -22,6 +22,10 @@ On Line 1, you will see the comment, _`#Runs the init.py file and imports the li
 
 On Line 2, _`from init import *`_, initializes the program with the **init.py** file. This includes code that sets up the file path for the images and text file, gets the fonts ready for this game, sets the window size, and loads the images. It also imports a few different modules into the program, including _`pygame`_, _`sys`_, _`match`_, _`time`_, _`random`_, _`path`_, and _`os`_. It sets the global color valuables and the global variables (like the direction variables). It also creates a framework for the general classes and functions that the game uses.
 
+> ### From
+>   
+> This statement imports objects from a module. In our case, we're importing the code from our **init.py** file, to set up the images, text, and window size.
+
 This Line 2 statement allows you to use all the code in that file, for the rest of your program.
 
 **NEW CODE**: On Line 4, you'll find the code definition, _`def update_asteroids(delta_time):`_ Line 5 explains with the comment, _`#TODO: Write code to update the position of the asteroids in the game window`_. You're going to write this block of code (Lines 6-13) to define the _`update_asteroids()`_ function. You'll use the _`delta_time`_ argument to update the position of the asteroids in your game window. See the next section, "Write Your Own Code", for guidance.
@@ -31,6 +35,10 @@ On Line 15, you'll see the comment, _`#The Update method checks for all the key 
 On Line 16, _`def update(delta_time):`_ updates each time that a user presses a key or clicks a button with the mouse. 
 
 On Line 17, _`for event in pygame.event.get():`_ starts a _`for`_ loop that runs for every event (keyboard press or mouse click) in this program file.
+
+> ### For Statement
+>   
+> A _`for`_ statement runs a loop a set number of times. The code in _`for`_ block runs until the requirement is met. For example, the _`for`_ loop might run each time there is an event (like a mouse click or key press).
 
 On Line 18, you'll see the comment, _`#Checks if you click the Replay button to play again`_.
 
@@ -53,6 +61,10 @@ On Line 26, _`pygame.mixer.music.play()`_ plays the sound that the program loade
 On Line 27, _`fire_bullet(1)`_ fires the projectile for Player 1.
 
 On Line 28, _`elif key_down(event, pygame.K_RETURN):`_ checks to see if the player presses the Return key. If so, then the program runs the indented code on Lines 29-31.
+
+> ### Elif Statement
+>   
+> After an _`if`_ statement, you can use any number of _`elif`_ statements to check for additional conditions. For example, one _`elif`_ statement can check for a particular key press.
 
 Line 29 is almost the exact same as Line 25. The code pygame.mixer.music.load("Solutions/Level4/Challenges/Assets/LaserShoot2.wav") loads the **LaserShoot2.wav** file for Player 2's attack. The only difference is the file name. The two files sound the same, but we kept them separate for a reason. You can also head to the [Bonus Challenge](https://github.com/IncrediCoders/Python1/wiki/Level-4:-Bonus-Challenge) page, for a little challenge for you to come up with your own projectile sounds!
 
