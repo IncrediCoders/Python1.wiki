@@ -28,6 +28,10 @@ On Line 5, the statement _`def update(delta_time):`_ updates each time that a ke
 
 On Line 6, _`for event in pygame.event.get():`_ starts a _`for`_ loop that checks what the event was for each time that an event occurs (including button presses and mouse clicks).
 
+> ### For Loop
+>   
+> This is a loop that runs a set amount of times (a fixed number of iterations). This example runs the _`pygame.event.get()`_ function each time there is an event (such as a key press).
+
 On Line 7, you will see the comment, _`# Checks if you click the Replay button to play again`_.
 
 On Line 8, _`check_replay_click(event)`_ checks to see if the user clicked the replay button at the end of the game.
