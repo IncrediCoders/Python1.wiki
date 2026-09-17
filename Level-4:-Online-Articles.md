@@ -83,9 +83,7 @@ Here are some more Online Articles that will help with Elif, Key Events, and Mov
 
 ## Key Event Examples
 
-* [Pygame.KEYDOWN Example - programcreek.com](https://www.programcreek.com/python/example/3674/pygame.KEYDOWN) - This site gives an example of specifically the pygame.KEYDOWN function, and the code commands that work for that function. However, there are other examples as well that use other key event commands.
-
-* [Pygame.KEYUP Example - programcreek.com](https://www.programcreek.com/python/example/6891/pygame.KEYUP) - This site is the same as the previous link, this one focuses on the pygame.KEYUP command. However, just like the last one, there are other key events that are used as examples throughout the site as well.
+TBD
 
 # More About Moving/Rotating Sprites
 
