@@ -1,7 +1,7 @@
 
 ![SW_avatar8](https://github.com/CodaKids/Python1/assets/127263132/54d0d713-d927-462c-bd6b-97754000d3e6)
 
-_**SideWinder** added this page on June 6, 2025_
+_**SideWinder** added this page on June 6, 2026_
 
 <br>
 
@@ -29,15 +29,26 @@ Here are some more Online Articles that will help with Elif, Key Events, and Mov
 
 # More About For Loops
 
+* [Creating Game Loops in Pygame for Real-time Games - Python Lore](https://www.pythonlore.com/creating-game-loops-in-pygame-for-real-time-games/) - This article shows you that at the heart of any real-time game lies the concept of the game loop, an endlessly repeating sequence that manages the flow of the game. 
+ 
+* [Loops in Python](https://www.geeksforgeeks.org/python/loops-in-python/) - This article includes flow charts to explain how for and while loops work.
+
 ## For Loop Videos
 * [Learn Python for loops in 5 minutes! - Bro Code](https://www.youtube.com/watch?v=KWgYha0clzw) - This is a video showing how for loops work in Python
 
 * [Python Tutorial for Beginners 7: Loops and Iterations - For/While Loops - Corey Schafer](https://www.youtube.com/watch?v=6iF8Xb7Z3wQ) - This video describes the two basic types of loops in Python, while and for.
 
 ## For Loop Examples
+
 * [Python For Loops - W3Schools](https://www.w3schools.com/python/python_for_loops.asp) - This is a W3Schools page on for loops in Python. Here you will see examples of lists and how for loops can iterate through the list.
 
 * [For Loops - Python.org](https://wiki.python.org/moin/ForLoop) - This is the official Python documentation for how for loops work.
+
+* [How to Set Up the Game Loop in Python - Geeks for Geeks](https://www.geeksforgeeks.org/python/how-to-set-up-the-game-loop-in-pyggame) - In this example, we will see how to set up a game loop in Pygame. 
+
+* [How to create a game loop in Pygame for real-time updates in Python - Python FAQ](https://www.pythonfaq.net/how-to-create-a-game-loop-in-pygame-for-real-time-updates-in-python/) - This article shows you how to build out a code sample that features a game loop.
+
+* [Guessing Games with Random Numbers and Loops - Program Arcade Games](http://programarcadegames.com/index.php?lang=en&chapter=loops) - This example walks you through how to use for loops to program a guessing game.
 
 # More About Elif Statements
 
