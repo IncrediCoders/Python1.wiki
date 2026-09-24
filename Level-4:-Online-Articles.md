@@ -77,6 +77,8 @@ Here are some more Online Articles that will help with Elif, Key Events, and Mov
 
 * [Pygame Programming - nerdparadise.com](https://nerdparadise.com/programming/pygame/part6) - This site gives a description of a few of the key event commands, as well as a brief description about what they mean. Then, at the bottom there is an example of the key events described used in a code example as well as other key events.
 
+* [Pygame: Event Handling - Geeks for Geeks](https://www.geeksforgeeks.org/python/pygame-event-handling/) - This article covers keyboard and mouse events.
+
 ## Key Event Videos
 
 * [Keyboard Event Binding - Codemy.com](https://www.youtube.com/watch?v=GLnNPjL1U2g) - In this video, he explains that binding allows us to grab keyboard and mouse events. Then, he shows how to do keyboard event binding using written out coded examples that he takes step by step and explains what each part means. 
@@ -89,7 +91,11 @@ Here are some more Online Articles that will help with Elif, Key Events, and Mov
 
 ## Key Event Examples
 
-TBD
+* [Event-Driven Programming - Art of Problem Solving](https://artofproblemsolving.com/assets/pythonbook/events.html) - This page provides a Turtle example for keyboard events.
+
+* [How to handle events like key presses and mouse movement in Pygame in Python - Python FAQ](https://www.pythonfaq.net/how-to-handle-events-like-key-presses-and-mouse-movement-in-pygame-in-python/) - This page provides a few samples to walk you through some keyboard event scenarios using Pygame in Python.
+
+* [How to get keyboard input in Pygame - Geeks for Geeks](https://www.geeksforgeeks.org/python/how-to-get-keyboard-input-in-pygame/) - This example helps you detect if a key is pressed.
 
 # More About Moving/Rotating Sprites
 
