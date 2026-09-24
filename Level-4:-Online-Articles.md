@@ -121,13 +121,33 @@ Here are some more Online Articles that will help with Elif, Key Events, and Mov
 
 ## Moving/Rotating Sprites Examples
 
-TBD
+* [Pygame: Control Sprites - Geeks for Geeks](https://www.geeksforgeeks.org/python/pygame-control-sprites/) - This detailed example shows you how to use your keyboard to move a sprite around the screen.
+
+* [Pygame and rotation of a sprite - Stack Overflow](https://stackoverflow.com/questions/21080790/pygame-and-rotation-of-a-sprite)(https://stackoverflow.com/questions/21080790/pygame-and-rotation-of-a-sprite) - This example shows you how to rotate a sprite around the center of the image.
+
+* [Rotating and moving a sprite in Pygame - Stack Overflow](https://stackoverflow.com/questions/45889954/rotating-and-moving-a-sprite-in-pygame) - This detailed example uses the [pygame.math.Vector2](http://www.pygame.org/docs/ref/math.html#pygame.math.Vector2) class.
 
 # More About States
 
+* [Managing Game States and Screens in Pygame - Python Lore](https://www.pythonlore.com/managing-game-states-and-screens-in-pygame/) - In the realm of game development with Pygame, managing game states and screens is an important aspect of creating a cohesive and engaging experience for players. This article explains all the details!
+
+* [State - Python: From None to AI](https://python3.info/design-patterns/behavioral/state.html) - This article covers how the State design pattern is a behavioral design pattern that allows an object to change its behavior when its internal state changes.
+
 ## State Videos
 
+* [Python Tutorials: From SimpleGUI to Pygame with Game States - CodeSkool101](https://www.youtube.com/watch?v=Z9Tx9b5k6XA) - This video covers game states and class inheritance.
+
+* [Pygame Game States Tutorial: Creating an In-game Menu using States - CDcodes](https://www.youtube.com/watch?v=b_DkQrJxpck) - In this video, we are going to create a flexible game state framework that will allow us to create an in-game menu using Pygame.
+
+* [The State Pattern in Python - ArjanCodes](https://www.youtube.com/watch?v=5OzLrbk82zY) - In this video, Arjan dives into the State Design Pattern in Python, a game-changer for managing state changes in object-oriented programming.
+
 ## State Examples
+
+* [How to manage game states and screens in Pygame in Python - Python FAQ](https://www.pythonfaq.net/how-to-manage-game-states-and-screens-in-pygame-in-python/) - This example walks you through creating different states for a simple game.
+
+* [Pygame how to handle states - Stack Overflow](https://stackoverflow.com/questions/64084406/pygame-how-to-handle-states) - This example shows you how to create two classes to use for the two states in a Connect 4 type of game.
+
+* [State in Python - Refactoring-Guru](https://refactoring.guru/design-patterns/state/python/example) - This example extracts state-related behaviors into separate state classes and forces the original object to delegate the work to an instance of these classes, instead of acting on its own.
 
 # Next Steps
 
