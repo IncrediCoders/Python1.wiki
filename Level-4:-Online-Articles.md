@@ -30,8 +30,14 @@ Here are some more Online Articles that will help with Elif, Key Events, and Mov
 # More About For Loops
 
 ## For Loop Videos
+* [Learn Python for loops in 5 minutes! - Bro Code](https://www.youtube.com/watch?v=KWgYha0clzw) - This is a video showing how for loops work in Python
+
+* [Python Tutorial for Beginners 7: Loops and Iterations - For/While Loops - Corey Schafer](https://www.youtube.com/watch?v=6iF8Xb7Z3wQ) - This video describes the two basic types of loops in Python, while and for.
 
 ## For Loop Examples
+* [Python For Loops - W3Schools](https://www.w3schools.com/python/python_for_loops.asp) - This is a W3Schools page on for loops in Python. Here you will see examples of lists and how for loops can iterate through the list.
+
+* [For Loops - Python.org](https://wiki.python.org/moin/ForLoop) - This is the official Python documentation for how for loops work.
 
 # More About Elif Statements
 
