@@ -123,7 +123,7 @@ Here are some more Online Articles that will help with Elif, Key Events, and Mov
 
 * [Pygame: Control Sprites - Geeks for Geeks](https://www.geeksforgeeks.org/python/pygame-control-sprites/) - This detailed example shows you how to use your keyboard to move a sprite around the screen.
 
-* [Pygame and rotation of a sprite - Stack Overflow](https://stackoverflow.com/questions/21080790/pygame-and-rotation-of-a-sprite)(https://stackoverflow.com/questions/21080790/pygame-and-rotation-of-a-sprite) - This example shows you how to rotate a sprite around the center of the image.
+* [Pygame and rotation of a sprite - Stack Overflow](https://stackoverflow.com/questions/21080790/pygame-and-rotation-of-a-sprite) - This example shows you how to rotate a sprite around the center of the image.
 
 * [Rotating and moving a sprite in Pygame - Stack Overflow](https://stackoverflow.com/questions/45889954/rotating-and-moving-a-sprite-in-pygame) - This detailed example uses the [pygame.math.Vector2](http://www.pygame.org/docs/ref/math.html#pygame.math.Vector2) class.
 
