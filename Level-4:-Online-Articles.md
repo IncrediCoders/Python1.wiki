@@ -31,7 +31,7 @@ Here are some more Online Articles that will help with Elif, Key Events, and Mov
 
 * [Creating Game Loops in Pygame for Real-time Games - Python Lore](https://www.pythonlore.com/creating-game-loops-in-pygame-for-real-time-games/) - This article shows you that at the heart of any real-time game lies the concept of the game loop, an endlessly repeating sequence that manages the flow of the game. 
  
-* [Loops in Python](https://www.geeksforgeeks.org/python/loops-in-python/) - This article includes flow charts to explain how for and while loops work.
+* [Loops in Python - Geeks for Geeks](https://www.geeksforgeeks.org/python/loops-in-python/) - This article includes flow charts to explain how for and while loops work.
 
 ## For Loop Videos
 * [Learn Python for loops in 5 minutes! - Bro Code](https://www.youtube.com/watch?v=KWgYha0clzw) - This is a video showing how for loops work in Python
