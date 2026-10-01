@@ -37,8 +37,6 @@ TBD
 
 * [Pygame Level Generation - coderslegacy.com](https://coderslegacy.com/python/pygame-level-generation/) - This site goes more into depth about specific aspects of level layout. There are long chunks of code throughout this site that provide examples of what level layout using the strategies that they talk about earlier look like written out.
 
-* [Python Game Programming - Programmer Books](https://www.programmer-books.com/wp-content/uploads/2018/07/Python_Game_Programming.pdf) - This is a long document about a complete Python game. You do not have to look through all of it, however, look at the table of contents for areas you are stuck on or curious about, and this site will give a good description of that item. 
-
 ## Level Layout Videos
 
 * [Make a 2D Side-Scroller Game - Real Python](https://realpython.com/courses/pygame-primer/) - This video series shows you an example of a game created used the level layout steps. It is a 2D side scroller game and it provides videos of each of the steps that they did to create the game, allowing you to make or follow along with them as they make the game.
