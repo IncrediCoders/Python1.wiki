@@ -7,6 +7,10 @@ _**Intelli-Scents** added this page on March 14, 2025_
 
 Here are some more articles that will help you with level layout, player movement, and data files. You can skip down to these sections on the page:
 
+* [More About Functions](https://github.com/IncrediCoders/Python1/wiki/Level-5:-Online-Articles#more-about-functions)
+  * [Function Videos](https://github.com/IncrediCoders/Python1/wiki/Level-5:-Online-Articles#function-videos)
+  * [Function Examples](https://github.com/IncrediCoders/Python1/wiki/Level-5:-Online-Articles#function-examples)
+
 * [More About Level Layout](https://github.com/CodaKids/Python1/wiki/Level-5:-Online-Articles#more-about-level-layout)
   * [Level Layout Videos](https://github.com/CodaKids/Python1/wiki/Level-5:-Online-Articles#level-layout-videos)
   * [Level Layout Examples](https://github.com/CodaKids/Python1/wiki/Level-5:-Online-Articles#level-layout-examples)
@@ -21,13 +25,25 @@ Here are some more articles that will help you with level layout, player movemen
 
 # More About Functions
 
-TBD
+* [Functions - Mr. Gallo Fundamentals](https://mrgallo.github.io/fundamentals/functions.html) - This article explains functions and provides the anatomy of a function in Python.
+
+* [Chapter 2: Pygame Basics - Invent with Python](https://inventwithpython.com/pygame/chapter2.html) - This chapter covers the basic modules and functions that Pygame provides and assumes you already know basic Python programming.
 
 ## Function Videos
+
+* [Python Functions - Visually Explained](https://www.youtube.com/watch?v=KW6qncswzHw) - This video includes a practice notebook! You'll learn how to write functions and understand exactly how Python executes them. We’ll discuss the syntax, along with how Python uses namespaces.
+
+* [Python Tutorial for Beginners 8: Functions - Corey Schafer](https://www.youtube.com/watch?v=9Os0o3wzS_I) - In this Python Beginner Tutorial, we will begin learning how to write functions. We will learn how to create/define functions, how to pass in arguments, and also how to return values. 
+
+* [Functions in Python are easy - Bro Code](https://www.youtube.com/watch?v=89cGQjB5R4M) - This video covers functions, arguments, and it provides an exercise.
 
 ## Function Examples
 
 * [Built-in Functions - Python documentation](https://docs.python.org/3/library/functions.html) - The Python interpreter has many functions and types built into it that are always available. They are listed here on this page, along with explanations and some examples.
+
+* [Pygame Functions Tutorial: Complete Guide - Zenva](https://gamedevacademy.org/pygame-functions-tutorial-complete-guide/) - In this comprehensive tutorial, you will delve deep into Pygame functions, their usage, and why you should add them to your programming arsenal.
+
+* [Pygame_Functions - Steve Paget on GitHub](https://github.com/StevePaget/Pygame_Functions/wiki) - This library adds onto Pygame to provide a simpler way to create, manage and display graphics in Python projects.
 
 # More About Level Layout
 
