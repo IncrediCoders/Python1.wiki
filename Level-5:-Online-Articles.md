@@ -59,8 +59,6 @@ TBD
 
 * [Pygame RPG Tutorial: Player Movement - CodersLegacy](https://coderslegacy.com/python/pygame-rpg-player-movement/) - This site gives a description of how to make your character run, and also how to you events and the "if key is pressed" function. There is also a section about character warping which will not be talked about in this level, but is still interesting to look at.
 
-* [Python Game Programming - Programmer Books](https://www.programmer-books.com/wp-content/uploads/2018/07/Python_Game_Programming.pdf) - In Chapter 4. Steering Behaviors, this open-source book shows you how to create fluid movements for characters. This gives you the ability to navigate through the game world.
-
 * [Python: Player Movement - Stack Overflow](https://stackoverflow.com/questions/19896084/python-player-movement) - This page is a question and answer forum for Python code. The question asked is about player movement and keys pressed functions, the answer provides a very thorough description of player movement, and also has a coded example. 
 
 ## Player Movement Videos
