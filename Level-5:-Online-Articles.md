@@ -81,8 +81,6 @@ TBD
 
 * [Build an Asteroids Game - Real Python](https://realpython.com/asteroids-game-python/) - This page provides an example of a program that uses player movement. In this case, you are using an asteroid and a space ship, and controlling the space ship to go around the asteroids. This page will show you how to install pygame, open a new window, and then how to get started on making the program. 
 
-* [Python Arcade Player Movement - ObjectRocket](https://kb.objectrocket.com/postgresql/python-arcade-player-movement-and-postgres-1132) - This site gives you a description of the different key functions and code lines that can be involved in player movement. Then, it describes what they mean and gives a coded example below it to show that meaning written out. 
-
 # More About Data Files
 
 * [Reading and Writing Files in Python - Guru99](https://www.guru99.com/reading-and-writing-files-in-python.html) - This page gives an in depth description of the many functions that come with files. The main ones that it describes are creating the text file, reading it, writing it, opening it, and then finally appending it.
