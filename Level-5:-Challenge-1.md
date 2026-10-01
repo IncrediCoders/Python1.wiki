@@ -25,7 +25,15 @@ On Line 2, _`from init import *`_ initializes the program (by importing the code
 
 On Line 10, _`def update(delta_time):`_ updates each time a key is pressed or a button is clicked (these are called _events_). This function will continuously check for these events while the game is running. 
 
+> ### Event
+>   
+> An event in Pygame is action performed by the user to interact with the game. An event can be captured and categorized so that we can associate an action with the event.
+
 In Python, the keyword _`def`_ creates (or defines) a named function object, stores it in memory, defines the function's parameters, defines the function's body (the code that runs when you call it), and allows you to reuse the code anywhere in your program.
+
+> ### Function
+>   
+> A function is a reusable block of code written to perform a task.
 
 On Line 11, _`for event in pygame.event.get():`_ starts a _`for`_ loop that runs for every event in the Pygame file.
 
@@ -60,6 +68,10 @@ On Line 31, we check if Paul is currently on the ground with the _`if MY.grounde
 On Line 33, _`if MY.player.velocity.x > 0:`_ checks if Paul is idle and facing the right while on the ground.
 
 On Line 34, the variable _`MY.player.velocity.x`_ is Paul's speed when he is moving to the right. It is set to _`max(0, MY.player.velocity.x - PLAYER_DECEL)`_ to stop Paul from moving.
+
+> ### Variable
+>   
+> A variable is a named container for storing data values.
 
 On Line 35, _`MY.player.sprite = MY.paul_idle_right`_ sets Paul's sprite to the right-facing idle animation.
 
