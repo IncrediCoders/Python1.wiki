@@ -91,15 +91,15 @@ TBD
 
 ## Data File Videos
 
-* [Reading/Writing Files - codebasics](https://www.youtube.com/watch?v=YgI94IRXySk&t=32s) - In this video, he uses Python programming to clarify about reading and writing files, and how to work with a file, how to open, create and close a file, use of “functions”, “modules” and “flags” and shows an example of each of these concepts.
+* [Reading/Writing Files - codebasics](https://www.youtube.com/watch?v=YgI94IRXySk) - In this video, he uses Python programming to clarify about reading and writing files, and how to work with a file, how to open, create and close a file, use of “functions”, “modules” and “flags” and shows an example of each of these concepts.
 
-* [Python Reading Files - Mike Dane](https://www.youtube.com/watch?v=jC7CPoSDNzE&t=33s) - In this video, he describes how to read files in Python. He then creates a written out coded example in a Python program and shows each of the different steps of reading a file, as well as the file types that can be incorporated into the reading file command. 
+* [Python Reading Files - Mike Dane](https://www.youtube.com/watch?v=jC7CPoSDNzE) - In this video, he describes how to read files in Python. He then creates a written out coded example in a Python program and shows each of the different steps of reading a file, as well as the file types that can be incorporated into the reading file command. 
 
-* [Text Files in Python - Socratica](https://www.youtube.com/watch?v=4mX0uPQFLDU&t=56s) - In this video, she describes how to read and write text files in Python. She first describes what a text file is, and how to incorporate it into the Python program, then she creates a written out coded example that includes reading and writing files. 
+* [Text Files in Python - Socratica](https://www.youtube.com/watch?v=4mX0uPQFLDU) - In this video, she describes how to read and write text files in Python. She first describes what a text file is, and how to incorporate it into the Python program, then she creates a written out coded example that includes reading and writing files. 
 
 * [Reading and Writing to Files - Corey Schafer](https://www.youtube.com/watch?v=Uh2ebFW8OYM) - In this video, he describes how to read and write to files. You will likely come into contact with file objects at some point while using Python, so knowing how to read and write from them is extremely important.
 
-* [File Handling - Telusko](https://www.youtube.com/watch?v=aequTxAvQq4&t=54s) - In this video, he describes how to do file handling in Python which incorporates all of the elements of files like reading and writing in Python. He then provides a written out coded example showing each of these concepts and how they are used. 
+* [File Handling - Telusko](https://www.youtube.com/watch?v=aequTxAvQq4) - In this video, he describes how to do file handling in Python which incorporates all of the elements of files like reading and writing in Python. He then provides a written out coded example showing each of these concepts and how they are used. 
 
 ## Data File Examples
 
