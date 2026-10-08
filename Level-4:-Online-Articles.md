@@ -78,8 +78,6 @@ Here are some more Online Articles that will help with Elif, Key Events, and Mov
 
 # More About Key Events
 
-[Check if this is the same. We did Key Events in Level 2.]
-
 * [Keyboard events - pythonhosted.org](https://pythonhosted.org/pyglet/programming_guide/keyboard_events.html) - This site gives you the different commands that are considered "key events" where a key is pressed. It also goes more in depth than the challenges for this course talking about modifiers and how they interact with key events.
 
 * [Pygame.key - pygame.org](https://www.pygame.org/docs/ref/key.html) - This site gives you a list of all the different pygame.key commands that can be used in Python. Then, after the list, it describes what pygame.key means and where it can and should be used in code. Then, there are examples of some of the ways that pygame.key can be used.
