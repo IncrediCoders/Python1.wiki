@@ -7,7 +7,7 @@ Hi Paul, and I guess whoever else is reading this! I wrote you this bonus articl
 
 In addition to this bonus article, you can find another bonus article on topics I showed you in Level 4: [For Loops](https://github.com/IncrediCoders/Python1/wiki/Level-4:-For-Loops) and [Elif](https://github.com/IncrediCoders/Python1/wiki/Level-4:-Elif)
 
-# Learn about For States
+# Learn about States
 
 In coding, a state describes what something is like right now, its current condition. A state can be whether something is on or off, moving or still, or open or closed.
 
