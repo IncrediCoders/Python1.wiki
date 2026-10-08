@@ -32,6 +32,10 @@ On Line 7, the statement _`if event.type == pygame.QUIT:`_ checks if the player 
 
 If the _`if`_ statement from Line 7 is true, the _`stop()`_ method (on Line 8) closes the game window.
 
+> ### Elif
+>   
+> The Elif keyword allows other conditions to be checked from the previous conditional statements. The Elif keyword will also allow entry into the code block beneath it and skip the rest of the Elif blocks below it.
+
 On Line 9, _`elif key_down(event, " ") and (MY.grounded or MY.level_num > 3):`_ checks compound conditions. (A "compound condition" is when there are multiple conditions grouped together and nested in a single _`if`_ statement.) It checks if the spacebar has been pressed and if the player is on the ground (_`MY.grounded`_), or if the player is currently on stage 4 or higher (_`MY.level_num > 3`_). Note that we're using the term "stages" in this game, because we also use the term "level" to describe the chapters (which we call Levels) in the book, as well as the indentation level of your code.
 
 On Line 10, _`MY.player.velocity.y = -700`_ makes Paul fall until the player presses the spacebar for Paul to fly upward.
