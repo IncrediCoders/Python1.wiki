@@ -26,6 +26,10 @@ On Line 5, _`def update(delta_time):`_ updates each time a key is pressed or a b
 >   
 > The update function in Pygame is how we refresh the game window display. Any action by the player needs to be recorded so the game can respond accordingly. In this case, the window display will update and register a movement based on the refresh rate, delta_time.
 
+> ### For
+>   
+> The For keyword allows the user to repeat the sequence of code in its block. In this case, the for loop allows us to access the keyboard events captured by Pygame.
+
 On Line 6, _`for event in pygame.event.get():`_ starts a _`for`_ loop that runs for every event in the Python file.
 
 On Line 7, the statement _`if event.type == pygame.QUIT:`_ checks if the player has clicked to close the game window.
