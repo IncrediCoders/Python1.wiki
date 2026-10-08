@@ -20,6 +20,10 @@ I broke these instructions down into a few sections:
 
 On Line 2, _`from init import *`_ initializes the program (using the **init.py** file). This includes code that sets up the file path for the images and text file, gets the fonts ready for this game, sets the window size, and loads the images. This statement allows you to use all the information in that file, for the rest of your program.
 
+> ### Delta_Time
+>   
+> The Delta Time argument is how we set the frequency and refresh rate of our game. The delta_time variable defines the amount of time that passes between the current frame and the previous frame. 
+
 On Line 5, _`def update(delta_time):`_ updates each time a key is pressed or a button is clicked (these are called events). This method will continuously check for these events while the game is running.
 
 > ### Update
