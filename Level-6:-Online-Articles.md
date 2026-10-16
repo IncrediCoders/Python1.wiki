@@ -54,6 +54,14 @@ Here are some more articles that will help you with collisions, character attack
 
 TBD
 
+## Hitbox Videos
+
+TBD
+
+## Hitbox Examples
+
+TBD
+
 # More About Character Attacks
 
 * [Prototyping a Battle System - rmgi.blog](http://rmgi.blog/prototyping-a-simple-battle-system-in-python.html) - This site goes into detail about the different steps used for prototyping and using that to write a simple battle code program in Python. There are also coded examples of each of the steps after the description of those steps. 
@@ -109,10 +117,6 @@ TBD
 * [Writing Code Using State Machines - zeolearn.com](https://www.zeolearn.com/magazine/writing-maintainable-code-using-sate-machines-in-python) - This site provides an example of using state machine to write maintainable code. It gives several examples of programs that need the state machines, and it provides a brief description of how the state machine is being used.
 
 * [Python State Machine Documentation - readthedocs.org](https://readthedocs.org/projects/python-statemachine/downloads/pdf/stable/) - This site provides an very in-depth description of all the different parts to state machines. There are 27 pages, so look at the table of contents and find a few sections of places you are stuck on.
-
-# More About Audio
-
-TBD
 
 # Next Steps
 
