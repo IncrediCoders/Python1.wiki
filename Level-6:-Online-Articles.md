@@ -108,10 +108,6 @@ TBD
 
 * [Python State Machine Example - readthedocs.io](https://python-statemachine.readthedocs.io/en/latest/readme.html) - This site goes step by step through the process of how to write and create a state machine in Python. There are brief descriptions and titles for the section, followed by a written out coded example of what that step looks like.  
 
-* [Writing Code Using State Machines - zeolearn.com](https://www.zeolearn.com/magazine/writing-maintainable-code-using-sate-machines-in-python) - This site provides an example of using state machine to write maintainable code. It gives several examples of programs that need the state machines, and it provides a brief description of how the state machine is being used.
-
-* [Python State Machine Documentation - readthedocs.org](https://readthedocs.org/projects/python-statemachine/downloads/pdf/stable/) - This site provides an very in-depth description of all the different parts to state machines. There are 27 pages, so look at the table of contents and find a few sections of places you are stuck on.
-
 # Next Steps
 
 Next, you can take on the two extra challenges to chase the Creeper and learn more! When you're done, you can move on to Level 6, the Boss Battle!
