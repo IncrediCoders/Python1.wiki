@@ -11,7 +11,7 @@ In addition to this bonus article, you can find another bonus article on topics 
 
 In coding, a state describes what something is like right now, its current condition. A state can be whether something is on or off, moving or still, or open or closed.
 
-Think of Paul Python at IncrediCoders Academy. Is he sitting in class? Walking to lunch? Playing in the playground? Each one is a different state.
+Think of a photograph of Paul Python at IncrediCoders Academy. Is he sitting in class? Walking to lunch? Playing in the playground? These photographs show a point in time where Paul is doing something. This photograph is a memory of who he was at that time. Each one is a different state and we can remember and refer to that state to help determine what should happen in the future.
 
 ### Why States Matter
 
