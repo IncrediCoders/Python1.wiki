@@ -22,8 +22,6 @@ Here are some more articles that will help you with collisions, character attack
 
 * [Collision Detection - inventwithpython.com](https://inventwithpython.com/invent4thed/chapter19.html) - This site gives you a description of what collision detection is and the different function that can be used. It also provides a coded example that is written out and it shows an example of the description they just gave.    
 
-* [Collisions - cocos2d.org](http://python.cocos2d.org/doc/programming_guide/collision.html) - This page gives a description of six categories that relate to collisions, you can click on the different categories and it will scroll down to a description of that category, as well as a written out coded example of that category.
-
 * [Pygame Collision Detecting - Stack Overflow](https://stackoverflow.com/questions/29640685/how-do-i-detect-collision-in-pygame) - This site answers questions, and this one asks "How do I detect collision in pygame?" The answer given is a written out coded example, as well as a description about the different parts that have to do with collisions. 
 
 * [Bouncing Balls Collision Detection - Stack Overflow](https://stackoverflow.com/questions/780169/how-do-i-create-collision-detections-for-my-bouncing-balls) - This site is the same as the last, however this questions is more specific to an actual example of where collisions in real life could be written out in code. In this case, the question being asked is how to write code for the collision of bouncing balls. The answer provided is a written out coded example with a description of each of the parts and highlighting the most important parts. 
