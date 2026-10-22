@@ -85,7 +85,17 @@ if (lightOn) {
 States are how your program remembers what’s going on. Just like Paul Python knows if he’s in class or at recess, your code needs to know the state so it can act the right way.
 
 ### Learn More
-TBD
+
+## Game States in Incredicoders Level 4
+
+In Level 4, we use lines 57 and 58 to determine the two states of Level 4. 
+In line 57, we initialize the state of ongoing gameplay. In this state, the two players are actively playing the game against each other.
+<img width="902" height="532" alt="image" src="https://github.com/user-attachments/assets/c924175b-ecca-42ed-8499-4b8207ce67b9" />
+
+In line 58, we initialize the state of the game over state, which is after one player wins during gameplay. This game over state displays an winning image and asks if the users would like to play again.
+<img width="900" height="530" alt="image" src="https://github.com/user-attachments/assets/3b7e28a2-daf9-46c6-88d3-2622916b528d" />
+
+Remember, states are important because we want to be able to recall values saved by our programs in the past. In this case, we're reusing our active gameplay state as a way to let the user play again when one player wins.
 
 # Next Steps
 
