@@ -41,9 +41,18 @@ On Line 13, _`MY.player.location.y = WINDOW_LENGTH - (MY.wall_height + 15)`_ is 
 
 On Line 15, the _`handle_pillar_collision()`_ function runs when Paul collides with a pillar. There's code in this function that checks to see the location of Paul's sprite.
 
+> ### Collision
+>   
+> A collision is the intersection of two objects attempting to occupy the same space. We use collision functions as a way to resolve two objects that cannot exist in the same space.
+
 The comment on Line 17, _`# Paul loses health if he collides with the Creeper`_, explains that Lines 18-21 decrement Paul's health if he runs into the Creeper. In other words, it removes one of Paul's health points.
 
 On Line 18, _`if MY.player.collides_with_boss():`_ checks to see if Paul has collided with the Creeper, which is the boss. In this code block (Lines 18-21), if Paul does collide with the Creeper, then Paul's pain animation plays, he loses one health, and his hitbox isn't active for a short time (to give the player a chance to run away).
+
+> ### Hitbox
+>   
+> A hitbox is a border in which some object exists regardless of what is displayed. We use hitboxes to determine collisions and attacks in Level 6 for pillar collision, boss collision and boss/player attack damage. 
+
 
 On Line 19, the _`player_pain_anim()`_ function runs, if the statement is true on Line 18 (if Paul runs into the Creeper). This function displays Paul's pain animation.
 
@@ -102,6 +111,11 @@ Lines 69-72 register the game states.
 * On Line 70, _`Manager.register(GameOver)`_ registers the Game Over screen (at the end of the game). 
 * On Line 71, _`Manager.register(PlayAgain)`_, registers the Play Again option. 
 * On Line 72, _`Manager.register(Intro)`_, registers the Intro screen. This is the screen that starts the game. It shows the game title and graphic, it tells you how to play the game, and it provides the player a chance to rest and play the game when they're ready.
+
+> ### Game States
+>   
+> A Game State is an initialization of attributes for how the game is set up in a point in time. In Level 6, we intialize four different states: Gameplay, GameOver, PlayAgain, and Intro. These states allow our game to progress to other states and allow users to jump back and forth between playing the game, ending the game, replaying the game, and the introduction.
+
 
 The comment on Line 74, _`# Run the game`_, explains Line 75.
 
