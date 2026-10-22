@@ -10,6 +10,10 @@ Here are some more articles that will help you with collisions, character attack
   * [Collision Videos](https://github.com/CodaKids/Python1/wiki/Level-6:-Online-Articles#collision-videos)
   * [Collison Examples](https://github.com/CodaKids/Python1/wiki/Level-6:-Online-Articles#collision-examples)
 
+* [More About Hitboxes](https://github.com/IncrediCoders/Python1/wiki/Level-6:-Online-Articles#more-about-hit-boxes)
+  * [Hitbox Videos](https://github.com/IncrediCoders/Python1/wiki/Level-6:-Online-Articles#hitbox-videos)
+  * [Hitbox Examples](https://github.com/IncrediCoders/Python1/wiki/Level-6:-Online-Articles#hitbox-examples)
+
 * [More About Character Attacks](https://github.com/CodaKids/Python1/wiki/Level-6:-Online-Articles#more-about-character-attacks)
   * [Character Attack Videos](https://github.com/CodaKids/Python1/wiki/Level-6:-Online-Articles#character-attack-videos)
   * [Character Attack Examples](https://github.com/CodaKids/Python1/wiki/Level-6:-Online-Articles#character-attack-examples)
@@ -50,7 +54,6 @@ Here are some more articles that will help you with collisions, character attack
 
 # More About Hit Boxes
 
-TBD
 * [Hitbox - Valve Developer Community](https://developer.valvesoftware.com/wiki/Hitbox) - This is the official Valve Developer Community on what is a hitbox and how to create them in their software development kit.
 
 * [How hitboxes work  - PC Gamer](https://www.pcgamer.com/how-hitboxes-work/) - This PC Gamer's explanation of hitbox with various games as examples.
