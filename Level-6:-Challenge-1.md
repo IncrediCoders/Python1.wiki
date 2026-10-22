@@ -114,7 +114,7 @@ Lines 69-72 register the game states.
 
 > ### Game States
 >   
-> A Game State is an initialization of attributes for how the game is set up in a point in time. In Level 6, we intialize four different states: Gameplay, GameOver, PlayAgain, and Intro. These states allow our game to progress to other states and allow users to jump back and forth between playing the game, ending the game, replaying the game, and the introduction.
+> A Game State is an initialization of attributes for how the game is set up in a point in time. In Level 6, we intialize four different states: Gameplay, GameOver, PlayAgain, and Intro. These states allow our game to progress to other states and allow users to jump back and forth between playing the game, ending the game, replaying the game, and the introduction. To learn more about game states, see [Level 4: States](https://github.com/IncrediCoders/Python1/wiki/Level-4:-States).
 
 
 The comment on Line 74, _`# Run the game`_, explains Line 75.
