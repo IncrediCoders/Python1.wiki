@@ -80,10 +80,6 @@ TBD
 
 * [Attack Animations - coderslegacy.com](https://coderslegacy.com/python/pygame-rpg-attack-animations/) - This site gives you an example of the different types of attack animations that can be used. It provides coded out lines for both attack animations for the person on the right (Player 1) as well as the same thing for the person on the left (Player 2).
 
-* [Collision Detection Player Attacks - redhuli.io](https://redhuli.io/creating-a-game-in-pygame-collision-detection-and-player-attacks/) - This site gives you an example of creating a game in Python using pygame collison detection, as well as player attacks. There are all descriptions of each of the parts at the end of the page. 
-
-* [Python Battle Game - replit.com](https://replit.com/talk/share/Battle-Game-Made-With-Python/138258) - This page provides an example of having a choice of who the character will play. In this program, there is an example for having the character choose who they will attack, and also a coded out example of a random opponent for the character to attack. 
-
 * [RPG Game in Python - balau82.wordpress.com](https://balau82.wordpress.com/2010/06/28/simplest-rpg-game-in-python/) - This site gives takes you step by step on how to build a RPG game in Python. There is a description of what is needed to download python, and then it gives the code for this RPG game that uses character attacks. 
 
 # More About Character States
