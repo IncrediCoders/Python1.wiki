@@ -51,6 +51,9 @@ Here are some more articles that will help you with collisions, character attack
 # More About Hit Boxes
 
 TBD
+* [Hitbox - Valve Developer Community](https://developer.valvesoftware.com/wiki/Hitbox) - This is the official Valve Developer Community on what is a hitbox and how to create them in their software development kit.
+
+* [How hitboxes work  - PC Gamer](https://www.pcgamer.com/how-hitboxes-work/) - This PC Gamer's explanation of hitbox with various games as examples.
 
 ## Hitbox Videos
 
