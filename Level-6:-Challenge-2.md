@@ -21,7 +21,16 @@ Line 1 includes the code comment, _`# Runs the init.py file and imports the libr
 
 On Line 2, _`from init import *`_ initializes the program. This runs code from the **init.py** file that sets up the file path for the images and text file, it gets the fonts ready for this game, it sets the window size, it loads the images, and it includes the code that handles collision in the game (when one object touches another). This Line 2 statement allows you to use all the information in that file, for the rest of your program.
 
+> ### Collision
+>   
+> A collision is the intersection of two objects attempting to occupy the same space. We use collision functions as a way to resolve two objects that cannot exist in the same space.
+
+
 On Line 4, _`def update(delta_time):`_ updates each time a key is pressed or a button is clicked (these are called events). This method will continuously check for these events while the game is running.
+
+> ### Delta_Time
+>   
+> The Delta Time argument is how we set the frequency and refresh rate of our game. The delta_time variable defines the amount of time that passes between the current frame and the previous frame. 
 
 The Line 5 comment, _`# Check if Paul collides with the walls`_, explains that Lines 6-13 are going to check if Paul runs into any of the walls (on the top of the screen, bottom, left, or right). 
 
@@ -50,6 +59,10 @@ If that statement is true, on Line 19, the _`player_pain_anim()`_ function runs,
 On Line 20, _`MY.player_health -= 1`_ subtracts one health from the player's current health, so if the player had been hit before, it would go down one more from that value. Paul loses some health!
 
 On Line 21, _`MY.player_hitbox.active = False`_ allows the player time to recover and move away from the boss by removing the active hitbox for a few seconds. 
+
+> ### Hitbox
+>   
+> A hitbox is a border in which some object exists regardless of what is displayed. We use hitboxes to determine collisions and attacks in Level 6 for pillar collision, boss collision and boss/player attack damage. 
 
 On Line 24, _`if MY.player_dir == UP:`_ checks to see if the direction that the player is going is up.
 
@@ -103,6 +116,11 @@ Line 70 includes the comment, _`# Register the game states`_. This describes Lin
 
 Lines 71-74 register the different game states:
 * On Line 71, _`Manager.register(sys.modules[__name__])`_ sets up the state machine for the current file, so that the game launches.
+
+> ### State Machine
+>   
+> A State Machine is a library of code designed to help implement states in our Python game. In our case, we are using the Manager object (defined in the init.py file) to help initialize a series of states that we can use in this level.
+
 * On Line 72, _`Manager.register(GameOver)`_ moves the game into the Game Over state. This is the overlay on the screen that says, "Game Over" or "You Win." It times out after a few seconds, and the Play Again screen appears.
 * On Line 73, _`Manager.register(PlayAgain)`_ opens the Play Again state, where the player can click "Click here to play again." This screen shows Paul playing the simulation (the game) on his tablet. paul says, "I'm starting to get better at this boss simulator! I'm going to be ready to take on the Cryptic Creeper!" The player can click anywhere on the screen to close the screen and open the starting screen again.
 * On Line 74, _`Manager.register(Intro)`_ opens the Start Screen when the game loads. This screen includes some basic instructions and allows the player a time to prepare themself before they start the game. The player can click anywhere on the screen to start the game.
