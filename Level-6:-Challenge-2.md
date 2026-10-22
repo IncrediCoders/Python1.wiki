@@ -114,12 +114,12 @@ On Line 68, the _`check_events()`_ function checks whether the boss attacks and 
 
 Line 70 includes the comment, _`# Register the game states`_. This describes Lines 71-74.
 
+> ### State Machine
+>   
+> A State Machine is a library of code designed to help implement states in our Python game. In our case, we are using the Manager object (defined in the init.py file) to help initialize a series of states that we can use in this level.
+
 Lines 71-74 register the different game states:
 * On Line 71, _`Manager.register(sys.modules[__name__])`_ sets up the state machine for the current file, so that the game launches.
-
-   > ### State Machine
-   >   
-   > A State Machine is a library of code designed to help implement states in our Python game. In our case, we are using the Manager object (defined in the init.py file) to help initialize a series of states that we can use in this level.
 
 * On Line 72, _`Manager.register(GameOver)`_ moves the game into the Game Over state. This is the overlay on the screen that says, "Game Over" or "You Win." It times out after a few seconds, and the Play Again screen appears.
 * On Line 73, _`Manager.register(PlayAgain)`_ opens the Play Again state, where the player can click "Click here to play again." This screen shows Paul playing the simulation (the game) on his tablet. paul says, "I'm starting to get better at this boss simulator! I'm going to be ready to take on the Cryptic Creeper!" The player can click anywhere on the screen to close the screen and open the starting screen again.
