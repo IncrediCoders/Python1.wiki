@@ -73,7 +73,7 @@ On Lines 198-205, _`states = {}`_ declares a collection of states, or different 
 
 > ### Dictionary
 >   
-> A Dictionary in programming is a type of list where there is a key and a value pair stored as a data structure. Just like an English dictionary, we look up a value and we get its corresponding definition(or value). In our example here, _`states is a dictionary with "Title" as a key, and _`TitleScreen() as the definition.
+> A Dictionary in programming is a type of list where there is a key and a value pair stored as a data structure. Just like an English dictionary, we look up a value and we get its corresponding definition(or value). In our example here, _`states`_ is a dictionary with "Title" as a key, and _`TitleScreen()`_ as the definition.
 
 Line 199 enters the _`TitleScreen()`_ into the state machine, which is the screen you see when you start the game. Line 200 adds in _`GetNameScreen()`_, which is the screen where you enter in the names of the two players. Line 201 adds in the _`CoinFlipScreen()`_, which is where you flip a coin to see who goes first.
 
