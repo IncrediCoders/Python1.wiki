@@ -67,7 +67,9 @@ Here are some more articles that will help you with collisions, character attack
 
 ## Hitbox Examples
 
-TBD
+* [Hitboxes - Dustloop](https://www.dustloop.com/w/Hitboxes) - This is an article from Dustloop with visuals on what hitboxes mean conceptually. 
+
+* [Hitbox - Street Fighter Wiki](https://streetfighter.fandom.com/wiki/Hitbox) - This is a real life example of hot hitboxes are implemented in a game where hitboxes meant everything to the gameplay in early arcade games.
 
 # More About Character Attacks
 
