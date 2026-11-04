@@ -60,7 +60,10 @@ Here are some more articles that will help you with collisions, character attack
 
 ## Hitbox Videos
 
-TBD
+* [How Hitboxes Work in Video Games  - Inside Gaming](https://www.youtube.com/watch?v=Nv5KrS3cN9c) - This is a video from Inside Gaming that explains the hitbox concept in video games.
+
+* [Hitboxes in Fighting Games  - OWEN CMYK](https://www.youtube.com/watch?v=t4ExoN1h_Ng) - This is another video from OWEN CMYK on how hitboxes work and how he implemented it in his own game.
+
 
 ## Hitbox Examples
 
