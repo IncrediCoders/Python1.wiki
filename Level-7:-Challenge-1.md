@@ -26,6 +26,11 @@ On Line 49, _`random.shuffle(DECK)`_ shuffles the cards that are in the deck. Th
 
 On Line 51, you'll see the code, _`class PlayScreen(GameState):`_ The game's play screen is one of a few different game states, which are like modes or screens, that the player can move between. Other game states are the welcome screen and the game over screen. This code creates and defines the PlayScreen class, which will be a fundamental building block of how this game operates.
 
+> ### Class
+>   
+> A Class in programming is a reusable template to create objects with any attributes you would like. In this case, we have created a PlayScreen class to allow us to create a game state. These game states will change and allow us to transition our screen to victory or introduction game states.
+
+
 In Lines 53-64, we pass the _`self`_ variable into our _`_init_()`_ function, to set up (or initialize) the play screen, with all the graphics on it. We are initializing our PlayScreen class by setting up variables to have default values for when we have to construct a Playscreen object in the future.
 
 On Line 66, we define the _`start()`_ function, with the code, _`def start(self, players):`_ Lines 67-69 set up the _`self.players`_, _`self.player1`_, and _`self.player2`_ variables, so that we can use them later in the game. 
@@ -65,6 +70,10 @@ Lines 169-177 define the _`check_game_end()`_ function. It checks the status of 
 Lines 179-196 define the _`draw()`_ function. It updates all of the graphics on the screen, for each new round.
 
 On Lines 198-205, _`states = {}`_ declares a collection of states, or different screens that are needed for the game. This is also called a state machine, which provides the overall structure for the game logic. That includes any different modes or screens. It's a logical structure for your game code, where you don't need to put all your code into a loop to run the game.
+
+> ### Dictionary
+>   
+> A Dictionary in programming is a type of list where there is a key and a value pair stored as a data structure. Just like an English dictionary, we look up a value and we get its corresponding definition(or value). In our example here, _`states is a dictionary with "Title" as a key, and _`TitleScreen() as the definition.
 
 Line 199 enters the _`TitleScreen()`_ into the state machine, which is the screen you see when you start the game. Line 200 adds in _`GetNameScreen()`_, which is the screen where you enter in the names of the two players. Line 201 adds in the _`CoinFlipScreen()`_, which is where you flip a coin to see who goes first.
 
