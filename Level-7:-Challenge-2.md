@@ -54,6 +54,10 @@ On Line 50, _`random.shuffle(DECK)`_ shuffles the cards that are in the deck. Th
 
 On Line 52, you'll see the code, _`class PlayScreen(GameState):`_ The game's play screen is one of a few different game states, which are like modes or screens, that the player can move between. Most of the game takes place on the play screen. Other examples of game states are the welcome screen and the game over screen.
 
+> ### Class
+>   
+> A Class in programming is a reusable template to create objects with any attributes you would like. In this case, we have created a PlayScreen class to allow us to create a game state. These game states will change and allow us to transition our screen to victory or introduction game states.
+
 In Lines 54-72, we pass the _`self`_ variable into our _`_init_()`_ function, to set up (or initialize) the play screen, with all the graphics on it.
 
 **NEW CODE:** On Line 60, you'll see the code comment, _`#TODO: Copy the code to add the Coded Attack button and the action_params attribute below`_. In the "Write Your Own Code" section below, we'll show you the code to add to Lines 61-62.
@@ -183,6 +187,10 @@ Lines 237-245 define the _`check_game_end()`_ function. This function checks the
 Lines 247-265 define the _`draw()`_ function. It updates all of the graphics on the screen, for each new round.
 
 On Lines 267-274, _`states = {}`_ declares a collection of states (which are different screens) that are needed for the game. This is also called a state machine, which provides the overall structure for the game logic. That includes any different modes or screens. It's a logical structure for your game code, where you don't need to put all your code into a loop to run the game.
+
+> ### Dictionary
+>   
+> A Dictionary in programming is a type of list where there is a key and a value pair stored as a data structure. Just like an English dictionary, we look up a value and we get its corresponding definition(or value). In our example here, _`states`_ is a dictionary with "Title" as a key, and _`TitleScreen()`_ as the definition in the first index of this dictionary.
 
 Line 268 enters the _`TitleScreen()`_ into the state machine, which is the screen you see when you start the game. Line 269 adds in _`GetNameScreen()`_, which is the screen where you enter in the names of the two players. Line 270 adds in the _`CoinFlipScreen()`_, which is where you flip a coin to see who goes first.
 
