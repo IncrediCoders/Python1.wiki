@@ -108,8 +108,6 @@ Check out these articles, which show you a few options of how to randomly genera
 
 ## Random Function Videos
 
-* [Python Random Function for Beginners - Arsenio Scott](https://www.youtube.com/watch?v=EmoauTQy_eE) - This video gives a basic description of how to use the random function in Python. It also provides several written out coded examples that show each of the different functions that are used for random classes.
-
 * [How To Build a Random Number Generator In Python - Wild Rice](https://www.youtube.com/watch?v=hntHCFDsJCk) - This video provides a basic example on how to build a random number generator in Python. It describes each of the steps and how they use the random function or support a random function, and in the end it creates a random number generator program. 
 
 * [Python Random Number Generator - Socratica](https://www.youtube.com/watch?v=zWL3z7NMqAs) - This video gives a more complex example on how to create a random number generator. It describes the different parts of the program, and how they use the random functions, and in the end it creates a random number generator program. 
