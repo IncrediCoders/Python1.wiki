@@ -50,11 +50,19 @@ Check out these articles, which explain how classes work in Python:
 
 # More About Dictionaries
 
-TBD
+* [Python Dictionaries - w3schools.com](https://www.w3schools.com/python/python_dictionaries.asp) - This site gives a brief description on what a dictionary is in Python. 
+
+* [Python Dictionaries - geeksforgeeks.org](https://www.geeksforgeeks.org/python/python-dictionary/) - This is a GeeksforGeeks page on Python dictionaries how to use them.
+
+* [Data Structures - python.org](https://docs.python.org/3/tutorial/datastructures.html) - This the official Python documentation for data structures in Python, including how to use dictionaries and all methods associated with them.
 
 # More About Sets
 
-TBD
+* [Data Structures - python.org](https://docs.python.org/3/tutorial/datastructures.html) - This the official Python documentation for data structures in Python, including how to use sets and all methods associated with them.
+
+* [Python Sets - w3schools.com](https://www.w3schools.com/python/python_sets.asp) - This the W3Schools page for sets in Python.
+
+* [Python Sets - geeksforgeeks.org](https://www.geeksforgeeks.org/python/sets-in-python/) - This the Geeks for Geeks documentation for Python sets.
 
 # More About Random Functions
 
