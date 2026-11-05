@@ -128,8 +128,6 @@ Check out these articles, which help you understand state machines:
 
 * [Building a Simple State Machine in Python - dev.to](https://dev.to/karn/building-a-simple-state-machine-in-python) - This page goes into the many different parts of a state machine. It talks about state machines, how to use a state machine, and use cases and provides coded examples for each of these sections. 
 
-* [Writing Maintainable Code Using State Machines - zeolearn.com](https://www.zeolearn.com/magazine/writing-maintainable-code-using-sate-machines-in-python) - This page provides solutions for writing stable backend systems. For each solution, there is a written out coded example that uses the solution and it describes what it means and how it creates that stable backend system. This page also describes pytransitions which is something you do not need to know for this level, but is still interesting to look at. 
-
 * [Finite State Machine - wikipedia.org](https://en.wikipedia.org/wiki/Finite-state_machine) - This page goes in depth into finite state machines. There are many different types of state machines, finite being one of them. There are also several other links embedded in the page for key words that will take you to another page specifically about that key word. 
 
 * [Python State Machine Design - stackoverflow.com](https://stackoverflow.com/questions/2101961/python-state-machine-design) - This is a question and answer forum, and the question asked was about building a stable Python state machine. The answer given is an in depth description of a coded example of a solution to the question. 
