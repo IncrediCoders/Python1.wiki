@@ -50,6 +50,8 @@ Check out these articles, which explain how classes work in Python:
 
 # More About Dictionaries
 
+A Dictionary is a data structure designed to store key value pairs where keys (like words in an English Dictionary) map to their value (like definitions).
+
 * [Python Dictionaries - w3schools.com](https://www.w3schools.com/python/python_dictionaries.asp) - This site gives a brief description on what a dictionary is in Python. 
 
 * [Python Dictionaries - geeksforgeeks.org](https://www.geeksforgeeks.org/python/python-dictionary/) - This is a GeeksforGeeks page on Python dictionaries how to use them.
@@ -71,6 +73,8 @@ Check out these articles, which explain how classes work in Python:
 * [13 Python Dictionary Examples for Beginners - LearnPython.com](https://learnpython.com/blog/python-dictionary-examples/) - This is an article that shows examples of Python Dictionaries.
 
 # More About Sets
+
+A Set is an unordered collection of elements as a data structure. We use sets as a way to check if an element exists in that set. Sets are usually hashed for quick access.
 
 * [Data Structures - python.org](https://docs.python.org/3/tutorial/datastructures.html) - This the official Python documentation for data structures in Python, including how to use sets and all methods associated with them.
 
