@@ -56,6 +56,20 @@ Check out these articles, which explain how classes work in Python:
 
 * [Data Structures - python.org](https://docs.python.org/3/tutorial/datastructures.html) - This the official Python documentation for data structures in Python, including how to use dictionaries and all methods associated with them.
 
+## Dictionary Videos
+
+* [Python dictionaries are easy - Bro Code](https://www.youtube.com/watch?v=MZZSMaEAC2g) - This is a video explains what dictionaries are and how to utilize dictionaries in Python.
+
+* [Python Tutorial for Beginners 5: Dictionaries - Working with Key-Value Pairs - Corey Schafer](https://www.youtube.com/watch?v=daefaLgNkw0) - This is a video on Python Dictionaries and Key Value Pairs.
+
+* [Python Dictionaries (Visually Explained) - Data with Baraa](https://www.youtube.com/watch?v=rpsYzPv1HiQ) - This is a video shows what Python Dictionaries are in a very visual perspective.
+
+## Dictionary Examples
+
+* [Python Dictionary (With Examples) - Programiz](https://www.programiz.com/python-programming/dictionary) - This is an article on Python Dictionary creation and use with examples.
+
+* [13 Python Dictionary Examples for Beginners - LearnPython.com](https://learnpython.com/blog/python-dictionary-examples/) - This is an article that shows examples of Python Dictionaries.
+
 # More About Sets
 
 * [Data Structures - python.org](https://docs.python.org/3/tutorial/datastructures.html) - This the official Python documentation for data structures in Python, including how to use sets and all methods associated with them.
@@ -63,6 +77,18 @@ Check out these articles, which explain how classes work in Python:
 * [Python Sets - w3schools.com](https://www.w3schools.com/python/python_sets.asp) - This the W3Schools page for sets in Python.
 
 * [Python Sets - geeksforgeeks.org](https://www.geeksforgeeks.org/python/sets-in-python/) - This the Geeks for Geeks documentation for Python sets.
+
+## Sets Videos
+
+* [What are Sets in Python? Python Tutorial for Absolute Beginners | Mosh - Programming with Mosh](https://www.youtube.com/watch?v=t9j8lCUGZXo) - This is an introduction for new coders on how sets work in Python.
+
+* [Python Sets (Visually Explained) | #Python Course 36 - Data with Baraa](https://www.youtube.com/watch?v=D5R9Iq3KaPI) - This a very visually explanation of how sets work in Python.
+
+## Sets Examples
+
+* [Python Set (With Examples) - Programiz](https://www.programiz.com/python-programming/set) - This is an article on Python Set creation and use with examples.
+
+* [Practical uses of sets - Python Morsels](https://www.pythonmorsels.com/practical-uses-of-sets/) - This article has a video embedded that explains sets along with the practical applications of how you can use sets in your own code.
 
 # More About Random Functions
 
