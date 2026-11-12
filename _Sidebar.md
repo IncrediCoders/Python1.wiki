@@ -20,5 +20,7 @@ More Resources:
 
 [Set Up the Files](https://github.com/IncrediCoders/Python1/wiki/Set-up-the-files)
 
+[Game Instructions](https://github.com/IncrediCoders/Python1/wiki/Game-Instructions)
+
 [Issues, Questions, & Ideas](https://github.com/IncrediCoders/Python1/wiki/The-Feedback-Loop)
 
