@@ -19,16 +19,18 @@ Things to look out for when you run the program:
 ### Challenge 1
 
 [Download Challenge 1 for Windows](https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIE8AQAAAAABijDFsBOJmPKlX21S1Rb7Jg?e=y73U2K)
-[Make Challenge 1](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Challenge-1)
 
-There are no additional instructions for Challenge 1! You use code to command the turtle to take an alternate route to IncrediCoders Academy.
+There are no additional instructions for Level 1, Challenge 1! You use code to command the turtle to take an alternate route to IncrediCoders Academy. The Challenge 1 program file shows the turtle taking the alternate route.
+
+[Make Challenge 1](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Challenge-1). 
 
 ### Challenge 2
 
 [Download Challenge 2 for Windows](https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIE6AQAAAAABGRwQBKOYsR8QnM8JCYTgwA?e=WNSbMC)
-[Make Challenge 2](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Challenge-2)
 
-There are no instructions for Challenge 2! In this challenge, the turtle repeats its path in a loop in your code, going to the school, back to the Turtle House, and back to the school (in five full loops)!
+There are no instructions for Challenge 2! In this challenge, the turtle repeats its path in a loop in your code, going to the IncrediCoders Academy school, back to the Turtle House, and back to the school (in five full loops)! The Challenge 2 program file shows the turtle going back and forth five times, from the house to the school.
+
+[Make Challenge 2](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Challenge-2).
 
 ### Nerdy Notes
 
