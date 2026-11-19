@@ -4,7 +4,7 @@ _**Paul Python** added this page on July 29, 2026_
 
 <br/>
 
-Now we'll show you how to play all the games that you'll build in the book. We also have instructions for when you build the versions with the Challenges!
+Now we'll show you how to play all the games that you'll build in the book. We also have instructions for when you build the versions with the Challenges! In addition to the instructions, we also have Nerdy Notes (like there are in the back of the book) for each game! Many games also include Known Issues (if there are any).
 
 # Level 1: Turtle Map
 
