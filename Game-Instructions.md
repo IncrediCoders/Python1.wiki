@@ -408,3 +408,120 @@ Note that an opponent losing a turn and you getting an extra turn are basically 
 **Tip**: Experiment between using the TechType attack and the Coding Attack to see which one works better for you.
 
 Download the [[Level 7, Challenge 2|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFUAQAAAAABOxQXeN0eHpEvj-Je7R7lkg?e=WtRVvc]] file to try it out!
+
+## Nerdy Notes
+
+In the book, you can find Paul's Justin Timbersnake IncrediCard on Page 12. Grafika has a pack of IncrediCoders cards in her locker on Page 36.
+
+The IncrediCards themselves are pretty interesting, so let's go over them:
+* Python TechType
+  * Paul Python
+    * Coded Attack: Mech Mash - Prepare for a mech-powered pummeling. 
+    * TechType Attack: Lava Blasts
+    * Quote: "Um, I don't get Lava Blasts until the second book."
+  * Annie Conda
+    * Coded Attack: Super Squeeze - You don't want to be her main squeeze.
+    * TechType Attack: Flash Flood 
+    * Quote: "Only fools throw jewelry off boats."
+  * SideWinder
+    * Coded Attack: Goth Glare - SideWinder stares into your soul!
+    * TechType Attack: Animal Magnetism
+    * Quote: "Is your brain big enough to play this game?"
+  * Queen Cobra
+    * Coded Attack: Class Lecture - Cure's insomnia!
+    * TechType Attack: Sonic Earrings - Now your ears are ringing.
+    * Quote: "I will school you!"
+  * Justin Timbersnake 
+    * Coded Attack: Pop - You're getting electric wavy!
+    * TechType Attack: Sound Wave - Justin waves bye bye bye.
+    * Quote: "I'll make you cry me a river!"
+* Java TechType
+  * Java Lynn
+    * Coded Attack: Flying Kick - Now that's a flying squirrel!
+    * TechType Attack: Javelin Throw
+    * Quote: "Don't make me go nuts on you!"
+  * Captain Javo
+    * Coded Attack: Punch Line - You shouldn't have waited for it.
+    * TechType Attack: Gauntlet Blitz
+    * Quote: "I found my super suit!"
+  * RAM and ROM
+    * Coded Attack: Twin Spin - They're always kidding around.
+    * TechType Attack: Megahertz - Paddled by a motherboard.
+    * Quote: "Mind if I butt in?"
+  * Jitter Bug
+    * Coded Attack: Dance Fight - Her dancing is painful to watch.
+    * TechType Attack: Jitter Jump - She hops to it.
+    * Quote: "You bug me."
+* Small Basic TechType
+  * Grafika Turtle
+    * Coded Attack: Shell Smash - Hit with a she shell!
+    * TechType Attack: Turtle Graphics
+    * Quote: "When I phone home, my house answers."
+  * Syntax Turtle
+    * Coded Attack: Board Slam
+    * TechType Attack: Drone Drain - The rays drone on and on.
+    * Quote: "I'm not into Skate or Die. I prefer Skate and Flyi!"
+  * Emily Air-Heart
+    * Coded Attack: Helmet Headbutt - Emily gets ahead.
+    * TechType Attack: Fighter Jet
+    * Quote: "I do the impossible for breakfast."
+* Scratch TechType
+  * Intelli-Scents
+    * Coded Attack: Cranium Caning - Hit in head by her Sugar Cane.
+    * TechType Attack:  Dimensional Vortex - This vacuum dimension really sucks!
+    * Quote: "Future and past were fighting. Things got tense."
+  * Bayo Wolf
+    * Coded Attack: Bitter Bite - It's worse than his bark.
+    * TechType Attack: Blade of Hrunting - Do you want a slice?
+    * Quote: "It's a dog-eat-you world."
+  * Mrs. Scratcher
+    * Coded Attack: Purrfect Pounce - When puss comes to shove.
+    * TechType Attack: Poison Apple - You didn't learn from Snow White.
+    * Quote: "How about them apples?"
+  * Woodchuck Norris
+    * Coded Attack: Roundhouse Kick - That's a house that you don't want to visit.
+    * TechType Attack: Wood Chuck - You'll see how much wood he can chuck!
+    * Quote: "I can kill two stones with one bird."
+* Bash TechType
+  * Cryptic Creeper
+    * Coded Attack: Viper Strike 
+    * TechType Attack: Plasma Bolt - This lightning doesn't strike out.
+    * Quote: "I'm so powerful that it's shocking."
+  * Virobotica
+    * Coded Attack: Scepter Smash - You got crowned, but in a bad way.
+    * TechType Attack: Super Goo - You've been slimed, but it smells pleasant.
+    * Quote: "Roses are #FF0000. Violets are #0000FF."
+  * Virobots
+    * Coded Attack: Dog Pile - Now that's heavy metal!
+    * TechType Attack: Carried Away - But not by flying monkeys.
+    * Quote: (Unintelligible screeching)
+  * ViralMuto
+    * Coded Attack: Cape Whip
+    * TechType Attack: Techsplosion - iBoom
+    * Quote: "You get an A for effort, but I'll get a V for victory!"
+
+When the game ends, you see Paul Python's Power Posse playing IncrediCards outside! The game art was by Trinity and Maria Becerra.
+
+## Known Issues
+
+* **Name issue - Numpad Enter**: When entering your name, if you press the Numpad Enter button on a keyboard, it enters a rectangular box instead of progressing to the next screen. You'll need to press the Enter button on the main keyboard to progress the screen.
+* **Name issue - Some Language Symbols Not Recognized**: When entering your name, the game won't accept all non-English letters and characters. We use the default Pygame font. Some scripts (like Cyrillic or Asian languages) might show as blank squares.
+* **Name issue - Long String**: When entering your name, you can enter a very long name that goes outside the window. When playing the game, it will only show the first 15 characters of your name, including spaces. Rather than limit the number of characters that you can enter, we limit the number of characters that show up on the screen, to what fits on the screen. (We truncate the name to permanently reduce the name down to 15 characters.)
+
+# Next Steps
+
+Now it's time to head back to the level you're on, to continue your programming journey:
+
+1. [Level 1 - Turtle Map](https://github.com/CodaKids/Python1/wiki/Level-1:-Turtle-Map:-All-Online-Resources)
+
+2. [Level 2 - Class Introductions](https://github.com/CodaKids/Python1/wiki/Level-2:-Class-Introductions:-All-Online-Resources)
+
+3. [Level 3 - Classmate Quiz](https://github.com/CodaKids/Python1/wiki/Level-3:-Classroom-Quiz:-All-Online-Resources)
+
+4. [Level 4 - Space Wars](https://github.com/CodaKids/Python1/wiki/Level-4:-Space-Wars:-All-Online-Resources)
+
+5. [Level 5 - Creeper Chase](https://github.com/CodaKids/Python1/wiki/Level-5:-CreeperChase:-All-Online-Resources)
+
+6. [Level 6 - Boss Battle](https://github.com/CodaKids/Python1/wiki/Level-6:-Boss-Battle:-All-Online-Resources)
+
+7. [Level 7 - IncrediCards](https://github.com/CodaKids/Python1/wiki/Level-7:-IncrediCards:-All-Online-Resources)
