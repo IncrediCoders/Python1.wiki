@@ -1,8 +1,12 @@
-# Game Instructions
+<img src="https://github.com/CodaKids/Python1/blob/IncrediCoders/Wiki%20Assets/Level_1/Ch1_pg8_border_03_flipped_paul.png" alt="paul_ch1_avatar" width="200"/>
+
+_**Paul Python** added this page on July 29, 2026_
+
+<br/>
 
 Now we'll show you how to play all the games that you'll build in the book. We also have instructions for when you build the versions with the Challenges!
 
-## Level 1: Turtle Map
+# Level 1: Turtle Map
 
 Download the program:
 * [[Level 1 for Windows|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIE7AQAAAAABD7COhmkiwp2dZ9DbIE00vg?e=pnDHvv]]
@@ -16,7 +20,7 @@ Things to look out for when you run the program:
 * Do you see Syntax Turtle? He's flying to school on his hoverboard!
 * Do you see Intelli-Scents walking out of her time machine? She's outside the IncrediCoders Academy!
 
-### Challenge 1
+## Challenge 1
 
 [Download Challenge 1 for Windows](https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIE8AQAAAAABijDFsBOJmPKlX21S1Rb7Jg?e=y73U2K)
 
@@ -24,7 +28,7 @@ There are no additional instructions for Level 1, Challenge 1! You use code to c
 
 [Make Challenge 1](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Challenge-1). 
 
-### Challenge 2
+## Challenge 2
 
 [Download Challenge 2 for Windows](https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIE6AQAAAAABGRwQBKOYsR8QnM8JCYTgwA?e=WNSbMC)
 
@@ -32,13 +36,13 @@ There are no instructions for Challenge 2! In this challenge, the turtle repeats
 
 [Make Challenge 2](https://github.com/IncrediCoders/Python1/wiki/Level-1:-Challenge-2).
 
-### Nerdy Notes
+## Nerdy Notes
 
 Check out **Syntax Turtle** on the map! Just like in the book, he's taking off on his hover board to fly to school! You can see **Intelli-Scents** on the map as well! She's to the right of the school and down a little (southeast). She's standing just outside of her time machine, which she took to school! It's the same time machine that's on the cover of "The Time Machine" book by H.G. Gills. You can see that cover in the background of Intelli-Scents' page in the Level 2 program that you'll build (or already did build). You'll also find a full image of the book cover in the Level 2 Rewards, once you complete Level 2! The time machine is also designed and drawn on the whiteboard behind Intelli-Scents in the Level 2 program! And she mentions the book in her introduction. The map art is by Grace Howard, Sophia Abouzeid, and Brenna Johnson.
 
 There are currently no known issues with the three Level 1 versions.
 
-## Level 2: Class Introductions
+# Level 2: Class Introductions
 
 Download the program:
 * [[Level 2 for Windows|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFAAQAAAAABVOe1_6jG6NygCkHUcbNpXA?e=a6Ub3a]]
@@ -60,7 +64,7 @@ Press the following keys to switch to the different characters:
 * Q - SideWinder
 * W - Syntax Turtle
 
-### Challenge 1
+## Challenge 1
 
 In [Level 2: Challenge 1](https://github.com/CodaKids/Python1/wiki/Level-2:-Challenge-1), you add in two more characters to the program! 
 
@@ -70,7 +74,7 @@ Here are the characters (and their keyboard keys) that you'll add in for Challen
 
 You can download the [[Level 2, Challenge 1|https://onedrive.live.com/download?resid=81D6E8E81E7CDB2C%21319&authkey=!AI3gNU4q3odjteI]] program to try it out, with the new characters and pages!
 
-### Challenge 2
+## Challenge 2
 
 In [Level 2: Challenge 2](https://github.com/IncrediCoders/Python1/wiki/Level-2:-Challenge-2), instead of numbers, you'll use the Left and Right arrow keys to switch between your characters. Level 2: Challenge 2 includes the new characters you added in Challenge 1.
 
@@ -91,15 +95,15 @@ You cycle through the characters in the same order as the numbers above:
 
 Download the [[Level 2, Challenge 2|https://onedrive.live.com/download?resid=81D6E8E81E7CDB2C%21318&authkey=!ABK6uEZQSrIW7Sk]] program to try it out.
 
-### Nerdy Notes
+## Nerdy Notes
 
 This is a long one! **Annie Conda**'s background has a poster of Justin Timbersnake. We first see Justin in the book on Page 12, right before Level 2, when Paul empties out the contents of his backpack and shows us his IncrediCard for Justin Timbersnake! You'll also find a version of the Timbersnake poster in the book, rolled up in Annie's locker (Page 36), and as she shows it to Grafika Turtle on Page 38. It's a signed copy that she got from an *In-Sink concert! You can find a bigger image of the poster in the Level 2 Rewards, when you complete Level 2! You'll also find that Justin has his own IncrediCard in Level 7! And Annie drew herself on the chalkboard! You can catch some of Annie's speech in the book on Page 16. Annie says she's from Sanfran-Hissco. She has a picture of the Sanfran-Hissco Golden Snake Bridge in her locker on Page 36! She mentions she's partial to the musician, Hissy Elliott. You can find a Hissy CD (you can ask your parents what a CD is) in the left side of the top shelf of her locker on Page 36. And she says that her favorite Pigxar movie is Rattle-touille. She has a Rattle-touille mini-poster in her locker (Page 36 again) and an awesome Pigxar sticker on the inside of her locker! You can also see these on Page 38. She says her favorite games are trivia games and word puzzles (and you can also find a book for each of those in her locker). **Bayo Wolf** has a poster of Grendel in his background! Grendel is the name of his Mega Mech that he uses in that game! You'll also see a drawing of his Hrunting sword on the blackboard behind him. (A blackboard is what schools had before whiteboards. You use chalk to write on it.) You can find his Hrunting blade in the book, on Pages 13-14, 26-27, 37-39, 47, and 71. He also mentions it on Page 72. Check out his introduction for some of his favorite movies (like Dogfather, Jurassic Bark, and Citizen Canine) and actors (like Brad Pitbull, Howly Berry, and Sandra Bulldog). **Grafika Turtle** has a poster in her background of her favorite artist, Pablo Pigcasso. Pablo is in the book on Page 18, when Mrs. Scratcher shows an image of this program! Also, Grafika has a book called the "Art of Pigcasso" in her locker on Page 36. On the blackboard in Grafika's background, you'll see chalk drawings of her and her brother, Syntax. She also drew her friends' faces in chalk in her locker on Page 36. And she has a picture with her brother! In her introduction, she mentions her favorite movie, the Wizard of Paws. You can see a mini poster for Wizard of Paws in Grafika's locker (on Page 36 of the book). The movie stars Toto! Also in her introduction, she mentions how she and Syntax love card games. They team up to teach you how to make IncrediCards in Level 7! Their instructions start on Page 76. Also, in Grafika's locker on Page 36, you'll see a deck of the IncrediCoders cards! **Intelli-Scents'** background features a poster of the book, "The Time Machine" by H.G. Gills. You can find that time machine on whiteboard behind her, in the Level 1 program, Turtle Map (she's on the map), and the cover is in the Level 2 Rewards for completing the level! Her top films are Hack to the Future, Mission Impawsible with Eat'n Hunt, and Hair Spay! She likes the artist Vincent van Gopher and the neurologist, Digmund Freud! **Java Lynn** shops at Blooming Tails, reads Vanity Fur, and loves the Hairy Otter movies! Her favorite actors are Bill Furry and Scarlett Johamster. In the background, you'll find her favorite art, "Squirrel with the Acorn Earrings." On the blackboard, you'll see a drawing of Java Lynn's javelin! JL loves acorns in more than her art; you'll find acorns on her belt buckle and in the hilt of her javelin. Next up, **Captain Javo** has a poster in his background of his favorite action actor, Woodchuck Norris! Woodchuck's poster can be seen in the book on Page 39, in Mr. Mutt's classroom, on the bulletin board behind Ryan Gooseling and Java Lynn! Woodchuck Norris is also featured on an IncrediCard in the Level 7 game! And, of course, you can see a bigger image of the poster in the Level 2 Rewards when you complete the level! Captain Javo also has a drawing of his Javo super suit on the chalkboard behind him. He's from Indiana-pawlis, and he likes the movie Paws, the actor Will Ferret, and the musicians Kitty Purry and Britney Ears! Next is **Jitter Bug** from Ant-aheim, Cowlifornia! She's got a poster of Beeyonce behind her and some dance moves on the chalkboard. Her favorite movies are Mrs. Doubtspider and Twi-mite, and her favorite actors are Kristin Ear-Wiig and Molly Ringworm. Next is our hero of the book, **Paul Python**! He's got a poster in his background of the Mega Mechs mascot, Mecha Pig! We see Mecha Pig on a keychain in Paul's locker on Page 36, in a hallway poster on Page 38, and then Intelli-Scents brings the little robotic swine alive on Page 51 (using Grafika's Pixel Pen), and it returns on Page 70 (in the Level 6 Mega Mechs Award), in Level 7 in the background on Pages 74-75, and thanking you for coding on Page 85! On Paul's Class Introductions page, he has a Solid Snake drawing on the chalkboard (it's just a box), and he mentions that he's from Sea-Cattle, Washeepton. On Page 36 in the book, Paul's locker includes a photo of Sea-Cattle with a cow pattern on the Graze Needle. Of course, Paul's favorite game is Mega Mechs, because it's the game that got him the scholarship to go to IncrediCoders Academy, back on Pages 2-3 in Level 1. You can see Paul's love of Mega Mechs with the figure of his mech suit on Pages 12, 16, and 36. Also on Page 36, Paul's locker shows his love for Mega Mechs with the Mecha Pig keychain, a Mega Mechs logo mini-poster, a figure of Taran Tula's mech (back from Page 3), and a Marble comic called, "Mega Mechs Vol 1." (Also, you'll find Ed's book next to that one, "Learn to Program with Small Basic." Paul also loves the actor David Hisselhoff, who can be seen on Page 12 in Paul's tablet background, when he spills out the contents of his backpack. This same image of Hisselhoff is a mini poster that Paul holds up on Page 30 and is on the inside of Paul's locker on Page 36 (which is mostly covered by his word bubble). Paul agrees with Annie that Justin Timbersnake makes awesome music! They talk about this in the comic, but also on Page 36, you'll find that Paul has a copy of JT's CD, "Snake of the Woods." That brings us to **Quackintosh** from Bill-view, who has her favorite art in her background, "Son of Duck." She also has some apples on the chalkboard. She likes Audrey Honburn, Goose Willis, Swan Bon Jovi, Michael Quackson, and Ozzy Ostrich! Next is **SB Turtle**, who has some of his Shell Scout badges in his background, as well as a campfire guide on the blackboard. His top actresses are Shelly Long and Zooey Deshell. **SideWinder**'s background features a poster of his favorite band, Nine-Inch Snails. You can also find this poster on two pages in the book: a larger print of the poster is on Page 26, and a small version of the poster is in SW's locker on Page 36. That's a popular poster! Plus, the Nine-Inch Snails are also listed as some of Jitter Bug's favorite musicians (also on her page in this Level 2 program, Class Introductions). SW's favorite game is SpaceWars, which is drawn on his chalkboard. In the book, you'll find the SpaceWars ships, Nocturn and Monarch, on Pages 12 (on Paul's tournament flyer), 36 (banner on the wall, the ship models in SW's locker, the same flyer, a mini poster on the inside of SW's locker door, and a Nocturn doodle on a sticky note), 38 (the banner again), 39 (on the chalkboard), 42 (the sprites for the game), and 48 (in the tournament)! SW's Class Introduction also mentions the movie Snakes on a Glider, and the actor, Sylvester Stallion. You can find a Sylvester Stallion sticker and a Snakes on a Plan mini poster in SW's locker on Page 36. Finally (or is it), **Syntax Turtle** has got a poster of Tony Hawk in his background and schematics of his hover board on the chalkboard. He likes Natalie Porkman and Lizardnardo Da Vinci. As a bonus in Challenges 2-3, we also have **RAM and ROM**, who have a poster of Lady Baa-Baa behind them. A Lady Baa-Baa poster is also in the book on Page 26, on the bulletin board in Mrs. Codala's classroom. RAM and ROM drew a processor on the board, and they like Maryl Sheep, Dustin Hoofman, and Eva Longhornia. Finally (for sure now), we have **Amphib Ian** from Croaklahoma City. His favorite artwork, "Mourning Son" by Edwart Hopper, is in his background (and on Page 16 in the book). He also drew himself as a DJ on the blackboard. Of course, he likes the singer, Demi Lovatoad, and the game, Froggy Road. You can also read most of his introduction on Page 16 in the book. He'll catch you on the flip flop! The art in this program is by Grace Howard.
 
-### Known Issue
+## Known Issue
 
 **Top bar is off the screen**: On all versions of the program (the main version, Challenge 1, and Challenge 2), it could be possible (with some screen display settings) for the top bar to be off the top of the screen, so that you can't see the Minimize and Exit buttons. This is because of the large size of the program window and background image. If you see this issue, you should be able to drag the window down enough to see and use those buttons.
 
-## Level 3: Classroom Quiz
+# Level 3: Classroom Quiz
 
 Download the game:
 * [[Level 3 for Windows|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFEAQAAAAABBrKzjabCHajGjBkDBwLbeA?e=f0Nrlg]]
@@ -120,7 +124,7 @@ After you finish the game, you'll need to exit and reopen it to play it again.
 
 As an added Bonus Challenge, you can create your own quiz questions (and answers)! See [Level 3: Bonus Challenge](https://github.com/CodaKids/Python1/wiki/Level-3:-Bonus-Challenge).
 
-### Challenge 1
+## Challenge 1
 
 In [Level 3: Challenge 1](https://github.com/IncrediCoders/Python1/wiki/Level-3:-Challenge-1), the score will be displayed at the end of the game. Try to get all the questions right! There are no other changes to the game in this challenge.
 
@@ -128,7 +132,7 @@ In this version, the game automatically closes when it's done showing the score.
 
 Download the [[Level 3, Challenge 1|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFCAQAAAAAB0Fdm5b6HLBSTrvO_YNiI1Q?e=yyYajO]] game to try it out!
 
-### Challenge 2
+## Challenge 2
 
 In [Level 3: Challenge 2](https://github.com/IncrediCoders/Python1/wiki/Level-3:-Challenge-2), there is no gameplay change. You will change the color of the answer selected to be either green or red, indicating whether you got the answer right or wrong.
 
@@ -136,15 +140,15 @@ Just like the main game, after you finish this quiz game, you'll need to exit an
 
 Download the [[Level 3, Challenge 2|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFDAQAAAAABeFHNzTuWcTy5DIVcKXSsUQ?e=fanWFn]] file to try it out!
 
-### Nerdy Notes
+## Nerdy Notes
 
 **Mrs. Codala** appears in this game to let you know if you got the answer right or wrong (and when the game is over). In the book on Pages 31 and 34, Annie is holding images of Mrs. Codala doing this (and then Mrs. Codala sneaks in on Page 33). The art in this game is by Trinity.
 
-### Known Issue
+## Known Issue
 
 **Delay before closing the window**: On all three versions of the game (main version, Challenge 1, and Challenge 2), when you start the game, there sometimes is a 2-3 second delay before you can close the window or click the screen to start the game, when the screen says, "Click here to start."
 
-## Level 4: Space Wars
+# Level 4: Space Wars
 
 Download the game:
 * [[Level 4 for Windows|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFGAQAAAAABLJXM0Q5zJHdAldCGztQuCQ?e=wbOFmo]]
@@ -177,13 +181,13 @@ Click **Replay** to start again!
 * You might be able to turn your ship toward the opponent as soon as the game starts and fire at them, before they move out of the way.
 * You can go pretty fast, so if you go as fast as you can, you can aim your ship toward the other ship and then time your projectile attacks while you're flying by.
 
-### Challenge 1
+## Challenge 1
 
 In [Level 4: Challenge 1](https://github.com/IncrediCoders/Python1/wiki/Level-4:-Challenge-1), you'll hear a sound whenever you shoot your weapons! Each player has a different sound file for when they shoot, but it's the same sound in both files. For this challenge, we include a bonus challenge for you to change the sound files and make them different.
 
 Download the [[Level 4, Challenge 1|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFIAQAAAAABbYywiQzxGRyJFJc07zdGDQ?e=NYYBjk]] file to try it out!
 
-### Challenge 2
+## Challenge 2
 
 In [Level 4: Challenge 2](https://github.com/IncrediCoders/Python1/wiki/Level-4:-Challenge-2), you will add asteroids that block each player's shots and movement.  
 
@@ -195,13 +199,13 @@ In our code, we use collisions to determine whether or not our ship is touching 
 
 Download the [[Level 4, Challenge 2|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFHAQAAAAABV6XxoZP5acbdKfEiqP718A?e=BUtePv]] file to try it out!
 
-### Nerdy Notes
+## Nerdy Notes
 
 The Player 1 ship is called **Nocturn**. Its name, design, and projectile (echo waves) are based on a bat. The Player 2 ship is called **Monarch**. Its name, design, and projectile (pollen) are based on a butterfly. In the book, you'll find the SpaceWars ships on Pages 12 (on Paul's tournament flyer), 36 (banner on the wall, the ship models in SW's locker, the same flyer, a mini poster on the inside of SW's locker door, and a Nocturn doodle on a sticky note), 38 (the banner again), 39 (on the chalkboard), 42 (the sprites for the game), and 48 (in the tournament)! The game art is by Maria Becerra. When the game ends, we see the tournament winner scene, which ties into the book, in Level 5. This screen's art is by Trinity.
 
 There are currently no known issues with the three Level 4 versions.
 
-## Level 5: Creeper Chase
+# Level 5: Creeper Chase
 
 Download the game:
 * [[Level 5 for Windows|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFKAQAAAAABF7C2uLSZMyEp4DfGuEWt8A?e=PCwmDV]]
@@ -221,7 +225,7 @@ There are a total of 6 levels, each with a different challenge and scene. Avoid 
 
 Finish all 6 levels, and there will be an animation screen telling you that you won! Also, you can click in the game window to play again. If you're done, click the exit button (a red "X" in the upper right, on Windows) to close the game.
 
-### Challenge 1
+## Challenge 1
 
 For [Level 5: Challenge 1](https://github.com/IncrediCoders/Python1/wiki/Level-5:-Challenge-1), you will play the Creeper Chase levels with a countdown timer! When you hit a hazard tile, you restart the stage (screen) you're on, just like the main game in the book. Some stages will have different times for the timer. When the timer gets to 0, you restart from Stage 1 all over again.
 
@@ -229,7 +233,7 @@ For [Level 5: Challenge 1](https://github.com/IncrediCoders/Python1/wiki/Level-5
 
 Download [[Level 5, Challenge 1|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFLAQAAAAABKjpN0sgj5McflsceGGV2-Q?e=fggAYP]] to try it out!
 
-### Challenge 2
+## Challenge 2
 
 For [Level 5: Challenge 2](https://github.com/IncrediCoders/Python1/wiki/Level-5:-Challenge-2), you will have lives at the top of your screen. To help with your limited lives, there are batteries scattered across the stages that will replenish your lives. Each time you lose one life, you restart the stage over again. The batteries on each stage don't reappear. 
 
@@ -239,17 +243,17 @@ If you lose all your lives, you will restart the game over again, on Stage 1. Al
 
 Download the [[Level 5, Challenge 2|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFMAQAAAAABqXxK1cpa15h1l5K0MqKoRA?e=mogLzx]] file to try it out!
 
-### Nerdy Notes
+## Nerdy Notes
 
 As **Paul Python** chases the Cryptic Creeper through portals, they hop across two different planets: **Lav-ash** (a planet with a lot of lava and ash) and **Foodera** (a food and particularly desserts-based planet). This game is a simulator to help train Paul in his Creeper pursuits. The stages in this game alternate between the planets of Lav-ash and Foodera. The Lav-ash tiles in the game are molten lava (with lava pulsating in it) and flowing lava (the hazard tiles). The Foodera tiles in the game include chocolate chip cookies, orange slices, marshmallows, chocolate covered marshmallows, and jalapeno peppers (the hazard tiles). The planets are mentioned in the book on Page 59. Foodera is shown on Pages 60-63. Lav-ash is shown on pages 63, 72-73, and 86-87. In the game, when a stage starts, if you look at the Creeper's portal (where you're heading), you'll see the **Cryptic Creeper** hop into his portal (or does he slither?). Note that in the game, the Creeper's portal is dark blue. You can see him use the dark blue portal in the book on Pages 49, 60, 61 (Paul enters it), 63 (created for SideWinder), and 86 (SideWinder coming out the other side of it). On stages 4-6 (back in the game), you move to using your **jetpack**, where Paul can fly in short spurts to avoid obstacles and chase the Cryptic Creeper. In the book, the jetpack is first shown on Page 50 in the background. Page 57 mentions that RAM and ROM finished working on it, and that Java Lynn is bringing it to Paul. Java gives a thumbs up. On Pages 60-61, Java Lynn brings Paul the jetpack, and he tries it out. The art in this game is from Maria Becerra. 
 
-### Known Issue
+## Known Issue
 
 **Paul drops through the floor**: On Windows, there is a compatibility issue between Pygame and Windows Operating System. If you move the window by the header bar at the top, the Paul Python game character falls down through the floor or falls off the map and off the screen. If this happens, and Paul is still on the screen, you can keep playing. If Paul falls off the screen, you'll need to restart the game. (To restart, close the window. Click the exit button ("**X**") in the upper-right corner. Then re-open the game file to start over.)
 
 * This issue is for Windows OS in all three versions of the game. It doesn't seem to be a problem for the Mac.
 
-## Level 6: Boss Battle
+# Level 6: Boss Battle
 
 Download the game:
 * [[Level 6 for Windows|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFOAQAAAAABz61-Wu-x0TNWzSObvYtzyQ?e=5wp1pL]]
@@ -273,13 +277,13 @@ Based on the result of the battle, you will see a "GAME OVER" losing animation s
 
 Keep trying this battle to win the game, and then to see how little health you can lose before defeating the boss!
 
-### Challenge 1
+## Challenge 1
 
 [Level 6: Challenge 1](https://github.com/IncrediCoders/Python1/wiki/Level-6:-Challenge-1) has no gameplay changes. You add sounds to the game, when Paul and the Cryptic Creeper attack each other!
 
 Download the [[Level 6, Challenge 1|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFPAQAAAAABvK-Wd4RtjAV0GwtWyJxE4Q?e=bzODVg]] file to try it out!
 
-### Challenge 2
+## Challenge 2
 
 In [Level 6: Challenge 2](https://github.com/IncrediCoders/Python1/wiki/Level-6:-Challenge-2), you add a projectile that moves around Cryptic Creeper and will damage Paul if you collide with it. This is in addition to the projectile that the Creeper shoots directly at Paul. This adds a new challenge, because the player has to dodge two different projectiles that move in two different ways. Make sure to avoid this extra projectile while attacking Cryptic Creeper!
 
@@ -287,13 +291,13 @@ In [Level 6: Challenge 2](https://github.com/IncrediCoders/Python1/wiki/Level-6:
 
 Download the [[Level 6, Challenge 2|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFQAQAAAAABoBEv2cmFNJsRqYp7Sa8sUg?e=7OdOcQ]] file to try it out!
 
-### Nerdy Notes
+## Nerdy Notes
 
 In the background of the game, you'll see some damaged **Virobots** on the ground (with animated sparks). This ties into Page 63, when Paul is about to fight the Virobots. Also in the game, you'll see the torch (animated), coffee pot, and Employee Breakroom sign that are also on Page 63. Also in the background, you'll see **Paul's Posse**, Grafika Turtle, Annie Conda, and SideWinder, along with the recently rescued Bayo Wolf. This ties into the scene on Page 73. Also in the game, Bayo's shiny white **cone of shame** can be seen on the ground. It's also on the ground on Page 87 in the book. The game art is by Maria Becerra. When the game ends, you see a scene of **Paul Python** playing the simulator (the game you just played), to get good at battling the Cryptic Creeper. You can also see the damaged Virobots on the ground, and he's next to the same Employee Breakroom sign. This background image was created by Grace Howard.
 
 There are currently no known issues with the three Level 6 versions.
 
-## Level 7: IncrediCards
+# Level 7: IncrediCards
 
 Download the game:
 * [[Level 7 for Windows|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFSAQAAAAABH4QSDkpiZFA2FdRB3_JhqA?e=X1AALw]]
@@ -362,7 +366,7 @@ These TechTypes (named after programming languages) have the following resistanc
   * Weakness: Python
   * Resistance: Small Basic
 
-### Challenge 1
+## Challenge 1
 
 In [Level 7: Challenge 1](https://github.com/IncrediCoders/Python1/wiki/Level-7:-Challenge-1), you are going to add two more cards to each player's deck, so that you can switch between five cards (instead of three cards).
 
@@ -370,7 +374,7 @@ In [Level 7: Challenge 1](https://github.com/IncrediCoders/Python1/wiki/Level-7:
 
 Download the [[Level 7, Challenge 1|https://1drv.ms/u/c/81d6e8e81e7cdb2c/ESzbfB7o6NYggIFTAQAAAAAB0vc2VIM5bQg5QomIfwrfvg?e=dmdbst]] file to try it out!
 
-### Challenge 2
+## Challenge 2
 
 In this [Level 7: Challenge 2](https://github.com/IncrediCoders/Python1/wiki/Level-7:-Challenge-2), you are going to add a second attack option, the Coded Attack (which has special abilities, like to get an extra turn).
 
