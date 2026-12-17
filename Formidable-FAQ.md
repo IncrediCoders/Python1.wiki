@@ -58,11 +58,21 @@ We use initialization files to help load important settings and files, and to se
 
 This kind of question applies to every program created, but it's still a great question. Let's look at the basic game logic for each game, to explain why each game was written a specific way:
 
+On Incredicoders, we've separated the levels into three categories, passive, active, and turn-based. 
+
+Levels 1-3 are passive, meaning the games are mostly display based games where you just view things that are happening and you press a set of buttons that advance the game forward. For example, Level 1 is really just a display of how code works in a visual way. There is no active playing of the game, we just turn and advance the turtle on the map using `turtle.left()` which turns the turtle left a certain degree amount and `turtle.forward()` to move the turtle in the direction it's currently facing.
+
+Levels 4-6 are active games, meaning you are actively moving through a level and the game has to update a refresh rate to determine if you've won or lost at any given moment. For example, Level 4 is Space Wars, where two players actively try to damage each other's space ship with movement and projectiles. The game has to register when a player's projectile strikes the other. Unlike the passive style, we have to use the `update()` function to constantly check the results of both player's actions.
+
+Level 7 is a turn-based card game, where players are given a turn to action. This game is very similar to games like Magic the Gathering or Pokemon where players roll dice to determine gameplay. Instead of using an `update()` function, we determine which player is active and which player is inactive.
+
 TBD
 
 ## Why did we use a specific code structure?
 
 A code structure is how we choose to lay out the code in our files. For IncrediCoders files, we tried to follow the standard expectations around code structure.
+
+
 
 TBD
 
