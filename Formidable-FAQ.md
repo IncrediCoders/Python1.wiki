@@ -29,10 +29,11 @@ So, we'd love to use an online code editor, but it's got to work with Python and
 
 We capture the Known Issues on the instructions page. Many of these known issues exist because the Pygame library and our init.py code files don't cover every scenario. The goal is instead to simplify the code and focus on the learning experience over the polished gameplay.  (In other words, if we made the code a lot more complicated, then that would defeat the purpose of learning how to code.)
 
-TO DO: Link to the Known Issues/instructions. To do this after breaking up the Download page and the Instructions page into two pages.
-
 Read about each program's known issues on the instructions page:
 * [Level 2: Class Introductions](https://github.com/IncrediCoders/Python1/wiki/Game-Instructions#known-issue)
+* [Level 3: Classroom Quiz](https://github.com/IncrediCoders/Python1/wiki/Game-Instructions#known-issue-1)
+* [Level 5: Creeper Chase](https://github.com/IncrediCoders/Python1/wiki/Game-Instructions#known-issue-2)
+* [Level 7: IncrediCoders](https://github.com/IncrediCoders/Python1/wiki/Game-Instructions#known-issues)
 
 # The Code
 
