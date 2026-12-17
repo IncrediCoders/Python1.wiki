@@ -66,15 +66,11 @@ Levels 4-6 are active games, meaning you are actively moving through a level and
 
 Level 7 is a turn-based card game, where players are given a turn to action. This game is very similar to games like Magic the Gathering or Pokemon where players roll dice to determine gameplay. Instead of using an `update()` function, we determine which player is active and which player is inactive.
 
-TBD
-
 ## Why did we use a specific code structure?
 
 A code structure is how we choose to lay out the code in our files. For IncrediCoders files, we tried to follow the standard expectations around code structure.
 
-
-
-TBD
+TO DO: Write more - init.py file, the template vs solution files, and the challenge files.
 
 ## What case style do we use and why?
 
