@@ -31,6 +31,9 @@ We capture the Known Issues on the instructions page. Many of these known issues
 
 TO DO: Link to the Known Issues/instructions. To do this after breaking up the Download page and the Instructions page into two pages.
 
+Read about each program's known issues on the instructions page:
+* [Level 2: Class Introductions](https://github.com/IncrediCoders/Python1/wiki/Game-Instructions#known-issue)
+
 # The Code
 
 ## Who wrote the code?
